@@ -574,6 +574,51 @@ function SongSwipeNav({ prev, next, base }: { prev: Song | null; next: Song | nu
   )
 }
 
+/**
+ * Okienko „numer pieśni” na stronie piesni (prosba Marka 2026-11-29): inny numer bez wracania do spisu.
+ * Po otwarciu pole sie czysci i chowa klawiature; nieznany numer - czerwona ramka, nic sie nie dzieje.
+ */
+function SongNumberJump({ songs, base }: { songs: Song[]; base: string }) {
+  const { t } = useI18n()
+  const navigate = useNavigate()
+  const [nr, setNr] = useState('')
+  const known = useMemo(() => new Set(songs.map((s) => s.nr)), [songs])
+  const min = songs[0]?.nr ?? 1
+  const max = songs[songs.length - 1]?.nr ?? 1
+  const missing = nr !== '' && !known.has(Number(nr))
+
+  function go(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault()
+    if (!known.has(Number(nr))) return
+    navigate(`${base}/${Number(nr)}`, { replace: true })
+    setNr('')
+    ;(e.currentTarget.querySelector('input') as HTMLInputElement | null)?.blur()
+  }
+
+  return (
+    <form onSubmit={go} className="no-print flex items-center gap-1.5">
+      <input
+        value={nr}
+        onChange={(e) => setNr(e.target.value.replace(/\D/g, '').slice(0, 4))}
+        inputMode="numeric"
+        enterKeyHint="go"
+        placeholder={t('songs.nrShort', 'Nr')}
+        aria-label={`${t('songs.byNumber', 'Numer pieśni')} (${min}–${max})`}
+        aria-invalid={missing}
+        title={missing ? t('songs.notFound', 'Nie ma takiej pieśni.') : `${min}–${max}`}
+        className={`w-16 rounded-lg border bg-white px-2 py-1.5 text-center text-sm text-slate-900 outline-none focus:border-brand ${missing ? 'border-red-400' : 'border-slate-300'}`}
+      />
+      <button
+        type="submit"
+        disabled={nr === '' || missing}
+        className="rounded-lg bg-brand px-2.5 py-1.5 text-sm font-semibold text-white hover:bg-brand-light disabled:opacity-40"
+      >
+        {t('songs.open', 'Otwórz')}
+      </button>
+    </form>
+  )
+}
+
 export function SongPage({ collection = 'hymnal' }: { collection?: SongCollection }) {
   const { nr } = useParams()
   const { lang, t } = useI18n()
@@ -607,6 +652,7 @@ export function SongPage({ collection = 'hymnal' }: { collection?: SongCollectio
     <article className="reading">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <BackLink to={backTo}>{backLabel}</BackLink>
+        <SongNumberJump songs={data.songs} base={backTo} />
         <FontScale />
       </div>
       <header className="mb-4 mt-2 flex items-start gap-2">

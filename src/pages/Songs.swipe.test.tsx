@@ -57,6 +57,17 @@ describe('Spiewnik - przechodzenie miedzy piesniami', () => {
     expect(screen.getByTestId('where')).toHaveTextContent('/pl/spiewnik/431')
   })
 
+  it('okienko z numerem otwiera inna piesn, nieznany numer nic nie robi', async () => {
+    open(431)
+    const box = await screen.findByRole('textbox', { name: /Numer pieśni/ })
+    fireEvent.change(box, { target: { value: '999' } })
+    expect(screen.getByRole('button', { name: 'Otwórz' })).toBeDisabled()
+    fireEvent.change(box, { target: { value: '430' } })
+    fireEvent.submit(box.closest('form')!)
+    expect(await screen.findByText('Tekst 430')).toBeInTheDocument()
+    expect(screen.getByRole('textbox', { name: /Numer pieśni/ })).toHaveValue('')
+  })
+
   it('strzalki z klawiatury', async () => {
     open(431)
     await screen.findByText('Tekst 431')
