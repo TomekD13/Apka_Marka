@@ -47,7 +47,8 @@ OUT = ROOT / "public" / "content" / "pl" / "songs.json"
 
 PAGINA_Y = 50.0
 MINUS = "−"
-RE_NR = re.compile(r"^Nr\s+(\d+)\.$")
+# kropka po numerze bywa zgubiona w skladzie (176, 386, 431, 458, 460 maja „Nr 431” bez kropki)
+RE_NR = re.compile(r"^Nr\s+(\d+)\.?$")
 RE_STANZA = re.compile(r"^(\d+)\.\s*(.*)$", re.S)
 # "Refren:", ale takze "Refren (1-3):" czy "Refren (po 2. zwrotce):"
 RE_REFRAIN = re.compile(r"^Refren\b[^:]*:\s*(.*)$", re.S)

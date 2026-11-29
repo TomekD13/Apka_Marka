@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { BackLink } from '../components/BackLink'
@@ -495,12 +495,93 @@ export function SongsPage({ collection = 'hymnal' }: { collection?: SongCollecti
   )
 }
 
+/** Sasiednie piesni w kolejnosci spiewnika (prev/next = numery albo null na koncach). */
+function useNeighbours(songs: Song[] | undefined, nr: string | undefined) {
+  return useMemo(() => {
+    const list = songs ?? []
+    const i = list.findIndex((s) => String(s.nr) === nr)
+    return { prev: i > 0 ? list[i - 1] : null, next: i >= 0 && i < list.length - 1 ? list[i + 1] : null }
+  }, [songs, nr])
+}
+
+/** Czy zdarzenie zaszlo w elemencie pasujacym do selektora (cel bywa tez oknem albo dokumentem). */
+function inside(target: EventTarget | null, selector: string): boolean {
+  return target instanceof Element && target.closest(selector) !== null
+}
+
+/**
+ * Przechodzenie miedzy piesniami (prosba Marka 2026-11-29): wiszace strzalki w polowie ekranu
+ * po lewej i prawej, przesuniecie palcem w lewo/prawo, a na komputerze strzalki z klawiatury.
+ * `replace` - przycisk „wstecz” wraca do spisu, a nie przez wszystkie przewiniete piesni.
+ */
+function SongSwipeNav({ prev, next, base }: { prev: Song | null; next: Song | null; base: string }) {
+  const { t } = useI18n()
+  const navigate = useNavigate()
+  const start = useRef<{ x: number; y: number; time: number } | null>(null)
+
+  useEffect(() => {
+    const go = (s: Song | null) => s && navigate(`${base}/${s.nr}`, { replace: true })
+    function onKey(e: KeyboardEvent) {
+      if (e.altKey || e.ctrlKey || e.metaKey || inside(e.target, 'input, textarea, select, [contenteditable="true"]')) return
+      if (e.key === 'ArrowLeft') go(prev)
+      if (e.key === 'ArrowRight') go(next)
+    }
+    function onStart(e: TouchEvent) {
+      if (e.touches.length !== 1) { start.current = null; return }
+      // dotyk w polu tekstowym, suwaku albo w czyms przewijanym w bok nie przelacza piesni
+      if (inside(e.target, 'input, textarea, select, [data-no-swipe]')) { start.current = null; return }
+      start.current = { x: e.touches[0].clientX, y: e.touches[0].clientY, time: Date.now() }
+    }
+    function onEnd(e: TouchEvent) {
+      const s = start.current
+      start.current = null
+      if (!s || e.changedTouches.length !== 1) return
+      const dx = e.changedTouches[0].clientX - s.x
+      const dy = e.changedTouches[0].clientY - s.y
+      // wyraznie poziomy ruch, co najmniej 70 px, w niecala sekunde - przewijanie w dol nie przelacza
+      if (Math.abs(dx) < 70 || Math.abs(dx) < 2 * Math.abs(dy) || Date.now() - s.time > 900) return
+      go(dx < 0 ? next : prev)
+    }
+    window.addEventListener('keydown', onKey)
+    window.addEventListener('touchstart', onStart, { passive: true })
+    window.addEventListener('touchend', onEnd, { passive: true })
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      window.removeEventListener('touchstart', onStart)
+      window.removeEventListener('touchend', onEnd)
+    }
+  }, [prev, next, base, navigate])
+
+  const btn =
+    'no-print fixed top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-slate-300/70 bg-white/80 text-slate-700 shadow-md backdrop-blur transition hover:border-brand hover:text-brand dark:border-white/15 dark:bg-slate-900/75 dark:text-slate-200 dark:hover:border-sky-300 dark:hover:text-sky-300'
+  const arrow = (d: string) => (
+    <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>
+  )
+  return (
+    <>
+      {prev && (
+        <Link to={`${base}/${prev.nr}`} replace className={`${btn} left-1.5 sm:left-3`} aria-label={`${t('songs.prev', 'Poprzednia pieśń')}: ${prev.nr}. ${prev.title}`} title={`${prev.nr}. ${prev.title}`}>
+          {arrow('m15 5-7 7 7 7')}
+        </Link>
+      )}
+      {next && (
+        <Link to={`${base}/${next.nr}`} replace className={`${btn} right-1.5 sm:right-3`} aria-label={`${t('songs.next', 'Następna pieśń')}: ${next.nr}. ${next.title}`} title={`${next.nr}. ${next.title}`}>
+          {arrow('m9 5 7 7-7 7')}
+        </Link>
+      )}
+    </>
+  )
+}
+
 export function SongPage({ collection = 'hymnal' }: { collection?: SongCollection }) {
   const { nr } = useParams()
   const { lang, t } = useI18n()
   const { data, failed } = useSongs(collection)
   const song = data?.songs.find((s) => String(s.nr) === nr)
+  const { prev, next } = useNeighbours(data?.songs, nr)
   useSetPlace(song ? `${song.nr}. ${song.title}` : undefined)
+  // nowa piesn zaczyna sie od gory, a nie w miejscu, w ktorym skonczyla poprzednia
+  useEffect(() => { window.scrollTo(0, 0) }, [nr])
 
   const backLabel =
     collection === 'youth'
@@ -549,6 +630,7 @@ export function SongPage({ collection = 'hymnal' }: { collection?: SongCollectio
       </header>
       <SongBody song={song} />
       {data.source?.copyright && <p className="mt-8 text-xs text-slate-500">{data.source.copyright}</p>}
+      <SongSwipeNav prev={prev} next={next} base={backTo} />
     </article>
   )
 }
