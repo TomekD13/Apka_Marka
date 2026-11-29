@@ -553,7 +553,8 @@ function SongSwipeNav({ prev, next, base }: { prev: Song | null; next: Song | nu
   }, [prev, next, base, navigate])
 
   const btn =
-    'no-print fixed top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-slate-300/70 bg-white/80 text-slate-700 shadow-md backdrop-blur transition hover:border-brand hover:text-brand dark:border-white/15 dark:bg-slate-900/75 dark:text-slate-200 dark:hover:border-sky-300 dark:hover:text-sky-300'
+    // przezroczyste (Marek 2026-11-29): sama strzalka, bez tla i ramki - nie zaslania tekstu
+    'no-print fixed top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-transparent text-slate-500/60 transition hover:text-brand active:text-brand dark:text-slate-300/50 dark:hover:text-sky-300 dark:active:text-sky-300'
   const arrow = (d: string) => (
     <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>
   )
