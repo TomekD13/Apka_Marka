@@ -45,7 +45,7 @@ PRAY40 = ROOT / "public" / "content" / "pl" / "pray40" / "index.json"
 
 # Do aplikacji wchodza tylko teksty po korekcie autora - w zrodle leza juz dalsze
 # szkolenia (do 080), ale czekaja. Podnies, gdy autor odda kolejne.
-PUBLISHED = 52
+PUBLISHED = 53
 
 # Materialy otwarte od razu, niezaleznie od daty (decyzja autora 2026-10-09: pierwszy
 # odcinek z nagraniem dostepny przed startem cyklu, reszta w swoim dniu).
@@ -63,6 +63,7 @@ BLOKI = [
     (32, 38, "Drobne gesty, wielka różnica"),
     (39, 45, "Wiara, która rusza z miejsca"),
     (46, 52, "Codzienne błędy"),
+    (53, 59, "Słowa i gesty, które pomagają"),
 ]
 
 # Nagrania lektorskie: public/audio/edu/NNN.mp3 (robi je tools/build_edu_audio.py).
