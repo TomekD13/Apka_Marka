@@ -13,7 +13,7 @@ export function NoteView({ item }: { item: NoteItem }) {
         <span className="rounded bg-amber-100 text-amber-800 px-1.5 py-0.5 text-xs">
           {typeLabel}
         </span>
-        <h4 className="font-medium text-slate-900">{item.label}</h4>
+        <h4 className="font-medium text-slate-900">{renderInline(item.label)}</h4>
       </div>
       {item.content && <p className="mt-1 study-prose text-slate-700">{renderInline(item.content)}</p>}
       {item.original?.map((o, i) => (
@@ -26,7 +26,7 @@ export function NoteView({ item }: { item: NoteItem }) {
       {item.questions?.map((q) => (
         <p key={q.id} className="mt-1 flex gap-2 text-slate-700">
           <span className="text-brand">•</span>
-          <span>{q.text}</span>
+          <span>{renderInline(q.text)}</span>
         </p>
       ))}
     </div>

@@ -62,7 +62,7 @@ export function PassageView({ item, bible }: { item: PassageItem; bible?: Bible 
           {item.questions.map((q) => (
             <li key={q.id} className="flex gap-2 text-slate-700">
               <span className="text-brand">•</span>
-              <span>{q.text}</span>
+              <span>{renderInline(q.text)}</span>
             </li>
           ))}
         </ul>
