@@ -12,6 +12,13 @@ tak jak oni (np. ksiazki A. J. Palli).
 Uzycie:
   python tools/sync_pozytywne_audio.py              # pobierz katalog i brakujace okladki
   python tools/sync_pozytywne_audio.py --okladki    # przelicz tez istniejace okladki
+  python tools/sync_pozytywne_audio.py --oryginaly  # adresy oryginalow PA zamiast naszych lekkich wersji
+
+Lekkie wersje (od 2026-12-02): jesli ~/PozytywneAudio_64k/audiobooki/<slug>/ ma WSZYSTKIE rozdzialy
+ksiazki, spis wskazuje https://jestnadzieja.adwent.pl/audio/pa/audiobooki/<slug>/NNN.mp3?v=... (nasz serwer),
+a dlugosci bierze z tych plikow. Konwersja: ~/PozytywneAudio_64k/_konwertuj.py (z kopii oryginalow
+w ~/PozytywneAudio_oryginaly). Najpierw tools/upload_audiobooki.sh, potem deploy spisu.
+Gdy PA podmieni pliki u siebie: uruchom z --oryginaly i nasze kopie mozna skasowac z serwera.
 
 Dlugosci rozdzialow mierzymy sami (ffprobe na pliku z serwera), bo durationSec w ich katalogu bywa bledne
 (2026-12-02: wstep „Zycie ma sens” - katalog 1199 s, plik 116 s). Pomiary leza w tools/.cache/
@@ -40,6 +47,11 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'public' / 'content' / 'pl' / 'audiobooks.json'
 COVERS = ROOT / 'public' / 'media' / 'audiobooki'
 DUR_CACHE = ROOT / 'tools' / '.cache' / 'pozytywne_audio_dlugosci.json'
+# Lekkie wersje (64 kb/s mono, -16 LUFS; decyzja Marka 2026-12-02): przekodowane lokalnie, leza na NASZYM
+# serwerze, dopoki Pozytywne Audio nie podmieni plikow u siebie. Wysylka: tools/upload_audiobooki.sh.
+PA_AUDIO = 'https://audio.pozytywneaudio.pl/'
+LIGHT_DIR = Path.home() / 'PozytywneAudio_64k'
+LIGHT_URL = 'https://jestnadzieja.adwent.pl/audio/pa/'
 
 ORDER = [
     'zycie-ma-sens',
@@ -148,6 +160,15 @@ def measure(urls: list[str]) -> dict[str, int]:
     return {u: cache[u]['sec'] for u in urls if u in cache}
 
 
+def local_seconds(f: Path) -> int | None:
+    try:
+        out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)],
+                             capture_output=True, text=True, timeout=60).stdout.strip()
+        return round(float(out))
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def main() -> None:
     force = '--okladki' in sys.argv
     cat = json.loads(get(CATALOG_URL).decode('utf-8'))
@@ -169,6 +190,22 @@ def main() -> None:
             if abs(sec - old) > max(5, old * 0.05):
                 print(f'  dlugosc {b["slug"]}/{c["audioUrl"].rsplit("/", 1)[-1]}: katalog {old} s, plik {sec} s')
             c['durationSec'] = sec
+
+    # Lekkie wersje z naszego serwera (patrz LIGHT_DIR) - tylko ksiazki przekodowane w calosci
+    light_books = 0
+    if '--oryginaly' not in sys.argv:
+        for b in books:
+            rels = [c['audioUrl'][len(PA_AUDIO):] if c['audioUrl'].startswith(PA_AUDIO) else None for c in b['chapters']]
+            if not all(r and (LIGHT_DIR / r).is_file() for r in rels):
+                continue
+            for c, r in zip(b['chapters'], rels):
+                f = LIGHT_DIR / r
+                st = f.stat()
+                v = hashlib.sha1(f'{st.st_size}:{int(st.st_mtime)}'.encode()).hexdigest()[:8]
+                c['audioUrl'] = f'{LIGHT_URL}{r}?v={v}'
+                c['durationSec'] = local_seconds(f) or c.get('durationSec')
+            light_books += 1
+    print(f'  lekkie wersje z naszego serwera: {light_books} z {len(books)} ksiazek')
 
     out = []
     for b in books:

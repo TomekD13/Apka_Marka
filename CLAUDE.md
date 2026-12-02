@@ -108,9 +108,13 @@ nie może zmieniać głośności – suwaka tam nie ma, wyciszeń też nie; łag
 
 **Audiobooki Pozytywnego Audio (2026-12-01).** Pozytywne Audio to produkcja Marka (repo `Rav2408/pozytywne_audio`,
 lokalnie `~/AIprojekty/pozytywneaudio`). Kafelek na `/pl/jest-nadzieja` i pozycja w menu #JestNadzieja pod 40 dniami (Marek 2.12), lista `/pl/audiobooki`, książka
-`/pl/audiobooki/:slug`. **Nagrań nie kopiujemy** – grają prosto z `audio.pozytywneaudio.pl` (element `<audio>` nie potrzebuje
-CORS). Ich serwer nie wysyła nagłówków CORS, więc nie ma słuchania offline; gdyby trzeba było, dopisz
-`Access-Control-Allow-Origin` w `.htaccess` subdomeny audio (FTP: `pozytywneaudio/tools/prod.sh`). Spis i okładki robi
+`/pl/audiobooki/:slug`. **Nagrania: lekkie wersje na naszym serwerze** (decyzja Marka 2026-12-02) – oryginały PA mają
+48–320 kb/s, my gramy MP3 64 kb/s mono, -16 LUFS z `jestnadzieja.adwent.pl/audio/pa/audiobooki/<slug>/NNN.mp3`, dopóki PA
+nie podmieni plików u siebie (Marek to ustala; wtedy `sync_pozytywne_audio.py --oryginaly` i kopie z serwera do skasowania).
+Kopia oryginałów: `~/PozytywneAudio_oryginaly/`, konwersja: `~/PozytywneAudio_64k/_konwertuj.py` (ustawienia i bezpiecznik
+długości z `tools/przekoduj_audio.py` repo PA – tam jest też workflow `przekoduj-audio.yml` do podmiany na ich serwerze).
+Obieg: konwersja → `sync_pozytywne_audio.py` → `bash tools/upload_audiobooki.sh` (SFTP poza buildem, tylko nowe pliki) →
+commit spisu → `deploy-ftp.sh`. Spis i okładki robi
 `tools/sync_pozytywne_audio.py` (pomija `hidden` i serię „Konflikt Wieków” – niepełne nagrania, u PA tylko promocja, decyzja Marka 2.12; kolejność w `ORDER` – najpierw nie-EGW; długości mierzy sam `ffprobe`, bo ich katalog ma błędy); okładki są w `public/media/`
 (poza gitem, na serwer przez `deploy-ftp.sh`). Odtwarzacz `lib/audiobook.ts`: jeden na aplikację, pasek
 `AudiobookMiniBar`, z muzyką do modlitwy wyklucza się przez `lib/audioFocus.ts`. Postęp: lista `audiobooks:v1`
