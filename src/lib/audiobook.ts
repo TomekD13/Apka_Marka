@@ -64,7 +64,14 @@ const POS_EVERY_MS = 5000
 const SYNC_EVERY_MS = 120_000
 /** rozdzial uznajemy za wysluchany, gdy zostalo mniej niz tyle sekund */
 const DONE_LEFT_S = 25
-export const RATES = [0.75, 1, 1.25, 1.5, 1.75, 2]
+/** tempo 0,5-2x co 5 % (Marek 2026-12-02), jak w odtwarzaczu Czlowieka Nadziei */
+export const RATE_STEP = 0.05
+export const MIN_RATE = 0.5
+export const MAX_RATE = 2
+export function clampRate(v: number): number {
+  if (!isFinite(v)) return 1
+  return Math.min(MAX_RATE, Math.max(MIN_RATE, Math.round(v / RATE_STEP) / Math.round(1 / RATE_STEP)))
+}
 export const BOOK_SLEEP = [15, 30, 45, 60, 90] as const
 export const SKIP_BACK = 15
 export const SKIP_FWD = 30
@@ -107,7 +114,7 @@ function writeJson(key: string, value: unknown) {
 const savedRate = readJson<{ rate?: number }>(PREFS_KEY, {}).rate
 let state: BookState = {
   book: null, ch: 0, playing: false, waiting: false, failed: false, pos: 0, dur: 0,
-  rate: savedRate && RATES.includes(savedRate) ? savedRate : 1,
+  rate: typeof savedRate === 'number' ? clampRate(savedRate) : 1,
   sleep: null, sleepAt: null,
   progress: readList<BookProgress>(PROGRESS_KEY),
 }
@@ -318,7 +325,8 @@ export function skipBy(delta: number) {
   seek((audio?.currentTime ?? state.pos) + delta)
 }
 
-export function setRate(rate: number) {
+export function setRate(value: number) {
+  const rate = clampRate(value)
   if (audio) audio.playbackRate = rate
   writeJson(PREFS_KEY, { rate })
   set({ rate })

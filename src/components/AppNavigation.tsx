@@ -102,6 +102,7 @@ export function AppNavigation() {
         <DrawerGroup icon="hope" title="#JestNadzieja" accent={BETA} open={hopeOpen} onToggle={() => setHopeOpen(!hopeOpen)}>
           <DrawerLink to={`${home}/seria`} icon="lesson" onClick={() => setOpen(false)}>{t('edu.title', 'Człowiek Nadziei')}</DrawerLink>
           <DrawerLink to={`${home}/grupy-nadziei`} icon="group" onClick={() => setOpen(false)}>{t('groups.title', 'Grupy Nadziei')}</DrawerLink>
+          <DrawerLink to={`${home}/audiobooki`} icon="headphones" onClick={() => setOpen(false)}>{t('audiobooks.title', 'Pozytywne Audio')}</DrawerLink>
           <DrawerLink to={`${home}/40-dni`} icon="prayer" onClick={() => setOpen(false)}>{t('home.pray40', '40 dni modlitwy')}</DrawerLink>
         </DrawerGroup>
         <DrawerGroup icon="music" title={t('nav.songs', 'Pieśni')} open={songsOpen} onToggle={() => setSongsOpen(!songsOpen)}>

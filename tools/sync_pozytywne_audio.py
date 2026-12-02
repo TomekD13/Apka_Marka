@@ -13,6 +13,11 @@ Uzycie:
   python tools/sync_pozytywne_audio.py              # pobierz katalog i brakujace okladki
   python tools/sync_pozytywne_audio.py --okladki    # przelicz tez istniejace okladki
 
+Dlugosci rozdzialow mierzymy sami (ffprobe na pliku z serwera), bo durationSec w ich katalogu bywa bledne
+(2026-12-02: wstep „Zycie ma sens” - katalog 1199 s, plik 116 s). Pomiary leza w tools/.cache/
+kluczowane adresem + ETag, wiec kolejne uruchomienie mierzy tylko nowe albo podmienione pliki.
+Gdy pomiar sie nie uda, zostaje dlugosc z katalogu.
+
 Kolejnosc ksiazek: ORDER nizej (zasada „EGW bez nacisku” - najpierw inni autorzy). Ksiazka spoza listy
 trafia na koniec, w kolejnosci z katalogu.
 """
@@ -21,8 +26,11 @@ from __future__ import annotations
 import hashlib
 import io
 import json
+import shutil
+import subprocess
 import sys
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image
@@ -31,6 +39,7 @@ CATALOG_URL = 'https://pozytywneaudio.pl/assets/assets/catalog.json'
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'public' / 'content' / 'pl' / 'audiobooks.json'
 COVERS = ROOT / 'public' / 'media' / 'audiobooki'
+DUR_CACHE = ROOT / 'tools' / '.cache' / 'pozytywne_audio_dlugosci.json'
 
 ORDER = [
     'zycie-ma-sens',
@@ -86,12 +95,79 @@ def cover(slug: str, url: str, force: bool) -> str | None:
     return hashlib.sha1(paths['d'].read_bytes()).hexdigest()[:8]
 
 
+def head(url: str) -> tuple[str | None, int]:
+    """(ETag albo rozmiar, rozmiar w bajtach)"""
+    req = urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'jestnadzieja-sync/1.0'})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            size = int(r.headers.get('Content-Length') or 0)
+            return r.headers.get('ETag') or (str(size) if size else None), size
+    except Exception:  # noqa: BLE001
+        return None, 0
+
+
+def probe(url: str, size: int) -> int | None:
+    """Dlugosc z ffprobe. Gdy serwer zerwie polaczenie przy szukaniu konca pliku (duration=N/A,
+    np. MP3 320 kb/s „Poza wyobraznia”), liczymy z rozmiaru i bitrate'u - przy CBR to dokladne."""
+    for _ in range(2):
+        try:
+            out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration,bit_rate', '-of', 'csv=p=0', url],
+                                 capture_output=True, text=True, timeout=180).stdout.strip()
+        except Exception:  # noqa: BLE001
+            continue
+        parts = out.split(',') if out else []
+        try:
+            return round(float(parts[0]))
+        except (ValueError, IndexError):
+            pass
+        try:
+            if size and int(parts[1]) > 0:
+                return round(size * 8 / int(parts[1]))
+        except (ValueError, IndexError):
+            pass
+    return None
+
+
+def measure(urls: list[str]) -> dict[str, int]:
+    """Prawdziwe dlugosci plikow (sekundy) - z pamieci podrecznej albo z ffprobe."""
+    if not shutil.which('ffprobe'):
+        print('  ! brak ffprobe - zostaja dlugosci z katalogu')
+        return {}
+    cache = json.loads(DUR_CACHE.read_text(encoding='utf-8')) if DUR_CACHE.exists() else {}
+
+    def one(url: str) -> tuple[str, dict | None]:
+        tag, size = head(url)
+        hit = cache.get(url)
+        if hit and tag and hit.get('etag') == tag:
+            return url, hit
+        sec = probe(url, size)
+        return url, ({'etag': tag, 'sec': sec} if sec else None)
+
+    with ThreadPoolExecutor(8) as ex:
+        for url, rec in ex.map(one, urls):
+            if rec:
+                cache[url] = rec
+    DUR_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    DUR_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding='utf-8')
+    return {u: cache[u]['sec'] for u in urls if u in cache}
+
+
 def main() -> None:
     force = '--okladki' in sys.argv
     cat = json.loads(get(CATALOG_URL).decode('utf-8'))
     books = [b for b in cat.get('audiobooks', []) if not b.get('hidden') and b.get('chapters')]
     rank = {s: i for i, s in enumerate(ORDER)}
     books.sort(key=lambda b: rank.get(b['slug'], len(ORDER)))
+    real = measure([c['audioUrl'] for b in books for c in b['chapters']])
+    for b in books:
+        for c in b['chapters']:
+            sec = real.get(c['audioUrl'])
+            if not sec:
+                continue
+            old = int(c.get('durationSec') or 0)
+            if abs(sec - old) > max(5, old * 0.05):
+                print(f'  dlugosc {b["slug"]}/{c["audioUrl"].rsplit("/", 1)[-1]}: katalog {old} s, plik {sec} s')
+            c['durationSec'] = sec
 
     out = []
     for b in books:

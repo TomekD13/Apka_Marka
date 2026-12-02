@@ -8,7 +8,9 @@ import { PageHeading } from '../components/PageHeading'
 import { PlayPauseIcon } from './PrayerMusic'
 import {
   BOOK_SLEEP,
-  RATES,
+  MAX_RATE,
+  MIN_RATE,
+  RATE_STEP,
   SKIP_BACK,
   SKIP_FWD,
   bookLength,
@@ -172,6 +174,7 @@ function SkipIcon({ back, n }: { back?: boolean; n: number }) {
   </svg>
 }
 
+const RATE_BTN = 'grid h-8 w-8 place-items-center rounded-full border border-slate-300 text-lg leading-none text-brand hover:bg-slate-100 disabled:opacity-30 dark:border-slate-600 dark:text-sky-300 dark:hover:bg-white/10'
 const SELECT = 'rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-sm text-slate-900 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100'
 
 /** Duzy odtwarzacz na stronie ksiazki - widoczny, gdy gra (albo stoi na pauzie) wlasnie ta ksiazka. */
@@ -210,12 +213,18 @@ function BookPlayer({ book }: { book: Audiobook }) {
     </div>
     {player.failed && <p className="mt-2 text-center text-sm text-red-600 dark:text-red-400">{t('audiobooks.failed', 'Nie udało się wczytać nagrania. Sprawdź internet i spróbuj jeszcze raz.')}</p>}
     <div className="mt-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
-      <label className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
-        {t('audiobooks.rate', 'Tempo')}
-        <select value={player.rate} onChange={(e) => setRate(Number(e.target.value))} className={SELECT}>
-          {RATES.map((r) => <option key={r} value={r}>{String(r).replace('.', ',')}×</option>)}
-        </select>
-      </label>
+      <div className="flex items-center gap-1.5 text-sm text-slate-600 dark:text-slate-300">
+        <span className="mr-0.5">{t('audiobooks.rate', 'Tempo')}</span>
+        <button type="button" onClick={() => setRate(player.rate - RATE_STEP)} disabled={player.rate <= MIN_RATE}
+          aria-label={t('audio.slowerHint', 'Wolniej o 5%')} title={t('audio.slowerHint', 'Wolniej o 5%')} className={RATE_BTN}>−</button>
+        <button type="button" onClick={() => setRate(1)} disabled={player.rate === 1}
+          aria-label={t('audio.speedReset', 'Normalne tempo')} title={t('audio.speedReset', 'Normalne tempo')}
+          className="w-14 rounded-lg py-1.5 text-center font-semibold tabular-nums text-slate-900 enabled:bg-brand/10 disabled:cursor-default dark:text-slate-100 dark:enabled:bg-sky-400/15">
+          {player.rate.toFixed(2).replace('.', ',')}×
+        </button>
+        <button type="button" onClick={() => setRate(player.rate + RATE_STEP)} disabled={player.rate >= MAX_RATE}
+          aria-label={t('audio.fasterHint', 'Szybciej o 5%')} title={t('audio.fasterHint', 'Szybciej o 5%')} className={RATE_BTN}>+</button>
+      </div>
       <label className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
         {t('prayerMusic.sleep', 'Wyłącz po')}
         <select value={player.sleep ?? ''} onChange={(e) => setSleep(e.target.value === '' ? null : e.target.value === 'chapter' ? 'chapter' : Number(e.target.value))} className={SELECT}>
