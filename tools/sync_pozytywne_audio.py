@@ -58,14 +58,10 @@ ORDER = [
     'poza-wyobraznia',
     'apokalipsa',
     'droga-do-chrystusa',
-    'zycie-jezusa',
     'nauki-z-gory-blogoslawienia',
-    'wybrancy-boga',
-    'prorocy-i-krolowie',
-    'krzyz-i-miecz',
     'wielki-boj',
-    'wielki-boj-2',
 ]
+SKIP_SECTION = 'konflikt wiek'
 
 # rozmiary okladek: miniatura na liscie i wieksza na stronie ksiazki / ekranie blokady
 SIZES = {'m': 160, 'd': 480}
@@ -155,7 +151,12 @@ def measure(urls: list[str]) -> dict[str, int]:
 def main() -> None:
     force = '--okladki' in sys.argv
     cat = json.loads(get(CATALOG_URL).decode('utf-8'))
-    books = [b for b in cat.get('audiobooks', []) if not b.get('hidden') and b.get('chapters')]
+    # Seria „Konflikt Wiekow” (sekcja w ich homeSections) - niepelne nagrania, u nich jako promocja;
+    # w aplikacji ich nie ma (Marek 2026-12-02). Pelny „Wielki boj” jest w innej sekcji i zostaje.
+    skip = {s for sec in cat.get('homeSections', []) if SKIP_SECTION in sec.get('title', '').lower()
+            for s in sec.get('bookSlugs', [])}
+    print('  pomijam serie Konflikt Wiekow:', ', '.join(sorted(skip)) or '(nie znaleziono sekcji!)')
+    books = [b for b in cat.get('audiobooks', []) if not b.get('hidden') and b.get('chapters') and b['slug'] not in skip]
     rank = {s: i for i, s in enumerate(ORDER)}
     books.sort(key=lambda b: rank.get(b['slug'], len(ORDER)))
     real = measure([c['audioUrl'] for b in books for c in b['chapters']])

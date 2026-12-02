@@ -111,7 +111,7 @@ lokalnie `~/AIprojekty/pozytywneaudio`). Kafelek na `/pl/jest-nadzieja` i pozycj
 `/pl/audiobooki/:slug`. **Nagrań nie kopiujemy** – grają prosto z `audio.pozytywneaudio.pl` (element `<audio>` nie potrzebuje
 CORS). Ich serwer nie wysyła nagłówków CORS, więc nie ma słuchania offline; gdyby trzeba było, dopisz
 `Access-Control-Allow-Origin` w `.htaccess` subdomeny audio (FTP: `pozytywneaudio/tools/prod.sh`). Spis i okładki robi
-`tools/sync_pozytywne_audio.py` (pomija `hidden`, kolejność w `ORDER` – najpierw nie-EGW); okładki są w `public/media/`
+`tools/sync_pozytywne_audio.py` (pomija `hidden` i serię „Konflikt Wieków” – niepełne nagrania, u PA tylko promocja, decyzja Marka 2.12; kolejność w `ORDER` – najpierw nie-EGW; długości mierzy sam `ffprobe`, bo ich katalog ma błędy); okładki są w `public/media/`
 (poza gitem, na serwer przez `deploy-ftp.sh`). Odtwarzacz `lib/audiobook.ts`: jeden na aplikację, pasek
 `AudiobookMiniBar`, z muzyką do modlitwy wyklucza się przez `lib/audioFocus.ts`. Postęp: lista `audiobooks:v1`
 (synchronizowana z kontem, w `firestore.rules`), dokładne miejsce co 5 s w `audiobook-pos:v1` (tylko urządzenie),
