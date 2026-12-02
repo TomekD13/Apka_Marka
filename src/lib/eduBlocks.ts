@@ -38,6 +38,21 @@ export function openByDefault(blocks: EduBlock[], now = new Date()): Set<number>
   return open
 }
 
+/**
+ * Kolejnosc w spisie (Marek 2026-12-02): na gorze ZAWSZE blok biezacego tygodnia, pod nim bloki jeszcze
+ * zamkniete (nastepny tydzien z klodkami, rosnaco), nizej starsze od najnowszego. Wczesniej najnowszy blok
+ * stal na gorze, wiec wgrany z wyprzedzeniem tydzien zamkniety spychal biezacy w dol.
+ * Gdy nic jeszcze nie jest otwarte - po kolei od pierwszego.
+ */
+export function displayOrder(blocks: EduBlock[], now = new Date()): EduBlock[] {
+  const current = currentBlock(blocks, now)
+  if (current === undefined) return [...blocks]
+  const cur = blocks.filter((b) => b.from === current)
+  const future = blocks.filter((b) => b.from > current)
+  const past = blocks.filter((b) => b.from < current).reverse()
+  return [...cur, ...future, ...past]
+}
+
 /** Blok z najnowszym otwartym materialem (jego `from`); undefined, gdy nic jeszcze nie jest otwarte. */
 export function currentBlock(blocks: EduBlock[], now = new Date()): number | undefined {
   let current: number | undefined

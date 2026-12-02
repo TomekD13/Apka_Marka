@@ -21,7 +21,7 @@ import { EduGraphics } from '../components/EduGraphics'
 import { BETA } from '../lib/beta'
 import { ReadPill, ReadTop } from '../components/MaterialActions'
 import { RefreshButton } from '../components/RefreshButton'
-import { currentBlock, eduBlocks, openByDefault } from '../lib/eduBlocks'
+import { currentBlock, displayOrder, eduBlocks, openByDefault } from '../lib/eduBlocks'
 import type { EduEntry, EduIndex, EduItem } from '../types'
 
 const VERSION_KEY = 'zywe-slowo:edu:version'
@@ -93,7 +93,7 @@ function dateRange(lang: string, from?: string, to?: string): string {
 function EduBlocks({ data, done }: { data: EduIndex; done: Set<string> }) {
   const { lang, t } = useI18n()
   const ordered = eduBlocks(data.items, data.blocks)
-  const blocks = [...ordered].reverse() // najnowszy blok na gorze
+  const blocks = displayOrder(ordered) // biezacy tydzien na gorze, zamkniete nastepne pod nim, starsze nizej
   // rozwiniete bloki pamietane do konca wizyty - powrot z materialu nie zwija starszego bloku
   const [open, setOpen] = useState<Set<number> | null>(() => {
     try {
@@ -105,7 +105,7 @@ function EduBlocks({ data, done }: { data: EduIndex; done: Set<string> }) {
   })
   const shown = open ?? openByDefault(ordered)
   // „Odśwież” stoi pod biezacym blokiem - tam czytelnik szuka dzisiejszego materialu
-  const current = currentBlock(ordered) ?? blocks[blocks.length - 1]?.from
+  const current = currentBlock(ordered) ?? blocks[0]?.from
 
   function toggle(from: number) {
     const s = new Set(shown)

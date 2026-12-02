@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import index from '../../public/content/pl/edu/index.json'
-import { eduBlocks, openByDefault } from './eduBlocks'
+import { displayOrder, eduBlocks, openByDefault } from './eduBlocks'
 
 const it_ = (nr: number, date: string) => ({ nr, title: `m${nr}`, ref: '', date })
 
@@ -26,5 +26,15 @@ describe('Czlowiek Nadziei - bloki w spisie', () => {
     // 4 stycznia: otwarte 1-4, biezacy blok B, blok C (piatka jutro) tez widoczny
     expect([...openByDefault(b, new Date('2026-01-04T10:00:00'))].sort()).toEqual([3, 5])
     expect([...openByDefault(b, new Date('2026-01-05T10:00:00'))]).toEqual([5])
+  })
+
+  it('na gorze biezacy tydzien, pod nim zamkniete nastepne, nizej starsze', () => {
+    const items = Array.from({ length: 8 }, (_, i) => it_(i + 1, `2026-01-0${i + 1}`))
+    const defs = [{ from: 1, to: 2, title: 'A' }, { from: 3, to: 4, title: 'B' }, { from: 5, to: 6, title: 'C' }, { from: 7, to: 8, title: 'D' }]
+    const b = eduBlocks(items, defs)
+    // 5 stycznia: otwarte 1-5, biezacy C; D (7-8) wgrany z wyprzedzeniem - pod C, nie nad nim
+    expect(displayOrder(b, new Date('2026-01-05T10:00:00')).map((x) => x.title)).toEqual(['C', 'D', 'B', 'A'])
+    // przed startem: po kolei od pierwszego
+    expect(displayOrder(b, new Date('2025-12-31T10:00:00')).map((x) => x.title)).toEqual(['A', 'B', 'C', 'D'])
   })
 })
