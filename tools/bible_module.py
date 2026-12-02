@@ -22,7 +22,7 @@ Zrodla, ktore ten skrypt czyta:
             (`public/content/pl/bible/UBG/`) – do zrobienia pliku z gotowego przekladu
 
 Uzycie:
-  python tools/bible_module.py yes ../Biblie/Warszawska.yes BW "Biblia Warszawska (1975)" \
+  python tools/bible_module.py yes ../../BibleBooks/BibliePL/Warszawska.yes BW "Biblia Warszawska (1975)" \
       --license "© Towarzystwo Biblijne w Polsce. Kopia na wlasny uzytek." -o BW.bible.json
   python tools/bible_module.py zefania PBG.xml PBG "Biblia Gdanska (1881)" --license "Domena publiczna"
   python tools/bible_module.py json public/content/pl/bible/UBG UBG "Uwspolczesniona Biblia Gdanska"

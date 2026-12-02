@@ -202,13 +202,13 @@ po wgraniu. Sprawdzone na prawdziwym module UBG 2018 z ph4.org: 66 ksiąg, 31 10
 Z pozostałych formatów moduł robi `tools/bible_module.py` – plik JSON (`{index, books}`):
 
 ```
-python tools/bible_module.py yes ../Biblie/Warszawska.yes BW "Biblia Warszawska (1975)"     --license "© Towarzystwo Biblijne w Polsce…" -o Moduly/BW.bible.json
+python tools/bible_module.py yes ../../BibleBooks/BibliePL/Warszawska.yes BW "Biblia Warszawska (1975)"     --license "© Towarzystwo Biblijne w Polsce…" -o Moduly/BW.bible.json
 python tools/bible_module.py zefania PBG.xml PBG "Biblia Gdańska (1881)" --license "Domena publiczna"
 python tools/bible_module.py osis  ksiega.osis.xml KOD "Nazwa"
 python tools/bible_module.py json  public/content/pl/bible/UBG UBG "Uwspółcześniona Biblia Gdańska"
 ```
 
-Gotowe moduły z przekładów, które leżą w `../Biblie/`, są w `Moduly/` – **poza `public/`**,
+Gotowe moduły z przekładów, które leżą w `../../BibleBooks/BibliePL/`, są w `Moduly/` – **poza `public/`**,
 więc nie wchodzą do builda i nie trafiają na serwer. Patrz `Moduly/README.md`.
 
 Modułów może być wiele naraz – każdy siedzi w IndexedDB pod swoim kodem, a lista na
