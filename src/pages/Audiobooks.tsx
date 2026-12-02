@@ -101,6 +101,40 @@ function SignInBanner({ back, label }: { back: string; label: string }) {
   </div>
 }
 
+/** Dzialy jak na stronie Pozytywnego Audio (sections w audiobooks.json); bez dzialow - jedna lista. */
+function groupBooks(data: AudiobooksFile): { title: string; books: Audiobook[] }[] {
+  const bySlug = new Map(data.books.map((b) => [b.slug, b]))
+  const groups = (data.sections ?? [])
+    .map((s) => ({ title: s.title, books: s.slugs.map((x) => bySlug.get(x)).filter((b): b is Audiobook => !!b) }))
+    .filter((g) => g.books.length)
+  const placed = new Set(groups.flatMap((g) => g.books.map((b) => b.slug)))
+  const rest = data.books.filter((b) => !placed.has(b.slug))
+  if (rest.length) groups.push({ title: '', books: rest })
+  return groups
+}
+
+function BookRow({ book, progress }: { book: Audiobook; progress: BookProgress[] }) {
+  const { lang, t } = useI18n()
+  const p = progressOf(book.slug, progress)
+  const len = bookLength(book)
+  const finished = !!p && p.done.length >= book.chapters.length
+  return <li>
+    <Link to={`/${lang}/audiobooki/${book.slug}`} viewTransition className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm transition hover:border-brand/60 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-sky-300/60">
+      <Cover book={book} size="m" className="h-20 w-14 flex-none rounded-md" />
+      <span className="min-w-0 flex-1">
+        <span className="block font-bold leading-snug text-slate-900 dark:text-white">{book.title}</span>
+        <span className="mt-0.5 block truncate text-sm text-slate-600 dark:text-slate-300">{book.author}</span>
+        <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">
+          {chaptersLabel(book.chapters.length, t)}{len ? ` · ${hoursLabel(len, t)}` : ''}
+          {finished ? ` · ${t('audiobooks.finished', 'wysłuchana')}` : p && p.done.length ? ` · ${t('audiobooks.doneOf', 'wysłuchane {d} z {n}').replace('{d}', String(p.done.length)).replace('{n}', String(book.chapters.length))}` : ''}
+        </span>
+        {p && !finished && <ProgressBar value={p.done.length / book.chapters.length} />}
+      </span>
+      <span className="text-xl text-brand dark:text-sky-300" aria-hidden>›</span>
+    </Link>
+  </li>
+}
+
 function Credit() {
   const { t } = useI18n()
   return <p className="mt-8 text-center text-sm text-slate-500 dark:text-slate-400">
@@ -131,29 +165,12 @@ export function Audiobooks() {
             {started.slice(0, 3).map(({ book, p }) => <ContinueCard key={book.slug} book={book} p={p} />)}
           </div>
         </div>}
-        <h2 className="mb-2 mt-6 text-sm font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">{t('audiobooks.all', 'Wszystkie książki')}</h2>
-        <ul className="space-y-2">
-          {data.books.map((book) => {
-            const p = progressOf(book.slug, progress)
-            const len = bookLength(book)
-            const finished = !!p && p.done.length >= book.chapters.length
-            return <li key={book.slug}>
-              <Link to={`/${lang}/audiobooki/${book.slug}`} viewTransition className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm transition hover:border-brand/60 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-sky-300/60">
-                <Cover book={book} size="m" className="h-20 w-14 flex-none rounded-md" />
-                <span className="min-w-0 flex-1">
-                  <span className="block font-bold leading-snug text-slate-900 dark:text-white">{book.title}</span>
-                  <span className="mt-0.5 block truncate text-sm text-slate-600 dark:text-slate-300">{book.author}</span>
-                  <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">
-                    {chaptersLabel(book.chapters.length, t)}{len ? ` · ${hoursLabel(len, t)}` : ''}
-                    {finished ? ` · ${t('audiobooks.finished', 'wysłuchana')}` : p && p.done.length ? ` · ${t('audiobooks.doneOf', 'wysłuchane {d} z {n}').replace('{d}', String(p.done.length)).replace('{n}', String(book.chapters.length))}` : ''}
-                  </span>
-                  {p && !finished && <ProgressBar value={p.done.length / book.chapters.length} />}
-                </span>
-                <span className="text-xl text-brand dark:text-sky-300" aria-hidden>›</span>
-              </Link>
-            </li>
-          })}
-        </ul>
+        {groupBooks(data).map(({ title, books }, i) => <div key={i}>
+          <h2 className="mb-3 mt-8 border-l-4 border-brand pl-3 text-lg font-bold text-slate-900 dark:border-sky-400 dark:text-white">{title || (i ? t('audiobooks.other', 'Pozostałe') : t('audiobooks.all', 'Wszystkie książki'))}</h2>
+          <ul className="space-y-2">
+            {books.map((book) => <BookRow key={book.slug} book={book} progress={progress} />)}
+          </ul>
+        </div>)}
         <Credit />
       </>}
   </section>

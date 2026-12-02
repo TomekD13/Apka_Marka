@@ -115,7 +115,7 @@ Kopia oryginałów: `~/PozytywneAudio_oryginaly/`, konwersja: `~/PozytywneAudio_
 długości z `tools/przekoduj_audio.py` repo PA – tam jest też workflow `przekoduj-audio.yml` do podmiany na ich serwerze).
 Obieg: konwersja → `sync_pozytywne_audio.py` → `bash tools/upload_audiobooki.sh` (SFTP poza buildem, tylko nowe pliki) →
 commit spisu → `deploy-ftp.sh`. Spis i okładki robi
-`tools/sync_pozytywne_audio.py` (pomija `hidden` i serię „Konflikt Wieków” – niepełne nagrania, u PA tylko promocja, decyzja Marka 2.12; kolejność w `ORDER` – najpierw nie-EGW; długości mierzy sam `ffprobe`, bo ich katalog ma błędy); okładki są w `public/media/`
+`tools/sync_pozytywne_audio.py` (działy jak na stronie PA – `homeSections`, ich kolejność; pomija `hidden` i serię „Konflikt Wieków” – niepełne nagrania, u PA tylko promocja, decyzja Marka 2.12; kolejność w `ORDER` – najpierw nie-EGW; długości mierzy sam `ffprobe`, bo ich katalog ma błędy); okładki są w `public/media/`
 (poza gitem, na serwer przez `deploy-ftp.sh`). Odtwarzacz `lib/audiobook.ts`: jeden na aplikację, pasek
 `AudiobookMiniBar`, z muzyką do modlitwy wyklucza się przez `lib/audioFocus.ts`. Postęp: lista `audiobooks:v1`
 (synchronizowana z kontem, w `firestore.rules`), dokładne miejsce co 5 s w `audiobook-pos:v1` (tylko urządzenie),

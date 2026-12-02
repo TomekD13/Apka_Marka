@@ -41,6 +41,8 @@ export interface Audiobook {
 export interface AudiobooksFile {
   source: string
   generatedAt?: string
+  /** dzialy jak na stronie Pozytywnego Audio; pusty tytul = „Pozostale” */
+  sections?: { title: string; slugs: string[] }[]
   books: Audiobook[]
 }
 

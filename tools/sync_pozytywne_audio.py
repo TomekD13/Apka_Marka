@@ -233,7 +233,22 @@ def main() -> None:
     if missing:
         print('  uwaga - w ORDER, ale nie ma w katalogu:', ', '.join(missing))
 
-    data = {'source': 'https://pozytywneaudio.pl', 'generatedAt': cat.get('generatedAt'), 'books': out}
+    # Dzialy jak na stronie glownej Pozytywnego Audio (homeSections, ich kolejnosc; Marek 2026-12-02).
+    # Ksiazki spoza dzialow trafiaja do ostatniego, bez tytulu („Pozostale” w aplikacji).
+    have = {b['slug'] for b in out}
+    sections, placed = [], set()
+    for sec in cat.get('homeSections', []):
+        slugs = [s for s in sec.get('bookSlugs', []) if s in have and s not in placed]
+        if slugs:
+            sections.append({'title': sec['title'].strip(), 'slugs': slugs})
+            placed.update(slugs)
+    rest = [b['slug'] for b in out if b['slug'] not in placed]
+    if rest:
+        sections.append({'title': '', 'slugs': rest})
+    for s in sections:
+        print(f'  dzial {s["title"] or "(pozostale)"}: {len(s["slugs"])}')
+
+    data = {'source': 'https://pozytywneaudio.pl', 'generatedAt': cat.get('generatedAt'), 'sections': sections, 'books': out}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print(f'{OUT.relative_to(ROOT)}: {len(out)} ksiazek, {sum(len(b["chapters"]) for b in out)} rozdzialow')
 
