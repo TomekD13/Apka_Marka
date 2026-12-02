@@ -6,6 +6,7 @@ import { PageHeading } from '../components/PageHeading'
 import { useSetPlace } from '../place'
 import { ACCOUNTS_ENABLED, loadAccount } from '../lib/accountGate'
 import type { AccountState } from '../lib/account'
+import { safePath } from '../lib/safePath'
 
 // Strona konta. Konto jest opcjonalne i sluzy wylacznie synchronizacji rzeczy
 // czytelnika (lib/account.ts). Poza beta (ACCOUNTS_ENABLED) strona mowi tylko,
@@ -33,10 +34,13 @@ function BackupLinks() {
 export function Account() {
   const { lang, t } = useI18n()
   useSetPlace(t('account.title', 'Twoje konto'))
+  // przyszedl z belki (np. audiobook) - strzalka wraca tam, nie do menu
+  const q = new URLSearchParams(location.search)
+  const back = safePath(q.get('wroc'))
 
   return (
     <section className="mx-auto max-w-xl">
-      <BackLink to={`/${lang}`} className="mb-4">{t('nav.topics', 'Menu główne')}</BackLink>
+      <BackLink to={back || `/${lang}`} className="mb-4">{back ? (q.get('co') || '').slice(0, 80) || t('nav.topics', 'Menu główne') : t('nav.topics', 'Menu główne')}</BackLink>
       <PageHeading icon="account" title={t('account.title', 'Twoje konto')} />
       <p className="mt-3 text-slate-600 dark:text-slate-300">{t('account.lead', '')}</p>
       {ACCOUNTS_ENABLED ? <AccountLive /> : <AccountSoon />}
@@ -58,9 +62,28 @@ function AccountSoon() {
   )
 }
 
+// Powrot po zalogowaniu (2026-12-02, belka w audiobookach): ?wroc=/pl/...&co=Tytul. Zapisany w localStorage,
+// bo logowanie linkiem z e-maila wraca na goly /konto - czesto w nowej karcie.
+const RETURN_KEY = 'zywe-slowo:account-return'
+function readReturn(): { to: string; label: string } | null {
+  const q = new URLSearchParams(location.search)
+  const fromUrl = safePath(q.get('wroc'))
+  try {
+    if (fromUrl) localStorage.setItem(RETURN_KEY, JSON.stringify({ to: fromUrl, label: (q.get('co') || '').slice(0, 80) }))
+    const r = JSON.parse(localStorage.getItem(RETURN_KEY) || 'null')
+    return r && safePath(r.to) ? { to: safePath(r.to), label: String(r.label || '') } : null
+  } catch {
+    return fromUrl ? { to: fromUrl, label: (q.get('co') || '').slice(0, 80) } : null
+  }
+}
+function clearReturn() {
+  try { localStorage.removeItem(RETURN_KEY) } catch { /* prywatne okno */ }
+}
+
 function AccountLive() {
   const { lang, t } = useI18n()
   const navigate = useNavigate()
+  const [ret] = useState(readReturn)
   const [mod, setMod] = useState<Mod | null>(null)
   const [st, setSt] = useState<AccountState | null>(null)
   const [email, setEmail] = useState('')
@@ -198,6 +221,13 @@ function AccountLive() {
             </form>
           )}
         </div>
+      )}
+
+      {user && ret && (
+        <Link to={ret.to} onClick={clearReturn} viewTransition
+          className="block rounded-xl bg-brand px-4 py-3 text-center font-semibold text-white shadow-sm hover:bg-brand/90 dark:bg-sky-500 dark:text-slate-950 dark:hover:bg-sky-400">
+          {t('account.returnTo', 'Wróć do: {t}').replace('{t}', ret.label || ret.to)} ›
+        </Link>
       )}
 
       {user && (

@@ -6,6 +6,8 @@ import { loadAudiobooks } from '../content'
 import { BackLink } from '../components/BackLink'
 import { PageHeading } from '../components/PageHeading'
 import { PlayPauseIcon } from './PrayerMusic'
+import { AppIcon } from '../components/AppNavigation'
+import { ACCOUNTS_ENABLED, wasSignedIn } from '../lib/accountGate'
 import {
   BOOK_SLEEP,
   MAX_RATE,
@@ -79,6 +81,26 @@ function ProgressBar({ value }: { value: number }) {
   </span>
 }
 
+/** Na gorze listy i strony ksiazki, tylko dla niezalogowanych (Marek 2026-12-02): konto = to samo miejsce
+ *  w ksiazce na kazdym urzadzeniu. ?wroc= - strona konta po zalogowaniu pokaze przycisk powrotu tutaj. */
+function SignInBanner({ back, label }: { back: string; label: string }) {
+  const { lang, t } = useI18n()
+  if (!ACCOUNTS_ENABLED || wasSignedIn()) return null
+  return <div className="mb-5 rounded-2xl bg-brand p-4 text-white shadow-md dark:bg-sky-600">
+    <div className="flex items-start gap-3">
+      <span className="mt-0.5 grid h-10 w-10 flex-none place-items-center rounded-full bg-white/15"><AppIcon name="account" className="h-6 w-6" /></span>
+      <div className="min-w-0">
+        <p className="text-lg font-bold leading-snug">{t('audiobooks.signInTitle', 'Słuchaj dalej na każdym urządzeniu')}</p>
+        <p className="mt-1 text-sm leading-relaxed text-white/90">{t('audiobooks.signInBody', 'Załóż bezpłatne konto, a aplikacja zapamięta dokładne miejsce w każdej książce – wrócisz do niego na telefonie, tablecie i komputerze. Bez konta miejsce zostaje tylko na tym urządzeniu.')}</p>
+      </div>
+    </div>
+    <Link to={`/${lang}/konto?wroc=${encodeURIComponent(back)}&co=${encodeURIComponent(label)}`} viewTransition
+      className="mt-3 block rounded-xl bg-white px-4 py-2.5 text-center font-semibold text-brand shadow-sm hover:bg-white/90 dark:text-sky-700">
+      {t('audiobooks.signInButton', 'Załóż konto / zaloguj się')}
+    </Link>
+  </div>
+}
+
 function Credit() {
   const { t } = useI18n()
   return <p className="mt-8 text-center text-sm text-slate-500 dark:text-slate-400">
@@ -96,6 +118,7 @@ export function Audiobooks() {
 
   return <section className="mx-auto max-w-xl">
     <BackLink to={`/${lang}/jest-nadzieja`} className="mb-4">#JestNadzieja</BackLink>
+    <SignInBanner back={`/${lang}/audiobooki`} label={t('audiobooks.title', 'Pozytywne Audio')} />
     <PageHeading icon="headphones" title={t('audiobooks.title', 'Pozytywne Audio')} />
     <p className="mt-3 text-slate-600 dark:text-slate-300">{t('audiobooks.intro', 'Książki czytane przez lektora. Słuchasz tutaj, a aplikacja zapamiętuje miejsce, w którym przerwiesz – z kontem także na innych urządzeniach.')}</p>
 
@@ -273,6 +296,7 @@ export function AudiobookPage() {
 
   return <section className="mx-auto max-w-xl">
     <BackLink to={`/${lang}/audiobooki`} className="mb-4">{t('audiobooks.title', 'Pozytywne Audio')}</BackLink>
+    <SignInBanner back={`/${lang}/audiobooki/${book.slug}`} label={book.title} />
     <div className="flex gap-4">
       <Cover book={book} size="d" className="h-44 w-32 flex-none rounded-lg" />
       <div className="min-w-0">
