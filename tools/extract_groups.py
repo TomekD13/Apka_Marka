@@ -77,6 +77,13 @@ def czysc(t: str) -> str:
     return re.sub(r"[ \t]+", " ", t).strip()
 
 
+def szabat(t: str) -> str:
+    """Pisownia „szabat” wszedzie, takze w cytatach BW (decyzja Marka 2026-11-26).
+    Zrodla w one27 maja forme bez „z”; bez tego kazde ponowne uruchomienie cofaloby poprawke."""
+    t = t.replace("Przy chlebie pada słowo „s" + "abat”, bo tak tłumaczy BW.", "Przy chlebie pada słowo „szabat”.")
+    return re.sub(r"\b([Ss])(?=aba[tc])", r"\1z", t)
+
+
 def bloki_md(tekst: str) -> list[str]:
     return [b.strip("\n") for b in re.split(r"\n\s*\n", tekst.strip("\n")) if b.strip()]
 
@@ -327,11 +334,11 @@ def main() -> int:
         stary.unlink()
     index = {"lang": "pl", "title": "Grupy Nadziei", "series": "#JestNadzieja", "przekladBazowy": "BW",
              "note": "Cytaty: Biblia Warszawska, o ile nie oznaczono inaczej.", "serie": serie}
-    (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "index.json").write_text(szabat(json.dumps(index, ensure_ascii=False, indent=1)), encoding="utf-8")
     for s in serie:
         for x in s["items"]:
             (OUT / (x["id"] + ".json")).write_text(
-                json.dumps(materialy[x["id"]], ensure_ascii=False, indent=1), encoding="utf-8")
+                szabat(json.dumps(materialy[x["id"]], ensure_ascii=False, indent=1)), encoding="utf-8")
     print("Zapisano do %s" % OUT)
     return 0
 
