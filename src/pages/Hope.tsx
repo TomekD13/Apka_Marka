@@ -23,15 +23,15 @@ export function Hope() {
         <span className="text-xl text-brand dark:text-sky-300" aria-hidden>›</span>
       </Link>
 
-      <Link to={`/${lang}/audiobooki`} viewTransition className="gradient-panel flex items-center gap-3 rounded-2xl border p-4 transition hover:-translate-y-0.5 hover:border-brand/60 hover:shadow-md dark:hover:border-sky-300/60">
-        <span className="rounded-xl bg-brand/10 p-3 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="headphones" className="h-7 w-7" /></span>
-        <span className="min-w-0 flex-1"><span className="block text-lg font-bold text-slate-900 dark:text-white">{t('audiobooks.title', 'Pozytywne Audio')}</span><span className="mt-1 block text-sm leading-relaxed text-slate-600 dark:text-slate-300">{t('audiobooks.tile', 'Książki czytane przez lektora. Słuchaj tutaj – aplikacja zapamięta, gdzie przerwiesz.')}</span></span>
-        <span className="text-xl text-brand dark:text-sky-300" aria-hidden>›</span>
-      </Link>
-
       <Link to={`/${lang}/40-dni`} viewTransition className="gradient-panel flex items-center gap-3 rounded-2xl border p-4 transition hover:-translate-y-0.5 hover:border-brand/60 hover:shadow-md dark:hover:border-sky-300/60">
         <span className="rounded-xl bg-brand/10 p-3 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="prayer" className="h-7 w-7" /></span>
         <span className="min-w-0 flex-1"><span className="block text-lg font-bold text-slate-900 dark:text-white">{t('pray40.title', '40 dni modlitwy')}</span><span className="mt-1 block text-sm leading-relaxed text-slate-600 dark:text-slate-300">{t('hope.pray40Tile', 'Codzienna droga przez historie nadziei. Wybierz dzień z pełnej listy.')}</span></span>
+        <span className="text-xl text-brand dark:text-sky-300" aria-hidden>›</span>
+      </Link>
+
+      <Link to={`/${lang}/audiobooki`} viewTransition className="gradient-panel flex items-center gap-3 rounded-2xl border p-4 transition hover:-translate-y-0.5 hover:border-brand/60 hover:shadow-md dark:hover:border-sky-300/60">
+        <span className="rounded-xl bg-brand/10 p-3 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="headphones" className="h-7 w-7" /></span>
+        <span className="min-w-0 flex-1"><span className="block text-lg font-bold text-slate-900 dark:text-white">{t('audiobooks.title', 'Pozytywne Audio')}</span><span className="mt-1 block text-sm leading-relaxed text-slate-600 dark:text-slate-300">{t('audiobooks.tile', 'Książki czytane przez lektora. Słuchaj tutaj – aplikacja zapamięta, gdzie przerwiesz.')}</span></span>
         <span className="text-xl text-brand dark:text-sky-300" aria-hidden>›</span>
       </Link>
     </div>

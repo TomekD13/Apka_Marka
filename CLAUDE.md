@@ -107,7 +107,7 @@ muzykę”. Wersja testowa (GitHub Pages, nagrania z innej domeny) niczego nie z
 nie może zmieniać głośności – suwaka tam nie ma, wyciszeń też nie; łagodność dają same nagrania.
 
 **Audiobooki Pozytywnego Audio (2026-12-01).** Pozytywne Audio to produkcja Marka (repo `Rav2408/pozytywne_audio`,
-lokalnie `~/AIprojekty/pozytywneaudio`). Kafelek na `/pl/jest-nadzieja` nad 40 dniami, lista `/pl/audiobooki`, książka
+lokalnie `~/AIprojekty/pozytywneaudio`). Kafelek na `/pl/jest-nadzieja` i pozycja w menu #JestNadzieja pod 40 dniami (Marek 2.12), lista `/pl/audiobooki`, książka
 `/pl/audiobooki/:slug`. **Nagrań nie kopiujemy** – grają prosto z `audio.pozytywneaudio.pl` (element `<audio>` nie potrzebuje
 CORS). Ich serwer nie wysyła nagłówków CORS, więc nie ma słuchania offline; gdyby trzeba było, dopisz
 `Access-Control-Allow-Origin` w `.htaccess` subdomeny audio (FTP: `pozytywneaudio/tools/prod.sh`). Spis i okładki robi
