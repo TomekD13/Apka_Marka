@@ -25,6 +25,7 @@ import { PrayerTexts } from './pages/PrayerTexts'
 import { TimelineRules } from './pages/TimelineRules'
 import { PrayerMusic } from './pages/PrayerMusic'
 import { MusicMiniBar } from './components/MusicMiniBar'
+import { AudiobookMiniBar } from './components/AudiobookMiniBar'
 import { Pray40, Pray40DayPage } from './pages/Pray40'
 import { Edu, EduItemPage } from './pages/Edu'
 import { Groups, GroupItemPage } from './pages/Groups'
@@ -33,6 +34,7 @@ import { BibleBookmarksPage, BibleChapterPage, BiblePage } from './pages/Bible'
 import { BibleSearchPage } from './pages/BibleSearch'
 import { BibleModulesPage } from './pages/BibleModules'
 import { Hope } from './pages/Hope'
+import { AudiobookPage, Audiobooks } from './pages/Audiobooks'
 import { Settings } from './pages/Settings'
 import { Contact } from './pages/Contact'
 import { BibleHub, BibleStudies, PrayerHub, SongsHub } from './pages/SectionHubs'
@@ -67,6 +69,7 @@ function LangLayout() {
             </main>
             <PlanBar />
             <MusicMiniBar />
+            <AudiobookMiniBar />
             <AddNoteFab />
             <SelectionNote />
             {BETA && <HighlightOnArrival />}
@@ -124,6 +127,9 @@ const langRoutes: RouteObject[] = [
   { path: 'lekcje-biblijne', element: <BibleLessons /> },
   { path: 'lekcje-biblijne/:quarter/:id', element: <SabbathExtraPage /> },
   { path: 'jest-nadzieja', element: <Hope /> },
+  // audiobooki Pozytywnego Audio (2026-12-01) - nagrania z ich serwera, odtwarzacz nasz
+  { path: 'audiobooki', element: <Audiobooks /> },
+  { path: 'audiobooki/:slug', element: <AudiobookPage /> },
   { path: 'ustawienia', element: <Settings /> },
   { path: 'kontakt', element: <Contact /> },
   // zasady gry „Biblijny Timeline” – kod QR z karty z instrukcją, bez linku w menu (2026-11-19)

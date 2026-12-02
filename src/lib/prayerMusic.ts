@@ -2,6 +2,7 @@ import { useSyncExternalStore } from 'react'
 import { mediaUrl } from './media'
 import { readList, writeList } from './localStore'
 import { listFavorites, toggleFavorite } from './favorites'
+import { claimAudio, onAudioRelease } from './audioFocus'
 
 /**
  * Muzyka do modlitwy - jeden odtwarzacz na cala aplikacje (2026-11-19).
@@ -306,6 +307,7 @@ function start(track: MusicTrack) {
   fadeInOnPlay = true
   set({ track, failed: false, waiting: true })
   mediaSession(track)
+  claimAudio('music')
   a.play()?.catch(() => set({ playing: false, waiting: false }))
 }
 
@@ -355,6 +357,8 @@ export function resume() {
   applyVolume()
   fadeInOnPlay = true
   set({ failed: false })
+  claimAudio('music')
+  if (state.track) mediaSession(state.track)
   a.play()?.catch(() => set({ playing: false, waiting: false }))
 }
 
@@ -413,6 +417,11 @@ export function toggleFav(nr: number) {
   toggleFavorite(FAV_COLLECTION, nr)
   set({ favs: listFavorites(FAV_COLLECTION) })
 }
+
+// audiobook zaczal grac - muzyka milknie i zamyka swoj pasek (lib/audioFocus.ts)
+onAudioRelease('music', () => {
+  if (state.track) stop()
+})
 
 // ulubione mogly przyjsc z innego urzadzenia (konto) - odswiez po synchronizacji
 if (typeof window !== 'undefined') {

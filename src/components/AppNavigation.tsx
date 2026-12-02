@@ -5,7 +5,7 @@ import { ACCOUNTS_ENABLED } from '../lib/accountGate'
 import { BETA } from '../lib/beta'
 import { TIMELINE_GAME } from '../lib/externalLinks'
 
-export type IconName = 'book' | 'music' | 'prayer' | 'hope' | 'menu' | 'search' | 'download' | 'settings' | 'close' | 'notes' | 'memory' | 'occasion' | 'lesson' | 'group' | 'contact' | 'account' | 'heart' | 'chevron' | 'harp' | 'timeline'
+export type IconName = 'book' | 'music' | 'prayer' | 'hope' | 'menu' | 'search' | 'download' | 'settings' | 'close' | 'notes' | 'memory' | 'occasion' | 'lesson' | 'group' | 'contact' | 'account' | 'heart' | 'chevron' | 'harp' | 'timeline' | 'headphones'
 
 export function AppIcon({ name, className = '' }: { name: IconName; className?: string }) {
   if (name === 'prayer') {
@@ -40,6 +40,7 @@ export function AppIcon({ name, className = '' }: { name: IconName; className?: 
     chevron: <path d="m11 7 10 9-10 9"/>,
     // os czasu z trzema kartami - gra „Biblijny Timeline”
     timeline: <><rect x="3" y="5" width="6.5" height="9" rx="1.2"/><rect x="12.75" y="5" width="6.5" height="9" rx="1.2"/><rect x="22.5" y="5" width="6.5" height="9" rx="1.2"/><path d="M2.5 25h27"/><path d="M6.25 14v11M16 14v11M25.75 14v11"/></>,
+    headphones: <><path d="M5 21v-4a11 11 0 0 1 22 0v4"/><rect x="4" y="19" width="6" height="9" rx="2"/><rect x="22" y="19" width="6" height="9" rx="2"/></>,
     harp: <><path d="M8 27V5.5"/><path d="M8 5.5c5 0 8.5 3.8 15 3 1.2-.1 2-.5 2.5-1"/><path d="M25.5 7.5 11 27"/><path d="M6 27h7"/><path d="M12 6v19.7M16 7v13.3M20 8.2v6.7"/></>,
   }
   return <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>{paths[name]}</svg>

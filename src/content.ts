@@ -1,5 +1,6 @@
 import { loadBibleBook, loadBibleIndex, loadTranslations } from './lib/bible'
 import type { MusicFile } from './lib/prayerMusic'
+import type { AudiobooksFile } from './lib/audiobook'
 import type { Bible, EduIndex, EduItem, Flashcards, GroupItem, GroupsIndex, IndexFile, LangsFile, Occasions, Pray40Day, Pray40Index, PrayerTexts, ReadingPlansFile, SabbathExtra, SongCollection, SongsFile, Study, Ui } from './types'
 
 const BASE = import.meta.env.BASE_URL // np. '/'
@@ -58,6 +59,8 @@ export const loadEduItem = (lang: string, nr: number) =>
 export const loadGroups = (lang: string) => getJSON<GroupsIndex>(`${lang}/groups/index.json`)
 export const loadGroupItem = (lang: string, id: string) => getJSON<GroupItem>(`${lang}/groups/${id}.json`)
 export const loadPrayerMusic = (lang: string) => getJSON<MusicFile>(`${lang}/prayer-music.json`)
+/** audiobooki Pozytywnego Audio - spis z tools/sync_pozytywne_audio.py, nagrania na ich serwerze */
+export const loadAudiobooks = (lang: string) => getJSON<AudiobooksFile>(`${lang}/audiobooks.json`)
 export const loadSabbathExtra = (lang: string) => getJSON<SabbathExtra>(`${lang}/sabbath-extra.json`)
 
 /**

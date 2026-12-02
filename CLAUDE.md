@@ -52,6 +52,7 @@ python tools/build_edu_graphics.py [1]   # one27/HopeGrafiki/NNNa.png -> public/
 python tools/extract_groups.py      # one27/GrupyBiblijne -> groups/ (Grupy Nadziei)
 python tools/build_prayer_texts.py pl  # teksty do modlitwy (United Prayer) -> prayer-texts.json
 python tools/extract_sabbath_extra.py  # Szkoła Biblijna, „Materiały dodatkowe”: ~/AIprojekty/szk_sob/…Calosc kwartalu…vN.md -> sabbath-extra.json
+python tools/sync_pozytywne_audio.py  # katalog Pozytywnego Audio -> audiobooks.json + okładki webp (public/media/audiobooki/)
 python tools/build_bible_full.py    # pełny przekład -> bible/{KOD}/
 python tools/build_bible_be.py pl   # wersety do studiów (Biblia Ekumeniczna)
 python tools/build_index.py pl      # lista studiów w index.json
@@ -104,6 +105,17 @@ urządzeniu). Ulubiona muzyka jest też na stronie `/ulubione`.
 Adres ma `?v=` z sumą pliku (`zbuduj.py`) – nowa wersja wypiera starą. Na stronie: „Zapisane: n · MB” i „Usuń pobraną
 muzykę”. Wersja testowa (GitHub Pages, nagrania z innej domeny) niczego nie zapisuje. Suwak głośności i łagodne wejście/wyciszenie; na iOS strona
 nie może zmieniać głośności – suwaka tam nie ma, wyciszeń też nie; łagodność dają same nagrania.
+
+**Audiobooki Pozytywnego Audio (2026-12-01).** Pozytywne Audio to produkcja Marka (repo `Rav2408/pozytywne_audio`,
+lokalnie `~/AIprojekty/pozytywneaudio`). Kafelek na `/pl/jest-nadzieja` nad 40 dniami, lista `/pl/audiobooki`, książka
+`/pl/audiobooki/:slug`. **Nagrań nie kopiujemy** – grają prosto z `audio.pozytywneaudio.pl` (element `<audio>` nie potrzebuje
+CORS). Ich serwer nie wysyła nagłówków CORS, więc nie ma słuchania offline; gdyby trzeba było, dopisz
+`Access-Control-Allow-Origin` w `.htaccess` subdomeny audio (FTP: `pozytywneaudio/tools/prod.sh`). Spis i okładki robi
+`tools/sync_pozytywne_audio.py` (pomija `hidden`, kolejność w `ORDER` – najpierw nie-EGW); okładki są w `public/media/`
+(poza gitem, na serwer przez `deploy-ftp.sh`). Odtwarzacz `lib/audiobook.ts`: jeden na aplikację, pasek
+`AudiobookMiniBar`, z muzyką do modlitwy wyklucza się przez `lib/audioFocus.ts`. Postęp: lista `audiobooks:v1`
+(synchronizowana z kontem, w `firestore.rules`), dokładne miejsce co 5 s w `audiobook-pos:v1` (tylko urządzenie),
+do chmury przy pauzie, zmianie rozdziału, schowaniu aplikacji i co 2 min.
 
 ## Twarde reguły
 

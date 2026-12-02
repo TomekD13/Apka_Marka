@@ -25,7 +25,8 @@ service cloud.firestore {
         'fav-materials:v1',
         'fav:hymnal:v1',
         'fav:youth:v1',
-        'fav:music:v1'
+        'fav:music:v1',
+        'audiobooks:v1'
       ];
     }
 

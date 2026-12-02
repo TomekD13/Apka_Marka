@@ -63,6 +63,7 @@ const sections = [
   ['/pl/modlitwa/teksty/', 'Teksty do modlitwy', 'Uwielbienie, skrucha, prośby i wdzięczność – fragmenty Biblii do modlitwy.'],
   ['/pl/40-dni/', '40 dni modlitwy', 'Czterdzieści biblijnych historii nadziei – codzienna czytanka i pytania na każdy dzień.'],
   ['/pl/jest-nadzieja/', BRAND, 'Czytania, modlitwa i materiały, które pomagają dzielić się nadzieją.'],
+  ['/pl/audiobooki/', 'Pozytywne Audio – audiobooki', 'Książki o Bogu, nadziei i życiu czytane przez lektora. Słuchaj w aplikacji – miejsce, w którym przerwiesz, zapisze się samo.'],
   ['/pl/seria/', 'Człowiek Nadziei', 'Codzienne teksty o tym, jak Bóg nas stworzył, jak myślimy, rozmawiamy i podejmujemy decyzje.'],
   ['/pl/grupy-nadziei/', 'Grupy Nadziei', 'Gotowe spotkania dla grup domowych – fragment Biblii, rozmowa i pytania na trzech poziomach.'],
   ['/pl/piesni/', 'Pieśni', 'Śpiewnik „Śpiewajmy Panu” i pieśni młodzieżowe z tekstami i akordami.'],
@@ -102,6 +103,18 @@ for (const it of edu.items) {
   const v = item.versions.short || item.versions.long
   const paras = v.sections.flatMap((s) => s.paragraphs).slice(0, 3)
   add({ path: `/pl/seria/${it.nr}/`, title: `${it.title} – Człowiek Nadziei`, desc: short(paras[0]), body: paras })
+}
+
+// --- Audiobooki Pozytywnego Audio --------------------------------------------------
+if (existsSync(join(CONTENT, 'audiobooks.json'))) {
+  for (const b of json('audiobooks.json').books) {
+    add({
+      path: `/pl/audiobooki/${b.slug}/`,
+      title: `${b.title} – ${b.author} – audiobook`,
+      desc: short(b.description || `${b.title} – audiobook czytany przez lektora.`),
+      body: [b.description, `Rozdziały: ${b.chapters.map((c) => c.title).join(', ')}`].filter(Boolean),
+    })
+  }
 }
 
 // --- Grupy Nadziei -----------------------------------------------------------------
