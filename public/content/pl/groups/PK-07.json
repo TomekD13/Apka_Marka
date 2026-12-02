@@ -740,7 +740,7 @@
     },
     {
      "typ": "akapit",
-     "tekst": "**Rozmowa rozkręca się tak, że nie zdążycie z materiałem.** Zostaw blok 2 i idź do bloku 3, a potem do bloku 5. Bez bloku 5 spotkanie traci swój kierunek.",
+     "tekst": "**Rozmowa rozkręca się tak, że nie zdążycie z materiałem.** Pomiń bloki 2 i 4. Po bloku 3 idź od razu do bloku 5. Bez bloku 5 spotkanie traci swój kierunek.",
      "poziom": 1
     }
    ],
@@ -771,7 +771,7 @@
     },
     {
      "sytuacja": "Rozmowa rozkręca się tak, że nie zdążycie z materiałem.",
-     "odpowiedz": "Zostaw blok 2 i idź do bloku 3, a potem do bloku 5. Bez bloku 5 spotkanie traci swój kierunek."
+     "odpowiedz": "Pomiń bloki 2 i 4. Po bloku 3 idź od razu do bloku 5. Bez bloku 5 spotkanie traci swój kierunek."
     }
    ]
   }
