@@ -5,10 +5,10 @@
   "category": "basic_systematic",
   "seriesId": "proroctwo-i-nadzieja",
   "order": 22,
-  "summary": "Sen Nebukadnesara z Daniela 2 pokazuje, że Bóg zna i prowadzi bieg dziejów: kolejne imperia przeminą, a Jego wieczne Królestwo – „kamień” – pozostanie. Spełnione proroctwo staje się mocnym fundamentem zaufania do Biblii.",
+  "summary": "Król Babilonu miał sen o przyszłości, który odebrał mu spokój – a Bóg sam, przez Daniela, odsłonił mu jego znaczenie. Daniel 2 pokazuje, że Bóg zna bieg dziejów i nim kieruje. Kolejne imperia przemijają, a Jego wieczne Królestwo – kamień, z którym utożsamił się Jezus – przychodzi od Boga i zostaje na zawsze. Bóg mówi o przyszłości zawczasu, bo chce, byśmy Mu ufali jak przyjaciele. Poziom Ekspert: jak czytać proroctwa apokaliptyczne, kiedy uderza kamień i czy Księga Daniela to proroctwo napisane po fakcie.",
   "minutes": {
-    "base": 40,
-    "extended": 60
+    "base": 50,
+    "extended": 65
   },
   "tags": [
     "proroctwo",
@@ -16,12 +16,13 @@
     "historia",
     "królestwa",
     "Królestwo Boże",
-    "zaufanie do Biblii"
+    "zaufanie do Biblii",
+    "nadzieja"
   ],
   "sections": [
     {
       "id": "s1",
-      "heading": "Sen, którego nikt nie potrafił odczytać",
+      "heading": "Król, który bał się jutra",
       "items": [
         {
           "type": "passage",
@@ -33,13 +34,83 @@
               "ref": "Dn 2,1-3"
             }
           ],
-          "comment": "Potężny król niepokoi się o przyszłość – sen odbiera mu spokój, a żaden mędrzec nie potrafi pomóc. Pytanie o jutro przerasta ludzką mądrość.",
+          "comment": "Nebukadnessar (w wielu przekładach Nabuchodonozor) rządzi najpotężniejszym imperium swoich czasów, a jednak po tym śnie „ogarnął go niepokój i nie mógł już zasnąć”. Daniel powie mu później, czego sen dotyczył – przyszłości – i po co Bóg go dał: „byś zrozumiał myśli swojego serca” (Dn 2,29-30). Zanim pojawi się posąg i jego znaczenie, widzimy więc coś ważniejszego. Bóg Izraela zna serce pogańskiego władcy, który Go nie zna, i sam zaczyna z nim rozmowę. Nie jest Bogiem jednego narodu – troszczy się o wszystkich ludzi.",
           "questions": [
             {
               "id": "q1",
-              "text": "Co dziś najczęściej budzi w ludziach niepokój, gdy myślą o przyszłości świata?"
+              "text": "Co dziś najczęściej odbiera ludziom sen, gdy myślą o przyszłości – i co by znaczyło, że Bóg to zauważa?"
             }
           ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u13",
+          "passage": [
+            {
+              "osis": "Dan.2.10-11",
+              "ref": "Dn 2,10-11"
+            }
+          ],
+          "comment": "Mędrcy Babilonu – wśród nich Chaldejczycy, tutaj: znawcy gwiazd i znaków – są bezradni. Odpowiedzieć mogliby tylko bogowie, „którzy nie mieszkają wśród ludzi”. W ich świecie bóstwa zostawiają znaki do odczytania, ale same są daleko od ludzi. Ten rozdział pokaże Boga, który jest inny. On nie trzyma się z daleka, słucha modlitwy i sam odsłania to, co ukryte. Kilka wieków później Bóg pójdzie jeszcze dalej: „Słowo stało się ciałem i zamieszkało wśród nas” (J 1,14).",
+          "questions": [
+            {
+              "id": "q2",
+              "text": "Jak żyje człowiek, który uważa, że Bóg – jeśli w ogóle istnieje – jest daleko i nie interesuje się jego życiem?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n10",
+          "noteType": "background",
+          "label": "dlaczego od Dn 2,4 po aramejsku?",
+          "content": "Od słów mędrców w Dn 2,4 („Chaldejczycy odpowiedzieli po aramejsku”) aż do końca rozdziału 7 księga jest napisana po aramejsku, a reszta po hebrajsku. Aramejski był wtedy językiem dyplomacji i administracji imperiów. Nie wiemy na pewno, dlaczego Daniel zmienia język, ale układ jest wymowny. Po aramejsku zapisane są rozdziały o władcach i królestwach świata, a po hebrajsku – sprawy ważne przede wszystkim dla ludu Bożego. Orędzie o losach imperiów zostało zapisane w języku, którym te imperia mówiły."
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u14",
+          "passage": [
+            {
+              "osis": "Dan.2.17-18",
+              "ref": "Dn 2,17-18"
+            }
+          ],
+          "comment": "Król żąda rzeczy niemożliwej. Mędrcy mają nie tylko wyjaśnić sen, ale najpierw sami go opowiedzieć – „abym wiedział, że możecie wyjawić jego znaczenie” (Dn 2,9). Wyjaśnienie może wymyślić każdy, ale cudzego snu nikt nie odtworzy. Gdy nie potrafią, król każe zgładzić wszystkich mędrców, także Daniela i jego przyjaciół (Dn 2,12-13). Daniel prosi o czas (Dn 2,16), wraca do domu i przedstawia sprawę swoim towarzyszom, „aby wybłagali miłosierdzie u Boga niebios”. Nie zaczyna od własnej mądrości, lecz od modlitwy – i nie modli się sam.",
+          "questions": [
+            {
+              "id": "q3",
+              "text": "Z kim możesz dzielić swoje trudne sprawy w modlitwie, tak jak Daniel ze swoimi przyjaciółmi?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u3",
+          "passage": [
+            {
+              "osis": "Dan.2.19-23",
+              "ref": "Dn 2,19-23"
+            }
+          ],
+          "comment": "Odpowiedź przychodzi w nocy – i zanim Daniel pójdzie z nią do króla, wielbi Boga. Wyznaje, że to On „zmienia czasy i pory, usuwa królów i ustanawia królów” – historia nie toczy się sama i nie należy do najsilniejszych. A potem mówi bardzo osobiście: „Ciebie, Boże moich ojców, sławię i uwielbiam (...), a teraz wyjawiłeś mi to, o co Cię błagaliśmy”. Pan dziejów jest zarazem Bogiem, który słucha kilku młodych ludzi na wygnaniu.",
+          "questions": [
+            {
+              "id": "q4",
+              "text": "Co zmienia w patrzeniu na chaos wydarzeń przekonanie, że historia ma Pana – i że ten Pan słucha twojej modlitwy?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n5",
+          "noteType": "worship",
+          "label": "najpierw uwielbienie, potem wyjaśnienie",
+          "content": "Rozmowa z Królem królów poprzedza rozmowę z królem Babilonu. Hymn z Dn 2,20-23 zapowiada główną myśl całej księgi. Bóg jest źródłem mądrości i Panem dziejów. Wraca ona w opowieści o samym Nebukadnessarze, który musiał uznać, „że Najwyższy Bóg panuje nad królestwem ludzkim” (Dn 5,21). Uwielbienie nie jest tu dodatkiem do wiedzy o przyszłości. Kto zna Pana historii, ten najpierw Mu ufa, a dopiero potem pyta o szczegóły."
         },
         {
           "type": "passage",
@@ -47,15 +118,15 @@
           "id": "u2",
           "passage": [
             {
-              "osis": "Dan.2.27-28",
-              "ref": "Dn 2,27-28"
+              "osis": "Dan.2.27-30",
+              "ref": "Dn 2,27-30"
             }
           ],
-          "comment": "Daniel nie przypisuje sobie żadnej zasługi – odpowiedź ma „Bóg w niebie, który odsłania tajemnice”. Przyszłość należy do Boga, nie do wróżbitów.",
+          "comment": "Daniel nie przypisuje sobie zasługi. Mówi o sobie: „nie dzięki mądrości, której nie mam bynajmniej więcej niż inni ludzie, została objawiona ta tajemnica”. Odpowiedź ma „Bóg w niebie, który odsłania tajemnice”. Wróżbita próbuje wydrzeć przyszłość z gwiazd i znaków; tu Bóg sam zaczyna mówić – i mówi po to, „byś zrozumiał myśli swojego serca”. Proroctwo nie zaspokaja ciekawości. Jest rozmową, którą Bóg zaczyna z konkretnym człowiekiem.",
           "questions": [
             {
-              "id": "q2",
-              "text": "Czym różni się odsłanianie przyszłości przez Boga od wróżbiarstwa i przepowiedni?"
+              "id": "q5",
+              "text": "Czym różni się odsłanianie przyszłości przez Boga od wróżbiarstwa i horoskopów?"
             }
           ]
         },
@@ -65,45 +136,19 @@
           "id": "n4",
           "noteType": "background",
           "label": "Bóg, który „odsłania tajemnice”",
-          "content": "W Danielu 2 pojawia się motyw kluczowy dla całej apokaliptyki: to Bóg „odsłania głębokie i ukryte rzeczy” oraz „oznajmia, co ma nastąpić” (Dn 2,22.28-29). Wiedza o przyszłości nie jest zdobyczą mędrca ani techniką wróżbity, lecz darem objawienia. Źródłem proroctwa jest sam Bóg, choć przekaz może być pośredniczony przez posłańca z nieba (Dn 7,16; 8,15).",
+          "content": "Na dworze w Babilonie sen króla był sprawą wagi państwowej – uważano go za wiadomość od bogów, także o grożącym nieszczęściu. Mędrcy znali wiele technik wróżenia, ale żadna nie pozwalała odtworzyć cudzego snu. Biblia ocenia takie praktyki surowo; Izajasz drwi z tych, „którzy badają niebiosa, wpatrują się w gwiazdy i przepowiadają na każdy miesiąc” (Iz 47,13). W Danielu 2 wiedza o przyszłości nie jest zdobyczą mędrca ani techniką wróżbity, lecz darem. To Bóg „odsłania to, co głębokie i ukryte” (Dn 2,22), a „Ten, który odsłania tajemnice, wyjawił ci, co się stanie” (Dn 2,29).",
           "questions": [
             {
-              "id": "q13",
+              "id": "q6",
               "text": "Co zmienia w odbiorze proroctwa świadomość, że jego źródłem jest Bóg, a nie ludzka przenikliwość?"
             }
           ]
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u3",
-          "passage": [
-            {
-              "osis": "Dan.2.20-22",
-              "ref": "Dn 2,20-22"
-            }
-          ],
-          "comment": "Zanim Daniel wyjaśni sen, wielbi Boga, który „zmienia czasy i pory, usuwa królów i ustanawia królów”. To teologiczny klucz całego rozdziału.",
-          "questions": [
-            {
-              "id": "q3",
-              "text": "Co zmienia w patrzeniu na chaos wydarzeń przekonanie, że historia ma Pana?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n5",
-          "noteType": "worship",
-          "label": "wielbienie poprzedza wyjaśnienie",
-          "content": "Charakterystyczne dla Daniela jest to, że odpowiedź na tajemnicę zaczyna się od uwielbienia, a nie od interpretacji. Hymn z Dn 2,20-23 streszcza całą teologię księgi: Bóg jest Panem dziejów, który „zmienia czasy i pory”, strąca i ustanawia władców. Ta sama myśl powraca w Dn 4,35 i 5,21 – cała apokaliptyka Daniela krąży wokół Bożej suwerenności nad historią."
         }
       ]
     },
     {
       "id": "s2",
-      "heading": "Posąg: cztery imperia i podzielony koniec",
+      "heading": "Posąg: cztery królestwa i podzielony świat",
       "items": [
         {
           "type": "passage",
@@ -115,11 +160,11 @@
               "ref": "Dn 2,31-33"
             }
           ],
-          "comment": "Król widzi ogromny posąg z czterech metali – od złotej głowy po nogi z żelaza i gliny. Każdy materiał zapowiada inne mocarstwo.",
+          "comment": "Posąg jest olbrzymi, lśniący i straszny – tak lubi wyglądać ludzka potęga. W starożytności takie posągi przedstawiały bogów albo królów – ten jest obrazem władzy w kolejnych epokach. Metale tracą na wartości, ale zyskują na twardości – aż do stóp, gdzie żelazo miesza się z kruchą gliną. Właśnie tam posąg jest najsłabszy.",
           "questions": [
             {
-              "id": "q4",
-              "text": "Dlaczego wartość metali maleje od góry (złoto) ku dołowi (glina) – co to może oznaczać?"
+              "id": "q7",
+              "text": "Co mówi o ludzkiej władzy obraz posągu, który z każdą epoką jest mniej cenny, a na końcu stoi na kruchych stopach?"
             }
           ]
         },
@@ -128,8 +173,8 @@
           "level": "advanced",
           "id": "n6",
           "noteType": "background",
-          "label": "apokaliptyka jako gatunek: sen, obraz, symbol",
-          "content": "Posąg ze snu to typowy język apokaliptyki: orędzie przekazane przez sen i wizję (Dn 2,19), wyrażone obrazem o uniwersalnym zasięgu. Sama Biblia nie tłumaczy każdego szczegółu – nie wyjaśnia np. liczby palców u stóp – lecz oddaje główną myśl: następstwo imperiów. Apokaliptyka „przekracza” lokalną sytuację i biegnie przez całe dzieje aż do końca, dlatego symboli nie należy przeciążać domysłami ponad to, co odsłonięto."
+          "label": "jak czytać proroctwo apokaliptyczne",
+          "content": "Daniel 2 jest wzorcowym przykładem proroctwa apokaliptycznego (gr. *apokalypsis* – „odsłonięcie”). Orędzie przychodzi przez sen albo widzenie i posługuje się symbolami. Obejmuje czas od dni proroka aż do końca historii, a jego szczytem jest Królestwo Boże. Kolejne wizje powtarzają tę samą linię i poszerzają ją o nowe szczegóły – Daniel 7 i 8 wracają do królestw z Daniela 2 (studia 23 i 24). Takie proroctwo nie zależy od odpowiedzi słuchaczy – inaczej niż zapowiedź zagłady Niniwy, którą Bóg odwołał, gdy mieszkańcy „zawrócili ze swoich złych dróg” (Jon 3,10). Tu Bóg odsłania swój plan dla całych dziejów. Przesądzony jest ich bieg, nie los człowieka. Miejsce w Królestwie pozostaje otwarte dla każdego, także dla króla Babilonu. Proroctwo nie opisuje przy tym wszystkich państw świata – idzie śladem mocarstw, pod których władzą żył lud Boży. Klucz do symboli daje sam tekst, a tam, gdzie czegoś nie wyjaśnia – Daniel 2 nie podaje na przykład liczby palców – nie dopowiadamy więcej, niż odsłonięto."
         },
         {
           "type": "passage",
@@ -141,21 +186,13 @@
               "ref": "Dn 2,36-38"
             }
           ],
-          "comment": "Bóg sam wskazuje pierwsze ogniwo: „Ty jesteś głową ze złota” – Babilon. Proroctwo ma konkretny punkt startu w historii.",
+          "comment": "Wykład zaczyna się od konkretu: „To ty jesteś głową ze złota” – Nebukadnessar i jego Babilon. Daniel przyznaje, że król jest „królem królów”, ale od razu mówi, skąd ma władzę. To królowi „Bóg niebios powierzył królowanie, moc, siłę i chwałę”. Najpotężniejszy człowiek swoich czasów jest tylko zarządcą. Tytuł, który nosi, Biblia odda na końcu Jezusowi: „Król królów i Pan panów” (Ap 19,16). Powierzona władza nie oznacza Bożej zgody na wszystko, co władca z nią zrobi. Bóg, który ją daje, także z niej rozlicza. Belszassar usłyszy w noc upadku Babilonu: „zważono cię na wadze i okazałeś się lekkim” (Dn 5,27).",
           "questions": [
             {
-              "id": "q5",
-              "text": "Co znaczy, że to Bóg „dał” królowi panowanie – nawet władcy pogańskiemu?"
+              "id": "q8",
+              "text": "Co zmienia w twoim patrzeniu na władzę – także tę, którą sam masz – myśl, że jest ona powierzona przez Boga?"
             }
           ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n7",
-          "noteType": "background",
-          "label": "„po tobie” – słowa, które wyznaczają ciąg dziejów",
-          "content": "Proroctwo zaczyna się od konkretnego punktu w czasie („ty jesteś głową ze złota”) i prowadzi naprzód słowami następstwa: „po tobie powstanie inne królestwo (...), a potem trzecie (...) i czwarte” (Dn 2,39-40). Te wskaźniki czasu czytają się jak drogowskazy na osi historii i są podstawą tzw. wykładni historycznej (historycyzmu). Co istotne, apokaliptyka uznaje legalność ludzkich rządów – władcy „powstają i przemijają” w wyznaczonym czasie, lecz ostatecznie ustępują Królestwu Bożemu."
         },
         {
           "type": "passage",
@@ -167,11 +204,11 @@
               "ref": "Dn 2,39-40"
             }
           ],
-          "comment": "Po Babilonie przyjdą kolejne królestwa – słabsze w blasku, lecz nie mniej realne – aż po „żelazne”, które „wszystko kruszy”. Historia potwierdziła: Medo-Persja, Grecja, Rzym.",
+          "comment": "„Po tobie jednak powstanie inne królestwo, słabsze niż twoje” – jak srebro przy złocie: mniej świetne, choć rozleglejsze. Potem trzecie, „miedziane”, a w końcu czwarte, „potężne jak żelazo”. Sama Księga Daniela nazywa następców Babilonu: najpierw królestwo „Medów i Persów” (Dn 5,28; 8,20), potem Grecję (Dn 8,21). Czwartego nie nazywa, ale po Grecji władzę nad tą częścią świata przejął Rzym, który miażdżył wszystko jak żelazo. W czasach tego żelaznego królestwa Bóg nie przysłał kolejnego zdobywcy – przysłał swojego Syna (Łk 2,1-7).",
           "questions": [
             {
-              "id": "q6",
-              "text": "Co mówi o Bogu fakt, że nazwał kolejne mocarstwa na wieki przed ich powstaniem?"
+              "id": "q9",
+              "text": "Co mówi o Bogu fakt, że zapowiedział kolejne mocarstwa na długo przed ich powstaniem?"
             }
           ]
         },
@@ -180,8 +217,16 @@
           "level": "advanced",
           "id": "n1",
           "noteType": "background",
-          "label": "cztery imperia jako utrwalona linia proroctwa",
-          "content": "Daniel 2 zarysowuje ciąg: Babilon (głowa ze złota, wskazany wprost w Dn 2,38), następnie trzy kolejne królestwa, a na końcu stan podziału. Ta sama sekwencja powraca w Dn 7 (cztery zwierzęta) i Dn 8, gdzie tekst sam nazywa Medo-Persję i Grecję (Dn 8,20-21). Klucz interpretacyjny jest wewnątrzbiblijny: poszczególne elementy tłumaczy sam tekst (Dn 2,38; 7,17), nie zewnętrzna spekulacja. To chroni przed dowolnością w odczytywaniu symboli."
+          "label": "cztery imperia w datach – i „imperium bez końca”",
+          "content": "W przybliżeniu: Babilon ok. 605–539 p.n.e., Medo-Persja 539–331 p.n.e., Grecja 331–168 p.n.e., Rzym od 168 p.n.e. do 476 n.e. na Zachodzie. Trzy pierwsze nazywa sama księga (Dn 2,38; 5,28; 8,20-21), a Izajasz zapowiedział z imienia nawet Cyrusa, który zdobył Babilon (Iz 44,28; 45,1). Czwartym jest Rzym. To jego wojska zburzyły Jerozolimę, co zapowiedział Jezus (Łk 21,20). Rzym wierzył, że nie przeminie. W poemacie Wergiliusza, napisanym za cesarza Augusta, Jowisz obiecuje Rzymianom „imperium bez końca” (łac. *imperium sine fine*). Za panowania tego samego Augusta anioł powiedział Marii o jej Synu: „Jego panowaniu nie będzie końca” (Łk 1,33). Cesarstwo przeminęło. Ta obietnica trwa i czeka na swoją pełnię."
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n7",
+          "noteType": "background",
+          "label": "„po tobie” – proroctwo czytane po kolei",
+          "content": "Proroctwo prowadzi naprzód słowami następstwa: „po tobie”, „potem trzecie”, „czwarte” (Dn 2,39-40), aż do Królestwa Bożego, które przychodzi „w czasach tych królów” (Dn 2,44). Linia biegnie bez przerwy od dni Daniela do końca historii. Taki sposób czytania nazywamy historycyzmem. Jest starożytny. Już niektórzy Ojcowie Kościoła widzieli w czwartym królestwie Rzym, a wielu reformatorów czytało tak Daniela i Apokalipsę. Inne odczytania zamykają proroctwo w przeszłości – do czasów Antiocha IV w II w. p.n.e. – albo przenoszą jego dużą część w odległą przyszłość. Sam Daniel daje jednak wzór. Bóg objaśnia sen krok po kroku, a w Danielu 7 posłaniec z nieba wykłada widzenie w ten sam sposób (Dn 7,16-17)."
         },
         {
           "type": "passage",
@@ -193,11 +238,11 @@
               "ref": "Dn 2,41-43"
             }
           ],
-          "comment": "Nogi rozdzielają się na stopy z żelaza i gliny – Rzym rozpadnie się na osobne królestwa, które „nie zrosną się” w jedno. To obraz podzielonej Europy.",
+          "comment": "Stopy i palce są „częściowo z gliny garncarskiej, częściowo zaś z żelaza”. Królestwo „będzie podzielone, lecz zachowa coś z trwałości żelaza”. Tak się stało. Cesarstwo rzymskie podzielono, a w V wieku jego zachodnia część rozpadła się na mniejsze królestwa, z których wyrosły narody Europy. Wschodnia przetrwała dłużej, ale jedno imperium już nie wróciło, choć wielu próbowało je odbudować – wojną albo małżeństwami między dynastiami. O tych związkach tekst mówi: „ludy spokrewnią się ze sobą, lecz nie wytworzą trwałych więzi, podobnie jak żelazo nie da się połączyć z gliną”. Proroctwo nie twierdzi, że narody nie będą współpracować, i nie komentuje bieżącej polityki. Mówi, że miejsca Rzymu nie zajmie już żadne imperium – zajmie je Królestwo, które przychodzi od Boga.",
           "questions": [
             {
-              "id": "q7",
-              "text": "Próby zjednoczenia Europy powracają od wieków – dlaczego, według proroctwa, „się nie zrastają”?"
+              "id": "q10",
+              "text": "Dlaczego jedność budowana siłą albo interesem tak często się rozpada – i jaka jedność jest trwała?"
             }
           ]
         },
@@ -206,8 +251,22 @@
           "level": "advanced",
           "id": "n3",
           "noteType": "background",
-          "label": "żelazo i glina: dlaczego „się nie zrosną” (Dn 2,41-43)",
-          "content": "Stopy z żelaza zmieszanego z gliną obrazują stan trwałego rozbicia po imperium „żelaznym”. Tekst sam komentuje: królestwa te „zmieszają się z sobą”, lecz „nie spoją” – kolejne historyczne próby scalenia tego obszaru (sojusze, dynastie, unie) okazują się nietrwałe. To nie przepowiednia konkretnych dat, lecz opis charakteru epoki aż do nadejścia kamienia."
+          "label": "żelazo i glina: dlaczego nie powstało piąte imperium",
+          "content": "W tekście aramejskim Dn 2,43 mówi o mieszaniu się przez ludzkie potomstwo – stąd przekład „spokrewnią się”. Odnosimy to do związków rodzin panujących. Karol V odziedziczył pół Europy dzięki małżeństwom swoich przodków – i sam przed śmiercią podzielił to dziedzictwo. Nie przetrwało też to, co budowano siłą. Państwo Karola Wielkiego podzielili jego wnukowie, a imperium Napoleona i Rzesza Hitlera upadły po kilkunastu latach rządów. Żadne imperium nie objęło już na trwałe ziem dawnego Rzymu. Dlatego nie warto dopisywać do proroctwa bieżącej polityki. Opisuje ono charakter epoki: żelazo i glina obok siebie, siła i słabość, aż do chwili, gdy uderzy kamień.",
+          "questions": [
+            {
+              "id": "q11",
+              "text": "Dlaczego tak łatwo dopisać do proroctwa bieżącą politykę – i co się wtedy traci z oczu?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n11",
+          "noteType": "background",
+          "label": "czy to proroctwo napisane po fakcie?",
+          "content": "Większość współczesnych badaczy datuje Księgę Daniela na II w. p.n.e. (ok. 165 r.) i uważa jej zapowiedzi za opis wydarzeń, które już się dokonały. Badacze ci powołują się na szczegóły rozdziału 11, w których widzą dokładny opis czasów Antiocha IV, oraz na język księgi. U podstaw takiego datowania leży jednak często założenie, że szczegółowe przepowiadanie przyszłości nie jest możliwe. Królestwa liczy się wtedy inaczej: Babilon, Media, Persja i Grecja. Sama księga widzi jednak Medów i Persów razem. Królestwo Babilonu zostaje „dane Medom i Persom” (Dn 5,28), obowiązuje jedno „prawo Medów i Persów” (Dn 6,9), a w Danielu 8 to jeden baran o dwóch rogach, któremu kozioł – Grecja – łamie oba rogi naraz (Dn 8,7.20-21). Grecja jest więc trzecim królestwem, a nie czwartym. Najstarsze odpisy Daniela znalezione w Qumran nad Morzem Martwym pochodzą najpóźniej z końca II w. p.n.e. (jeden z nich badanie radiowęglowe z 2025 r. datuje nawet na lata 230–160 p.n.e.) – ledwie kilkadziesiąt lat po domniemanym powstaniu księgi; jest ich tam osiem. Jeden z tamtejszych zwojów nazywa Daniela prorokiem, tak jak Jezus, który mówi o „proroku Danielu” (Mt 24,15). I wreszcie: Królestwo Boże nie przyszło po Antiochu IV. Kto czyta księgę jako opis po fakcie, musi uznać, że autor się tu pomylił; kto ufa jej jako proroctwu, szuka spełnienia w dalszych dziejach. Przyjmujemy więc, że księga pochodzi z VI w. p.n.e., z czasów samego Daniela, a jej linia biegnie dalej – przez Rzym i jego podział aż do kamienia."
         },
         {
           "type": "passage",
@@ -219,11 +278,11 @@
               "ref": "Dn 7,17"
             }
           ],
-          "comment": "Równoległa wizja z Daniela 7 potwierdza ten sam schemat: „cztery wielkie zwierzęta to czterej królowie”. Dwa proroctwa opisują tę samą linię dziejów innym językiem.",
+          "comment": "Około pół wieku później Daniel ma widzenie, które powtarza tę samą linię dziejów innym obrazem. Zamiast metali są bestie: „Te wielkie cztery bestie, to czterech królów, którzy powstaną na ziemi”. We śnie pogańskiego króla ludzka władza ma postać lśniącego posągu, a w widzeniu proroka – drapieżnych zwierząt. Ta sama historia, widziana z dwóch stron (więcej w studium 24).",
           "questions": [
             {
-              "id": "q8",
-              "text": "Co daje fakt, że dwa niezależne proroctwa Daniela układają się w ten sam ciąg królestw?"
+              "id": "q12",
+              "text": "Król zobaczył imperia jako lśniący posąg, prorok – jako drapieżne bestie. Co mówi o ludzkiej władzy to, że Biblia pokazuje oba obrazy?"
             }
           ]
         },
@@ -237,27 +296,19 @@
               "ref": "Iz 46,9-10"
             }
           ],
-          "comment": "Bóg sam stawia to za znak swojej wyjątkowości: „zapowiadam od początku to, co będzie na końcu”. Spełniona zapowiedź odróżnia Go od bożków.",
+          "comment": "Bóg sam wskazuje na to, co odróżnia Go od bożków: „Od początku zapowiadam przyszłość, od dawna to, co się jeszcze nie stało”. Zaraz potem mówi o „drapieżnym ptaku ze wschodu” (Iz 46,11) – o Cyrusie, który miał zdobyć Babilon. Bóg nie zgaduje przyszłości. On ją obiecuje: „Mój plan się spełni”.",
           "questions": [
             {
-              "id": "q9",
-              "text": "Dlaczego zdolność trafnego zapowiadania przyszłości jest dla Boga „dowodem tożsamości”?"
+              "id": "q13",
+              "text": "Bóg mówi: „Mój plan się spełni”. Co w tym zdaniu cię uspokaja, a co budzi pytania?"
             }
           ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n8",
-          "noteType": "background",
-          "label": "„zna koniec od początku”, więc można Mu zaufać dziś",
-          "content": "Apokaliptyka odsłania Boga, którego istnienie i panowanie są wieczne, a mądrość niezgłębiona. Skoro „zna koniec od początku”, można Mu zaufać co do teraźniejszości i przyszłości. To nie odległy, nieobliczalny „pan zaginionej przeszłości”, lecz Pan dziejów dnia dzisiejszego – wierzący mogą być spokojni, że Bóg panuje nad biegiem życia także teraz. Tu spełnione proroctwo z księgi Daniela spotyka się z zapewnieniem z Izajasza 46."
         }
       ]
     },
     {
       "id": "s3",
-      "heading": "Kamień: Królestwo, które nie przeminie",
+      "heading": "Kamień: Królestwo, które przychodzi od Boga",
       "items": [
         {
           "type": "passage",
@@ -269,11 +320,29 @@
               "ref": "Dn 2,34-35"
             }
           ],
-          "comment": "W sen wkracza kamień „nie ręką oderwany” – uderza w posąg, kruszy go, a sam staje się górą napełniającą całą ziemię. Coś spoza ludzkiej historii przerywa jej bieg.",
+          "comment": "W sen wkracza kamień, który oderwał się „bez udziału człowieka”. Uderza w posąg w najsłabszym miejscu – w stopy z żelaza i gliny – i wszystko, od złota po glinę, staje się „jak plewy na klepisku w lecie”. Wiatr je rozwiewa i „nie pozostał po nich żaden ślad”. To obraz z omłotu. Imperia, które wydawały się wieczne, znikają tak łatwo jak plewy. A sam kamień „stał się wielką górą i napełnił całą ziemię”.",
           "questions": [
             {
-              "id": "q10",
-              "text": "Dlaczego ważne jest, że kamień nie jest „oderwany ręką” – skąd więc pochodzi?"
+              "id": "q14",
+              "text": "Dlaczego ważne jest, że kamień oderwał się „bez udziału człowieka” – skąd więc pochodzi?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u16",
+          "passage": [
+            {
+              "osis": "Luke.20.17-18",
+              "ref": "Łk 20,17-18"
+            }
+          ],
+          "comment": "Jezus opowiedział właśnie przypowieść o dzierżawcach winnicy, którzy zabili syna właściciela. Teraz mówi o sobie jako o kamieniu, którego budujący nie chcieli, a który stał się fundamentem. I stawia przed słuchaczami wybór: „Każdy, kto upadnie na ten kamień, roztrzaska się, na kogo zaś on spadnie, tego zmiażdży”. Upaść na ten kamień znaczy przyjść do Jezusa z rozbitym sercem i oprzeć się na Nim: „Ty, Boże, nie pogardzisz sercem pokornym i skruszonym” (Ps 51,19). Ten sam kamień, który na końcu skruszy królestwa, dziś przyjmuje każdego, kto do Niego przychodzi.",
+          "questions": [
+            {
+              "id": "q15",
+              "text": "Co dla ciebie znaczy „upaść” na ten kamień – przyjść do Jezusa z tym, co w tobie rozbite?"
             }
           ]
         },
@@ -282,8 +351,8 @@
           "level": "advanced",
           "id": "n2",
           "noteType": "term",
-          "label": "„kamień nie ręką oderwany” (Dn 2,34.45)",
-          "content": "Określenie podkreśla, że kamień ma pochodzenie nie-ludzkie: nie jest dziełem żadnego z mocarstw posągu. W Biblii „kamień” bywa obrazem mesjańskim (Ps 118,22; Iz 28,16), a wieczne, niezniszczalne Królestwo z Dn 2,44 Nowy Testament łączy z panowaniem Chrystusa. Formę aramejską pominięto tu celowo – do potwierdzenia przy recenzji."
+          "label": "kamień „bez udziału człowieka” (Dn 2,34.45)",
+          "content": "W tekście aramejskim kamień odrywa się dosłownie *nie rękami*: nie jest dziełem żadnego z mocarstw posągu ani ludzkiego wysiłku. W Biblii kamień bywa obrazem Mesjasza: „Kamień odrzucony przez budujących stał się kamieniem węgielnym” (Ps 118,22; zob. Iz 28,16). Jezus łączy ten psalm z kamieniem, który miażdży (Łk 20,18) – to echo Daniela 2. Piotr powtarza to wobec tych, którzy skazali Jezusa: „On jest kamieniem, odrzuconym przez was budujących” (Dz 4,11), i nazywa Go „żywym Kamieniem” (1 P 2,4). Także w Babilonie znano kamień jako obraz działania bóstwa, więc Bóg przemówił do króla językiem, który ten mógł zrozumieć."
         },
         {
           "type": "passage",
@@ -295,11 +364,11 @@
               "ref": "Dn 2,44-45"
             }
           ],
-          "comment": "Sens jest jednoznaczny: „Bóg ustanowi królestwo, które na wieki nie będzie zniszczone”. Po imperiach ludzkich przyjdzie wieczne Królestwo Boże – to ostatnie słowo dziejów.",
+          "comment": "„W czasach tych królów” – w epoce podzielonych królestw, czyli w naszej – „Bóg niebios wzbudzi królestwo, które nigdy nie ulegnie zniszczeniu”. Posąg jest dziełem ludzi, kamień – dziełem Boga. W tym śnie po naszych czasach nie przychodzi więc kolejne imperium, lecz Król. Jezus wróci (studium 11), a Jego Królestwo zajmie miejsce wszystkich innych i „będzie trwało na zawsze”. Nie trzeba czekać do końca dziejów, żeby do niego należeć. Kto ufa Jezusowi, tego Bóg już teraz „przeniósł do Królestwa swego umiłowanego Syna” (Kol 1,13). „Sen jest prawdziwy, a jego wyjaśnienie pewne”.",
           "questions": [
             {
-              "id": "q11",
-              "text": "Skoro koniec historii należy do Bożego Królestwa, jak wpływa to na twoją nadzieję dziś?"
+              "id": "q16",
+              "text": "Co zmienia w twoim patrzeniu na przyszłość to, że na końcu tej historii nie stoi kolejne imperium, lecz Jezus?"
             }
           ]
         },
@@ -308,18 +377,18 @@
           "level": "advanced",
           "id": "n9",
           "noteType": "background",
-          "label": "przemijające królestwa kontra wieczne Królestwo",
-          "content": "Daniel ostro przeciwstawia przemijające królestwa tego świata i przyszłe, wieczne Królestwo Boże (Dn 2,21.44; 7,14.27). Kamień nie tylko kruszy posąg – sam staje się górą napełniającą ziemię, co podkreśla, że Boże panowanie nie jest tylko końcem starego, lecz początkiem trwałego nowego. Daniel 7 powraca do tej samej linii dziejów i ją rozwija (Dn 7,18.27): to przykład apokaliptycznej rekapitulacji, gdy późniejsza wizja powtarza i poszerza wcześniejszą.",
+          "label": "kiedy uderza kamień?",
+          "content": "Kamień uderza w stopy z żelaza i gliny, a więc nie za pierwszego przyjścia Jezusa, gdy Rzym był potęgą, lecz po rozpadzie imperium – „w czasach tych królów” (Dn 2,44). Narodziny w Betlejem świat ledwie zauważył; uderzenia kamienia nie da się przeoczyć, bo posąg znika bez śladu. Kamień nie wrasta też powoli w posąg, jakby Kościół stopniowo przemieniał świat. Królestwo, które przedstawia kamień, nie istnieje obok królestw ludzkich, tylko je zastępuje. Dlatego Daniel 2 wskazuje na powrót Jezusa (studium 11). Wtedy niebo ogłosi: „Nastało nad światem królowanie naszego Pana i Jego Mesjasza” (Ap 11,15). Nie znaczy to, że Bóg nie króluje już teraz. Jego panowanie jest rzeczywistością w niebie i w życiu tych, którzy Mu ufają, a my modlimy się: „Niech przyjdzie Twoje Królestwo” (Mt 6,10). Kamień z Daniela 2 to jednak Królestwo w pełni – przychodzi od Boga, nie wyrasta z ludzkich wysiłków.",
           "questions": [
             {
-              "id": "q14",
-              "text": "Jak nadzieja na Królestwo, które „nie przeminie”, zmienia twój stosunek do tego, co dziś wydaje się potężne i trwałe?"
+              "id": "q17",
+              "text": "Jak nadzieja na Królestwo, które „nigdy nie ulegnie zniszczeniu”, zmienia twój stosunek do tego, co dziś wydaje się potężne i trwałe?"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "extended",
+          "level": "base",
           "id": "u12",
           "passage": [
             {
@@ -327,11 +396,43 @@
               "ref": "Dn 2,46-47"
             }
           ],
-          "comment": "Pogański król wyznaje: „Wasz Bóg jest naprawdę Bogiem bogów i Panem królów”. Spełnione proroctwo prowadzi do uznania Boga – taki jest jego cel.",
+          "comment": "Najpotężniejszy władca świata pada na twarz. Pokłon składa Danielowi, ale mówi o jego Bogu: „Wasz Bóg jest naprawdę Bogiem bogów i Panem królów”. Proroctwo nie skończyło się na wykładzie historii – poruszyło człowieka. To jednak dopiero początek drogi. Król nie uznał jeszcze, że to jedyny Bóg, a w następnym rozdziale postawi posąg cały ze złota (Dn 3,1), jakby jego królestwo miało trwać bez końca. Bóg nie zrezygnował z niego i prowadził go krok po kroku. Po latach Nebukadnessar napisze: „Teraz ja, Nebukadnessar, wychwalam, wywyższam i wysławiam Króla Niebios” (Dn 4,34). Królestwo kamienia było otwarte także dla króla Babilonu.",
           "questions": [
             {
-              "id": "q12",
-              "text": "Po czym poznać, że proroctwo „zadziałało”, gdy zmienia spojrzenie człowieka na Boga?"
+              "id": "q18",
+              "text": "Co mówi o Bogu to, że nie zrezygnował z dumnego króla – i co to znaczy dla ciebie?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u15",
+          "passage": [
+            {
+              "osis": "John.14.29",
+              "ref": "J 14,29"
+            }
+          ],
+          "comment": "Jezus też zapowiadał przyszłość – swoją śmierć, odejście do Ojca i powrót: „Odchodzę i przyjdę do was” (J 14,28). I wyjaśnił, po co to robi: „Teraz wam mówię, zanim to nastąpi, abyście uwierzyli, kiedy się to stanie”. Proroctwo nie jest kalendarzem dla ciekawskich. Wiele rozumie się dopiero wtedy, gdy się spełnia. Ma prowadzić do wiary – do zaufania Komuś, kto dotrzymuje słowa.",
+          "questions": [
+            {
+              "id": "q19",
+              "text": "W czym spełnione słowa Boga pomagają ci ufać Mu w sprawach, które są jeszcze przed tobą?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n8",
+          "noteType": "background",
+          "label": "proroctwo prowadzi do zaufania",
+          "content": "Biblia nie ocenia proroctwa tylko po tym, czy się spełniło. Liczy się też to, dokąd prowadzi. Prawdziwe proroctwo zbliża do Boga i uczy Mu ufać, a zapowiedź, która odciąga od Niego, jest fałszywa, nawet jeśli znak się spełni (Pwt 13,2-4). Bóg nie ukrywa swoich zamiarów przed tymi, których nazywa przyjaciółmi – „Czy mam przed Abrahamem ukryć swoje zamiary?” (Rdz 18,17; zob. Am 3,7). Jezus mówi to samo uczniom: „Nazwałem was przyjaciółmi, bo oznajmiłem wam wszystko, co usłyszałem od Mojego Ojca” (J 15,15). Daniel 2 łączy jedno i drugie. Spełnienie można sprawdzić w historii, a celem jest zaufanie Temu, kto mówi. Proroctwa apokaliptyczne są pełne nadziei – zapewniają, że Boża miłość i sprawiedliwość ostatecznie zwyciężą.",
+          "questions": [
+            {
+              "id": "q20",
+              "text": "Kiedy zajmowanie się proroctwami zbliża do Boga, a kiedy może od Niego odciągać?"
             }
           ]
         }
@@ -339,13 +440,14 @@
     }
   ],
   "application": {
-    "text": "Daniel 2 to jeden z najmocniejszych argumentów za zaufaniem do Biblii: na wieki naprzód nazwano bieg mocarstw, a historia to potwierdziła. Jeśli Bóg trafnie zapowiedział wczoraj, można Mu zaufać co do jutra. A jutro nie należy do żadnego imperium – należy do Jego wiecznego Królestwa. Nie musisz bać się nagłówków wiadomości: ostatnie słowo dziejów ma kamień, nie posąg.",
-    "challenge": "Przeczytaj w tym tygodniu cały Daniel 2 jednym ciągiem i wypisz, ile szczegółów już się spełniło. Następnie wskaż jeden swój lęk o przyszłość i świadomie „oddaj” go Bogu, który tę przyszłość zna."
+    "text": "Daniel 2 zaczyna się od króla, któremu sen o przyszłości odebrał spokój, a kończy wyznaniem, że Bóg jest „Panem królów”. Pomiędzy początkiem a końcem rozdziału Bóg odsłania bieg dziejów: Babilon, Medo-Persja, Grecja, Rzym i podzielony świat po nim. Odsłania go nie po to, żebyśmy znali kalendarz, lecz żebyśmy znali Jego – mówi zawczasu, tak jak mówi się przyjaciołom (J 15,15). Dotrzymał słowa w historii, więc można Mu zaufać co do jutra. A jutro nie należy do żadnego imperium, lecz do Królestwa, które przychodzi od Boga – do Jezusa, kamienia, na którym można się oprzeć już dziś. Bóg, który zauważył niepokój Nebukadnessara, widzi także twój.",
+    "challenge": "Przeczytaj cały rozdział 2 Księgi Daniela jednym ciągiem i zaznacz, co z tego już się spełniło. Potem zrób to, co Daniel. Powiedz Bogu o jednym swoim lęku o przyszłość – jeśli możesz, razem z kimś bliskim – i podziękuj Mu, że trzyma historię w swoich rękach."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Założenia przyjęte przy braku danych: `category = basic_systematic`, `seriesId = proroctwo-i-nadzieja`, `order = 22` (Blok proroczy, głębokość „głębiej\"). Do sprawdzenia przez recenzenta: poprawność kodów OSIS (zwł. `Dan`, `Isa`) i brzmienie odniesień w przyjętym przekładzie PL. Identyfikacja imperiów (Babilon, Medo-Persja, Grecja, Rzym, podzielona Europa) podana zgodnie ze standardową wykładnią ADS; w warstwie advanced trzymano się komentarza wewnątrzbiblijnego (Dn 2,38; 7,17), bez podawania zewnętrznych źródeł historycznych. Forma aramejska dla „kamienia\" (Dn 2,34.45) celowo pominięta jako niepewna do ewentualnego uzupełnienia i weryfikacji przez recenzenta. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu; wykład Daniela 2 i proroctw apokaliptycznych wg ABC), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

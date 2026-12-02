@@ -5,10 +5,10 @@
   "category": "basic_systematic",
   "seriesId": "zycie-w-przymierzu",
   "order": 17,
-  "summary": "Szabat ustanowiony już przy stworzeniu, dla wszystkich ludzi, jako pamiątka Stwórcy i cotygodniowy dar relacji oraz wolności. Czwarte przykazanie, które zachowywał sam Jezus, prowadzi do odpoczynku w Chrystusie – to nie ciężar, lecz przestrzeń spotkania z Bogiem.",
+  "summary": "Szabat to czas z Bogiem – dar starszy niż Izrael, ustanowiony przy stworzeniu dla wszystkich ludzi. Co tydzień przypomina, że mamy Stwórcę, który nas kocha, i Wybawcę, który wyprowadza z niewoli. Jezus zachowywał szabat i uwolnił go od ludzkich obciążeń, a przy Nim szabat jest odpoczynkiem zaufania. Apostołowie zachowywali go także po zmartwychwstaniu. Poziom Więcej: dlaczego sobota, a nie niedziela, i teksty przywoływane na rzecz niedzieli. Poziom Ekspert: słowa hebrajskie i greckie, praktyka szabatu, teksty przywoływane przeciw szabatowi i historia zmiany dnia.",
   "minutes": {
-    "base": 45,
-    "extended": 70
+    "base": 50,
+    "extended": 78
   },
   "tags": [
     "szabat",
@@ -33,32 +33,11 @@
               "ref": "Rdz 2,1-3"
             }
           ],
-          "comment": "Po sześciu dniach Bóg odpoczywa, błogosławi i poświęca siódmy dzień. Dzieje się to w Edenie – dla całej ludzkości, na długo przed istnieniem Izraela czy jakiejkolwiek religii.",
+          "comment": "Po sześciu dniach stwarzania Bóg kończy dzieło i odpoczywa – nie dlatego, że opadł z sił, ale dlatego, że wszystko jest gotowe i „bardzo dobre” (Rdz 1,31). Potem „pobłogosławił Bóg ten siódmy dzień i go uświęcił”. To pierwsza rzecz, którą Biblia nazywa świętą: nie góra ani świątynia, lecz czas. Człowiek, stworzony szóstego dnia, pierwszy pełny dzień swojego życia spędza z Bogiem, w odpoczynku – zanim na cokolwiek zapracuje. Wszystko to dzieje się w Edenie, dla całej ludzkości, na długo przed powstaniem Izraela.",
           "questions": [
             {
               "id": "q1",
-              "text": "Skoro szabat pojawia się już przy stworzeniu, dla kogo właściwie był pomyślany?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n1",
-          "noteType": "term",
-          "label": "„siódmy dzień” (yôm haššᵉbîʿî / šabbāt)",
-          "content": "W Rdz 2,2-3 i Wj 20,10 mowa o „dniu siódmym” (*yôm haššᵉbîʿî*); rzeczownik *šabbāt* pochodzi od rdzenia „ustać, zaprzestać”. Biblijny tydzień liczy dni od pierwszego (niedziela) do siódmego (sobota) – szabat to konsekwentnie ostatni, siódmy dzień, a nie pierwszy.",
-          "original": [
-            {
-              "lang": "hbo",
-              "text": "יוֹם הַשְּׁבִיעִי",
-              "translit": "yôm haššᵉbîʿî"
-            }
-          ],
-          "questions": [
-            {
-              "id": "q17",
-              "text": "Jak biblijne liczenie dni (pierwszy = niedziela, siódmy = sobota) pomaga ustalić, o który dzień chodzi w przykazaniu?"
+              "text": "Co mówi o Bogu to, że pierwszy pełny dzień człowieka był dniem odpoczynku z Nim, a nie pracy?"
             }
           ]
         },
@@ -67,19 +46,33 @@
           "level": "advanced",
           "id": "n2",
           "noteType": "verb",
-          "label": "czasownik „odpoczął” (šābaṯ) w opisie stworzenia",
-          "content": "W Rdz 2,2-3 rzeczownik *šabbāt* jeszcze nie pada; występuje za to dwukrotnie czasownik *šābaṯ* („ustać, zaprzestać”) na określenie Bożego odpoczynku po dziele stworzenia. Sednem nie jest więc ratunek na zmęczenie, lecz świadome ZAPRZESTANIE skończonej pracy – dzień ten Bóg pobłogosławił (*bārak*) i poświęcił (*qādaš*), czyli „oddzielił” do trwałego celu.",
+          "label": "„odpoczął” (hebr. szawat) – skąd nazwa szabatu",
+          "content": "W Rdz 2,2-3 rzeczownik *szabbat* jeszcze nie pada. Dwa razy występuje za to czasownik *szawat* – „ustać, zaprzestać” – od którego pochodzi nazwa dnia. Sam rzeczownik pojawia się dopiero przy mannie (Wj 16,23). W trzech krótkich wersetach siódmy dzień jest wymieniony trzy razy, a w samym środku opisu stoi to, co Bóg z nim zrobił: „pobłogosławił (...) i go uświęcił”, czyli oddzielił do szczególnego celu. W mitach starożytnej Mezopotamii bogowie stwarzają ludzi, żeby ci pracowali za nich, a oni sami mogli odpoczywać. W Biblii jest odwrotnie. Bóg wykonuje dzieło, a człowiek zaczyna od odpoczynku razem z Nim.",
           "original": [
             {
               "lang": "hbo",
               "text": "שָׁבַת",
-              "translit": "šābaṯ"
+              "translit": "szawat"
             }
           ],
           "questions": [
             {
-              "id": "q18",
-              "text": "Co zmienia spojrzenie na szabat, gdy widzimy w nim „zaprzestanie” skończonej pracy, a nie tylko sposób na zmęczenie?"
+              "id": "q2",
+              "text": "Czym różni się Bóg, który odpoczywa razem z człowiekiem, od bogów, którym człowiek ma służyć pracą?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n1",
+          "noteType": "background",
+          "label": "Który dzień jest siódmy?",
+          "content": "Rok, miesiąc i dobę wyznaczają ruchy Ziemi, Księżyca i Słońca. Tydzień nie ma takiego oparcia w przyrodzie – jego rytm pochodzi od tygodnia stworzenia. Biblia liczy dni tygodnia. Dzień zmartwychwstania to „pierwszy dzień tygodnia” (Mk 16,2), a szabat – dzień przed nim, nasza sobota. W wielu krajach kalendarze zaczynają dziś tydzień od poniedziałku, ale to umowa, która nie zmienia kolejności dni. Ta kolejność nie zgubiła się w dziejach. Jezus świętował ten sam siódmy dzień co Jego naród (Łk 4,16), Żydzi rozproszeni po świecie liczą tygodnie nieprzerwanie do dziś, a reforma kalendarza w 1582 roku przestawiła daty, nie dni tygodnia – po czwartku 4 października przyszedł piątek 15 października. W wielu językach Europy ten dzień do dziś nosi nazwę od szabatu: polska „sobota”, włoskie *sabato*, hiszpańskie i portugalskie *sábado*.",
+          "questions": [
+            {
+              "id": "q3",
+              "text": "Co mówi ci to, że rytm tygodnia nie pochodzi z przyrody, lecz od Boga, który stwarzał?"
             }
           ]
         },
@@ -93,11 +86,29 @@
               "ref": "Mk 2,27-28"
             }
           ],
-          "comment": "Jezus mówi: „Szabat został ustanowiony dla człowieka”. To dar dla ludzi, nie ciężar nałożony na nich – i Jezus jest jego Panem.",
+          "comment": "Jezus mówi, że „szabat został ustanowiony dla człowieka, a nie człowiek dla szabatu”. Słowo „człowiek” oznacza tu każdego człowieka, nie tylko Żyda. Szabat jest darem dla ludzi, a nie ciężarem nałożonym na nich. A „Panem także szabatu” jest Jezus. Kto chce wiedzieć, jak przeżywać ten dzień, powinien patrzeć na Niego.",
           "questions": [
             {
-              "id": "q2",
-              "text": "Co zmienia spojrzenie na szabat jako „dla człowieka”, a nie „przeciw człowiekowi”?"
+              "id": "q4",
+              "text": "Co się zmienia, gdy patrzysz na szabat jako na dar „dla człowieka”, a nie ciężar?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u17",
+          "passage": [
+            {
+              "osis": "Isa.56.6-7",
+              "ref": "Iz 56,6-7"
+            }
+          ],
+          "comment": "Prorok mówi o cudzoziemcach, którzy przyłączyli się do Boga, „aby kochać imię PANA”, oraz „wiernie zachowują szabat”. Bóg obiecuje, że przyprowadzi ich na swoją świętą górę i rozraduje „w swoim domu modlitwy”, bo Jego dom będzie „domem modlitwy dla wszystkich ludów”. Szabat nie był własnością jednego narodu. Od początku jest zaproszeniem dla każdego, kto chce należeć do Boga.",
+          "questions": [
+            {
+              "id": "q5",
+              "text": "Co mówi ci to, że Bóg obiecuje radość właśnie cudzoziemcom, którzy kochają Jego imię i zachowują szabat?"
             }
           ]
         },
@@ -107,31 +118,23 @@
           "id": "u3",
           "passage": [
             {
-              "osis": "Exod.16.22-26",
-              "ref": "Wj 16,22-26"
+              "osis": "Exod.16.22-30",
+              "ref": "Wj 16,22-30"
             }
           ],
-          "comment": "Bóg uczy ludu odpoczynku szabatowego przy mannie – JESZCZE przed Synajem. Szabat nie jest „wynalazkiem” Dekalogu; Dekalog go tylko potwierdza.",
+          "comment": "Zanim Bóg ogłosił na Synaju dziesięć słów, uczył swój lud szabatu przy mannie. Szóstego dnia dawał chleb podwójnie, siódmego – nic. Gdy niektórzy i tak wyszli zbierać, Bóg nie mówi o nowym przepisie, lecz pyta: „Jak długo jeszcze nie będziecie chcieli przestrzegać Moich przykazań i praw?”. I przypomina: „Przecież PAN ustanowił wam szabat”. Tekst nie brzmi jak ustanowienie czegoś nowego – szabat nie zaczął się na Synaju. Manna uczyła też zaufania. Kto siódmego dnia nie wychodzi zbierać, ufa, że tego, co daje Bóg, wystarczy na cały tydzień.",
           "questions": [
             {
-              "id": "q3",
-              "text": "Czego uczy fakt, że Bóg wprowadził szabat, zanim spisał Dekalog?"
+              "id": "q6",
+              "text": "Czego manna uczyła o zaufaniu – i co ma z tym wspólnego szabat?"
             }
           ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n3",
-          "noteType": "background",
-          "label": "pierwsze użycie rzeczownika *šabbāt*",
-          "content": "Właśnie w opowiadaniu o mannie (Wj 16) po raz pierwszy w całym Starym Testamencie pojawia się rzeczownik *šabbāt* (czterokrotnie). Boże słowa: „Patrzcie, Pan dał wam szabat” oraz wyrzut „Jak długo będziecie się wzbraniać?” zakładają, że szabat był ludowi JUŻ znany, a nie dopiero ustanawiany. To dodatkowo potwierdza jego korzenie sięgające stworzenia."
         }
       ]
     },
     {
       "id": "s2",
-      "heading": "Czwarte przykazanie i pamięć o Stwórcy",
+      "heading": "Pamiętaj i zachowuj: Stwórca i Wybawca",
       "items": [
         {
           "type": "passage",
@@ -143,11 +146,29 @@
               "ref": "Wj 20,8-11"
             }
           ],
-          "comment": "Jedyne przykazanie zaczynające się od „Pamiętaj”. Powód jest jasny: bo Bóg stworzył wszystko w sześć dni, a siódmego odpoczął. Szabat to cotygodniowa pamiątka, że mam Stwórcę.",
+          "comment": "Przykazanie o szabacie – w Wj 20 czwarte z kolei, a w katechizmie, który inaczej dzieli dziesięć słów, trzecie – jest najdłuższe z dziesięciu i jako jedyne zaczyna się od „Pamiętaj”. Przypomina to, co Bóg zrobił na początku: „w ciągu sześciu dni Bóg uczynił niebo, ziemię, morze i wszystko, co w nich jest. Ale siódmego dnia odpoczął”. Odpoczynek obejmuje cały dom – dzieci, sługę, przybysza, a nawet zwierzęta. Szabat co tydzień mówi mi, kim jestem: nie twórcą samego siebie, który musi wszystko udźwignąć, lecz stworzeniem, które Bóg kocha i zaprasza do bycia z Nim.",
           "questions": [
             {
-              "id": "q4",
-              "text": "Przed czym ma chronić słowo „Pamiętaj” na początku tego przykazania?"
+              "id": "q7",
+              "text": "Przed czym ma chronić słowo „Pamiętaj” – i co się dzieje w nas, gdy zapominamy, że mamy Stwórcę?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u16",
+          "passage": [
+            {
+              "osis": "Deut.5.12-15",
+              "ref": "Pwt 5,12-15"
+            }
+          ],
+          "comment": "Pod koniec wędrówki przez pustynię Mojżesz powtarza dziesięć słów i przy szabacie dodaje drugi powód: „Pamiętaj, że byłeś niewolnikiem w ziemi egipskiej, a PAN, twój Bóg, wyprowadził cię stamtąd”. W Egipcie niewolnik nie miał prawa do odpoczynku. Bóg, który uwalnia, daje dzień, w którym odpoczywa każdy – „aby odpoczął zarówno twój sługa i twoja służąca, jak i ty”. Szabat mówi więc nie tylko: „masz Stwórcę”, ale też: „masz Wybawcę”. A kto pamięta, że sam został uwolniony, pozwala odpocząć innym.",
+          "questions": [
+            {
+              "id": "q8",
+              "text": "Od jakiej „niewoli” – pracy, oczekiwań, lęku – szabat chce cię co tydzień uwalniać? I komu ty możesz pozwolić odpocząć?"
             }
           ]
         },
@@ -156,19 +177,24 @@
           "level": "advanced",
           "id": "n4",
           "noteType": "verb",
-          "label": "„Pamiętaj” (zākar)",
-          "content": "Czasownik *zākar* („pamiętaj”) otwiera czwarte przykazanie jako jedyne. Może nieść kilka odcieni naraz: pamiętać o czymś już od dawna ustanowionym, pamiętać, bo grozi zapomnienie, oraz pamiętać z myślą o przyszłości – bo szabat jest stale aktualny dla przymierza. Język całego przykazania (sześć dni pracy, siódmy odpoczynek, błogosławieństwo i poświęcenie dnia) wprost streszcza Rdz 2,2-3.",
+          "label": "„Pamiętaj” i „Zachowuj” (hebr. zachor, szamor)",
+          "content": "Wj 20,8 otwiera przykazanie słowem „Pamiętaj” (hebr. *zachor*), a Pwt 5,12 – słowem „Zachowuj” (hebr. *szamor*). Pamiętać znaczy w Biblii więcej niż przypominać sobie. To żyć tym, co Bóg zrobił. „Pamiętaj” patrzy więc wstecz, na tydzień stworzenia, i zarazem wzywa, by ten dzień „uświęcić”. „Zachowuj” znaczy strzec i pilnować – tak, jak strzeże się czegoś cennego. Oba słowa są poleceniem – i oba mówią językiem więzi. Pamięta się o kimś bliskim, strzeże się tego, co cenne. To coś innego niż odhaczanie przepisu.",
           "original": [
             {
               "lang": "hbo",
               "text": "זָכוֹר",
-              "translit": "zākôr"
+              "translit": "zachor"
+            },
+            {
+              "lang": "hbo",
+              "text": "שָׁמוֹר",
+              "translit": "szamor"
             }
           ],
           "questions": [
             {
-              "id": "q19",
-              "text": "Który z odcieni słowa „pamiętaj” najbardziej przemawia do twojej sytuacji – pamięć o przeszłości, ostrzeżenie przed zapomnieniem czy spojrzenie w przyszłość?"
+              "id": "q9",
+              "text": "Czego chcesz w szabacie „strzec” jak czegoś cennego – i co ci to dziś najczęściej zabiera?"
             }
           ]
         },
@@ -177,8 +203,8 @@
           "level": "advanced",
           "id": "n5",
           "noteType": "background",
-          "label": "szabat jako „pieczęć” Dekalogu",
-          "content": "W starożytności pełna pieczęć zawierała trzy elementy: imię, tytuł (urząd) i zakres władzy właściciela. Czwarte przykazanie jako jedyne w Dekalogu podaje wszystkie trzy: imię („Pan, twój Bóg”), urząd (Stwórca – „uczynił”) i zakres władzy („niebo i ziemię, morze i wszystko, co w nich jest”). Dlatego bywa ono nazywane „pieczęcią” prawa Bożego, potwierdzającą, czyim autorytetem stoi cały Dekalog."
+          "label": "szabat jako „pieczęć” prawa Bożego",
+          "content": "Spośród dziesięciu słów tylko czwarte nazywa Boga Stwórcą. To „PAN, twój Bóg”, który „uczynił niebo, ziemię, morze i wszystko, co w nich jest” (Wj 20,10-11). Tylko w nim Dekalog mówi też o świętości (Wj 20,8.11). To przykazanie mówi więc, kim jest Ten, który daje prawo, i skąd ma tę władzę – dlatego nazywamy je „pieczęcią” Dekalogu. Pieczęć pokazuje, do kogo coś należy. Szabat był widzialnym znakiem, że lud należy do jedynego prawdziwego Boga i żyje z Nim w szczególnej więzi (Wj 31,13-17; Ez 20,12.20). Słowa tego przykazania wracają w Apokalipsie, gdy Bóg wzywa świat, by oddał pokłon „Temu, który stworzył niebo i ziemię” (Ap 14,7)."
         },
         {
           "type": "passage",
@@ -188,12 +214,16 @@
             {
               "osis": "Ezek.20.12",
               "ref": "Ez 20,12"
+            },
+            {
+              "osis": "Ezek.20.20",
+              "ref": "Ez 20,20"
             }
           ],
-          "comment": "Bóg nazywa szabat „znakiem” między Nim a Jego ludem – znakiem, że to On uświęca. Szabat to znak relacji, kto kogo poznaje.",
+          "comment": "Bóg nazywa szabaty „znakiem między Mną a między nimi”. Znak mówi coś o obu stronach. O Bogu – że to On „uświęca”, a nie my sami siebie. O ludziach – że należą do Niego i mają poznawać, kim On jest. W Biblii znaczy to więcej niż wiedzieć: znać kogoś z bliska. Małżonkowie są ze sobą związani przez cały tydzień, ale potrzebują czasu tylko dla siebie, bo bez niego więź słabnie. Szabat jest takim czasem z Bogiem. Nie zasługujemy nim na Jego miłość – co tydzień ją przyjmujemy.",
           "questions": [
             {
-              "id": "q5",
+              "id": "q10",
               "text": "Czego znakiem ma być szabat według tego tekstu – naszego wysiłku czy Bożego działania?"
             }
           ]
@@ -203,12 +233,12 @@
           "level": "advanced",
           "id": "n6",
           "noteType": "worship",
-          "label": "szabat jako „znak” i „przymierze wieczne” (Wj 31,13.17)",
-          "content": "W Wj 31,13-17 szabat jest „znakiem” o podwójnym wymiarze: że to Bóg uświęca swój lud (w. 13) i że jest Stwórcą (w. 17). Tekst nazywa go też „przymierzem wiecznym” (w. 16) i mówi, że Bóg po stworzeniu „wytchnął” – nie ze zmęczenia, lecz jako radosne ukojenie po dokończonym, doskonałym dziele. Hebrajskie „poznać”, że „Ja jestem Pan”, oznacza przede wszystkim bliską relację, nie tylko wiedzę.",
+          "label": "szabat jako „znak” i „wieczne przymierze” (Wj 31,13-17)",
+          "content": "W Wj 31,13-17 szabat dwa razy nazwany jest znakiem: że to Bóg uświęca swój lud (w. 13) i że jest Stwórcą, bo „w ciągu sześciu dni uczynił PAN niebo i ziemię” (w. 17). Ma trwać „po wszystkie wasze pokolenia” jako „wieczne przymierze” (w. 13.16). Ostatnie słowo wersetu 17, w przekładzie „odpoczął”, to rzadki hebrajski czasownik, który znaczy dosłownie „odetchnął”. To ludzki obraz – Bóg „się nie męczy ani nie nuży” (Iz 40,28) – ale wymowny. Tym samym słowem Biblia opisuje odpoczynek najsłabszych w domu: „odetchnął syn twojej służebnicy oraz przybysz” (Wj 23,12). Znak przymierza najpierw przypomina o tym, co obiecał Bóg – jak tęcza po potopie (Rdz 9,12-13) – a potem wyraża wierność ludu, który do Niego należy.",
           "questions": [
             {
-              "id": "q20",
-              "text": "Czym różni się „znanie” Boga jako bliska relacja od samej wiedzy o Nim – i jak szabat tę relację buduje?"
+              "id": "q11",
+              "text": "Co zmienia myśl, że szabat jest najpierw Bożym znakiem dla ciebie, a dopiero potem twoją odpowiedzią?"
             }
           ]
         },
@@ -222,29 +252,25 @@
               "ref": "Iz 58,13-14"
             }
           ],
-          "comment": "Szabat opisany jest jako „rozkosz”, dzień odrywany od własnych spraw i pogoni. To zaproszenie do radości, nie do drobiazgowych zakazów.",
+          "comment": "Bóg nazywa szabat „Moim świętym dniem” i prosi, by nazwać go „rozkoszą”. Chodzi o odłożenie „swoich spraw” – pogoni za własnym interesem – żeby zrobić miejsce dla Boga i ludzi. Ten sam rozdział mówi wcześniej, że Bogu miły jest post, który polega na tym, by „puścić wolno uciskanych” i „dzielić swój chleb z głodnym” (Iz 58,6-7). Obietnica brzmi: „znajdziesz rozkosz w PANU”. Celem nie jest pusty dzień bez pracy, lecz radość z Kogoś.",
           "questions": [
             {
-              "id": "q7",
+              "id": "q12",
               "text": "Co znaczyłoby przeżyć szabat jako „rozkosz”, a nie jako listę „nie wolno”?"
             }
           ]
         },
         {
-          "type": "passage",
-          "level": "extended",
-          "id": "u7",
-          "passage": [
-            {
-              "osis": "Rev.14.6-7",
-              "ref": "Ap 14,6-7"
-            }
-          ],
-          "comment": "Ostateczne wezwanie ewangelii brzmi: „Oddajcie pokłon Temu, który stworzył niebo i ziemię”. Język wprost nawiązuje do czwartego przykazania – szabat łączy się z apelem o uznanie Stwórcy.",
+          "type": "note",
+          "level": "advanced",
+          "id": "n12",
+          "noteType": "worship",
+          "label": "Jak przeżywamy szabat",
+          "content": "Biblijny dzień zaczyna się wieczorem: „I nadszedł wieczór, a następnie poranek – dzień pierwszy” (Rdz 1,5). O Dniu Pojednania (BE: Dzień Przebłagania; studium 18), który Biblia też nazywa szabatem, czytamy, że trwa „od wieczora do wieczora” (Kpł 23,32). Dlatego szabat trwa od zachodu słońca w piątek do zachodu słońca w sobotę. Widać to w Kafarnaum. Chorych przyniesiono do Jezusa dopiero „wieczorem, gdy zaszło słońce”, czyli po szabacie (Mk 1,21.32). Piątek to w Ewangeliach „Dzień Przygotowania” (Łk 23,54). Wcześniej kończymy pracę, zakupy i porządki, żeby szabat zastał nas spokojnych. Sam szabat spędzamy z Bogiem i z ludźmi – na wspólnym nabożeństwie i studium Biblii, w rodzinie, wśród przyrody, przy chorych i samotnych, bo „wolno w szabat dobrze czynić” (Mt 12,12). Odkładamy pracę zarobkową i sprawy, które mogą poczekać. Nie chodzi o listę zakazów, lecz o pytanie: co pomaga mi być bliżej Boga i ludzi?",
           "questions": [
             {
-              "id": "q8",
-              "text": "Dlaczego u końca dziejów wraca akurat wezwanie do oddania czci Stwórcy?"
+              "id": "q13",
+              "text": "Jaką jedną rzecz mógłbyś zmienić w piątek, żeby szabat zastał cię spokojnego?"
             }
           ]
         }
@@ -264,10 +290,10 @@
               "ref": "Łk 4,16"
             }
           ],
-          "comment": "„Według swego zwyczaju” Jezus szedł w szabat do synagogi. Jeśli chcemy żyć jak Jezus, warto zauważyć, jaki był Jego zwyczaj wobec tego dnia.",
+          "comment": "Jezus „zgodnie ze swym zwyczajem” wchodzi w szabat do synagogi i wstaje, by czytać Pismo. Nie był to jednorazowy gest, lecz stały rytm Jego życia – Ewangelie wiele razy pokazują Go w szabat w synagodze (Mk 1,21; Łk 13,10). Jeśli chcemy iść za Jezusem, warto przyjrzeć się, jak spędzał ten dzień: z Ojcem, ze Słowem i z ludźmi. Szabat Jezusa to siódmy dzień tygodnia, nasza sobota. Ewangelie mówią, że zmartwychwstał „w pierwszy dzień tygodnia”, gdy „minął szabat” (Mk 16,1-2).",
           "questions": [
             {
-              "id": "q9",
+              "id": "q14",
               "text": "Co mówi nam zwyczaj Jezusa o Jego stosunku do szabatu?"
             }
           ]
@@ -280,12 +306,16 @@
             {
               "osis": "Luke.13.15-16",
               "ref": "Łk 13,15-16"
+            },
+            {
+              "osis": "Matt.12.12",
+              "ref": "Mt 12,12"
             }
           ],
-          "comment": "Jezus uzdrawia w szabat i broni tego: to dzień uwalniania od pęt, nie dzień martwych zakazów. Oczyszcza szabat z ludzkich obciążeń, a nie znosi go.",
+          "comment": "W szabat Jezus uzdrawia kobietę, która od osiemnastu lat chodziła zgięta wpół. Przełożony synagogi się oburza. Jezus odpowiada: skoro w szabat odwiązujecie wołu i osła, żeby je napoić, czy tej „córki Abrahama” nie należało „uwolnić od tych więzów w dzień szabatu”? A gdzie indziej mówi krótko: „wolno w szabat dobrze czynić”. Szabat jest dniem uwolnienia, a nie dniem, w którym miłość musi czekać do jutra. Jezus nie odwołuje szabatu – przywraca mu sens.",
           "questions": [
             {
-              "id": "q10",
+              "id": "q15",
               "text": "Co Jezus „naprawia” w rozumieniu szabatu, a czego nie usuwa?"
             }
           ]
@@ -296,10 +326,10 @@
           "id": "n7",
           "noteType": "background",
           "label": "spory toczyły się o tradycję, nie o przykazanie",
-          "content": "Spory Jezusa o szabat nie dotyczyły rzeczy zakazanych w Starym Testamencie, lecz „prawa ustnego” – rozbudowanej tradycji rabinicznej (później spisanej w Misznie), która wyliczała 39 głównych klas „pracy” i mnóstwo drobiazgowych zakazów. Jezus nie łamał Pisma, lecz przywracał pierwotny, wewnętrzny sens dnia, oczyszczając go z ludzkich obciążeń. Krytyce podlega więc wypaczone NAUCZANIE, nie sam szabat.",
+          "content": "Spory Jezusa o szabat nie dotyczyły tego, czego zakazywał Stary Testament, lecz tradycji ustnej, którą około 200 roku n.e. spisano w Misznie. Wylicza ona 39 głównych rodzajów pracy i mnóstwo szczegółowych zakazów. Gdy uzdrowiony niósł w szabat swoją matę (J 5,8-10), naruszył tradycję, nie sens przykazania. Prorocy zakazywali w szabat dźwigania ładunków i handlu (Jr 17,21-22; Ne 13,15-19), czyli zwykłej pracy – a nie tego, by uzdrowiony zabrał swoje posłanie. Na zarzut Jezus odpowiedział: „Mój Ojciec działa aż do tej pory i Ja działam” (J 5,17). Bóg nie przestaje w szabat podtrzymywać świata i ratować ludzi, a Jezus mówi o sobie jako o Synu, który działa razem z Ojcem. Nie łamał więc Pisma – odsłaniał to, co w szabacie przysłoniły ludzkie przepisy.",
           "questions": [
             {
-              "id": "q21",
+              "id": "q16",
               "text": "Jak odróżnić Boże przykazanie o szabacie od ludzkich tradycji, które z czasem narosły wokół niego?"
             }
           ]
@@ -314,11 +344,11 @@
               "ref": "Mt 24,20"
             }
           ],
-          "comment": "Mówiąc o wydarzeniach po swoim odejściu (zburzenie Jerozolimy ok. 40 lat później), Jezus wciąż zakłada, że szabat będzie istotny dla uczniów. Nie zapowiada jego zniknięcia.",
+          "comment": "Mówiąc o zburzeniu Jerozolimy, które nastąpiło około czterdziestu lat później, Jezus prosi uczniów, by modlili się o to, żeby ucieczka nie wypadła „w dzień szabatu”. Ratować życie wolno było także w szabat, ale ucieczka w ten dzień byłaby trudniejsza, a dzień odpoczynku zmieniłby się w dzień strachu. Jezus zakłada więc, że szabat będzie dla uczniów ważny także po Jego śmierci i zmartwychwstaniu. Nie zapowiada, że ten dzień przestanie się liczyć.",
           "questions": [
             {
-              "id": "q11",
-              "text": "Co wynika z tego, że Jezus mówi o szabacie jako wciąż ważnym po swoim odejściu?"
+              "id": "q17",
+              "text": "Co mówi ci to, że Jezus, patrząc czterdzieści lat naprzód, wciąż liczy się z szabatem?"
             }
           ]
         }
@@ -326,7 +356,73 @@
     },
     {
       "id": "s4",
-      "heading": "Odpoczynek w Chrystusie",
+      "heading": "Dlaczego sobota, a nie niedziela",
+      "items": [
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u14",
+          "passage": [
+            {
+              "osis": "Luke.23.54-56",
+              "ref": "Łk 23,54-56"
+            }
+          ],
+          "comment": "Jezus umiera w piątek, w „Dzień Przygotowania”. Ten, który na krzyżu powiedział „Dokonało się!” (J 19,30), w szabat spoczywa w grobie – jak Bóg odpoczął po skończonym dziele stworzenia. Kobiety przygotowują wonności, ale w szabat „zgodnie z przykazaniem odpoczywały”, a do grobu idą „w pierwszy dzień tygodnia” (Łk 24,1). Łukasz pisze to wiele lat po zmartwychwstaniu i nie wspomina, by przykazanie przestało obowiązywać. Trzy dni z tej opowieści to nasz piątek, sobota i niedziela – Wielki Piątek, Wielka Sobota i Niedziela Zmartwychwstania.",
+          "questions": [
+            {
+              "id": "q18",
+              "text": "Który dzień Łukasz nazywa dniem odpoczynku „zgodnie z przykazaniem”, a w którym kobiety idą z olejkami do grobu?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u15",
+          "passage": [
+            {
+              "osis": "Acts.17.2",
+              "ref": "Dz 17,2"
+            }
+          ],
+          "comment": "Paweł „według swego zwyczaju” naucza w synagodze w szabaty – wiele lat po zmartwychwstaniu. Łukasz używa tu w oryginale tego samego zwrotu co w przypadku Jezusa (Łk 4,16). W Filippi Paweł „w dzień szabatu” wychodzi za miasto nad rzekę, gdzie zbierano się na modlitwę (Dz 16,13). Także poganie słuchają Pawła w ten dzień. W Antiochii Pizydyjskiej „w następny szabat zebrało się niemal całe miasto” (Dz 13,44). Nowy Testament nie zawiera polecenia, by przenieść dzień odpoczynku na inny. Wielu chrześcijan czci dziś Boga w niedzielę szczerze i w dobrej wierze – pytanie nie dotyczy ich miłości do Jezusa, lecz tego, co mówi Pismo.",
+          "questions": [
+            {
+              "id": "q19",
+              "text": "Gdyby dzień święty został oficjalnie zmieniony, czego spodziewałbyś się w Nowym Testamencie, a czego brak?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "extended",
+          "id": "n9",
+          "noteType": "background",
+          "label": "teksty przywoływane na rzecz niedzieli",
+          "content": "W J 20,19 uczniowie są razem wieczorem w dniu zmartwychwstania, za drzwiami zamkniętymi „z powodu strachu przed Żydami” – nie na nabożeństwie. Dz 20,7 („W pierwszym dniu po szabacie”) opisuje wieczorne zgromadzenie przed odejściem Pawła; mowa przeciągnęła się „aż do północy”. Łukasz liczy dni najpewniej po żydowsku, od zachodu słońca (por. Łk 23,54-56) – wtedy był to nasz sobotni wieczór; przy rachubie rzymskiej byłby to wieczór niedzieli. Tak czy inaczej to opis jednego pożegnalnego spotkania, nie ustanowienie dnia. W 1 Kor 16,2 Paweł poleca co tydzień „u siebie” odkładać pieniądze na pomoc dla Jerozolimy – w domu, nie podczas nabożeństwa. Ap 1,10 mówi o „dniu Pańskim”. Później zaczęto tak nazywać niedzielę, ale sam Jan dnia nie wskazuje. Pismo nazywa dniem Pana szabat: „Mój święty dzień” (Iz 58,13), a Jezus jest „Panem także szabatu” (Mk 2,28). Żaden z tych tekstów nie mówi, że świętość przeszła z siódmego dnia na pierwszy. Zmartwychwstanie ma w Nowym Testamencie swój obraz – chrzest, w którym zostajemy „pogrzebani z Nim” i prowadzimy „nowe życie” (Rz 6,4; zob. studium 14) – ale Pismo nie ustanawia na jego pamiątkę nowego dnia odpoczynku."
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n11",
+          "noteType": "background",
+          "label": "teksty przywoływane przeciw szabatowi",
+          "content": "Rz 14,5 („Jeden robi różnicę między dniami”) dotyczy sporu chrześcijan w Rzymie o pokarmy i dni, w którym każdy ma się kierować sumieniem i nikogo nie potępiać. Słowo „szabat” tam nie pada, a chodziło prawdopodobnie o dni postu, ważne dla Żydów i chrześcijan I wieku (por. Łk 18,12). Trudno też przyjąć, by Paweł w dwóch zdaniach, bez uzasadnienia, uznał przykazanie z Dekalogu za sprawę dowolną. Ga 4,10 („Troszczycie się o dni, miesiące, pewne okresy i lata”) mówi o powrocie do „bezsilnych i nędznych żywiołów” (Ga 4,9) – najpewniej do kalendarzy i obrzędów, którym Galaci służyli jako poganie, zanim poznali Boga (Ga 4,8); możliwe też, że chodzi o doroczne święta obrzędowe. W żadnym z tych odczytań nie chodzi o szabat z Dekalogu. O Kol 2,16 – studium 16."
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n10",
+          "noteType": "background",
+          "label": "jak doszło do zmiany dnia",
+          "content": "Sporu o dzień odpoczynku Nowy Testament nie zna – a spór o obrzezanie zostawił wyraźny ślad (Dz 15). Z czasem chrześcijanie zaczęli się zbierać także w pierwszy dzień tygodnia, na pamiątkę zmartwychwstania. Pierwsze jasne świadectwo pochodzi z Rzymu z połowy II wieku (Justyn Męczennik); nieco wcześniej o „dniu ósmym” pisze List Barnaby, łączony z Aleksandrią. Niedziela nie powstała jako zastępstwo szabatu. Przez długi czas była dniem pracy z nabożeństwem. Do odsunięcia szabatu przyczyniły się m.in. niechęć do Żydów, szczególnie w Rzymie i Aleksandrii, oraz zwyczaj postu w sobotę. Edykt cesarza Konstantyna z 7 marca 321 roku nakazał mieszkańcom miast odpoczynek w „czcigodny dzień Słońca”, ale pozwalał na prace polowe, których przykazanie o szabacie nie dopuszczało nawet „w czasie orki i w czasie żniw” (Wj 34,21). W IV wieku synod w Laodycei postanowił, że chrześcijanie nie mają w sobotę „judaizować”, czyli odpoczywać na sposób żydowski, lecz mają pracować, a czcić niedzielę, nazywaną już wtedy dniem Pańskim, i – jeśli mogą – odpoczywać po chrześcijańsku. Mimo to jeszcze w IV i V wieku w wielu miejscach chrześcijanie zbierali się na nabożeństwo w oba dni. Dzień zmieniła więc stopniowo ludzka tradycja, nie polecenie Pisma."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "heading": "Odpoczynek w Chrystusie – teraz i na wieki",
       "items": [
         {
           "type": "passage",
@@ -338,50 +434,11 @@
               "ref": "Mt 11,28-29"
             }
           ],
-          "comment": "Jezus zaprasza spracowanych: „przyjdźcie, a Ja wam dam odpoczynek”. Szabat zewnętrzny wskazuje na głębszy odpoczynek – ustanie z wysiłku zasługiwania.",
+          "comment": "Mateusz zapisuje to zaproszenie tuż przed dwoma sporami o szabat (Mt 12,1-14). Jezus mówi: „Przyjdźcie do Mnie wszyscy utrudzeni i obciążeni, a Ja wam dam ukojenie” – dosłownie „dam wam odpocząć”. Tym słowem grecki przekład Starego Testamentu opisuje odpoczynek szabatu. Ludzkie przepisy potrafiły zrobić z szabatu ciężar, a Jezus pokazuje, czym ten dzień jest naprawdę: odpoczynkiem przy Nim. Jedno nie zastępuje drugiego. Odpoczynek u Jezusa nie unieważnia szabatu, a szabat bez Jezusa byłby tylko wolnym dniem. To czas, w którym co tydzień przychodzimy do Niego i składamy to, co dźwigamy.",
           "questions": [
             {
-              "id": "q12",
-              "text": "Od jakiego „dźwigania” Jezus chce nas uwolnić, ofiarując odpoczynek?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u12",
-          "passage": [
-            {
-              "osis": "Heb.4.9-10",
-              "ref": "Hbr 4,9-10"
-            }
-          ],
-          "comment": "„Pozostaje odpoczynek szabatu dla ludu Bożego” – kto wszedł do tego odpoczynku, odpoczął od swoich dzieł, jak Bóg od swoich. Szabat staje się obrazem zbawienia z łaski, nie z uczynków.",
-          "questions": [
-            {
-              "id": "q13",
-              "text": "Jak cotygodniowy odpoczynek może uczyć prawdy, że zbawienie jest darem, nie zasługą?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n8",
-          "noteType": "term",
-          "label": "„odpoczynek szabatu” (sabbatismos)",
-          "content": "W Hbr 4,9 pada rzadkie greckie słowo *sabbatismos* („odpoczynek szabatu”), użyte w Nowym Testamencie tylko raz. W całym fragmencie (Hbr 3,7-4,13) osiem razy pojawia się też rzeczownik *katapausis* („odpoczynek”). Argument autora ma sens tylko wtedy, gdy adresaci wciąż zachowują cotygodniowy szabat – dzień staje się dla nich obrazem głębszego, duchowego spoczynku w Chrystusie.",
-          "original": [
-            {
-              "lang": "grc",
-              "text": "σαββατισμός",
-              "translit": "sabbatismos"
-            }
-          ],
-          "questions": [
-            {
-              "id": "q22",
-              "text": "Jak zewnętrzny dzień odpoczynku może wskazywać na wewnętrzny „odpoczynek wiary” w Chrystusie?"
+              "id": "q20",
+              "text": "Od jakiego „dźwigania” Jezus chce nas uwolnić, gdy daje odpoczynek?"
             }
           ]
         },
@@ -395,83 +452,101 @@
               "ref": "Hbr 4,1-3"
             }
           ],
-          "comment": "Do Bożego odpoczynku wchodzi się przez wiarę. Zewnętrzny dzień bez wewnętrznego zaufania pozostaje pusty – ale jedno nie wyklucza drugiego.",
+          "comment": "Do Bożego odpoczynku wchodzi się przez wiarę: „My zaś, którzy uwierzyliśmy, wchodzimy do miejsca odpoczynku”. Pokolenie z pustyni słyszało tę samą Dobrą Nowinę, ale „nie mogli wejść z powodu niewiary” (Hbr 3,19). Wolny dzień bez zaufania Bogu zostaje pusty, a zaufanie bez czasu dla Boga łatwo się rozmywa. Jedno podtrzymuje drugie.",
           "questions": [
             {
-              "id": "q14",
+              "id": "q21",
               "text": "Czym jest „wejście do odpoczynku przez wiarę” w odróżnieniu od samego wolnego dnia?"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "s5",
-      "heading": "Dlaczego sobota, nie niedziela",
-      "items": [
+        },
         {
           "type": "passage",
-          "level": "extended",
-          "id": "u14",
+          "level": "base",
+          "id": "u12",
           "passage": [
             {
-              "osis": "Luke.23.54-56",
-              "ref": "Łk 23,54-56"
+              "osis": "Heb.4.9-10",
+              "ref": "Hbr 4,9-10"
             }
           ],
-          "comment": "Po śmierci Jezusa kobiety „zgodnie z przykazaniem odpoczywały” w szabat (sobota), a po nim, „pierwszego dnia tygodnia” (niedziela), poszły do grobu. Tekst sam rozróżnia oba dni – siódmy to dzień odpoczynku zgodny z przykazaniem.",
+          "comment": "„Pozostaje więc odpoczynek szabatowy dla ludu Bożego”. Kto wchodzi do Bożego odpoczynku, „odpoczął od swoich dzieł, podobnie jak Bóg od swoich”. Bóg odpoczął, bo dzieło było skończone. Człowiek odpoczywa, gdy przestaje polegać na sobie i opiera się na tym, co zrobił i robi dla niego Bóg. Cotygodniowy szabat jest szkołą tego zaufania. Zatrzymuję się, bo to nie ja trzymam świat w rękach.",
           "questions": [
             {
-              "id": "q15",
-              "text": "Który dzień ewangelista nazywa dniem odpoczynku „według przykazania”, a który zwykłym dniem pracy?"
+              "id": "q22",
+              "text": "Czego cotygodniowe zatrzymanie się może cię uczyć o zaufaniu do Boga?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n9",
-          "noteType": "background",
-          "label": "niedzielne zebrania w Nowym Testamencie",
-          "content": "Teksty przywoływane na rzecz niedzieli (np. Dz 20,7 – łamanie chleba pierwszego dnia tygodnia; 1 Kor 16,2 – odkładanie darów) opisują pojedyncze zgromadzenia lub praktykę zbierania składki, ale nie ustanawiają nowego dnia świętego ani nie znoszą czwartego przykazania. Co więcej, zebranie z Dz 20,7 było nocnym spotkaniem (wg rachuby biblijnej – sobotni wieczór), a składkę z 1 Kor 16,2 należało odkładać w domu, nie w zborze. Brak w tych tekstach języka nakazu czy przeniesienia świętości dnia."
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u15",
-          "passage": [
+          "id": "n8",
+          "noteType": "term",
+          "label": "„odpoczynek szabatowy” (gr. sabbatismos)",
+          "content": "W Hbr 4,9 pada greckie słowo *sabbatismos* – „odpoczynek szabatowy”, „świętowanie szabatu”. W Nowym Testamencie nie ma go nigdzie indziej; autor najpewniej sam je utworzył albo sięgnął po rzadkie słowo. W całym fragmencie (Hbr 3,7–4,11) o odpoczynku mówi inne słowo, *katapausis*, a tylko tu – „szabatowy”. Wybór słowa pokazuje, że szabat był dla autora i adresatów czymś dobrym i bliskim. Odpoczynek w Chrystusie jest jak szabat. Tekst nie mówi wprost o świętowaniu siódmego dnia, ale je zakłada. A „jakiś inny” dzień z w. 8 to „dzisiaj” z Psalmu 95 (Hbr 4,7) – czas, w którym wciąż można wejść do Bożego odpoczynku – nie niedziela.",
+          "original": [
             {
-              "osis": "Acts.17.2",
-              "ref": "Dz 17,2"
+              "lang": "grc",
+              "text": "σαββατισμός",
+              "translit": "sabbatismos"
             }
           ],
-          "comment": "„Według swego zwyczaju” Paweł naucza w szabaty – wiele lat po zmartwychwstaniu. W Nowym Testamencie nie ma polecenia przeniesienia dnia odpoczynku na inny.",
           "questions": [
             {
-              "id": "q16",
-              "text": "Gdyby dzień święty został oficjalnie zmieniony, czego spodziewałbyś się w Nowym Testamencie, a czego brak?"
+              "id": "q23",
+              "text": "Jak zewnętrzny dzień odpoczynku może wskazywać na wewnętrzny „odpoczynek wiary” w Chrystusie?"
             }
           ]
         },
         {
-          "type": "note",
-          "level": "advanced",
-          "id": "n10",
-          "noteType": "background",
-          "label": "historyczna zmiana dnia czci",
-          "content": "Nowy Testament nie zawiera nakazu przeniesienia odpoczynku z siódmego dnia na pierwszy; brak też w nim śladu sporu o szabat – a każda poważna zmiana w praktyce religijnej (jak spór o obrzezanie) zostawiała wyraźny ślad. Powszechne świętowanie niedzieli utrwaliło się stopniowo w pierwszych wiekach Kościoła i zostało potwierdzone późniejszymi decyzjami kościelnymi i cesarskimi (m.in. edykt Konstantyna z 321 r. o „czcigodnym dniu słońca”, który wszakże dopuszczał prace rolne, zakazane w szabat Pięcioksięgu). Z perspektywy sola scriptura to zmiana wprowadzona ludzką tradycją, nie poleceniem biblijnym. Uwaga: oceniamy nauczanie i decyzje instytucji, nigdy szczerość konkretnych wierzących, z których wielu czci Boga w niedzielę w dobrej wierze."
+          "type": "passage",
+          "level": "extended",
+          "id": "u7",
+          "passage": [
+            {
+              "osis": "Rev.14.6-7",
+              "ref": "Ap 14,6-7"
+            }
+          ],
+          "comment": "Ostatnie wezwanie do świata nazwane jest „odwieczną Dobrą Nowiną”. Brzmi: „oddajcie pokłon Temu, który stworzył niebo i ziemię, i morze, i źródła wód”. To język czwartego przykazania. Bóg „uczynił niebo, ziemię, morze i wszystko, co w nich jest” (Wj 20,11). U końca dziejów Bóg przypomina światu to samo, co na początku: masz Stwórcę, który chce, byś Go znał. Więcej o tym wezwaniu – studium 25.",
+          "questions": [
+            {
+              "id": "q24",
+              "text": "Dlaczego u końca dziejów wraca akurat wezwanie do oddania czci Stwórcy?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u18",
+          "passage": [
+            {
+              "osis": "Isa.66.22-23",
+              "ref": "Iz 66,22-23"
+            }
+          ],
+          "comment": "Ostatni rozdział Księgi Izajasza patrzy na „nowe niebo i nową ziemię”. Bóg mówi: „Każdego miesiąca podczas nowiu i każdego tygodnia w szabat przyjdą wszyscy, aby oddać Mi pokłon”. To obraz stałego rytmu. Co miesiąc i co tydzień wszyscy stają przed Bogiem. Szabat zaczął się w Edenie i nie kończy się wraz z tym światem. Spotkanie z Bogiem trwa na wieki – już bez niczego, co by je zakłócało.",
+          "questions": [
+            {
+              "id": "q25",
+              "text": "Co zmienia w twoim spojrzeniu na szabat myśl, że spotkanie z Bogiem ma trwać także na nowej ziemi?"
+            }
+          ]
         }
       ]
     }
   ],
   "application": {
-    "text": "Szabat nie jest żydowskim przeżytkiem ani ciężarem zakazów. To dar starszy niż Izrael – ustanowiony w Edenie dla każdego człowieka, cotygodniowa pamiątka, że mam Stwórcę, do którego należę. Jezus go zachowywał i uwolnił od ludzkich obciążeń. Co tydzień szabat zaprasza, bym przestał udowadniać swoją wartość pracą i osiągnięciami, i spoczął w Tym, który już mnie kocha. Zewnętrzny odpoczynek wskazuje na ten najgłębszy – odpoczynek w Chrystusie, zbawienie z łaski, nie z uczynków.",
-    "challenge": "Zaplanuj najbliższy siódmy dzień (sobotę) świadomie jako dzień relacji, nie obowiązków: odłóż pracę i pośpiech, znajdź czas na Biblię, modlitwę, bliskich i naturę. Zapisz po nim jedno zdanie: co odkryłeś o Bogu, gdy przestałeś „produkować”?"
+    "text": "Szabat nie jest przeżytkiem ani ciężarem zakazów. To dar starszy niż Izrael – ustanowiony w Edenie dla każdego człowieka. Co tydzień przypomina, że mam Stwórcę, do którego należę, i Wybawcę, który wyprowadza z niewoli. Jezus go zachowywał i uwolnił od ludzkich obciążeń. To nadal jedno z dziesięciu słów Boga – jedyne, w którym On sam wyznacza czas spotkania. Nie świętujemy szabatu po to, żeby Bóg nas przyjął – świętujemy go, bo już nas przyjął i chcemy być z Nim. Szabat zaprasza, bym przestał udowadniać swoją wartość pracą czy osiągnięciami i odpoczął przy Tym, który już mnie kocha.",
+    "challenge": "Zaplanuj szabat jako czas z Bogiem – od zachodu słońca w piątek do zachodu w sobotę, bo w Biblii dzień zaczyna się wieczorem (Rdz 1,5). Przygotuj wcześniej, co się da, odłóż pracę i pośpiech, znajdź czas na Biblię, modlitwę, bliskich i przyrodę. Zapisz potem jedno zdanie: co odkryłeś o Bogu, gdy przestałeś „produkować”?"
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Założenia przyjęte przy braku danych: `category = basic_systematic`, `seriesId = zycie-w-przymierzu`, `order = 17` (Blok III wg briefu). Do sprawdzenia przez recenzenta: poprawność kodów OSIS (zwł. `Mark`, `Ezek`, `Rev`, `Acts`, `Heb`); brzmienie odniesień w przyjętym przekładzie PL. Formy oryginalne (advanced) do weryfikacji: `יוֹם הַשְּׁבִיעִי` / *yôm haššᵉbîʿîoraz `שַׁבָּת` / *šabbātpotwierdzić zapis wokalizacji i transliterację u recenzenta. Add-on III/3-D1 („Dlaczego sobota, nie niedziela\") umieszczony jako Sekcja 5 (extended/advanced) zgodnie ze zleceniem; ton: krytyka nauczania/instytucji i tradycji, nie ludzi (sola scriptura). Data edyktu 321 r. (dies Solis) fakt powszechnie znany, do potwierdzenia przez recenzenta. Fakt historyczny do weryfikacji: datacja i charakter wczesnych decyzji o niedzieli podane ogólnikowo, bez przypisywania konkretnych nazwisk/soborów; recenzent niech sprawdzi sformułowania. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Kol 2,16 – w studium 16. Fakty historyczne o niedzieli (Justyn, Konstantyn 321, Laodycea) według podręcznika teologii ADS. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

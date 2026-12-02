@@ -5,150 +5,23 @@
   "category": "basic_practical",
   "seriesId": "zycie-z-bogiem",
   "order": 14,
-  "summary": "Chrzest to publiczne wyznanie wiary i utożsamienie ze śmiercią i zmartwychwstaniem Jezusa – chrzest wiary przez zanurzenie. Mówimy spokojnie o „ponownym chrzcie” po chrzcie z dzieciństwa, podkreślamy, że to deklaracja gotowości, nie pośpiech, i że siłę do wytrwania daje sam Jezus. To zamknięcie serii i zaproszenie do codziennej decyzji chodzenia z Bogiem.",
+  "summary": "Chrzest to publiczne „tak” wobec Boga, który pierwszy powiedział nam „tak”. Zaczynamy nad Jordanem, gdzie Ojciec nazywa Jezusa umiłowanym Synem, zanim On dokona czegokolwiek publicznie. Potem zobaczymy, co znaczy zostać zanurzonym „w Chrystusa”: pogrzebać dawne życie z dala od Boga i zacząć nowe – z Nim. Biblia pokazuje chrzest przez zanurzenie, poprzedzony wiarą, więc zapytamy też o chrzest przyjęty w niemowlęctwie. Na koniec o gotowości – bez pośpiechu i bez zwlekania – i o drodze po chrzcie, na której prowadzi Ten, kto zaczął w nas swoje dzieło. Poziom Ekspert: słowa greckie, historia chrztu i trudniejsze pytania.",
   "minutes": {
-    "base": 40,
-    "extended": 60
+    "base": 45,
+    "extended": 75
   },
   "tags": [
     "chrzest",
     "decyzja",
-    "naśladowanie",
     "nowe życie",
+    "zanurzenie",
+    "chrzest dzieci",
     "wytrwanie"
   ],
   "sections": [
     {
       "id": "s1",
-      "heading": "Chrzest: publiczne wyznanie i nowe życie",
-      "items": [
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u1",
-          "passage": [
-            {
-              "osis": "Rom.6.3-4",
-              "ref": "Rz 6,3-4"
-            }
-          ],
-          "comment": "Chrzest to utożsamienie ze śmiercią i zmartwychwstaniem Jezusa: zanurzenie obrazuje pogrzebanie starego życia, a wynurzenie – powstanie do życia nowego. To nie tylko ceremonia, lecz przejście z dawnego życia w nowe.",
-          "questions": [
-            {
-              "id": "q1",
-              "text": "Co w twoim „dawnym życiu” chciałbyś, by zostało „pogrzebane”, a co miałoby się narodzić na nowo?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n1",
-          "noteType": "background",
-          "label": "chrzest jako współpogrzebanie i współpowstanie (Rz 6,3-4)",
-          "content": "W Rz 6 chrzest jest obrazem trzech ruchów: zanurzenie = współpogrzebanie ze śmiercią Chrystusa, wynurzenie = współpowstanie do nowego życia, a całość = realne włączenie w Jego historię zbawienia. Chrzest nie „dodaje” zasług, lecz publicznie wyraża to, czego dokonała łaska. Nowe życie i posłuszeństwo są owocem tego zjednoczenia z Chrystusem, nie warunkiem zbawienia – łaska jest pierwsza.",
-          "original": [
-            {
-              "lang": "grc",
-              "text": "βάπτισμα",
-              "translit": "baptisma"
-            }
-          ],
-          "questions": [
-            {
-              "id": "q17",
-              "text": "Jak rozumienie chrztu jako „współpogrzebania i współpowstania” chroni przed traktowaniem go jako uczynku, którym się coś „zasługuje”?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u2",
-          "passage": [
-            {
-              "osis": "Matt.28.19-20",
-              "ref": "Mt 28,19-20"
-            }
-          ],
-          "comment": "Posyłając uczniów, Jezus łączy chrzczenie z nauczaniem. Chrzest jest częścią normalnej drogi naśladowania Jezusa – krokiem, do którego On sam zaprasza, a nie dodatkiem dla „bardzo religijnych”.",
-          "questions": [
-            {
-              "id": "q2",
-              "text": "Jak to, że chrzest jest wprost poleceniem Jezusa, wpływa na to, jak o nim myślisz?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n2",
-          "noteType": "background",
-          "label": "chrzest „w imię” Trójcy (Mt 28,19)",
-          "content": "Jezus poleca chrzcić „w imię (liczba pojedyncza) Ojca i Syna, i Ducha Świętego”. Liczba pojedyncza „imię” przy trzech Osobach to jedna z biblijnych podstaw wiary w Trójcę. Greckie *eis to onoma* („ku imieniu / na własność imienia”) było też formułą przeniesienia własności: ochrzczony zostaje „przepisany” na własność Boga – Ojca, Syna i Ducha. Chrzest to więc publiczne wejście w relację z całym Bóstwem.",
-          "questions": [
-            {
-              "id": "q18",
-              "text": "Co znaczy, że w chrzcie zostajesz „przepisany na własność” Ojca, Syna i Ducha – a nie tylko bierzesz udział w obrzędzie?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u3",
-          "passage": [
-            {
-              "osis": "Acts.2.38",
-              "ref": "Dz 2,38"
-            }
-          ],
-          "comment": "Gdy słuchacze pytają, co mają robić, Piotr łączy wezwanie do nawrócenia z chrztem. Chrzest jest więc odpowiedzią na nawrócenie – zewnętrznym wyrazem wewnętrznej decyzji.",
-          "questions": [
-            {
-              "id": "q3",
-              "text": "Czym różni się chrzest jako „wyraz decyzji serca” od chrztu traktowanego jako sam rytuał?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u4",
-          "passage": [
-            {
-              "osis": "Gal.3.27",
-              "ref": "Ga 3,27"
-            }
-          ],
-          "comment": "Paweł opisuje chrzest jako przyobleczenie się w Chrystusa. To publiczne „przywdzianie” nowej tożsamości – odtąd należę do Niego.",
-          "questions": [
-            {
-              "id": "q4",
-              "text": "Co znaczyłoby dla ciebie „przyoblec się w Chrystusa” na oczach innych, a nie tylko w sercu?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n3",
-          "noteType": "term",
-          "label": "„przyoblec się w Chrystusa” (endyo) (Ga 3,27)",
-          "content": "Greckie *endyo* znaczy „wdziać, przyoblec” – jak ubranie. Ochrzczeni „przyoblekli się w Chrystusa” niczym w szatę nowej tożsamości. W starożytności zmiana szaty oznaczała zmianę statusu (np. niewolnik, który stawał się wolny). Obraz mówi: w chrzcie zrzucam „stare ubranie” dawnego życia i przywdziewam Chrystusa – odtąd to On jest moją tożsamością widoczną dla innych.",
-          "original": [
-            {
-              "lang": "grc",
-              "text": "ἐνδύω",
-              "translit": "endyo"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "s2",
-      "heading": "Chrzest wiary przez zanurzenie",
+      "heading": "Nad Jordanem: chrzest Jezusa",
       "items": [
         {
           "type": "passage",
@@ -160,29 +33,11 @@
               "ref": "Mt 3,13-17"
             }
           ],
-          "comment": "Sam Jezus dał się ochrzcić, a opis Jego wyjścia z wody wskazuje na zanurzenie. Jego chrzest jest wzorem: świadomy, dobrowolny, przez zanurzenie, potwierdzony obecnością Ojca i Ducha.",
+          "comment": "Jezus staje nad Jordanem w tłumie ludzi, którzy przyszli wyznać grzechy – „kiedy cały lud przystępował do chrztu, Jezus także przyjął chrzest” (Łk 3,21). Jan protestuje: „To ja potrzebuję chrztu od Ciebie”. Jezus nie miał grzechu, ale wszedł do wody jako jeden z nas, by „wypełnić całą sprawiedliwość” – stanął po stronie ludzi, których przyszedł ratować. Gdy wychodzi z wody, „otworzyły się nad Nim niebiosa”. Niebo znów jest otwarte dla ludzi. I rozlega się głos Ojca: „Ten jest Mój Syn umiłowany, w którym mam upodobanie”. Jezus nie wygłosił jeszcze żadnego kazania i nie dokonał żadnego cudu. Ojciec mówi o miłości, zanim Syn czegokolwiek dokona.",
           "questions": [
             {
-              "id": "q5",
-              "text": "Co mówi ci fakt, że sam Jezus, choć bezgrzeszny, wybrał chrzest jako akt posłuszeństwa i utożsamienia z nami?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u6",
-          "passage": [
-            {
-              "osis": "Acts.8.36-39",
-              "ref": "Dz 8,36-39"
-            }
-          ],
-          "comment": "Etiopczyk najpierw wierzy, a potem oboje schodzą do wody i z niej wychodzą – opis wyraźnie zakłada zanurzenie poprzedzone wyznaniem wiary. Najpierw wiara, potem chrzest.",
-          "questions": [
-            {
-              "id": "q6",
-              "text": "Dlaczego w tej historii kolejność – najpierw zrozumienie i wiara, potem chrzest – ma znaczenie?"
+              "id": "q1",
+              "text": "Co znaczy dla ciebie, że Ojciec nazywa Jezusa „umiłowanym”, zanim On dokona czegokolwiek publicznie?"
             }
           ]
         },
@@ -192,30 +47,108 @@
           "id": "u7",
           "passage": [
             {
-              "osis": "Mark.1.9-10",
-              "ref": "Mk 1,9-10"
+              "osis": "Mark.1.9-11",
+              "ref": "Mk 1,9-11"
             }
           ],
-          "comment": "Również tu Jezus wychodzi z wody – kolejny obraz chrztu przez zanurzenie, nie pokropienie. Sam termin biblijny (gr. *baptizo*) znaczy „zanurzać”.",
+          "comment": "Marek zapisuje słowa Ojca w drugiej osobie: „Ty jesteś Moim umiłowanym Synem, w Tobie mam upodobanie”. U Mateusza głos brzmi jak ogłoszenie („Ten jest Mój Syn umiłowany”); u Marka to przede wszystkim słowa do samego Jezusa – jak ojciec, który patrzy synowi w oczy. Paweł napisze potem, że kto przez wiarę należy do Chrystusa, ten też jest synem Boga (Ga 3,26). Kto ufa Jezusowi, jest już w tej więzi przyjęty jako dziecko – a chrzest mówi to publicznie. Ojciec patrzy na nas przez Syna, którego kocha.",
           "questions": [
             {
-              "id": "q7",
-              "text": "Jak symbolika zanurzenia (pogrzebanie-powstanie) lepiej oddaje sens chrztu niż samo pokropienie?"
+              "id": "q2",
+              "text": "Co by się w tobie zmieniło, gdybyś przyjął, że w Chrystusie Ojciec mówi także do ciebie: jesteś Moim umiłowanym dzieckiem?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n4",
-          "noteType": "term",
-          "label": "„chrzcić” znaczy „zanurzać” (baptizo)",
-          "content": "Greckie *baptizo* znaczy „zanurzać, pogrążać” (od *bapto* – „zanurzyć”), używane też o farbowaniu tkanin przez zanurzenie w barwniku. Sam termin zakłada zanurzenie w wodzie, nie pokropienie. Współgra to z opisami wychodzenia z wody (Mt 3,16; Mk 1,10; Dz 8,39) i z symboliką pogrzebania oraz powstania (Rz 6,3-4) – trudną do oddania przez pokropienie.",
+          "id": "n8",
+          "noteType": "background",
+          "label": "Chrzest i krzyż u Marka (schizo)",
+          "content": "Marek celowo wiąże chrzest Jezusa z Jego śmiercią. Greckie *schizo* („rozdzierać”) pojawia się w jego Ewangelii tylko dwa razy: gdy nad Jordanem niebiosa się rozdzierają (Mk 1,10; BE: „rozdzielające się”) i gdy w chwili śmierci Jezusa „zasłona w świątyni rozdarła się na dwie części, od góry aż do dołu” (Mk 15,38). Nad Jordanem głos z nieba mówi: „Ty jesteś Moim umiłowanym Synem”, a pod krzyżem setnik wyznaje: „Naprawdę, ten Człowiek był Synem Boga” (Mk 15,39). Sam Jezus nazwie swoje cierpienie chrztem: „Czy możecie (...) przyjąć chrzest, którym Ja jestem chrzczony?” (Mk 10,38). Jego chrzest w Jordanie zapowiadał więc krzyż. Paweł powie to od naszej strony. Nasz chrzest jest zanurzeniem „w Jego śmierć” (Rz 6,3).",
           "original": [
             {
               "lang": "grc",
-              "text": "βαπτίζω",
-              "translit": "baptizo"
+              "text": "σχίζω",
+              "translit": "schizo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "heading": "Zanurzeni w Chrystusa",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u1",
+          "passage": [
+            {
+              "osis": "Rom.6.3-4",
+              "ref": "Rz 6,3-4"
+            }
+          ],
+          "comment": "Paweł nie pisze, że zostaliśmy zanurzeni w obrzęd, lecz „w Chrystusa Jezusa” – w Osobę. Chrzest łączy nas z Nim tak ściśle, że Jego historia staje się naszą. Z Nim umieramy, z Nim zostajemy „pogrzebani”, z Nim powstajemy. Umiera dawne życie, które toczyło się z dala od Boga i kręciło wokół własnego „ja” – to właśnie Biblia nazywa grzechem (studium 4). Zanurzenie w wodzie oddaje ten pogrzeb, a wyjście z niej – nowe życie. Słowa „prowadzili nowe życie” znaczą dosłownie „chodzili w nowym życiu”. To droga, którą idzie się z Nim krok po kroku.",
+          "questions": [
+            {
+              "id": "q3",
+              "text": "Co z dawnego życia – życia z dala od Boga – chciałbyś zostawić w tym „grobie”, a czego oczekujesz od nowego życia z Nim?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n1",
+          "noteType": "background",
+          "label": "„W Chrystusa” i „chodzić w nowym życiu” (Rz 6,3-6)",
+          "content": "Wyrażenie „zanurzeni w Chrystusa” (gr. *eis Christon*) jest charakterystyczne dla Pawła (por. Ga 3,27). Dla poganina, który przechodził na judaizm, znakiem wejścia do ludu przymierza było obrzezanie; dla tego, kto przychodzi do Chrystusa, takim znakiem jest chrzest, który włącza w Niego – „jesteśmy jednym ciałem w Chrystusie” (Rz 12,5). Paweł mówi o tym nie jak o samym obrazie, lecz jak o czymś, co naprawdę się stało: „nasz stary człowiek został razem z Nim ukrzyżowany” (Rz 6,6), a o sobie wyznaje: „już nie ja żyję, lecz żyje we mnie Chrystus” (Ga 2,20). Grecki czasownik *peripateo* („chodzić”) z Rz 6,4 wraca w Kol 2,6 (BE: „trwajcie w Nim”). Nowe życie to codzienne chodzenie z Bogiem. Chrzest nie dodaje zasług – wyraża to, czego dokonała łaska; posłuszeństwo jest owocem tej więzi, a nie ceną za nią.",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "περιπατέω",
+              "translit": "peripateo"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q4",
+              "text": "Dlaczego to, że jesteśmy zanurzeni „w Chrystusa” – w Osobę – chroni przed traktowaniem chrztu jako uczynku, którym się na coś zasługuje?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u4",
+          "passage": [
+            {
+              "osis": "Gal.3.26-27",
+              "ref": "Ga 3,26-27"
+            }
+          ],
+          "comment": "Paweł pisze do ludzi spoza Izraela, którzy przez wieki byli dla Bożego ludu obcy: „Wszyscy bowiem dzięki wierze w Chrystusa Jezusa jesteście synami Boga”. Tym czułym imieniem Bóg nazywał dotąd Izraela, a nad Jordanem – swojego Syna; teraz nazywa nim każdego, kto ufa Jezusowi. Chrzest to chwila, w której to imię przyjmuje się publicznie: „przyoblekliście się w Chrystusa”, jak w nowe ubranie. Odtąd ludzie mają widzieć na nas Jego, a my uczymy się nosić tę nową tożsamość na co dzień.",
+          "questions": [
+            {
+              "id": "q5",
+              "text": "Co znaczyłoby dla ciebie przyjąć imię Bożego dziecka publicznie, na oczach innych, a nie tylko w sercu?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n3",
+          "noteType": "term",
+          "label": "„Przyoblec się w Chrystusa” (endyo, Ga 3,27)",
+          "content": "Greckie *endyo* znaczy „wdziać, przyoblec” – jak ubranie. W Liście do Galatów ten obraz stoi obok innego: dziedzica, który „jak długo (...) jest małoletni, niczym się nie różni od niewolnika”, bo jest „poddany opiekunom i zarządcom” (Ga 4,1-2). W świecie rzymskim dorosłość miała swój widzialny znak. Dorastający chłopiec zdejmował dziecięcą togę i zakładał męską. Paweł o todze nie wspomina, ale mówi o podobnym przejściu. Kto przyoblekł się w Chrystusa, nie jest już dzieckiem pod nadzorem, lecz synem i dziedzicem: „Jeżeli zaś należycie do Chrystusa, to jesteście też potomstwem Abrahama i zgodnie z obietnicą – dziedzicami” (Ga 3,29). Ta szata ma też wymiar codzienny: „Przyobleczcie się w Pana Jezusa Chrystusa” (Rz 13,14), a nowy człowiek „jest odnawiany na obraz swojego Stwórcy, aby Go poznać” (Kol 3,10). W chrzcie przyjmujemy tę szatę raz – a potem uczymy się w niej chodzić.",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "ἐνδύω",
+              "translit": "endyo"
             }
           ]
         },
@@ -225,15 +158,33 @@
           "id": "u8",
           "passage": [
             {
-              "osis": "Col.2.12",
-              "ref": "Kol 2,12"
+              "osis": "Col.2.11-12",
+              "ref": "Kol 2,11-12"
             }
           ],
-          "comment": "Paweł przedstawia chrzest jako współpogrzebanie z Chrystusem i wspólne z Nim powstanie – dokonujące się przez wiarę. Dlatego chrzest zakłada świadomą decyzję osoby wierzącej.",
+          "comment": "Paweł zestawia chrzest z obrzezaniem, znakiem przymierza z Abrahamem. Chodzi jednak o obrzezanie „nie ręką ludzką uczynione”, którego dokonuje sam Chrystus: odcina nas od dawnego życia. Chrzest jest widocznym znakiem tego obrzezania – pogrzebaniem z Nim i powstaniem z Nim, a wszystko to „dzięki wierze w działanie Boga”. W chrzcie działa przede wszystkim Bóg, który wskrzesił Jezusa; człowiek przyjmuje Jego dar przez zaufanie. Dlatego chrzest zakłada kogoś, kto wierzy.",
           "questions": [
             {
-              "id": "q8",
-              "text": "Co znaczy, że chrzest jest skuteczny „przez wiarę”, a nie sam przez się, jako obrzęd?"
+              "id": "q6",
+              "text": "W chrzcie działa Bóg, a człowiek przyjmuje Jego dar przez zaufanie. Co w twojej drodze do Boga było Jego działaniem, zanim sam zrobiłeś jakikolwiek krok?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u19",
+          "passage": [
+            {
+              "osis": "1Pet.3.20-21",
+              "ref": "1 P 3,20-21"
+            }
+          ],
+          "comment": "Piotr przywołuje historię Noego. W arce „tylko niewielu, to jest osiem dusz, zostało uratowanych przez wodę”. Woda potopu nie ratowała sama – ratował Bóg, a Noe Mu zaufał i wszedł do arki. Tak jest z chrztem. Zbawia „nie przez usunięcie brudu, ale jako odpowiedź dobrego sumienia skierowana do Boga, dzięki zmartwychwstaniu Jezusa Chrystusa”. Chrzest nie jest kąpielą, która sama coś zmywa. Jest odpowiedzią. Człowiek mówi Bogu „tak” na Jego przebaczenie i chce odtąd żyć przed Nim z czystym sumieniem.",
+          "questions": [
+            {
+              "id": "q7",
+              "text": "Czym różni się chrzest jako „odpowiedź” skierowana do Boga od obrzędu, który miałby działać sam z siebie?"
             }
           ]
         }
@@ -241,7 +192,135 @@
     },
     {
       "id": "s3",
-      "heading": "A co z chrztem z dzieciństwa?",
+      "heading": "Krok, do którego zaprasza Jezus",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u2",
+          "passage": [
+            {
+              "osis": "Matt.28.18-20",
+              "ref": "Mt 28,18-20"
+            }
+          ],
+          "comment": "Ostatnie słowa Jezusa w Ewangelii Mateusza łączą trzy rzeczy: czynić uczniami, chrzcić i uczyć. Uczeń to ktoś, kto idzie za Mistrzem i uczy się od Niego żyć – chrzest jest publicznym początkiem tej drogi, a nie dodatkiem dla „bardzo religijnych”. Polecenie zamyka obietnica: „A oto Ja jestem z wami przez wszystkie dni aż do końca świata”. Jezus zaprasza do kroku, który sam zrobił pierwszy, i nie tylko posyła nas na tę drogę – idzie nią razem z nami.",
+          "questions": [
+            {
+              "id": "q8",
+              "text": "Co zmienia w twoim myśleniu o chrzcie to, że zaprasza do niego sam Jezus i obiecuje iść z tobą dalej?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n2",
+          "noteType": "background",
+          "label": "„W imię” – czyli do kogo należysz (Mt 28,19; Dz 19,5)",
+          "content": "Jezus poleca chrzcić „w imię Ojca i Syna, i Ducha Świętego” – w jedno imię (co mówi to o Bogu – studium 7). W Biblii imię oznacza osobę, a być ochrzczonym w czyjeś imię znaczy do niego należeć. Gdy Koryntianie mówią „ja należę do Pawła”, apostoł pyta: „Czy też w imię Pawła zostaliście ochrzczeni?” (1 Kor 1,12-13). W Dziejach Apostolskich czytamy o chrzcie „w imię Jezusa Chrystusa” (Dz 2,38; 10,48) albo „w imię Pana Jezusa” (Dz 8,16; 19,5). Najpewniej nie jest to inna formuła, która miałaby zastąpić słowa z Mt 28,19, lecz opis sensu chrztu. Ochrzczony należy odtąd do Jezusa i publicznie wyznaje Go Panem. Przez Niego wchodzi do rodziny Ojca i otrzymuje Ducha.",
+          "questions": [
+            {
+              "id": "q9",
+              "text": "Chrzest „w imię” mówi, do kogo należysz. Co znaczyłoby dla ciebie powiedzieć publicznie, że należysz do Ojca, Syna i Ducha?"
+            }
+          ],
+          "original": [
+            {
+              "lang": "grc",
+              "text": "εἰς τὸ ὄνομα",
+              "translit": "eis to onoma"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u3",
+          "passage": [
+            {
+              "osis": "Acts.2.37-41",
+              "ref": "Dz 2,37-41"
+            }
+          ],
+          "comment": "Ludzie słuchający Piotra „przejęli się do głębi serca” – zobaczyli, że odrzucili Tego, którego posłał Bóg. Pytają: „Co mamy uczynić?”. Piotr odpowiada: „Nawróćcie się” – zawróćcie do Boga – „i niech każdy z was przyjmie chrzest”. Chrzest jest „na odpuszczenie waszych grzechów” – ale odpuszcza Jezus, w którego imię się chrzczą, nie woda: „każdy, kto w Niego wierzy, przez Jego imię otrzymuje odpuszczenie grzechów” (Dz 10,43). W chrzcie człowiek widzialnie przyjmuje to przebaczenie. Bóg dodaje do tego dar: „weźmiecie dar Ducha Świętego” – swoją obecność w człowieku (studium 7). Obietnica sięga daleko – „dla waszych dzieci oraz dla wszystkich, którzy są daleko” – a przyjmuje ją każdy sam. Ochrzczeni zostali ci, „którzy przyjęli jego naukę”, i od razu weszli do wspólnoty.",
+          "questions": [
+            {
+              "id": "q10",
+              "text": "Co w słowach Piotra jest darem od Boga, a co odpowiedzią człowieka?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "heading": "Najpierw wiara, potem woda",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u6",
+          "passage": [
+            {
+              "osis": "Acts.8.35-39",
+              "ref": "Dz 8,35-39"
+            }
+          ],
+          "comment": "Wysoki urzędnik z Etiopii wraca z Jerozolimy i czyta Izajasza o Słudze, który cierpi za innych. Jako eunuch najpewniej nie miał wstępu na wewnętrzne dziedzińce świątyni, do której przyjechał z tak daleka – znał smak wykluczenia. Filip, „poczynając od tego tekstu Pisma, opowiedział mu Dobrą Nowinę o Jezusie”. Najpierw jest spotkanie z Jezusem w Słowie, potem pytanie: „co przeszkadza, abym został ochrzczony?”. Obaj schodzą „do wody”, a potem z niej wychodzą – tak wyglądał chrzest przez zanurzenie. Kilka rozdziałów dalej ten sam prorok zapisał Bożą obietnicę dla takich jak on: „Niech eunuch nie głosi: Oto ja jestem uschłym drzewem!”, bo Bóg da mu „w Moim domu i w Moich murach (...) miejsce i imię znakomitsze niż synom i córkom” (Iz 56,3.5). Człowiek, który dotąd stał na zewnątrz, jechał dalej „z radością swoją drogą”.",
+          "questions": [
+            {
+              "id": "q11",
+              "text": "Co w tej historii poprzedza chrzest – i dlaczego ta kolejność ma znaczenie?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n11",
+          "noteType": "textual",
+          "label": "Gdzie jest werset 37? (Dz 8,36-38)",
+          "content": "W Biblii Ekumenicznej po w. 36 następuje od razu w. 38. Wersetu 37 – słów Filipa o wierze i wyznania eunucha, że Jezus Chrystus jest Synem Bożym – nie ma w najstarszych rękopisach (studium 9); mają go późniejsze, a za nimi m.in. Biblia Warszawska. Niczego na nim nie opieramy. Pokazuje jednak, jak wcześnie chrześcijanie rozumieli tę scenę. Przed chrztem stoi wyznanie wiary (por. Rz 10,9). Sama kolejność – najpierw Dobra Nowina, potem chrzest – wynika już z w. 35-36."
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u20",
+          "passage": [
+            {
+              "osis": "John.3.23",
+              "ref": "J 3,23"
+            }
+          ],
+          "comment": "Ewangelista zaznacza, że Jan chrzcił w Ainon, „gdyż było tam dużo wody”. To drobny szczegół, ale dobrze pasuje do chrztu przez zanurzenie – podobnie jak Jezus, który po chrzcie „zaraz wyszedł z wody” (Mt 3,16), i eunuch, który zszedł do wody i z niej wyszedł (Dz 8,38-39). Pogrzeb i powstanie, o których pisze Paweł, najlepiej oddaje pełne zanurzenie.",
+          "questions": [
+            {
+              "id": "q12",
+              "text": "Dlaczego obraz zanurzenia – pogrzebania i powstania – tak dobrze oddaje to, co dzieje się w chrzcie?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n4",
+          "noteType": "term",
+          "label": "„Chrzcić” znaczy „zanurzać” (baptizo)",
+          "content": "Greckie *baptizo* znaczy „zanurzać”. W Nowym Testamencie to samo słowo opisuje jednak także rytualne obmycia (Mk 7,4; Łk 11,38), zesłanie Ducha (Mk 1,8) i – w przenośni – cierpienie Jezusa (Mk 10,38), więc samo słowo nie zamyka sprawy. Rozstrzygają sens i opisy. Paweł mówi o chrzcie jako o pogrzebaniu i powstaniu (Rz 6,4; Kol 2,12), a opisy pokazują zejście do wody i wyjście z niej (Mk 1,10; Dz 8,38-39); Jan wybrał Ainon, bo „było tam dużo wody” (J 3,23). Tak chrzcił też pierwszy Kościół. Pismo z przełomu I i II wieku, zwane *Didache*, pozwala trzy razy polać głowę wodą dopiero wtedy, gdy brakuje wody do zanurzenia – wyjątek potwierdza regułę. Polewanie i pokropienie stały się powszechne dopiero wiele wieków później.",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "βαπτίζω",
+              "translit": "baptizo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "heading": "A jeśli ochrzczono mnie jako dziecko?",
       "items": [
         {
           "type": "passage",
@@ -253,11 +332,47 @@
               "ref": "Dz 8,12"
             }
           ],
-          "comment": "Tekst wiąże przyjęcie chrztu z uwierzeniem głoszonej Ewangelii. Biblijny wzór to chrzest poprzedzony osobistą wiarą i decyzją – coś, czego niemowlę nie może jeszcze podjąć. Mówimy o tym spokojnie i bez oceniania nikogo.",
+          "comment": "W Samarii ludzie najpierw słuchali Dobrej Nowiny, „uwierzyli Filipowi”, a potem „dali się ochrzcić zarówno mężczyźni, jak i kobiety”. Tak jest w całym Nowym Testamencie. Chrzest przychodzi wtedy, gdy człowiek usłyszy Dobrą Nowinę i sam uwierzy, a Pismo nie opisuje chrztu niemowlęcia. Wielu z nas zostało ochrzczonych w dzieciństwie z miłości rodziców, którzy chcieli dla nas Bożego błogosławieństwa – to dobre pragnienie. Ale uwierzyć za kogoś się nie da. Chrzest, o którym mówi Biblia, jest twoją własną odpowiedzią na to, co Bóg zrobił dla ciebie.",
           "questions": [
             {
-              "id": "q9",
-              "text": "Jeśli biblijny chrzest zakłada osobistą wiarę, jak spokojnie spojrzeć na chrzest przyjęty w niemowlęctwie, bez własnej decyzji?"
+              "id": "q13",
+              "text": "Jeśli zostałeś ochrzczony jako dziecko, jak możesz z wdzięcznością spojrzeć na tamtą decyzję rodziców? A jaka mogłaby być dziś twoja własna odpowiedź Jezusowi?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u21",
+          "passage": [
+            {
+              "osis": "Mark.10.13-16",
+              "ref": "Mk 10,13-16"
+            }
+          ],
+          "comment": "Ludzie przynoszą dzieci do Jezusa, a uczniowie ich odganiają. Jezus „oburzył się”: „Pozwólcie dzieciom przychodzić do Mnie (...) bo do takich jak one należy Królestwo Boga”. Potem „objął je, i błogosławił, kładąc na nie ręce”. Nie polecił uczniom ich ochrzcić – pobłogosławił je. Dziecko nie musi czekać na chrzest, żeby być bliskie Bogu. Jest w Jego sercu od początku. Dlatego zamiast chrzcić niemowlęta, przynosimy je do Boga w modlitwie i błogosławimy, a rodzice i wspólnota uczą je kochać Jezusa – aż same będą mogły Mu odpowiedzieć.",
+          "questions": [
+            {
+              "id": "q14",
+              "text": "Co ta scena mówi o tym, jak Jezus patrzy na dzieci – i co z tego wynika dla rodziców?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u22",
+          "passage": [
+            {
+              "osis": "Acts.16.30-34",
+              "ref": "Dz 16,30-34"
+            }
+          ],
+          "comment": "Zwolennicy chrztu niemowląt wskazują na całe domy ochrzczone w Dziejach – jak dom strażnika więzienia w Filippi. Przeczytajmy jednak całość. Paweł i Sylas odpowiadają: „Uwierz w Pana Jezusa”, potem „jemu i wszystkim jego domownikom opowiedzieli naukę Pana”, a po chrzcie strażnik „wraz z całym domem cieszył się bardzo, że uwierzył w Boga”. Słuchali wszyscy i cieszyli się wszyscy. Noc, która zaczęła się od pytania przerażonego człowieka, skończyła się przy stole – z obmytymi ranami i radością całego domu.",
+          "questions": [
+            {
+              "id": "q15",
+              "text": "Co w tej nocnej historii działo się w domu strażnika przed chrztem, a co po nim?"
             }
           ]
         },
@@ -267,29 +382,67 @@
           "id": "u10",
           "passage": [
             {
-              "osis": "Acts.19.4-5",
-              "ref": "Dz 19,4-5"
+              "osis": "Acts.19.1-5",
+              "ref": "Dz 19,1-5"
             }
           ],
-          "comment": "Uczniowie, którzy wcześniej przyjęli chrzest Janowy, po pełniejszym zrozumieniu przyjmują chrzest odnoszący ich już wprost do Pana Jezusa. Świadome utożsamienie z Chrystusem po dojrzałej decyzji nie jest brakiem szacunku dla wcześniejszego doświadczenia – jest odpowiedzią na nowe poznanie.",
+          "comment": "W Efezie Paweł spotyka uczniów, którzy przyjęli chrzest Janowy. Na pytanie o Ducha odpowiadają: „Nawet nie słyszeliśmy, że istnieje Duch Święty”. Nie wiedzieli też, że Ten, na którego wskazywał Jan, już przyszedł – to Jezus. Gdy to usłyszeli, „zostali ochrzczeni w imię Pana Jezusa”. Ich pierwszy chrzest był szczery, ale nie był jeszcze odpowiedzią Jezusowi, którego nie znali. Ta historia nie mówi o chrzcie niemowląt – chrzest Jana nie był chrztem w imię Jezusa. Pokazuje jednak, że Paweł pyta nie tylko, czy chrzest się odbył, lecz czym był: „Jaki więc chrzest przyjęliście?”. Chrzest przyjęty w niemowlęctwie nie mógł być jeszcze twoją odpowiedzią. Świadomy chrzest nie przekreśla więc tego, co było wcześniej – ani miłości rodziców, ani twojej dotychczasowej wiary. Nie jest „powtórką”, lecz chrztem, w którym po raz pierwszy odpowiadasz sam.",
           "questions": [
             {
-              "id": "q10",
-              "text": "Czy chrzest świadomej wiary po chrzcie z dzieciństwa to „ponowny chrzest”, czy raczej pierwszy świadomy krok wiary? Co podpowiada ten tekst?"
+              "id": "q16",
+              "text": "Co łączy uczniów z Efezu z kimś, kto został ochrzczony jako niemowlę – a co ich różni? Co z tej historii bierzesz dla siebie?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "extended",
+          "id": "n5",
+          "noteType": "background",
+          "label": "Chrzest niemowląt – skąd się wziął i co mówi Pismo",
+          "content": "Chrzest niemowląt wyrasta z dobrej intencji. Wyraża przekonanie, że Boża łaska wyprzedza człowieka, zanim ten cokolwiek zrozumie. Z tym się zgadzamy – łaska jest zawsze pierwsza (studium 5). Pytanie brzmi, co wyraża chrzest. W Nowym Testamencie jest on odpowiedzią na łaskę. Przed chrztem jest głoszenie i wiara (Dz 2,41; 8,12.35-36; 16,31-33). Zwolennicy chrztu dzieci przywołują trzy argumenty. Pierwszy to chrzty „całych domów” (Dz 16,15.33; 1 Kor 1,16) – ale teksty nie wspominają o niemowlętach. Cały dom strażnika słuchał nauki Pana i cały się cieszył (Dz 16,32.34), a Kryspus „uwierzył (...) w Pana z całym swym domem” (Dz 18,8). Drugi to obietnica „dla waszych dzieci” (Dz 2,39) – ale to samo zdanie mówi o wszystkich, „których powoła Pan”, a Piotr kieruje je do tych, którzy się nawracają. Trzeci to obrzezanie, które otrzymywały niemowlęta – ale Paweł, zestawiając je z chrztem, mówi o obrzezaniu „nie ręką ludzką uczynionym” i o wskrzeszeniu „dzięki wierze” (Kol 2,11-12). Do Izraela wchodziło się zwykle przez narodziny, do Kościoła – przez nowe narodzenie (studium 6). Wiele Kościołów, które chrzczą niemowlęta, przewiduje później obrzęd, w którym młody człowiek osobiście odnawia przyrzeczenia chrztu – bierzmowanie albo konfirmację. To uczciwe przyznanie, że własnej odpowiedzi nie da się pominąć; w Nowym Testamencie wyraża ją jednak sam chrzest. Historia pokazuje, że chrzest niemowląt upowszechniał się stopniowo. Pierwsza wyraźna wzmianka o nim pochodzi od Tertuliana (ok. 200 r.), który radzi raczej odłożyć chrzest małych dzieci, aż będą mogły poznać Chrystusa; w III wieku Orygenes nazywa tę praktykę już tradycją apostolską. Jeszcze w IV wieku nawet w rodzinach chrześcijańskich chrzest często odkładano – Ambroży z Mediolanu, syn chrześcijańskich rodziców, przyjął chrzest w wieku około 34 lat, gdy wybrano go na biskupa. Powszechny stał się chrzest niemowląt dopiero około V wieku. Miarą pozostaje Pismo: najpierw wiara, potem chrzest.",
+          "questions": [
+            {
+              "id": "q17",
+              "text": "Jak to, że łaska wyprzedza człowieka, łączy się z tym, że chrzest jest odpowiedzią wiary?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n5",
+          "id": "n9",
           "noteType": "background",
-          "label": "„ponowny chrzest” a chrzest niemowląt (Dz 19,1-5)",
-          "content": "W Dz 19,1-5 uczniowie z Efezu, ochrzczeni wcześniej chrztem Janowym, po pełniejszym poznaniu Ewangelii przyjmują chrzest odnoszący ich do Pana Jezusa. Tekst pokazuje, że świadomy chrzest po wcześniejszym, niepełnym doświadczeniu nie jest lekceważeniem tamtego, lecz odpowiedzią na nowe zrozumienie. W przypadku chrztu przyjętego w niemowlęctwie (bez osobistej wiary i decyzji) świadomy chrzest wiary nie jest więc „powtórzeniem” tego samego, lecz pierwszym osobistym wyznaniem. Mówimy o tym spokojnie, bez oceniania osób ani rodzin – miarą pozostaje wzór biblijny: wiara, potem chrzest (Mk 16,16; Dz 8,12). Krytyka dotyczy praktyki i nauczania, nigdy ludzi.",
+          "label": "Czy bez chrztu można być zbawionym?",
+          "content": "Obok Jezusa umierał złoczyńca, który nie mógł już zejść z krzyża do wody. Powiedział tylko: „Jezu, pamiętaj o mnie, gdy wejdziesz do Twojego Królestwa” – i usłyszał obietnicę raju (Łk 23,42-43; o słowie „dziś” – studium 12). Zbawia Jezus, nie woda, a Bóg nie jest więźniem obrzędu (o słowach „z wody i Ducha” – studium 6). W dłuższym zakończeniu Ewangelii Marka, którego nie mają najstarsze rękopisy, czytamy: „Kto uwierzy i zostanie ochrzczony, będzie zbawiony, a kto nie uwierzy, zostanie potępiony” (Mk 16,16) – potępia niewiara, nie brak wody. Nie musimy też drżeć o dzieci, które zmarły bez chrztu. Jezus powiedział, że „do takich jak one należy Królestwo Boga” (Mk 10,14), a one są w rękach Boga, który kocha je bardziej niż my. Lęk o nie przez wieki umacniał praktykę chrztu niemowląt – jeszcze w IV wieku Grzegorz z Nazjanzu radził chrzcić niemowlęta przede wszystkim wtedy, gdy grozi im śmierć. Inaczej jest jednak z kimś, kto poznał Jezusa i może przyjąć chrzest. Świadomie odrzucić ten krok znaczy powiedzieć „nie” Jego zaproszeniu. Chrzest nie jest zasługą, lecz odpowiedzią, której Jezus oczekuje od tych, którzy w Niego uwierzyli.",
+          "questions": [
+            {
+              "id": "q18",
+              "text": "Dlaczego chrzest nie jest „biletem do nieba”, a mimo to nie jest obojętny dla kogoś, kto poznał Jezusa?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "heading": "Gotowość: bez pośpiechu i bez zwlekania",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u12",
+          "passage": [
+            {
+              "osis": "Luke.14.25-32",
+              "ref": "Łk 14,25-32"
+            }
+          ],
+          "comment": "Za Jezusem idą tłumy, ale wielu tylko Mu towarzyszy. Jezus mówi wprost, że pójść za Nim znaczy dać Mu pierwsze miejsce – przed najbliższymi, a nawet przed własnym życiem. To mowa o miłości, nie o pogardzie dla rodziny. Kto najbardziej kocha Jezusa, nie kocha innych mniej, tylko lepiej. Potem pojawiają się dwa obrazy: budowniczy wieży, który najpierw siada i liczy, „czy wystarczy mu na ukończenie”, i król przed bitwą. Jezus nie zniechęca – chce decyzji z otwartymi oczami, a nie z chwilowego uniesienia. Drugi obraz pokazuje jednak, że nie da się stać w miejscu. Trzeba wybrać.",
           "questions": [
             {
               "id": "q19",
-              "text": "Dlaczego, według wzoru biblijnego (wiara, potem chrzest), świadomy chrzest po chrzcie niemowlęcym można rozumieć jako „pierwszy własny krok”, a nie powtórzenie?"
+              "text": "Co dla ciebie znaczyłoby usiąść i „obliczyć wydatki” pójścia za Jezusem – i co zyskujesz, idąc za Nim?"
             }
           ]
         },
@@ -303,35 +456,11 @@
               "ref": "Dz 22,16"
             }
           ],
-          "comment": "Wezwanie do przyjęcia chrztu zostaje skierowane do dorosłego Pawła, który właśnie świadomie zwrócił się do Boga. Chrzest jest tu osobistym, świadomym aktem odpowiedzi na łaskę.",
+          "comment": "Saul po spotkaniu z Jezusem pod Damaszkiem przez trzy dni nic nie widział, nie jadł i nie pił (Dz 9,9), aż przyszedł do niego Ananiasz. Wtedy usłyszał: „Dlaczego teraz zwlekasz? Ochrzcij się i obmyj ze swoich grzechów, wzywając Jego imienia!”. Obmywa Ten, którego imienia się wzywa – woda jest znakiem Jego przebaczenia. A gdy człowiek już wie, do kogo należy, zwlekanie przestaje być ostrożnością.",
           "questions": [
             {
-              "id": "q11",
-              "text": "Co znaczyłoby usłyszeć takie wezwanie do chrztu jako skierowane osobiście do ciebie?"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "s4",
-      "heading": "Deklaracja gotowości, nie pośpiech",
-      "items": [
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u12",
-          "passage": [
-            {
-              "osis": "Luke.14.27-30",
-              "ref": "Łk 14,27-30"
-            }
-          ],
-          "comment": "Jezus posługuje się obrazem budowniczego, który najpierw oblicza koszty. Chrzest to deklaracja gotowości do chodzenia z Bogiem, świadoma decyzja – nie pochopny gest „od razu do baptysterium”.",
-          "questions": [
-            {
-              "id": "q12",
-              "text": "Co dla ciebie znaczyłoby „obliczyć koszty” przed podjęciem decyzji o pójściu za Jezusem?"
+              "id": "q20",
+              "text": "Co mogłoby sprawiać, że ktoś, kto już zna Jezusa, odkłada chrzest – i co powiedziałby mu Ananiasz?"
             }
           ]
         },
@@ -340,12 +469,12 @@
           "level": "advanced",
           "id": "n6",
           "noteType": "background",
-          "label": "„obliczyć koszty”: decyzja, nie impuls (Łk 14,28)",
-          "content": "Tuż przed obrazem budowniczego, który „oblicza koszty”, i króla rozważającego wojnę, Jezus mówi o niesieniu krzyża i pójściu za Nim. Nie zniechęca do decyzji – przeciwnie, chce, by była świadoma i trwała, a nie chwilowym uniesieniem. To biblijna podstawa praktyki, że chrzest poprzedza przygotowanie i zrozumienie. Paradoks łaski: zbawienie jest darmowe, ale pójście za Jezusem obejmuje całe życie – dlatego warto wejść w nie z otwartymi oczami.",
+          "label": "Ani pośpiech, ani zwlekanie",
+          "content": "W Dziejach Apostolskich ludzie przyjmowali chrzest szybko: trzy tysiące tego samego dnia (Dz 2,41), eunuch po jednej rozmowie (Dz 8,36-38), strażnik więzienia tej samej nocy (Dz 16,33). Większość z nich znała jednak Pisma i czekała na Mesjasza – brakowało im tylko poznania, że jest nim Jezus. Strażnik, który Pism nie znał, najpierw słuchał „nauki Pana” (Dz 16,32) – choć i jemu wystarczyła jedna noc. Kto dziś zaczyna od zera, potrzebuje czasu, by poznać Jezusa i to, do czego On zaprasza. Polecenie Jezusa zaczyna się od słów „czyńcie uczniami”, a uczeń to ktoś, kto się uczy – dlatego przed chrztem jest przygotowanie, a nauka trwa także po nim: „nauczając je zachowywać wszystko” (Mt 28,19-20). Miarą nie jest liczba miesięcy, lecz to, czy człowiek poznał Tego, któremu chce zaufać. Trochę jak ze ślubem. Nikt rozsądny nie bierze ślubu z kimś, kogo poznał wczoraj, ale nie zwleka się też latami, gdy miłość jest pewna. Paweł mówi o więzi Kościoła z Chrystusem językiem zaślubin: „Obiecałem przecież poślubić was jednemu mężowi” (2 Kor 11,2). Chrzest jest jak publiczne ślubowanie w miłości, która już się zaczęła.",
           "questions": [
             {
-              "id": "q20",
-              "text": "Czym różni się decyzja „obliczona” (świadoma, trwała) od decyzji podjętej tylko pod wpływem emocji chwili?"
+              "id": "q21",
+              "text": "Co pomaga ci odróżnić gotowość od pośpiechu – i od zwlekania?"
             }
           ]
         },
@@ -359,53 +488,43 @@
               "ref": "Joz 24,15"
             }
           ],
-          "comment": "Jozue wzywa lud, by jeszcze dziś dokonał wyboru, komu chce służyć. Wiara to świadomy wybór – a chrzest jest jego publicznym potwierdzeniem. Nikt nie podejmuje go za nas.",
+          "comment": "Zanim Jozue wezwie lud do wyboru, przypomina, co zrobił dla niego Bóg: wyprowadził Abrahama zza rzeki, wyzwolił z Egiptu, przeprowadził przez pustynię i dał ziemię (Joz 24,2-13). Dopiero potem mówi: „zdecydujcie dzisiaj, komu będziecie służyć”. Decyzja jest odpowiedzią na to, co Bóg już zrobił. Tak jest z chrztem. Najpierw Bóg kocha, przebacza i zaprasza, a potem człowiek mówi „tak”. „Ja i mój dom będziemy służyć PANU” – Jozue mówi to publicznie, jako ojciec, który prowadzi rodzinę. Ale wezwanie „zdecydujcie” jest skierowane do każdego.",
           "questions": [
             {
-              "id": "q13",
-              "text": "Jeśli wiara jest wyborem, na jakim etapie tego wyboru jesteś dzisiaj?"
+              "id": "q22",
+              "text": "Co Bóg już zrobił w twoim życiu, na co twoja decyzja byłaby odpowiedzią?"
             }
           ]
         },
         {
-          "type": "passage",
-          "level": "extended",
-          "id": "u14",
-          "passage": [
-            {
-              "osis": "Rev.3.20",
-              "ref": "Ap 3,20"
-            }
-          ],
-          "comment": "Jezus przedstawiony jest jako Ten, który stoi u drzwi i puka – zaprasza, ale ich nie wyważa. Decyzja o pójściu dalej należy do ciebie; chrzest jest świadomym otwarciem tych drzwi.",
-          "questions": [
-            {
-              "id": "q14",
-              "text": "Co dziś „kołacze” w tobie, gdy myślisz o następnym kroku z Bogiem – i czy jesteś gotów otworzyć?"
-            }
-          ]
+          "type": "note",
+          "level": "advanced",
+          "id": "n10",
+          "noteType": "worship",
+          "label": "Jak wygląda chrzest",
+          "content": "Kto chce przyjąć chrzest, zwykle przez jakiś czas czyta Biblię z duchownym albo z kimś ze wspólnoty – często właśnie w takich studiach jak te – i rozmawia o tym, co znaczy pójść za Jezusem. Ci, którzy przygotowują do chrztu, pytają o zrozumienie i gotowość, ale nie osądzają serca. Nikt nie musi być doskonały. Chrzest odbywa się zwykle publicznie, wśród wspólnoty – w baptysterium, w jeziorze albo w rzece. Kandydat wyznaje wiarę w Jezusa i chęć życia według Jego nauki i we wspólnocie Kościoła, a duchowny zanurza go w wodzie „w imię Ojca i Syna, i Ducha Świętego”. Ochrzczony staje się członkiem Kościoła, a wspólnota wita go jak brata albo siostrę (studium 13)."
         }
       ]
     },
     {
-      "id": "s5",
-      "heading": "Siłę do wytrwania daje Jezus",
+      "id": "s7",
+      "heading": "Po chrzcie droga dopiero się zaczyna",
       "items": [
         {
           "type": "passage",
           "level": "base",
-          "id": "u15",
+          "id": "u23",
           "passage": [
             {
-              "osis": "John.15.5",
-              "ref": "J 15,5"
+              "osis": "Col.2.6-7",
+              "ref": "Kol 2,6-7"
             }
           ],
-          "comment": "W obrazie krzewu winnego i latorośli Jezus pokazuje, że bez Niego nic nie zdziałamy. Chodzenie z Bogiem nie opiera się na sile własnej woli, lecz na trwaniu w Nim. To On daje siłę, by wytrwać.",
+          "comment": "Paweł pisze do ochrzczonych: „Skoro więc przyjęliście Chrystusa Jezusa jako Pana, to trwajcie w Nim”. Greckie słowo przełożone tu jako „trwajcie” znaczy dosłownie „chodźcie” – to samo, którym Paweł w Rz 6,4 opisuje nowe życie. Jak przyjęliśmy Jezusa – z pustymi rękami, przez zaufanie – tak mamy z Nim iść dalej. Korzenie rosną powoli i pod ziemią: „zakorzenieni i ugruntowani w Nim” to obraz codziennej więzi, którą żywią i podtrzymują modlitwa, Słowo i wspólnota. A jej owocem jest wdzięczność.",
           "questions": [
             {
-              "id": "q15",
-              "text": "Co praktycznie znaczy „trwać” w Jezusie na co dzień, tak by czerpać z Niego siłę, a nie z siebie?"
+              "id": "q23",
+              "text": "Jak wygląda – albo jak mogłoby wyglądać – twoje codzienne „chodzenie” z Jezusem?"
             }
           ]
         },
@@ -419,37 +538,29 @@
               "ref": "Flp 1,6"
             }
           ],
-          "comment": "Paweł wyraża pewność, że Bóg, który rozpoczął w wierzących dobre dzieło, sam je dokończy. To dzieło jest Jego odpowiedzialnością – co zdejmuje presję „dania rady samemu”.",
+          "comment": "Chrzest nie jest metą, tylko startem. Kto wychodzi z wody, nie staje się od razu doskonały – i nie musi. Paweł pisze z pewnością: „Ten, kto rozpoczął w was dobre dzieło, doprowadzi je do końca, aż do dnia Chrystusa Jezusa”. Dzieło zaczął Bóg i On je kończy w tych, którzy przy Nim trwają. Gdy po chrzcie przyjdą upadki – a przyjdą – nie wracasz do punktu wyjścia, tylko do Niego (studium 10).",
           "questions": [
             {
-              "id": "q16",
-              "text": "Jak zmienia twoje podejście do wytrwania świadomość, że to Bóg zobowiązał się dokończyć swoje dzieło w tobie?"
+              "id": "q24",
+              "text": "Po chrzcie też przychodzą upadki. Co zmienia to, że wracasz wtedy nie do punktu wyjścia, lecz do Tego, który zaczął w tobie dobre dzieło?"
             }
           ]
         },
         {
-          "type": "note",
-          "level": "advanced",
-          "id": "n7",
-          "noteType": "background",
-          "label": "„jeden chrzest” i wspólnota drogi (Ef 4,5)",
-          "content": "Paweł wymienia „jeden Pan, jedna wiara, jeden chrzest” (Ef 4,5). Chrzest nie jest więc prywatnym przeżyciem, lecz wejściem do wspólnoty, która ma jednego Pana i jedną wiarę. Stąd następny krok robisz nie w pojedynkę: stajesz się częścią rodziny, która razem idzie za tym samym Jezusem. Wytrwanie jest łatwiejsze we wspólnocie – i taki jest Boży zamysł (por. Hbr 10,24-25)."
-        },
-        {
           "type": "passage",
           "level": "extended",
-          "id": "u17",
+          "id": "u14",
           "passage": [
             {
-              "osis": "Matt.28.20",
-              "ref": "Mt 28,20"
+              "osis": "Rev.3.20",
+              "ref": "Ap 3,20"
             }
           ],
-          "comment": "Tuż po słowach o chrzcie Jezus obiecuje swoją nieustanną obecność aż do końca czasu. Następny krok robisz więc nie sam – On idzie z tobą.",
+          "comment": "Jezus mówi te słowa do Kościoła w Laodycei – do ludzi, którzy już do Niego należą. Także ochrzczonym zdarza się zostawić Go za drzwiami – a On wtedy nie odchodzi, tylko puka. Obiecuje coś więcej niż odwiedziny: „będę z nim wieczerzał, a on ze Mną”. Wspólny posiłek był na Wschodzie znakiem przyjaźni i zaufania. Chrzest nie zamyka tej historii. Jezus chce zasiadać z nami do stołu każdego dnia.",
           "questions": [
             {
-              "id": "q17",
-              "text": "Co dla twojej decyzji znaczy obietnica nieustannej obecności Jezusa, a nie tylko Jego towarzyszenia na początku?"
+              "id": "q25",
+              "text": "Co dla ciebie znaczyłoby zaprosić Jezusa nie „na chwilę”, ale do codziennego stołu?"
             }
           ]
         },
@@ -459,29 +570,38 @@
           "id": "u18",
           "passage": [
             {
-              "osis": "Phil.4.13",
-              "ref": "Flp 4,13"
+              "osis": "Phil.4.12-13",
+              "ref": "Flp 4,12-13"
             }
           ],
-          "comment": "Paweł wyznaje, że do wszystkiego zdolny jest dzięki Temu, który go umacnia. Wytrwanie nie zależy od twoich rezerw, lecz od mocy Chrystusa – dostępnej każdego dnia na nowo.",
+          "comment": "Słowa „Wszystko mogę w Tym, który mnie umacnia” Paweł pisze w konkretnym kontekście. Nauczył się żyć „w biedzie” i „w dostatku”, być „syty i głodny”. To nie obietnica, że wszystko się uda, lecz świadectwo, że Chrystus daje siłę w każdym położeniu. Wytrwanie po chrzcie nie zależy od twoich zapasów sił, lecz od więzi z Tym, który umacnia.",
           "questions": [
             {
-              "id": "q18",
-              "text": "W obliczu jakiego konkretnego „nie dam rady” chciałbyś dziś oprzeć się na sile Jezusa, a nie własnej?"
+              "id": "q26",
+              "text": "W obliczu jakiego konkretnego „nie dam rady” chciałbyś oprzeć się na sile Jezusa, a nie na własnej?"
             }
           ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n7",
+          "noteType": "background",
+          "label": "„Jeden chrzest” (Ef 4,5)",
+          "content": "Paweł wymienia: „Jeden jest Pan, jedna wiara, jeden chrzest” (Ef 4,5). Chrzest nie jest prywatnym przeżyciem – włącza w jedno Ciało, w rodzinę, która idzie za tym samym Panem (1 Kor 12,13; studium 13). „Jeden chrzest” to jeden chrzest w Chrystusa. Kto został ochrzczony jako niemowlę, a teraz sam odpowiada Jezusowi, nie powtarza więc chrztu, lecz po raz pierwszy przyjmuje go tak, jak opisuje to Nowy Testament – jako własną odpowiedź wiary. Kto przyjął już chrzest wiary przez zanurzenie w innej wspólnocie, nie musi go powtarzać. Może do nas dołączyć na podstawie wyznania wiary, a ponowny chrzest jest wtedy jego własnym wyborem. Nie trzeba też powtarzać chrztu po każdym upadku: „wykąpany” potrzebuje już tylko, by Jezus zmywał z niego kurz drogi (J 13,10; studium 13). Inaczej jest, gdy ktoś świadomie odszedł od Chrystusa i wraca. Wtedy ponowny chrzest może wyrazić odnowione przymierze. Pismo nie mówi o tym wprost, więc postępujemy tu ostrożnie."
         }
       ]
     }
   ],
   "application": {
-    "text": "To ostatni krok tej serii – i pierwszy krok reszty drogi. Chrzest nie jest formalnością ani nagrodą dla „idealnych”: to publiczne wyznanie, że należysz do Jezusa, i utożsamienie z Jego śmiercią i zmartwychwstaniem – stare życie pogrzebane, nowe rozpoczęte. Biblijny wzór to chrzest wiary przez zanurzenie, poprzedzony osobistą decyzją; dlatego świadomy chrzest po chrzcie z dzieciństwa nie jest brakiem szacunku, lecz twoim pierwszym „tak”. Nie chodzi o pośpiech „od razu do baptysterium”, lecz o szczerą deklarację gotowości. A siły, by wytrwać, nie musisz wykrzesać z siebie – daje ją Ten, który obiecał być z tobą zawsze i dokończyć dzieło, które w tobie zaczął.",
-    "challenge": "Odpowiedz sobie szczerze przed Bogiem na jedno pytanie: „Czy jestem gotów świadomie pójść za Jezusem i wyrazić to w chrzcie?”. Jeśli tak – zrób krok deklaracji: porozmawiaj z kimś z Bożej rodziny o przygotowaniu do chrztu. Jeśli jeszcze nie – powiedz Jezusowi wprost, co cię powstrzymuje, i poproś, by to On dał ci gotowość i siłę (J 15,5; Flp 1,6)."
+    "text": "Nad Jordanem Ojciec nazwał Jezusa umiłowanym Synem, zanim On dokonał czegokolwiek publicznie. W Chrystusie te słowa obejmują także ciebie. Chrzest nie jest nagrodą dla „idealnych” ani formalnością – to twoje publiczne „tak” (jak na ślubie) wobec Boga, który pierwszy powiedział ci „tak”. Zanurzenie oddaje pogrzeb dawnego życia z dala od Boga, a wyjście z wody – nowe życie, w którym idzie się z Nim krok po kroku. Biblia pokazuje chrzest przez zanurzenie, poprzedzony własną wiarą; jeśli ochrzczono cię jako dziecko, świadomy chrzest nie przekreśla miłości rodziców ani twojej dotychczasowej wiary – jest odpowiedzią, której nikt nie mógł dać za ciebie. Nie musisz się spieszyć i nie warto zwlekać. Wystarczy poznać Tego, któremu chcesz zaufać. A siły, by wytrwać, nie musisz wykrzesać z siebie. Daje ją Ten, który obiecał być z tobą „przez wszystkie dni” i dokończyć dzieło, które w tobie zaczął.",
+    "challenge": "Odpowiedz szczerze przed Bogiem na jedno pytanie: „Czy chcę świadomie pójść za Jezusem i wyrazić to w chrzcie?”. Jeśli tak – porozmawiaj z duchownym albo z kimś z Bożej rodziny o przygotowaniu do chrztu. Jeśli jeszcze nie wiesz – powiedz Jezusowi wprost, co cię powstrzymuje, i poproś, by sam dał ci pewność i siłę (Kol 2,6-7; Flp 1,6). A jeśli przyjąłeś już chrzest jako własną odpowiedź wiary – podziękuj Bogu za tamten dzień i zapytaj Go, co dziś znaczy dla ciebie „chodzić” z Nim w nowym życiu."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Ciekawostki PRO (7) rozłożone w sekcjach, przy tekstach, których dotyczą (nie na końcu). Źródła tła doktrynalnego: `books/_txt/00115 The Ordinances Baptism Foot Washing and Lord s Supper` (handbook ADS). Add-on PRO zrealizowany jako nota n5 (ponowny chrzest a chrzest niemowląt; krytyka praktyki, nie ludzi). Numeracja/zakres do weryfikacji: Joz 24,15 (Josh.24.15); Dz 19,4-5 (osis `Acts.19.4-5`) wobec szerszego kontekstu Dz 19,1-5 w nocie n5. Formy oryginalne (PRO) do weryfikacji u recenzenta: `βάπτισμα`, `βαπτίζω`, `ἐνδύω` (grc); zwrot `εἰς τὸ ὄνομα` (Mt 28,19) podany opisowo potwierdzić zapis i transliterację. Akcent ADS: chrzest wiary przez zanurzenie; spokojne ujęcie „ponownego chrztu” (krytyka praktyki, nie ludzi); deklaracja gotowości, nie pośpiech; łaska pierwsza, posłuszeństwo jako owoc; siła do wytrwania od Jezusa. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu; Handbook), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref). Dz 8,36-39 za BW (w. 37 poza BE).",
+    "reviewed": "2026-11-25"
   }
 }

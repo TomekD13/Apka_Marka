@@ -5,17 +5,18 @@
   "category": "basic_practical",
   "seriesId": "zycie-z-bogiem",
   "order": 13,
-  "summary": "Kościół to nie budynek, lecz rodzina i ciało Chrystusa – miejsce wspólnoty, wsparcia i wzrostu. Poznajemy sens przynależności, jedność wyrażoną w posłuszeństwie Chrystusowi-Głowie oraz Wieczerzę Pańską jako pamiątkę ofiary, z obrzędem pokory. Warstwy dodatkowe: rozpoznawanie Bożej woli oraz Wieczerza jako pamiątka wobec mszy i transsubstancjacji.",
+  "summary": "Kościół to nie budynek, lecz rodzina, do której zaprasza Ojciec. Przez Jezusa ci, którzy byli daleko, stają się „domownikami Boga”. Wspólnota z Bogiem tworzy wspólnotę ludzi – ciało Chrystusa, w którym nikt nie jest zbędny. Zobaczymy, jak jedność wyrasta z więzi z jedną Głową i z miłości, po której świat ma poznać uczniów Jezusa, i jak żyje wspólnota, która dzieli ciężary. Na koniec umywanie nóg i Wieczerza Pańska – spotkanie z Jezusem, który służy. Poziom Więcej: Wieczerza wobec nauki o przeistoczeniu. Poziom Ekspert: słowa greckie i władza w Kościele jako służba.",
   "minutes": {
-    "base": 40,
-    "extended": 60
+    "base": 45,
+    "extended": 76
   },
   "tags": [
     "Kościół",
     "wspólnota",
     "ciało Chrystusa",
-    "Wieczerza Pańska",
-    "prowadzenie"
+    "jedność",
+    "umywanie nóg",
+    "Wieczerza Pańska"
   ],
   "sections": [
     {
@@ -28,15 +29,37 @@
           "id": "u1",
           "passage": [
             {
+              "osis": "Eph.2.13-14",
+              "ref": "Ef 2,13-14"
+            },
+            {
               "osis": "Eph.2.19",
               "ref": "Ef 2,19"
             }
           ],
-          "comment": "Wierzący to „domownicy Boga” – nie goście ani obcy, lecz członkowie rodziny. Kościół to przede wszystkim ludzie połączeni przez Boga, a nie miejsce ani instytucja.",
+          "comment": "Paweł pisze do pogan, którzy żyli daleko od Boga, a dla Jego ludu byli „obcymi”. W świątyni w Jerozolimie stała wtedy kamienna balustrada z tablicami, które pod groźbą śmierci zakazywały poganom iść dalej, na wewnętrzne dziedzińce. I właśnie im mówi: „wy, którzy niegdyś byliście daleko, znaleźliście się blisko przez krew Chrystusa”, bo On „zburzył w swoim ciele dzielący ich mur wrogości”. Najpierw Bóg przybliża człowieka do siebie – a z tej bliskości wynika miejsce w domu: „Już więc nie jesteście obcymi i przybyszami, lecz współobywatelami świętych i domownikami Boga”. Kościół to przede wszystkim ludzie, których Ojciec przyjął do swojego domu, a nie budynek ani instytucja.",
           "questions": [
             {
               "id": "q1",
-              "text": "Co zmienia spojrzenie na Kościół jako na „rodzinę”, do której się należy, a nie „miejsce”, do którego się chodzi?"
+              "text": "Co zmienia spojrzenie na Kościół jako na dom, w którym Ojciec przyjmuje cię jako domownika, a nie na miejsce, do którego się chodzi?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u19",
+          "passage": [
+            {
+              "osis": "1John.1.3",
+              "ref": "1 J 1,3"
+            }
+          ],
+          "comment": "Jan pisze, „abyście i wy trwali we wspólnocie z nami”, i od razu mówi, skąd ta wspólnota się bierze: „My zaś trwamy we wspólnocie z Ojcem i Jego Synem, Jezusem Chrystusem”. Najpierw jest wspólnota z Ojcem i Synem, a z niej wyrasta wspólnota ludzi. Kto przyjmuje Jezusa, nie zostaje sam – razem z Ojcem dostaje braci i siostry.",
+          "questions": [
+            {
+              "id": "q2",
+              "text": "Dlaczego więź z Bogiem prowadzi do więzi z innymi wierzącymi, zamiast zamykać się w „ja i Bóg”?"
             }
           ]
         },
@@ -45,8 +68,8 @@
           "level": "advanced",
           "id": "n1",
           "noteType": "term",
-          "label": "„Kościół” znaczy „zwołane zgromadzenie” (ekklesia)",
-          "content": "Greckie *ekklesia* znaczy „zwołani, zgromadzenie” (od *ek-kaleo* – „wywołać”) i w świecie antycznym oznaczało zebranie obywateli, a nie budynek. Nowy Testament nigdy nie nazywa „kościołem” budowli – Kościół to ludzie wezwani przez Boga. Stąd Kościołem można „być”, a nie tylko do niego „chodzić”.",
+          "label": "„Kościół” znaczy „zgromadzenie” (ekklesia)",
+          "content": "Greckie *ekklesia* znaczyło w świecie antycznym „zgromadzenie” – zwłaszcza zebranie obywateli miasta. Tak nazywa je też Łukasz, opisując zamieszki w Efezie: „zostanie to rozstrzygnięte na prawomocnym zgromadzeniu” (Dz 19,39). Słowo to znano także z greckiego przekładu Starego Testamentu, gdzie oznacza zgromadzenie Izraela przed Bogiem („w dniu zgromadzenia”, Pwt 9,10). Chrześcijanie przyjęli je jako własną nazwę. Są zgromadzeniem ludzi „powołanych do wspólnoty z Jego Synem, Jezusem Chrystusem” (1 Kor 1,9). Nowy Testament nigdy nie nazywa „kościołem” budowli; pierwsi wierzący zbierali się po domach – Paweł pozdrawia „Kościół, który gromadzi się w ich domu” (Rz 16,5). Dlatego Kościołem się „jest”, a nie tylko do niego „chodzi”.",
           "original": [
             {
               "lang": "grc",
@@ -56,7 +79,7 @@
           ],
           "questions": [
             {
-              "id": "q17",
+              "id": "q3",
               "text": "Jak zmienia się twoje rozumienie zaangażowania, gdy „kościół” oznacza wspólnotę ludzi, a nie miejsce?"
             }
           ]
@@ -71,11 +94,11 @@
               "ref": "1 P 2,9-10"
             }
           ],
-          "comment": "„Lud, który niegdyś nie był ludem” stał się „ludem Boga”. Przynależność do Bożej rodziny nie jest zasługą – to dar, który tworzy nową tożsamość i wspólnotę.",
+          "comment": "Piotr przypomina, skąd przyszliśmy: „niegdyś nie byliście ludem, teraz zaś jesteście ludem Boga”. Do Bożej rodziny nie wchodzi się dzięki zasługom ani pochodzeniu – wprowadza do niej miłosierdzie. Ono daje nową tożsamość i wspólne zadanie: opowiadać „o cnotach Tego, który was wezwał z ciemności do swojej niezwykłej światłości”.",
           "questions": [
             {
-              "id": "q2",
-              "text": "Co znaczy dla kogoś, kto czuł się „poza”, usłyszeć, że został włączony w „lud Boży”?"
+              "id": "q4",
+              "text": "Co znaczy dla kogoś, kto czuł się „poza”, usłyszeć, że jest częścią „ludu Boga”?"
             }
           ]
         },
@@ -89,11 +112,11 @@
               "ref": "1 Kor 12,12-14"
             }
           ],
-          "comment": "Kościół jest jak jedno ciało o wielu członkach – różnych, lecz wzajemnie potrzebnych. Nikt nie jest zbędny i nikt nie wystarcza sam sobie.",
+          "comment": "Kościół jest jak jedno ciało o wielu członkach – różnych, a wzajemnie potrzebnych. Do tego ciała nie dopisujemy się sami: „Wszyscy przecież w jednym Duchu zostaliśmy ochrzczeni, aby stanowić jedno Ciało”. A różnice, które dzielą świat – „czy to Żydzi, czy Grecy, czy to niewolnicy, czy wolni” – nie dzielą ciała. Nikt nie jest w nim zbędny i nikt nie wystarcza sam sobie.",
           "questions": [
             {
-              "id": "q3",
-              "text": "Które „członki ciała” w twoim otoczeniu wiary bywają niedoceniane – i czego cię to uczy o tobie samym?"
+              "id": "q5",
+              "text": "Paweł pisze, że w tym ciele nikt nie jest zbędny. Czy łatwo ci uwierzyć, że dotyczy to także ciebie?"
             }
           ]
         },
@@ -103,7 +126,7 @@
           "id": "n2",
           "noteType": "term",
           "label": "„ciało Chrystusa” (soma) jako obraz Kościoła",
-          "content": "Paweł nazywa Kościół *soma Christou* – „ciałem Chrystusa”. Obraz mówi trzy rzeczy: różnorodność (wiele różnych członków), wzajemną zależność (oko nie może powiedzieć ręce „nie potrzebuję cię”) i wspólny los (gdy cierpi jeden członek, współcierpią wszystkie). To nie metafora luźnego stowarzyszenia, lecz żywego organizmu, w którym Chrystus jest Głową, a wierzący – wzajemnie połączonymi członkami.",
+          "content": "Paweł nie mówi tylko, że Kościół jest „jak” ciało: „Wy zaś jesteście Ciałem Chrystusa, a z osobna członkami” (1 Kor 12,27). Greckie *soma* znaczy po prostu „ciało”. Paweł mówi o żywym organizmie, a nie o stowarzyszeniu ani klubie. Paweł stosuje obraz ciała na dwa sposoby. W 1 Kor 12 nawet „głowa” jest jednym z członków (12,21). Chodzi o to, że wszyscy są sobie równie potrzebni. W Liście do Efezjan i do Kolosan Głową jest sam Chrystus – Bóg „Jego ustanowił nade wszystko Głową Kościoła, który jest Jego ciałem” (Ef 1,22-23). Oba obrazy prowadzą do tego samego. Członki są złączone najpierw z Chrystusem, a przez Niego ze sobą. W ciele nie wybiera się, z kim jest się połączonym – ręka nie wybiera oka. Bracia i siostry w Kościele też są darem, a nie naszym wyborem.",
           "original": [
             {
               "lang": "grc",
@@ -122,11 +145,11 @@
               "ref": "1 Kor 12,21-26"
             }
           ],
-          "comment": "„Nie może oko powiedzieć ręce: nie potrzebuję ciebie”. Gdy „cierpi jeden członek, współcierpią wszystkie” – wspólnota to wzajemna zależność i współodczuwanie, nie luźny zbiór jednostek.",
+          "comment": "„Nie może więc oko powiedzieć ręce: Nie jesteś mi potrzebna”. Paweł idzie dalej: „o wiele bardziej potrzebne są te członki ciała, które uchodzą za słabsze”. Bóg tak ukształtował ciało, „żeby członki tak samo troszczyły się o siebie nawzajem”, a „jeśli jeden członek cierpi, cierpią z nim wszystkie członki”. Miarą wspólnoty nie są jej najzdolniejsi, lecz to, jak traktuje słabszych. (O darach, które każdy wnosi, mówi studium 20.)",
           "questions": [
             {
-              "id": "q4",
-              "text": "Kiedy ostatnio doświadczyłeś, że ktoś „współcierpiał” lub „współradował się” z tobą we wspólnocie?"
+              "id": "q6",
+              "text": "Kiedy ostatnio doświadczyłeś, że ktoś we wspólnocie cierpiał razem z tobą albo cieszył się twoją radością?"
             }
           ]
         }
@@ -134,7 +157,7 @@
     },
     {
       "id": "s2",
-      "heading": "Jedność: Chrystus Głową ciała",
+      "heading": "Jedność: jedna Głowa i wzajemna miłość",
       "items": [
         {
           "type": "passage",
@@ -146,11 +169,11 @@
               "ref": "Ef 4,15-16"
             }
           ],
-          "comment": "Mamy „wzrastać ku Temu, który jest Głową – ku Chrystusowi”. Jedność ciała nie polega na podporządkowaniu jakiejś ziemskiej władzy, lecz na wspólnym posłuszeństwie jednej Głowie – Chrystusowi. To z Niego „całe ciało” czerpie wzrost.",
+          "comment": "„Trwając zaś w prawdziwej miłości, wzrastajmy pod każdym względem ku Temu, który jest Głową, Chrystusem”. Jedność Kościoła nie jest jednolitością narzuconą z góry. Rodzi się z tego, że wszyscy trzymają się jednej Głowy – i z miłości. Ciało, „połączone dzięki każdej umacniającej więzi”, ma „budować samo siebie w miłości”. Każdy członek ma w tym swoją miarę i swoje miejsce.",
           "questions": [
             {
-              "id": "q5",
-              "text": "Co praktycznie znaczy, że to Chrystus – a nie jakaś ludzka instancja – jest „Głową” wspólnoty?"
+              "id": "q7",
+              "text": "Co praktycznie znaczy, że to Chrystus, a nie człowiek, jest „Głową” wspólnoty?"
             }
           ]
         },
@@ -159,12 +182,12 @@
           "level": "advanced",
           "id": "n3",
           "noteType": "background",
-          "label": "jedność jako poddanie Głowie, nie ziemskiej władzy (Ef 4,15-16)",
-          "content": "W Ef 4,15-16 jedność i wzrost Kościoła płyną „z Głowy” – Chrystusa, od którego „całe ciało” jest „spajane” i „zespalane”. Obraz lokalizuje autorytet w Chrystusie, nie w ziemskiej strukturze. Jedność chrześcijan nie jest więc uniformizacją pod ludzkim zwierzchnictwem, lecz wspólnym poddaniem jednej Głowie i wzajemną służbą. Posłuszeństwo we wspólnocie jest owocem relacji z Chrystusem, nie podległością instytucji – spójnie z zasadą sola scriptura.",
+          "label": "Władza w Kościele: służba, nie panowanie",
+          "content": "Skoro Głową Kościoła jest Chrystus (Ef 4,15; Kol 1,18), nikt na ziemi nie zajmuje Jego miejsca. Kościół potrzebuje porządku i ludzi, którzy prowadzą – Chrystus daje „pasterzy i nauczycieli” (Ef 4,11). Ale to dary Głowy dla ciała, jak stawy, które je spajają (Kol 2,19), a nie drabina stanowisk. Mają „uzdolnić świętych do wykonywania dzieła służby” (Ef 4,12). Kiedy uczniowie spierali się, „kto z nich ma uchodzić za ważniejszego”, Jezus odpowiedział: „kto jest przełożonym, niech będzie jak ten, który służy (...) Ja natomiast jestem pośród was jak ten, który służy” (Łk 22,24.26-27). Piotr prosi starszych, by paśli trzodę „nie jak ci, którzy mają władzę nad powierzonymi sobie, ale jak ci, którzy stają się wzorem dla trzody” (1 P 5,3). Takim pasterzom wspólnota winna jest zaufanie. Paweł prosi, „abyście darzyli uznaniem tych, którzy wśród was pracują, którzy są waszymi przełożonymi w Panu (...) Otaczajcie ich szczególną miłością ze względu na ich pracę” (1 Tes 5,12-13; por. Hbr 13,17). Służba nie znosi więc porządku ani odpowiedzialności w Kościele – mówi, jaki ma być ich duch. Jedność chrześcijan nie polega jednak na podporządkowaniu jednemu człowiekowi czy urzędowi, lecz na wspólnym poddaniu Chrystusowi i Jego słowu oraz na wzajemnej służbie.",
           "questions": [
             {
-              "id": "q18",
-              "text": "Jak rozpoznać różnicę między jednością „pod Chrystusem-Głową” a jednością wymuszoną ludzkim autorytetem?"
+              "id": "q8",
+              "text": "Po czym poznać, że ktoś, kto prowadzi wspólnotę, służy, a nie panuje?"
             }
           ]
         },
@@ -178,11 +201,29 @@
               "ref": "Kol 1,18"
             }
           ],
-          "comment": "„On jest Głową ciała, Kościoła”. Pierwszeństwo w Kościele należy do Chrystusa – to On nadaje kierunek i spaja wspólnotę.",
+          "comment": "„On jest Głową Ciała – Kościoła, On jest początkiem, pierworodnym spośród umarłych”. Głową Kościoła jest Zmartwychwstały – żywy i obecny, a nie wspomnienie założyciela. To On nadaje kierunek i spaja wspólnotę, a pierwszeństwo „we wszystkim” należy do Niego.",
           "questions": [
             {
-              "id": "q6",
-              "text": "Jak rozpoznać, czy wspólnota naprawdę „trzyma się Głowy”, czyli kieruje się Chrystusem?"
+              "id": "q9",
+              "text": "Co zmienia dla ciebie to, że Głową Kościoła jest Ktoś żywy i obecny, a nie nauczyciel z przeszłości?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u20",
+          "passage": [
+            {
+              "osis": "John.13.34-35",
+              "ref": "J 13,34-35"
+            }
+          ],
+          "comment": "W ostatni wieczór przed krzyżem, przy stole, Jezus daje uczniom „nowe przykazanie”: „Jak Ja was umiłowałem, tak i wy miłujcie jedni drugich”. Nowa jest miara – miłość, którą sami otrzymali od Niego. I to ona ma być znakiem rozpoznawczym: „Po tym wszyscy poznają, że jesteście Moimi uczniami, jeśli będziecie się wzajemnie miłowali”. Nie po budynkach ani po nazwie, ale po miłości.",
+          "questions": [
+            {
+              "id": "q10",
+              "text": "Co w twoim sposobie traktowania innych wierzących mogłoby pokazać komuś z zewnątrz, czyim jesteś uczniem?"
             }
           ]
         },
@@ -196,11 +237,11 @@
               "ref": "J 17,20-23"
             }
           ],
-          "comment": "Jezus modli się, „aby wszyscy byli jedno” – jedność wierzących ma być świadectwem dla świata. Nie jest celem samym w sobie, lecz znakiem, że Ojciec posłał Syna.",
+          "comment": "Jezus modli się za tych, „którzy dzięki ich słowu uwierzą” – a więc także za nas: „Aby wszyscy byli jedno, jak Ty, Ojcze, we Mnie, a Ja w Tobie”. Wzorem jedności jest więź Ojca i Syna. A jej celem jest to, by świat poznał, „że Ty Mnie posłałeś i umiłowałeś ich tak, jak Mnie umiłowałeś”. Ojciec kocha uczniów Jezusa tak, jak kocha swojego Syna – i jedność wierzących ma to pokazać ludziom, którzy jeszcze nie wiedzą, że ta miłość czeka także na nich.",
           "questions": [
             {
-              "id": "q7",
-              "text": "W czym jedność chrześcijan może być dla obserwującego z zewnątrz „dowodem” prawdziwości wiary?"
+              "id": "q11",
+              "text": "W jaki sposób jedność chrześcijan może przekonać kogoś z zewnątrz, że Bóg go kocha?"
             }
           ]
         },
@@ -209,8 +250,8 @@
           "level": "advanced",
           "id": "n4",
           "noteType": "background",
-          "label": "jedność jako świadectwo: „aby byli jedno” (J 17,21)",
-          "content": "W modlitwie arcykapłańskiej Jezus prosi, „aby wszyscy byli jedno… aby świat uwierzył”. Jedność wierzących nie jest celem samym w sobie ani organizacyjną jednolitością – jest świadectwem. Wzorem tej jedności jest więź Ojca i Syna („jak Ty, Ojcze, we Mnie”): jedność w miłości i celu, przy zachowaniu odrębności Osób. Taka jedność staje się dla obserwatora argumentem, że za Kościołem stoi Bóg."
+          "label": "Jedność w prawdzie i miłości (J 17,17-23)",
+          "content": "Jedność, o którą modli się Jezus, nie jest połączeniem instytucji ani organizacyjną jednolitością. Jej źródłem jest więź z Ojcem i Synem („żeby i oni byli w Nas”, J 17,21), a fundamentem – Boże słowo. Kilka zdań wcześniej Jezus prosi: „Uświęć ich w prawdzie. Twoje słowo jest prawdą” (J 17,17). Dlatego jedności nie buduje się kosztem prawdy, a prawdy nie głosi się bez miłości. Wzorem jest jedność Ojca i Syna. Oni są jednym Bogiem i tego nie da się powtórzyć; możemy natomiast odzwierciedlać Ich jedność w miłości i celu, pozostając różnymi osobami. Taka jedność może przekonać wierzących i niewierzących, że za wspólnotą stoi Bóg."
         },
         {
           "type": "passage",
@@ -222,11 +263,29 @@
               "ref": "Ef 4,1-3"
             }
           ],
-          "comment": "Jedność „zachowuje się” w „pokorze, łagodności, cierpliwości” i „znosząc jedni drugich w miłości”. To codzienna praca relacji, nie automatyczny stan.",
+          "comment": "Jedność jest darem Ducha, ale trzeba jej strzec: „starając się zachować jedność ducha we wzajemnej więzi, jaką daje pokój”. Paweł mówi, jak to robić: „z całą pokorą i łagodnością, z cierpliwością, znosząc jedni drugich w miłości”. Słowo „znosząc” jest uczciwe – we wspólnocie bywa trudno, a inni muszą znosić także mnie. To codzienna praca nad relacjami, a nie stan, który przychodzi sam.",
           "questions": [
             {
-              "id": "q8",
-              "text": "Która z tych postaw – pokora, łagodność, cierpliwość – najbardziej pomogłaby twojej wspólnocie?"
+              "id": "q12",
+              "text": "Której z tych postaw – pokory, łagodności, cierpliwości – najbardziej potrzebujesz wobec ludzi, z którymi jest ci trudno?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u21",
+          "passage": [
+            {
+              "osis": "1John.4.20-21",
+              "ref": "1 J 4,20-21"
+            }
+          ],
+          "comment": "Jan mówi bez owijania w bawełnę: „Ten przecież, kto nie miłuje swojego brata, którego widzi, nie może miłować Boga, którego nie widzi”. Więzi z Bogiem nie da się oddzielić od więzi z ludźmi. Kto zamyka serce przed bratem, zamyka je po trochu także przed Ojcem. Jan nie każe przy tym udawać, że nic się nie stało, ani wracać tam, gdzie dzieje się krzywda – mówi o sercu, które nie chce nienawidzić. A pojednanie z Bogiem otwiera drogę do pojednania z ludźmi, o ile to od nas zależy.",
+          "questions": [
+            {
+              "id": "q13",
+              "text": "Czy jest wśród wierzących ktoś, kogo trudno ci kochać? O co chciałbyś w tej sprawie poprosić Boga?"
             }
           ]
         }
@@ -246,11 +305,11 @@
               "ref": "Hbr 10,24-25"
             }
           ],
-          "comment": "Mamy „nie opuszczać wspólnych zebrań” i „pobudzać się nawzajem do miłości i dobrych uczynków”. Spotykanie się nie jest formalnością – to wzajemne zachęcanie, tym ważniejsze, „im bliższy jest dzień” powrotu Pana.",
+          "comment": "„Zwracajmy uwagę jedni na drugich, dążąc do gorliwej miłości i dobrych uczynków. Nie zaniedbujmy również wspólnych zgromadzeń (...) ale zachęcajmy się wzajemnie”. Autor tłumaczy, po co się spotykać: Jezus otworzył nam drogę do Boga (Hbr 10,19-22), jesteśmy jedną rodziną, potrzebujemy wzajemnej zachęty, a „zbliża się dzień” Jego powrotu. Spotkanie nie jest formalnością ani obowiązkiem do odhaczenia – ma być miejscem, gdzie ktoś zauważy, że jest ci ciężko, i gdzie ty możesz zauważyć innych. Nie zawsze tak bywa; dlatego autor nie prosi o samą obecność, lecz o uwagę: „Zwracajmy uwagę jedni na drugich”.",
           "questions": [
             {
-              "id": "q9",
-              "text": "Co tracisz, gdy odcinasz się od wspólnoty wierzących – i co zyskujesz, gdy w niej trwasz?"
+              "id": "q14",
+              "text": "Co tracisz, gdy z wiarą zostajesz sam – i czego najbardziej potrzebowałbyś od wspólnoty wierzących?"
             }
           ]
         },
@@ -264,10 +323,10 @@
               "ref": "Dz 2,42-47"
             }
           ],
-          "comment": "Pierwsi chrześcijanie trwali „w nauce apostołów, we wspólnocie, w łamaniu chleba i w modlitwach”, dzieląc się tym, co mieli. To obraz żywej, praktycznej wspólnoty, a nie samej teorii.",
+          "comment": "Pierwsi chrześcijanie „trwali (...) w nauce apostołów i we wspólnocie, w łamaniu chleba i na modlitwach”. Dzielili się dobrami – „rozdzielali je każdemu według potrzeby” – i jedli razem „z radością i prostotą serca”. Nikt ich do tego nie zmuszał (Dz 5,4). To był owoc spotkania z żywym Jezusem. I to nie oni powiększali swoje grono – „Pan dołączał do nich codziennie tych, którzy dostępowali zbawienia”. To Bóg dodaje ludzi do swojej rodziny.",
           "questions": [
             {
-              "id": "q10",
+              "id": "q15",
               "text": "Który element życia pierwszego Kościoła (nauka, wspólnota, łamanie chleba, modlitwa) najbardziej chciałbyś zobaczyć dziś?"
             }
           ]
@@ -278,7 +337,7 @@
           "id": "n5",
           "noteType": "term",
           "label": "„wspólnota” to współudział i dzielenie się (koinonia)",
-          "content": "Greckie *koinonia* (Dz 2,42) znaczy więcej niż „towarzystwo”: to „współudział, wspólne posiadanie, dzielenie się”. Stąd pierwsi chrześcijanie nie tylko spotykali się, lecz „mieli wszystko wspólne” i dzielili się dobrami (Dz 2,44-45). *Koinonia* obejmuje wspólnotę wiary, modlitwy, stołu („łamanie chleba”) i życia codziennego. To wzorzec wspólnoty, która jest realnym dzieleniem życia, nie tylko cotygodniowym spotkaniem.",
+          "content": "Greckie *koinonia* (Dz 2,42) znaczy więcej niż „towarzystwo”: to „współudział, wspólne posiadanie, dzielenie się”. Tym samym słowem Nowy Testament opisuje więź z Bogiem – „My zaś trwamy we wspólnocie z Ojcem i Jego Synem” (1 J 1,3) – i udział w Wieczerzy: „Kielich błogosławieństwa, który błogosławimy, czy nie jest wspólnotą Krwi Chrystusa?” (1 Kor 10,16). Wspólnota z Chrystusem i wspólnota ze sobą nawzajem idą razem. Dlatego pierwsi chrześcijanie nie tylko się spotykali, ale „wszystko mieli wspólne” (Dz 2,44). *Koinonia* to wspólnota wiary, modlitwy, stołu i codziennego życia – dzielenie się nim, a nie tylko cotygodniowe spotkanie.",
           "original": [
             {
               "lang": "grc",
@@ -297,11 +356,11 @@
               "ref": "Ga 6,2"
             }
           ],
-          "comment": "„Jedni drugich ciężary noście” – wspólnota to miejsce, gdzie ciężary się dzieli, a nie dźwiga samotnie. W ten sposób „wypełniamy prawo Chrystusa”.",
+          "comment": "Noszenie cudzych ciężarów Paweł nazywa wypełnianiem „prawa Chrystusa”. Wcześniej w tym liście podpowiada, o jakie prawo chodzi: „Całe bowiem Prawo wypełnia się w tym jednym nakazie: Będziesz miłował swego bliźniego, jak siebie samego” (Ga 5,14) – to echo „nowego przykazania” Jezusa (J 13,34). Wspólnota to miejsce, gdzie ciężaru nie dźwiga się samotnie – i gdzie wolno przyznać, że jest ponad siły.",
           "questions": [
             {
-              "id": "q11",
-              "text": "Jakie „brzemię” niesiesz teraz sam, którym mógłbyś podzielić się we wspólnocie?"
+              "id": "q16",
+              "text": "Jaki ciężar niesiesz teraz sam? Komu z wierzących mógłbyś o nim powiedzieć?"
             }
           ]
         },
@@ -315,11 +374,29 @@
               "ref": "Ef 4,11-13"
             }
           ],
-          "comment": "Bóg daje wspólnocie różne dary i posługi, „aby przygotować świętych do dzieła posługiwania” i by ciało „dochodziło do dojrzałości”. Wzrost duchowy dokonuje się we wspólnocie, nie w izolacji.",
+          "comment": "Chrystus daje wspólnocie różne posługi, „aby uzdolnić świętych do wykonywania dzieła służby, do budowania Ciała Chrystusa”. Służyć ma cały lud, a nie tylko ci, którzy prowadzą. Celem jest dojrzałość: „aż wszyscy dojdziemy do jedności wiary i poznania Syna Bożego”. Do dojrzałości dochodzi się razem, nie w pojedynkę. (Dary duchowe rozwija studium 20.)",
           "questions": [
             {
-              "id": "q12",
+              "id": "q17",
               "text": "Jaki dar lub zdolność mógłbyś wnieść, by służyć innym w Bożej rodzinie?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u22",
+          "passage": [
+            {
+              "osis": "Mark.10.29-30",
+              "ref": "Mk 10,29-30"
+            }
+          ],
+          "comment": "Piotr mówi: „Oto my zostawiliśmy wszystko i poszliśmy za Tobą” (Mk 10,28). Jezus obiecuje, że kto „ze względu na Mnie i na Ewangelię opuścił dom, braci, siostry, matkę, ojca, dzieci lub pola”, otrzyma „już teraz, w tym czasie, stokrotnie więcej domów, braci, sióstr, ojców, matek, dzieci i pól, wśród prześladowań”. Ta obietnica spełnia się w Bożej rodzinie. Kto stracił bliskich przez swoją wiarę albo jest samotny z innych powodów, ma w niej znaleźć dom: „Bóg daje dom opuszczonym” (Ps 68,7) – i chce to robić także przez nas (o samotności – studium 32).",
+          "questions": [
+            {
+              "id": "q18",
+              "text": "Komu w twojej wspólnocie możesz stać się bratem, siostrą, matką albo ojcem?"
             }
           ]
         }
@@ -327,41 +404,8 @@
     },
     {
       "id": "s4",
-      "heading": "Wieczerza Pańska: pamiątka i obrzęd pokory",
+      "heading": "Jezus, który umywa nogi",
       "items": [
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u13",
-          "passage": [
-            {
-              "osis": "Luke.22.19-20",
-              "ref": "Łk 22,19-20"
-            }
-          ],
-          "comment": "Jezus ustanawia Wieczerzę słowami „to czyńcie na moją pamiątkę”. Chleb i kielich wskazują na Jego złamane ciało i przelaną krew – to pamiątka Jego ofiary, a nie jej powtórzenie.",
-          "questions": [
-            {
-              "id": "q13",
-              "text": "Co znaczy uczestniczyć w Wieczerzy jako w „pamiątce” – czego ona ma w tobie nie pozwolić zapomnieć?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n6",
-          "noteType": "term",
-          "label": "„pamiątka” (anamnesis) w Łk 22,19",
-          "content": "Greckie *anamnesis* („wspomnienie, przypomnienie”) wskazuje na żywe przywołanie wydarzenia z przeszłości, nie na jego ponowne dokonanie. „To czyńcie na moją *anamnesis*” znaczy: czyńcie to, by pamiętać i nosić w sercu ofiarę złożoną „raz na zawsze”. To podstawa rozumienia Wieczerzy jako pamiątki, a nie powtarzanej ofiary.",
-          "original": [
-            {
-              "lang": "grc",
-              "text": "ἀνάμνησις",
-              "translit": "anamnesis"
-            }
-          ]
-        },
         {
           "type": "passage",
           "level": "base",
@@ -372,21 +416,31 @@
               "ref": "J 13,1-5"
             }
           ],
-          "comment": "Przed Wieczerzą Jezus umywa uczniom nogi – czynność niewolnika. Ten obrzęd pokory poprzedza Wieczerzę i nadaje jej ton: spotkanie z Bogiem, który służy.",
+          "comment": "„Umiłował swoich w świecie, i to umiłował ich do końca” – greckie „do końca” znaczy także „całkowicie, do granic”. Nikt nie podjął się umycia nóg. Było to zajęcie sługi, a uczniowie potrafili tego wieczoru spierać się o to, „kto z nich ma uchodzić za ważniejszego” (Łk 22,24). I oto „podczas wieczerzy” Jezus „wstał od stołu, złożył szaty” i zaczął myć im nogi. Wśród nich był Judasz, w którego sercu „diabeł wzniecił zamiar, aby Go wydać”, i Piotr, który miał się Go zaprzeć. Jezus nie omija żadnego z nich.",
           "questions": [
             {
-              "id": "q14",
+              "id": "q19",
               "text": "Co czujesz na myśl o Bogu, który klęka, by umyć nogi tym, którzy mieli Go zawieść?"
             }
           ]
         },
         {
-          "type": "note",
-          "level": "advanced",
-          "id": "n7",
-          "noteType": "worship",
-          "label": "umywanie nóg jako obrzęd (J 13,14-15)",
-          "content": "Jezus nie tylko umył uczniom nogi, ale wprost polecił: „i wy powinniście jedni drugim umywać nogi… dałem wam przykład”. Wiele wspólnot chrześcijańskich praktykuje umywanie nóg jako obrzęd pokory poprzedzający Wieczerzę Pańską – dosłowne wypełnienie polecenia Jezusa i przygotowanie serca przez pojednanie i służbę. To przypomnienie, że do stołu Pańskiego przystępuje się w postawie pokory, nie wyższości."
+          "type": "passage",
+          "level": "extended",
+          "id": "u23",
+          "passage": [
+            {
+              "osis": "John.13.6-10",
+              "ref": "J 13,6-10"
+            }
+          ],
+          "comment": "Piotr się broni: „O nie, nie będziesz nigdy mył moich nóg”. Bywa, że trudniej przyjąć czyjąś posługę, niż samemu usłużyć – zwłaszcza gdy klęka przed nami Pan. Jezus odpowiada: „Jeśli cię nie umyję, nie będziesz miał udziału ze Mną”. Chodzi o więź. Kto nie pozwala Jezusowi się oczyścić, nie może być z Nim blisko. A gdy Piotr chce już całej kąpieli, Jezus mówi: „Wykąpany nie ma potrzeby się umyć, chyba że nogi, bo cały jest czysty”. Kto oddał życie Jezusowi, nie zaczyna wszystkiego od nowa po każdym upadku – potrzebuje, by Jezus obmył z niego kurz drogi.",
+          "questions": [
+            {
+              "id": "q20",
+              "text": "Przed czym się bronisz, gdy Jezus chce ci usłużyć – przebaczyć, oczyścić, podnieść?"
+            }
+          ]
         },
         {
           "type": "passage",
@@ -398,11 +452,94 @@
               "ref": "J 13,14-17"
             }
           ],
-          "comment": "„Jeśli Ja umyłem wam nogi… i wy powinniście jedni drugim umywać nogi”. Jezus zostawia wzór wzajemnej, pokornej służby – i obiecuje błogosławieństwo tym, którzy go naśladują.",
+          "comment": "„Jeśli więc Ja, Pan i Nauczyciel, umyłem wam nogi, to i wy powinniście sobie nawzajem umywać nogi. Dałem wam przykład”. Jezus zostawia uczniom nie tylko naukę o pokorze, ale i gest do powtarzania. Dlatego przed Wieczerzą Pańską umywamy sobie nawzajem nogi. Kto klęka przed bratem albo siostrą z miską wody, nie może jednocześnie patrzeć na nich z góry. A obietnica brzmi: „Szczęśliwi jesteście, jeśli to wiecie i tak postępujecie”.",
           "questions": [
             {
-              "id": "q15",
-              "text": "Jak obrzęd umywania nóg przekłada się na konkretną, codzienną służbę wobec innych?"
+              "id": "q21",
+              "text": "Komu i w jaki sposób mógłbyś dziś „umyć nogi” – usłużyć tak, jak Jezus usłużył tobie?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n7",
+          "noteType": "worship",
+          "label": "Umywanie nóg: obrzęd pokory i odnowionego oczyszczenia",
+          "content": "Jezus nie tylko umył uczniom nogi, ale polecił: „to i wy powinniście sobie nawzajem umywać nogi. Dałem wam przykład” (J 13,14-15). Dlatego obchodzimy umywanie nóg jako obrzęd, którym przygotowujemy się do Wieczerzy Pańskiej. Ma on trzy znaczenia. Po pierwsze, pokora i służba: każdy klęka przed kimś i sam pozwala sobie usłużyć. Po drugie, odnowione oczyszczenie: według J 13,10 ten, kto jest „wykąpany” – kto oddał życie Jezusowi i przyjął chrzest (studium 14) – nie potrzebuje chrztu ponownie, ale wciąż potrzebuje, by Jezus obmywał z niego kurz drogi. Obrzęd przypomina, że Bóg „oczyści nas z wszelkiej nieprawości”, gdy wyznajemy Mu grzechy (1 J 1,9). Po trzecie, pojednanie: przed wspólnym stołem wyjaśniamy to, co nas dzieli (Mt 5,23-24). Słowa „ale nie wszyscy” (J 13,10-11) przypominają jednak, że sam obrzęd nikogo nie oczyszcza – oczyszcza Jezus, gdy serce się przed Nim otwiera."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "heading": "Wieczerza Pańska: przy jednym stole",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u13",
+          "passage": [
+            {
+              "osis": "Luke.22.19-20",
+              "ref": "Łk 22,19-20"
+            }
+          ],
+          "comment": "Jezus mówi uczniom: „Bardzo pragnąłem spożyć tę wieczerzę paschalną z wami, zanim będę cierpiał” (Łk 22,15). Potem bierze chleb i kielich: „To jest Moje ciało, które za was będzie wydane. To czyńcie na Moją pamiątkę” i „Ten kielich to Nowe Przymierze w Mojej krwi”. Chleb i kielich wskazują na Jego ciało i krew oddane za nas. To pamiątka ofiary, która dokonała się raz i której niczego nie brakuje. Przy tym stole nie składamy Bogu ofiary za grzechy, tylko z wdzięcznością przyjmujemy to, co Jezus dał za nas. Ale pamiątka to więcej niż wspomnienie. Przymierze to więź, a przy stole spotykamy Tego, który ją zawarł.",
+          "questions": [
+            {
+              "id": "q22",
+              "text": "Co znaczy dla ciebie, że Jezus czekał na tę wieczerzę z uczniami – i że do swojego stołu zaprasza także ciebie?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n6",
+          "noteType": "term",
+          "label": "„pamiątka” (anamnesis) w Łk 22,19",
+          "content": "Greckie *anamnesis* („wspomnienie, przypomnienie”) to coś więcej niż myślenie o przeszłości. W Biblii pamiętać znaczy przywołać wydarzenie tak, by kształtowało życie dziś – jak Izraelici, którym Bóg powiedział o dniu wyjścia z Egiptu: „ten dzień będzie dla was pamiątką” (Wj 12,14). „To czyńcie na Moją pamiątkę” znaczy więc: czyńcie to, by nosić w sercu ofiarę złożoną „raz na zawsze” (Hbr 10,10) i z niej żyć. Ta ofiara już się dokonała i niczego jej nie brakuje – dlatego Wieczerza jest jej pamiątką, a nie ofiarą. To samo słowo wraca w Hbr 10,3. Przez dawne ofiary „corocznie wspomina się grzechy”. Jezus zostawia inną pamiątkę – nie grzechów, lecz siebie; o grzechach Bóg mówi: „nie będę już pamiętał” (Hbr 10,17). A ponieważ Jezus żyje, w tym wspomnieniu spotykamy Jego samego, obecnego przez Ducha Świętego.",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "ἀνάμνησις",
+              "translit": "anamnesis"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u24",
+          "passage": [
+            {
+              "osis": "1Cor.10.16-17",
+              "ref": "1 Kor 10,16-17"
+            }
+          ],
+          "comment": "„Kielich błogosławieństwa, który błogosławimy, czy nie jest wspólnotą Krwi Chrystusa? Chleb, który łamiemy, czy nie jest wspólnotą Ciała Chrystusa?” Przy stole Pana mamy udział w tym, co Jezus dla nas zrobił – i należymy do siebie nawzajem: „Ponieważ jeden jest chleb, my, liczni, jesteśmy jednym ciałem”. Wieczerza łączy dwie więzi: z Chrystusem oraz z siostrami i braćmi, z którymi łamiemy chleb.",
+          "questions": [
+            {
+              "id": "q23",
+              "text": "Co zmienia myśl, że przy Wieczerzy jesz z jednego chleba z ludźmi, z którymi czasem trudno ci się porozumieć?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u25",
+          "passage": [
+            {
+              "osis": "1Cor.11.26",
+              "ref": "1 Kor 11,26"
+            }
+          ],
+          "comment": "Paweł przekazuje Koryntianom te same słowa Jezusa (1 Kor 11,23-25) i dodaje: „Ile razy bowiem spożywacie ten chleb i pijecie kielich, śmierć Pana głosicie, aż przyjdzie”. Wieczerza patrzy więc w trzy strony: wstecz – na krzyż; wokół – na Chrystusa obecnego wśród swoich i na tych, z którymi siedzimy przy stole; i naprzód – na dzień, w którym Jezus znów będzie pił z uczniami „w Królestwie Mojego Ojca” (Mt 26,29; studium 11).",
+          "questions": [
+            {
+              "id": "q24",
+              "text": "Co znaczy dla ciebie, że każda Wieczerza jest także zapowiedzią powrotu Jezusa?"
             }
           ]
         },
@@ -416,33 +553,41 @@
               "ref": "1 Kor 11,27-29"
             }
           ],
-          "comment": "Paweł wzywa, by przystępować do Wieczerzy po „zbadaniu samego siebie” – w postawie szczerości i pojednania, nie „niegodnie”. To zaproszenie do refleksji, nie do lęku.",
+          "comment": "Te słowa wielu odstraszają od stołu Pańskiego: „kto spożywa chleb i pije kielich Pana niegodnie, dopuszcza się grzechu przeciw Ciału i Krwi Pana”. Ale Paweł nie pyta, kto jest dość dobry – nikt nie jest. W Koryncie przy Wieczerzy „jeden jest głodny, a drugi pijany” (1 Kor 11,21). Każdy jadł to, co sam przyniósł, nie czekając na innych, a ci, którzy nic nie mieli, siedzieli głodni. Paweł pyta: „czy chcecie znieważać Kościół Boży i upokarzać tych, którzy nic nie mają?” (1 Kor 11,22). „Niegodnie” znaczy więc: w sposób, który przeczy temu, co Wieczerza głosi, a „nie zważając na Ciało” – zapominając, czyje ciało zostało za nas wydane, i nie widząc Jego ciała w ludziach przy stole (1 Kor 10,17). Stąd wezwanie: „Niech więc człowiek bada samego siebie” – swoją więź z Jezusem i z ludźmi – „i wtedy spożywa”. Nawet twarde słowo o „potępieniu” Paweł zaraz wyjaśnia. Gdy Pan nas sądzi, karci nas po to, „abyśmy nie zostali potępieni wraz ze światem” (1 Kor 11,32) – upomina, żeby ocalić, a nie odrzucić. Badanie ma prowadzić do stołu, nie od niego.",
           "questions": [
             {
-              "id": "q16",
-              "text": "Co warto „rozsądzić” w sobie przed przystąpieniem do Wieczerzy Pańskiej?"
+              "id": "q25",
+              "text": "Co warto zbadać w sobie przed przystąpieniem do Wieczerzy Pańskiej – w więzi z Bogiem i z ludźmi?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
+          "id": "n9",
+          "noteType": "worship",
+          "label": "Jak obchodzimy Wieczerzę Pańską",
+          "content": "Do stołu Pańskiego zapraszamy wszystkich, którzy wierzą w Jezusa i oddali Mu życie – nie tylko członków naszej wspólnoty. Dzieci towarzyszą dorosłym i uczą się, patrząc; same przystępują zwykle wtedy, gdy przyjmą chrzest. Wieczerzę poprzedza umywanie nóg. Używamy chleba przaśnego, czyli bez zakwasu, i niesfermentowanego soku z winogron. Jezus nazywa zawartość kielicha „owocem winnego krzewu” (Mt 26,29), a zakwas – wraz z fermentacją – bywa w Biblii obrazem zepsucia: „Usuńcie stary kwas (...) Chrystus przecież został zabity w ofierze jako nasza Pascha” (1 Kor 5,7). Czysty chleb i czysty owoc winorośli dobrze oddają bezgrzeszną ofiarę Jezusa. Przygotowaniem jest modlitwa, szczere spojrzenie na siebie i pojednanie z tymi, z którymi coś nas dzieli. Kto nie jest pewien, czy może przystąpić, niech pamięta, że stół należy do Pana, a On zaprasza grzeszników, którzy szukają Jego przebaczenia."
+        },
+        {
+          "type": "note",
+          "level": "extended",
           "id": "n8",
           "noteType": "background",
-          "label": "Wieczerza jako pamiątka wobec mszy i transsubstancjacji",
-          "content": "Pytanie wrażliwe: czy w Wieczerzy chleb i wino stają się dosłownie ciałem i krwią Chrystusa (transsubstancjacja), a obrzęd jest ponowieniem ofiary (msza)? Pismo przedstawia Wieczerzę jako „pamiątkę” (Łk 22,19 – *anamnesis*) i „zwiastowanie śmierci Pańskiej, aż przyjdzie” (1 Kor 11,24-26), a nie jako powtarzaną ofiarę. List do Hebrajczyków podkreśla, że ofiara Chrystusa była jednorazowa i wystarczająca: „raz na zawsze” (Hbr 10,10), „jedną ofiarą uczynił na zawsze doskonałymi” (Hbr 10,14). Skoro dokonała się „raz na zawsze”, nie potrzebuje powtarzania. Elementy Wieczerzy pozostają znakami wskazującymi na Chrystusa. Krytyka dotyczy nauczania i obrzędu, nigdy ludzi, którzy w dobrej wierze czczą Boga – miarą jest Pismo (Iz 8,20).",
+          "label": "Wieczerza wobec nauki o mszy i przeistoczeniu",
+          "content": "Pragnienie, by przy stole Pańskim spotkać samego Jezusa, a nie tylko Go wspominać, jest dobre – i Pismo je spełnia. Pytanie brzmi, w jaki sposób On jest obecny i co się przy tym stole dzieje. Nauka o mszy nie mówi o nowej ofierze ani o ponownej śmierci Chrystusa. Mówi, że msza uobecnia jedyną ofiarę krzyża i sama jest prawdziwą ofiarą, składaną Bogu za grzechy żywych i zmarłych, a chleb i wino stają się w swojej istocie ciałem i krwią Chrystusa, zachowując tylko zewnętrzne cechy chleba i wina (przeistoczenie). Powołuje się na słowa „To jest Moje ciało” i na J 6,54: „Kto spożywa Moje ciało i pije Moją krew, ma życie wieczne, a Ja go wskrzeszę w dniu ostatecznym”. Jezus mówi jednak „To jest Moje ciało”, siedząc z uczniami przy stole w swoim ciele – podobnie jak mówi „Ja jestem bramą” (J 10,9). Po słowach nad kielichem nazywa jego zawartość „owocem winnego krzewu” (Mt 26,29), a Paweł po słowach ustanowienia pisze dalej o „tym chlebie” (1 Kor 11,26). W J 6 tę samą obietnicę Jezus daje wcześniej, w tej samej mowie, temu, kto wierzy: „aby każdy, kto widzi Syna i wierzy w Niego, miał życie wieczne, a Ja go wskrzeszę w dniu ostatecznym” (J 6,40). Spożywać Jego ciało znaczy więc przyjść do Niego i Mu zaufać (J 6,35), a gdy uczniowie się gorszą, sam wyjaśnia: „Duch jest tym, który ożywia, ciało nic nie pomaga. Słowa, które wam powiedziałem, są duchem i życiem” (J 6,63). Także ofiara jest dziełem zakończonym. Jezus złożył ją „raz na zawsze” (Hbr 10,10), a „gdy złożył jedną ofiarę za grzechy, na zawsze zasiadł po prawicy Boga” (Hbr 10,12). „Gdzie zaś jest odpuszczenie grzechów, tam nie potrzeba już składać za nie ofiary” (Hbr 10,18). Przy stole Pańskim nie składamy więc Bogu ofiary za grzechy, lecz z dziękczynieniem przyjmujemy to, co Jezus ofiarował za nas. A On jest przy tym naprawdę obecny: przez Ducha, pośród swoich – „Gdzie bowiem dwóch albo trzech gromadzi się w Moje imię, tam jestem pośród nich” (Mt 18,20). Wieczerza jest pamiątką i spotkaniem, a nie ofiarą. Miarą jest Pismo (Iz 8,20).",
           "questions": [
             {
-              "id": "q19",
-              "text": "Jeśli ofiara Chrystusa była „raz na zawsze” (Hbr 10,10.14), co to mówi o tym, czym Wieczerza jest, a czym nie jest?"
+              "id": "q26",
+              "text": "Jeśli ofiara Chrystusa została złożona „raz na zawsze” (Hbr 10,10), co to mówi o tym, czym Wieczerza jest, a czym nie jest?"
             }
           ]
         }
       ]
     },
     {
-      "id": "s5",
-      "heading": "Królestwo Boże tu i teraz",
+      "id": "s6",
+      "heading": "Królestwo, które przyszło z Jezusem",
       "items": [
         {
           "type": "passage",
@@ -454,11 +599,11 @@
               "ref": "Łk 17,20-21"
             }
           ],
-          "comment": "„Królestwo Boże jest pośród was” – nie jest tylko przyszłą rzeczywistością. Wspólnota Bożej rodziny jest miejscem, w którym to Królestwo już się urzeczywistnia na ziemi.",
+          "comment": "Faryzeusze pytają, „kiedy przyjdzie Królestwo Boga”, i wypatrują znaków. Jezus odpowiada: „Królestwo Boga jest pośród was”. Król stał przed nimi, a oni Go nie rozpoznali. Królestwo przyszło wraz z Jezusem i jest tam, gdzie ludzie przyjmują Jego panowanie – także w Jego rodzinie. Kościoła nie należy jednak utożsamiać z Królestwem. Dziś Bóg króluje łaską, a pełnię Jego Królestwa zobaczymy, gdy Jezus wróci w chwale (studium 11 i 28).",
           "questions": [
             {
-              "id": "q17",
-              "text": "Gdzie w życiu Bożej rodziny widać, że „Królestwo Boże jest pośród” ludzi już teraz?"
+              "id": "q27",
+              "text": "Król stał pośród nich, a oni Go nie rozpoznali. Po czym ty rozpoznajesz, że Jezus jest blisko?"
             }
           ]
         },
@@ -472,11 +617,11 @@
               "ref": "Mt 5,13-16"
             }
           ],
-          "comment": "Wspólnota jest „solą ziemi” i „światłem świata” – ma wpływać na otoczenie, nie zamykać się w sobie. Królestwo widać po tym, że „dobre uczynki” prowadzą ludzi do uwielbienia Boga.",
+          "comment": "„Wy jesteście solą ziemi. (...) Wy jesteście światłością świata”. Jezus mówi to do grupy uczniów, a nie do pojedynczego bohatera wiary. Lampę stawia się na świeczniku, „by dawała światło wszystkim domownikom” – Boża rodzina nie istnieje dla siebie. Ludzie mają widzieć „wasze dobre uczynki” i oddawać „chwałę waszemu Ojcu w niebie”. Wspólnota, która kocha, prowadzi innych do Ojca.",
           "questions": [
             {
-              "id": "q18",
-              "text": "Jak twoja wspólnota mogłaby być bardziej „światłem” dla otoczenia, a nie tylko miejscem dla „swoich”?"
+              "id": "q28",
+              "text": "Jak twoja wspólnota mogłaby być bardziej „światłością” dla otoczenia, a nie tylko miejscem dla „swoich”?"
             }
           ]
         }
@@ -484,13 +629,14 @@
     }
   ],
   "application": {
-    "text": "Kościół to nie budynek, do którego się chodzi, lecz rodzina, do której się należy – ciało Chrystusa, w którym nikt nie jest zbędny i nikt nie wystarcza sam sobie. Jego jedność nie polega na podległości ludzkiej władzy, lecz na wspólnym trzymaniu się jednej Głowy – Chrystusa. We wspólnocie dzielimy ciężary, wzrastamy i nawzajem się wspieramy. Wieczerza Pańska przypomina nam ofiarę Jezusa złożoną „raz na zawsze”, a poprzedzający ją obrzęd pokory uczy, że nasz Bóg jest Tym, który służy. To wszystko jest już dziś przejawem Królestwa Bożego pośród nas.",
-    "challenge": "W tym tygodniu zrób jeden konkretny krok ku wspólnocie: odezwij się do kogoś z Bożej rodziny, zaproponuj pomoc w niesieniu „brzemienia” albo zaangażuj się w jedną posługę. Jeśli będziesz uczestniczyć w Wieczerzy Pańskiej, przygotuj się przez chwilę szczerej refleksji i pojednania (1 Kor 11,28) i potraktuj obrzęd pokory jako wzór służby na resztę tygodnia."
+    "text": "Kościół to nie budynek, do którego się chodzi, lecz rodzina, do której zaprasza cię Ojciec – ludzie, którzy byli daleko, a przez Jezusa znaleźli się blisko. Wspólnota z Bogiem tworzy wspólnotę ludzi: ciało Chrystusa, w którym nikt nie jest zbędny i nikt nie wystarcza sam sobie. Jedność tego ciała wyrasta z więzi z jedną Głową i z miłości, po której wszyscy mają poznać uczniów Jezusa. Ludzie w Bożej rodzinie bywają trudni i potrafią zranić – ale Jezus umył nogi także tym, którzy Go zawiedli, a przy swoim stole posadził i Piotra, i Judasza. Przy Wieczerzy spotykamy Go jako Tego, który służy, który oddał się za nas „raz na zawsze” (Hbr 10,10) i który wróci, by znów zasiąść z nami do stołu.",
+    "challenge": "Zrób jeden konkretny krok ku Bożej rodzinie. Jeśli masz już wspólnotę, odezwij się do kogoś, kogo dawno w niej nie było, zaproponuj pomoc w niesieniu czyjegoś ciężaru albo podziel się swoim. Jeśli jeszcze jej nie masz, poproś Boga, by pokazał ci ludzi, z którymi możesz czytać Biblię i modlić się, i odezwij się do jednej wierzącej osoby, której ufasz. Jeśli ktoś we wspólnocie cię zranił, powiedz o tym najpierw Bogu i poproś, by pokazał ci pierwszy krok – czasem będzie nim rozmowa z tą osobą, a czasem z kimś zaufanym (studium 30). A gdy będziesz przy Wieczerzy Pańskiej, przyjdź jak zaproszony gość. Podziękuj Jezusowi za to, co dla ciebie zrobił, i wyjaśnij wcześniej to, co dzieli cię z bratem albo siostrą."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Ciekawostki PRO (8) rozłożone w sekcjach, przy tekstach, których dotyczą (nie na końcu). Źródła tła doktrynalnego: `books/_txt/00114 The Church`, `00115 The Ordinances Baptism Foot Washing and Lord s Supper` (handbook ADS). Add-on PRO (II/6-D2) zrealizowany jako nota n8 (Wieczerza pamiątka vs msza/transsubstancjacja; Hbr 10,10-14). Add-on II/6-D1 „Jak rozpoznawać Bożą wolę\" świadomie odłożony do modułu V (zgodnie z myślą kluczową) recenzent niech zdecyduje, czy dodać krótki odsyłacz. Formy oryginalne (PRO) do weryfikacji u recenzenta: `ἐκκλησία`, `σῶμα`, `κοινωνία`, `ἀνάμνησις` potwierdzić zapis i transliterację. Akcent ADS: jedność jako posłuszeństwo Chrystusowi-Głowie (nie ziemskiej władzy); Wieczerza jako pamiątka; umywanie nóg jako obrzęd pokory; krytyka nauczania, nie ludzi recenzent niech potwierdzi ton. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu; Handbook), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

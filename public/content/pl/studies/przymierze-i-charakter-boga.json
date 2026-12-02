@@ -5,23 +5,24 @@
   "category": "basic_systematic",
   "seriesId": "zycie-w-przymierzu",
   "order": 15,
-  "summary": "Bóg od stworzenia wiąże się z człowiekiem przymierzem; gdy upadamy, szuka nas i ponawia obietnicę – bo zawsze dotrzymuje słowa. Tu odsłania się serce wielkiego boju: czy Bogu można zaufać. Krew Jezusa to nowe przymierze, a Dekalog to objawienie charakteru Boga, nie legalizm.",
+  "summary": "Bóg od początku pragnie więzi z człowiekiem i wiąże się z nim przymierzem – a to On pierwszy się zobowiązuje: wobec Noego, Abrahama i Izraela. Gdy ludzie zrywają tę więź, Bóg ich szuka i odnawia obietnicę. Tu odsłania się serce wielkiego boju: czy Bogu można wierzyć na słowo. Odpowiedzią jest nowe przymierze we krwi Jezusa, oparte na Bożych obietnicach, a nie na naszych. Na koniec zobaczymy, że Dekalog to słowa przymierza i portret Boga, który wyzwala – nie lista warunków. Poziom Ekspert: słowa hebrajskie i greckie, tło obrzędów i trudniejsze pytania.",
   "minutes": {
     "base": 45,
-    "extended": 65
+    "extended": 70
   },
   "tags": [
     "przymierze",
     "charakter Boga",
     "wielki bój",
     "zaufanie",
+    "obietnice",
     "Dekalog",
     "krew Jezusa"
   ],
   "sections": [
     {
       "id": "s1",
-      "heading": "Bóg, który wiąże się z człowiekiem",
+      "heading": "Bóg, który pierwszy się zobowiązuje",
       "items": [
         {
           "type": "passage",
@@ -33,11 +34,11 @@
               "ref": "Rdz 1,26-27"
             }
           ],
-          "comment": "Zanim padło pierwsze przykazanie, był akt stworzenia z miłości. Bóg czyni człowieka na swój obraz – zdolnym do relacji, do wolnej odpowiedzi.",
+          "comment": "Biblia nie zaczyna się od przykazania, lecz od daru. Bóg stwarza człowieka na swój obraz – kogoś, z kim może rozmawiać, kto może Go kochać i odpowiedzieć Mu w wolności. Zanim w Biblii padnie słowo „przymierze”, już jest więź. Bóg chce być blisko ludzi, których stworzył.",
           "questions": [
             {
               "id": "q1",
-              "text": "Co zmienia w spojrzeniu na Boże wymagania świadomość, że najpierw był dar stworzenia, a nie żądanie?"
+              "text": "Co zmienia w twoim spojrzeniu na Boga to, że najpierw był dar i więź, a dopiero potem wymagania?"
             }
           ]
         },
@@ -51,7 +52,7 @@
               "ref": "Rdz 9,9-13"
             }
           ],
-          "comment": "Po potopie Bóg zawiera przymierze z Noem i wszelkim stworzeniem. Tęcza to znak, że to Bóg się zobowiązuje – nie człowiek wymusza.",
+          "comment": "Po potopie Bóg zawiera przymierze z Noem, z jego potomstwem i z każdym żywym stworzeniem. Niczego od nich nie żąda w zamian – sam się zobowiązuje: „Nie będzie więcej potopu niszczącego ziemię”. Ten łuk to tęcza – ale hebrajskie słowo oznacza zwykle łuk wojownika. Bóg kładzie swój łuk na obłoku jako znak pokoju, nie groźby. I dodaje, że sam będzie na niego patrzył: „spojrzę na niego, aby przypomnieć sobie wieczne przymierze” (w. 16).",
           "questions": [
             {
               "id": "q2",
@@ -64,19 +65,19 @@
           "level": "advanced",
           "id": "n1",
           "noteType": "term",
-          "label": "„przymierze” (berît)",
-          "content": "Hebrajskie *berît* oznacza wiążące zobowiązanie, często pieczętowane krwią ofiary. W Biblii to zwykle Bóg ustanawia przymierze i bierze na siebie ciężar jego utrzymania – stąd język łaski, nie negocjacji równych stron.",
+          "label": "„przymierze” (berit)",
+          "content": "Hebrajskie *berit* to uroczyste zobowiązanie, które wiąże dwie strony. Biblia mówi dosłownie, że przymierze się „przecina” (hebr. *karat berit*), bo przy jego zawieraniu rozcinano zwierzęta ofiarne (zob. Rdz 15). Sedno Bożego przymierza wyraża zdanie, które wraca od Księgi Rodzaju aż po Apokalipsę: „Ja będę im Bogiem, oni zaś będą Mi ludem” (Jr 31,33; por. Rdz 17,7-8; Wj 6,7; Ap 21,3). W Księdze Kapłańskiej Bóg dodaje: „Będę przechadzał się wśród was” (Kpł 26,12) – jak niegdyś w ogrodzie Eden (Rdz 3,8). To język więzi, bliższej rodzinie niż umowie handlowej. Prorocy porównują ją do małżeństwa: „Twoim małżonkiem bowiem jest Ten, który cię stworzył” (Iz 54,5), a słowo, które BE w Jr 31,32 oddaje jako „byłem ich władcą”, znaczy po hebrajsku także „byłem ich mężem”. W przymierzach Boga z ludźmi inicjatywa wychodzi od Niego. To On je zawiera, On obiecuje i On dotrzymuje słowa. Człowiek odpowiada zaufaniem i wiernością, ale ciężar przymierza niesie Bóg.",
           "original": [
             {
               "lang": "hbo",
               "text": "בְּרִית",
-              "translit": "berît"
+              "translit": "berit"
             }
           ],
           "questions": [
             {
-              "id": "q20",
-              "text": "Jak zmienia obraz Boga to, że w *berît* zobowiązuje się głównie On, a nie żąda gwarancji od człowieka?"
+              "id": "q3",
+              "text": "Czym różni się więź „Ja będę im Bogiem” od umowy, w której każda strona pilnuje swojego interesu?"
             }
           ]
         },
@@ -90,11 +91,11 @@
               "ref": "Rdz 12,1-3"
             }
           ],
-          "comment": "Przymierze z Abrahamem to nie umowa równych stron – Bóg sam się zobowiązuje błogosławić i przez jednego człowieka dosięgnąć wszystkich narodów.",
+          "comment": "Bóg wzywa Abrama i niemal w każdym zdaniu mówi, co zrobi On sam: „sprawię”, „będę ci błogosławił”, „rozsławię”. Od Abrama oczekuje jednego: zaufać i wyruszyć. A cel sięga dalej niż jedna rodzina: „W tobie będą błogosławione wszystkie plemiona ziemi”. Paweł nazwie te słowa „radosną nowiną”, którą Pismo dało Abrahamowi (Ga 3,8) – Ewangelią na długo przed przyjściem Jezusa.",
           "questions": [
             {
-              "id": "q3",
-              "text": "Co znaczy, że błogosławieństwo dla świata zaczyna się od Bożej inicjatywy, nie od ludzkiej zasługi?"
+              "id": "q4",
+              "text": "Co znaczy dla ciebie, że Bóg zaczyna od obietnicy, a od Abrama oczekuje przede wszystkim zaufania?"
             }
           ]
         },
@@ -108,11 +109,11 @@
               "ref": "Rdz 15,17-18"
             }
           ],
-          "comment": "W starożytnym rytuale obie strony przechodziły między połówkami zwierząt. Tu przechodzi sam Bóg (symbol ognia) – bierze na siebie konsekwencje zerwania.",
+          "comment": "Abram pyta: „Po czym poznam, że ją odziedziczę?” (w. 8). Bóg odpowiada obrzędem, który ludzie tamtych czasów rozumieli bez słów. Zwierzęta rozcinano na połowy, a kto przechodził między nimi, mówił w ten sposób: niech mnie spotka ich los, jeśli złamię słowo (por. Jr 34,18). Abram między połówkami nie przechodzi: „zapadł w głęboki sen” (w. 12). Przechodzi tylko ogień – znak obecności Boga. To Bóg sam ręczy za obietnicę, i to sobą.",
           "questions": [
             {
-              "id": "q4",
-              "text": "Dlaczego to ważne, że w tym obrzędzie zobowiązuje się Bóg, a nie Abraham?"
+              "id": "q5",
+              "text": "Abram zapytał: „Po czym poznam?”. Jaką odpowiedź dostał – i co ona mówi tobie, gdy sam pytasz o Boże obietnice?"
             }
           ]
         },
@@ -120,55 +121,59 @@
           "type": "note",
           "level": "advanced",
           "id": "n2",
-          "noteType": "textual",
-          "label": "przejście Boga między połówkami (Rdz 15)",
-          "content": "W Rdz 15,17 to dymiący piec i ognista pochodnia (symbole obecności Boga) przechodzą między rozciętymi zwierzętami, choć w tym obrzędzie zazwyczaj przechodziły obie strony. Tekst sugeruje, że Bóg jednostronnie bierze na siebie odpowiedzialność za przymierze."
+          "noteType": "background",
+          "label": "Kto poniesie skutki zerwanego przymierza? (Rdz 15 i Ga 3)",
+          "content": "Obrzęd z Rdz 15 zostawia otwarte pytanie: co się stanie, jeśli przymierze z Bogiem złamie człowiek? Co ten obrzęd znaczył dla wiarołomcy, pokazuje Jeremiasz. Ludzi, którzy „rozcięli cielca na dwoje i przeszli pomiędzy jego częściami”, a słowa nie dotrzymali, Bóg wydaje „w ręce ich wrogów” (Jr 34,18-20). A Izrael łamał przymierze wiele razy (Jr 31,32). Paweł odpowiada z perspektywy krzyża: „Chrystus wykupił nas od przekleństwa Prawa, gdyż stał się za nas przekleństwem (...), aby błogosławieństwo Abrahama stało się w Chrystusie Jezusie udziałem pogan” (Ga 3,13-14; por. studium 4). Skutki zerwanego przymierza poniósł Ten, który za nie ręczył – choć zerwał je człowiek. Ogień przechodzący między połówkami nie zapowiada krzyża wprost, ale pokazuje Boga, który bierze ciężar przymierza na siebie."
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u20",
+          "passage": [
+            {
+              "osis": "Exod.19.4-8",
+              "ref": "Wj 19,4-8"
+            }
+          ],
+          "comment": "Pod Synajem Bóg zaczyna od przypomnienia: „nosiłem was na orlich skrzydłach i przyprowadziłem was do siebie”. Celem wyjścia z Egiptu nie była tylko wolność od faraona, ale spotkanie z Bogiem. Lud ma być Jego „szczególną własnością” – kimś cennym dla Niego. Słowo „jeżeli” pada dopiero po wyzwoleniu. Nie jest ceną za ratunek, lecz zaproszeniem, by w tej więzi żyć. Izraelici odpowiadają szczerze i z zapałem: „Uczynimy wszystko, co PAN powiedział”. Jeszcze nie wiedzą, jak szybko ta obietnica się rozsypie (Wj 32).",
+          "questions": [
+            {
+              "id": "q6",
+              "text": "Bóg mówi: „przyprowadziłem was do siebie”. Co zmienia myśl, że celem Bożego ratunku jest bliskość z Nim, a nie tylko wyjście z kłopotów?"
+            }
+          ]
         }
       ]
     },
     {
       "id": "s2",
-      "heading": "Gdy upadamy, Bóg szuka i ponawia przymierze",
+      "heading": "Gdy zrywamy więź, Bóg szuka nas i odnawia przymierze",
       "items": [
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u5",
-          "passage": [
-            {
-              "osis": "Gen.3.8-9",
-              "ref": "Rdz 3,8-9"
-            }
-          ],
-          "comment": "Po upadku to człowiek się chowa, a Bóg woła: „Gdzie jesteś?”. Pierwszy ruch po grzechu należy do Boga, który szuka.",
-          "questions": [
-            {
-              "id": "q5",
-              "text": "Czyim ruchem jest tu poszukiwanie – Boga czy człowieka? Co to mówi o Jego charakterze?"
-            }
-          ]
-        },
         {
           "type": "passage",
           "level": "base",
           "id": "u6",
           "passage": [
             {
+              "osis": "Gen.3.9",
+              "ref": "Rdz 3,9"
+            },
+            {
               "osis": "Gen.3.15",
               "ref": "Rdz 3,15"
             }
           ],
-          "comment": "W samym wyroku Bóg składa pierwszą obietnicę Zbawiciela. Plan ratunku nie jest reakcją spóźnioną – jest gotowy zanim człowiek zdąży zrozumieć skutki.",
+          "comment": "Pierwsi ludzie zerwali więź, ale Bóg jej nie zerwał. Najpierw przychodzi i woła: „Gdzie jesteś?” (studium 4). Potem w słowach do węża – zanim powie kobiecie i mężczyźnie o skutkach grzechu (w. 16-19) – składa obietnicę: „Ustanawiam nieprzyjaźń”. To Bóg postanawia, że wąż nie zatrzyma człowieka na zawsze, a potomek niewiasty zmiażdży mu głowę (studium 3). Przymierza, które widzieliśmy wyżej, prowadzą do spełnienia tej jednej obietnicy w Jezusie.",
           "questions": [
             {
-              "id": "q6",
-              "text": "Co mówi o Bogu to, że obietnicę ratunku daje już w chwili upadku, a nie po latach próby?"
+              "id": "q7",
+              "text": "Co mówi o Bogu to, że obietnicę ratunku daje w chwili upadku – zanim człowiek zdąży cokolwiek naprawić?"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "extended",
+          "level": "base",
           "id": "u7",
           "passage": [
             {
@@ -176,11 +181,11 @@
               "ref": "Wj 34,6-7"
             }
           ],
-          "comment": "Bóg sam ogłasza swoje imię: miłosierny, łaskawy, wierny. To autoportret Boga – taki jest naprawdę.",
+          "comment": "Bóg wyprowadził Izraelitów z niewoli w Egipcie i pod górą Synaj zawarł z nimi przymierze. Lud obiecał: „Spełnimy wszystko, co powiedział PAN” (Wj 24,7) – a po kilku tygodniach odwrócił się od Niego i odlał sobie złotego cielca (Wj 32,8). Mojżesz rozbił tablice przymierza. Bóg mógł zakończyć tę historię. Zamiast tego każe przygotować nowe tablice i sam ogłasza swoje imię: „miłosierny i łaskawy, nieskory do gniewu, bogaty w łaskę i prawdę (...) przebaczający winę, występek i grzech”. Słowo „przebaczać” znaczy tu po hebrajsku dosłownie „podnosić, nieść” – Bóg bierze ciężar grzechu na siebie. Są tu też trudne słowa o karze. Bóg nie udaje, że zła nie ma, a zło rodziców naprawdę rani dzieci i wnuki. Ale porównaj proporcje: „do trzeciego i czwartego pokolenia” – i łaska „dla tysięcy”. Zaraz potem Bóg mówi: „Oto Ja zawieram przymierze” (Wj 34,10). Zerwane przymierze odnawia.",
           "questions": [
             {
-              "id": "q7",
-              "text": "Które z określeń Boga z tego tekstu najbardziej cię zaskakuje albo pociesza?"
+              "id": "q8",
+              "text": "Bóg ogłasza swoje imię zaraz po tym, jak lud Go zawiódł. Co to mówi o tym, jak patrzy na ciebie po twoim upadku?"
             }
           ]
         },
@@ -189,12 +194,33 @@
           "level": "advanced",
           "id": "n8",
           "noteType": "term",
-          "label": "„łaska i wierność” (chesed we-emet)",
-          "content": "W tej autoprezentacji Boga z Wj 34,6 powraca para określeń często tłumaczona jako „łaska i prawda” lub „miłosierdzie i wierność”. *Chesed* to lojalna miłość wierna przymierzu, a *emet* to niezawodność, na której można się oprzeć. Bóg nie zostaje opisany przez moc czy wszechwiedzę, lecz najpierw przez przymierzową wierność – to ona stoi u podstaw zaufania, o które toczy się wielki bój.",
+          "label": "„łaska i prawda” (chesed we-emet)",
+          "content": "W Wj 34,6 pojawia się para słów, którą przekłady oddają jako „łaska i prawda” albo „miłosierdzie i wierność”. *Chesed* to lojalna miłość, wierna przymierzu – miłość, która zostaje, gdy druga strona zawodzi (por. studium 1). *Emet* to niezawodność, na której można się oprzeć; z tego samego rdzenia pochodzi słowo „amen”. Bóg nie przedstawia się najpierw jako potężny czy wszechwiedzący, lecz jako Ten, który wiernie kocha. Słowa z Synaju wracają potem w Biblii wiele razy, w modlitwach i u proroków (Ps 86,15; Jl 2,13; Jon 4,2). Na tej wierności opiera się zaufanie, o które toczy się wielki bój.",
+          "original": [
+            {
+              "lang": "hbo",
+              "text": "חֶסֶד וֶאֱמֶת",
+              "translit": "chesed we-emet"
+            }
+          ],
           "questions": [
             {
-              "id": "q21",
-              "text": "Dlaczego Bóg, ogłaszając swoje imię, na pierwszym miejscu stawia łaskę i wierność, a nie potęgę?"
+              "id": "q9",
+              "text": "Dlaczego Bóg, ogłaszając swoje imię, mówi o miłosierdziu, łasce i wierności, a nie o potędze?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n11",
+          "noteType": "background",
+          "label": "„Do trzeciego i czwartego pokolenia” – czy Bóg karze dzieci za rodziców?",
+          "content": "Dalsza część Wj 34,7 budzi pytania. Pomagają trzy rzeczy. Po pierwsze, w Dekalogu to samo zdanie dotyczy tych, „którzy Mnie nienawidzą” (Wj 20,5) – potomków, którzy idą drogą rodziców. Po drugie, Biblia mówi wprost: „Syn nie poniesie winy ojca” (Ez 18,20) – nikt nie odpowiada przed Bogiem za cudzy grzech (por. studium 4). Zło rodziców zostawia jednak ślady w rodzinie: w wychowaniu, w przykładzie, w ranach, które przechodzą na dzieci i wnuki. Po trzecie, proporcja: trzy, cztery pokolenia wobec łaski „aż do tysięcznego pokolenia” (Wj 20,6). „Nie pozostawiający bez kary” znaczy, że Bóg zła nie lekceważy – naprawdę je osądza. Przebacza, ale nie przymyka oczu na grzech, którego człowiek nie chce porzucić – a Jego łaska sięga nieporównanie dalej niż skutki zła.",
+          "questions": [
+            {
+              "id": "q10",
+              "text": "Gdzie widzisz w swojej rodzinie skutki cudzych wyborów – i co znaczy dla ciebie, że Boża łaska sięga dalej?"
             }
           ]
         },
@@ -204,14 +230,18 @@
           "id": "u8",
           "passage": [
             {
+              "osis": "Hos.11.3-4",
+              "ref": "Oz 11,3-4"
+            },
+            {
               "osis": "Hos.11.8-9",
               "ref": "Oz 11,8-9"
             }
           ],
-          "comment": "Mimo niewierności ludu serce Boga „zadrżało”. Bóg nie kocha jak człowiek – Jego wierność nie zależy od naszej formy.",
+          "comment": "Ozeasz pokazuje przymierze od środka – jak relację ojca z synem. Bóg wspomina: „uczyłem chodzić Efraima, brałem go na swoje ramiona” (Efraim to u Ozeasza inna nazwa Izraela). A Izrael odchodził coraz dalej. Po ludzku sprawa była przesądzona. Ale tu słychać, co dzieje się w sercu Boga: „Moje serce zadrżało, ogarnęło mnie współczucie”. Hebrajskie słowo mówi dosłownie, że serce „się przewraca” – tym samym słowem Biblia opisuje zagładę Sodomy (Rdz 19,25), z którą zginęły wspomniane tu Adma i Seboim (Pwt 29,22). Bóg nie przekreśla ludu, który Go zawiódł, „bo Ja jestem Bogiem, a nie człowiekiem”.",
           "questions": [
             {
-              "id": "q8",
+              "id": "q11",
               "text": "Czym różni się wierność Boga od ludzkiej lojalności, która gaśnie, gdy druga strona zawodzi?"
             }
           ]
@@ -220,7 +250,7 @@
     },
     {
       "id": "s3",
-      "heading": "Serce wielkiego boju: czy Bogu można zaufać",
+      "heading": "Serce wielkiego boju: czy Bogu można wierzyć na słowo",
       "items": [
         {
           "type": "passage",
@@ -228,15 +258,19 @@
           "id": "u9",
           "passage": [
             {
-              "osis": "Gen.3.1-5",
-              "ref": "Rdz 3,1-5"
+              "osis": "Gen.2.16-17",
+              "ref": "Rdz 2,16-17"
+            },
+            {
+              "osis": "Gen.3.4-5",
+              "ref": "Rdz 3,4-5"
             }
           ],
-          "comment": "Pierwsza pokusa to podważenie zaufania: „Czy Bóg naprawdę chce twojego dobra?”. Tu zaczyna się wielki bój – nie o jabłko, lecz o zaufanie do Bożego charakteru.",
+          "comment": "Pierwszy spór w Biblii to spór o to, czyje słowo jest prawdziwe. Boże słowo zaczynało się od hojności: „Z każdego drzewa w ogrodzie możesz jeść”, a ostrzeżenie brzmiało: „umrzesz na pewno”. Wąż odpowiada tymi samymi słowami, tylko z zaprzeczeniem: „Na pewno nie umrzecie” – i sugeruje, że Bóg coś przed ludźmi ukrywa. Tak wielki bój, który zaczął się w niebie (studium 3), wkracza w historię ludzi. Toczy się nie o owoc, lecz o to, czy Bogu można wierzyć na słowo i czy On naprawdę chce naszego dobra.",
           "questions": [
             {
-              "id": "q9",
-              "text": "Jakie kłamstwo o Bogu kryje się w pytaniu węża i jak ono działa do dziś?"
+              "id": "q12",
+              "text": "Bóg mówi jedno, wąż – dokładnie odwrotnie. Która Boża obietnica najłatwiej budzi w tobie wątpliwość i czyje słowo bierze wtedy górę?"
             }
           ]
         },
@@ -246,14 +280,14 @@
           "id": "u10",
           "passage": [
             {
-              "osis": "Num.23.19",
-              "ref": "Lb 23,19"
+              "osis": "Num.23.19-20",
+              "ref": "Lb 23,19-20"
             }
           ],
-          "comment": "Bóg nie jest jak człowiek, by kłamał. Jeśli coś powiedział – wypełni. Na tym opiera się odzyskanie naszego zaufania.",
+          "comment": "Balak, król Moabu, wynajął proroka Balaama, żeby przeklął Izraela. Liczył, że Boże słowo da się kupić albo że Bóg da się nakłonić do zmiany zdania. Balaam musi przyznać: „Bóg nie jest człowiekiem, by kłamał (...) On sam błogosławi – ja tego zmienić nie mogę”. Ludzie zmieniają zdanie pod naciskiem, z lęku albo dla korzyści. Bóg nie. To, co obiecał, wypełni – i nie poprzestał na zapewnieniach. Dotrzymał słowa, choć kosztowało Go to najwięcej. O tym mówi następna część.",
           "questions": [
             {
-              "id": "q10",
+              "id": "q13",
               "text": "Co w twojej historii utrudnia, a co ułatwia uwierzenie, że Bóg dotrzymuje słowa?"
             }
           ]
@@ -263,12 +297,12 @@
           "level": "advanced",
           "id": "n10",
           "noteType": "other",
-          "label": "niezmienność Boga jako fundament zaufania",
-          "content": "Pewność przymierza nie wynika z naszej wytrwałości, lecz z niezmiennego charakteru Boga: skoro On się nie zmienia, nie zmienia się też Jego słowo. Warto podkreślić, że Boże prawo, będące odbiciem tego charakteru, jest równie trwałe jak jego Autor. Dlatego podważanie wiarygodności Boga – sedno wielkiego boju – uderza nie w jakiś przepis, lecz w to, kim Bóg jest.",
+          "label": "Czy Bóg „żałuje”? Niezmienność, która nie jest chłodem",
+          "content": "Biblia mówi jedno i drugie, czasem w tym samym rozdziale. Bóg mówi: „Żałuję, że ustanowiłem Saula królem” (1 Sm 15,11), a dalej Samuel stwierdza, że Bóg „nie będzie kłamał i nie będzie żałował, ponieważ nie jest człowiekiem” (1 Sm 15,29). Hebrajskie *nacham* mówi o poruszeniu serca. Bóg boleje, gdy człowiek od Niego odchodzi (por. Rdz 6,6: „głęboko się zasmucił”), i lituje się, gdy wraca. Saul „odwrócił się” od Boga. Niniwa zawróciła ze złej drogi, a Bóg „zlitował się nad nimi” (Jon 3,10) – po hebrajsku to samo słowo. Zapowiedź zagłady nie okazała się więc pustym słowem. Od początku była ostrzeżeniem i zaproszeniem. Gdy naród „odwróci się od swego zła”, Bóg mówi: „pożałuję nieszczęścia” (Jr 18,8). Zmienia się droga, którą Bóg prowadzi człowieka. Nie zmienia się Jego charakter ani Jego obietnice. „Ja, PAN, się nie zmieniam, dlatego też wy (...) nie zginiecie” (Ml 3,6) – ta niezmienność nie jest chłodem posągu, lecz wiernością, która ratuje i zaprasza: „Powróćcie do Mnie, i Ja też do was powrócę” (Ml 3,7). Dlatego podważanie wiarygodności Boga, sedno wielkiego boju, uderza w to, kim On jest.",
           "questions": [
             {
-              "id": "q22",
-              "text": "Jak świadomość, że Bóg się nie zmienia, wpływa na zaufanie do Jego obietnic w trudnych chwilach?"
+              "id": "q14",
+              "text": "Co daje ci pewność, że Bóg się nie zmienia – i dlaczego to dla ciebie dobra wiadomość?"
             }
           ]
         },
@@ -278,15 +312,15 @@
           "id": "u11",
           "passage": [
             {
-              "osis": "Titus.1.2",
-              "ref": "Tt 1,2"
+              "osis": "Heb.6.17-20",
+              "ref": "Hbr 6,17-20"
             }
           ],
-          "comment": "„Bóg, który nie kłamie”, obiecał życie wieczne przed wiekami. Cała nadzieja stoi na tym, że Jego słowo jest pewne.",
+          "comment": "Bogu wystarczy Jego słowo. A jednak, „chcąc dobitnie pokazać dziedzicom obietnicy niezmienność swojej decyzji”, dodał do obietnicy przysięgę – jak wtedy, gdy powiedział Abrahamowi: „Przysięgam na samego siebie” (Rdz 22,16). Zrobił to dla nas, abyśmy „mieli silną zachętę”. Na obietnicy i przysiędze, „w których jest niemożliwe, żeby Bóg skłamał”, opiera się nasza nadzieja. Jest ona „jakby kotwicą dla duszy”. Trzyma, gdy wszystko inne się chwieje. A trzyma tam, dokąd „jako poprzednik wszedł dla nas Jezus” (w. 20; o świątyni – studium 18). Paweł pisze podobnie o „prawdomównym Bogu”, który obiecał życie wieczne „przed wiekami” (Tt 1,2).",
           "questions": [
             {
-              "id": "q11",
-              "text": "Na czym praktycznie opierasz pewność, że Boża obietnica się spełni?"
+              "id": "q15",
+              "text": "Na czym opierasz pewność, że Boża obietnica się spełni, kiedy uczucia mówią co innego?"
             }
           ]
         }
@@ -299,6 +333,24 @@
         {
           "type": "passage",
           "level": "base",
+          "id": "u13",
+          "passage": [
+            {
+              "osis": "Jer.31.31-34",
+              "ref": "Jr 31,31-34"
+            }
+          ],
+          "comment": "Lud złamał przymierze – a Bóg nie odchodzi, tylko zapowiada „nowe przymierze”. Zwróć uwagę, kto w nim działa: umieszczę, wypiszę, odpuszczę. Wszystko stoi na przebaczeniu: „ponieważ odpuszczę ich winę”. Prawo zostaje to samo – „Moje Prawo” – zmienia się miejsce. Z kamiennych tablic trafia do serca. A cel jest ten sam od początku: „Ja będę im Bogiem, oni zaś będą Mi ludem” i „wszyscy (...) będą Mnie znać”. W Biblii znać Boga to nie tyle wiedzieć coś o Nim, ile żyć z Nim w bliskiej więzi.",
+          "questions": [
+            {
+              "id": "q16",
+              "text": "Czym różni się prawo na kamiennych tablicach od prawa w sercu – i kto sprawia tę zmianę?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
           "id": "u12",
           "passage": [
             {
@@ -306,11 +358,11 @@
               "ref": "Mt 26,27-28"
             }
           ],
-          "comment": "Przy ostatniej wieczerzy Jezus nazywa swoją krew „krwią przymierza” na odpuszczenie grzechów. To, co zapowiadał obrzęd z Abrahamem, wypełnia się w Nim.",
+          "comment": "Przy ostatniej wieczerzy Jezus bierze kielich i mówi: „to jest bowiem Moja krew Przymierza, która za wielu będzie wylana na odpuszczenie grzechów”. Te słowa brzmiały znajomo. Na Synaju Mojżesz pokropił lud krwią i powiedział: „To jest krew przymierza” (Wj 24,8). Teraz krew przymierza to krew samego Jezusa, a obietnica z Jeremiasza – „odpuszczę ich winę” – spełnia się dzięki Jego śmierci. Tak Bóg dotrzymuje słowa danego w Edenie i Abrahamowi: „Chrystus stał się sługą (...) dla ukazania wiarygodności Boga, żeby potwierdzić obietnice dane ojcom” (Rz 15,8). U Łukasza pada wprost nazwa: „Ten kielich to Nowe Przymierze w Mojej krwi” (Łk 22,20).",
           "questions": [
             {
-              "id": "q12",
-              "text": "Co znaczy, że nowe przymierze jest „we krwi” – kto płaci cenę za jego trwałość?"
+              "id": "q17",
+              "text": "Jezus mówi: „Nowe Przymierze w Mojej krwi”. Co mówi ci o Bogu to, że za trwałość przymierza zapłacił Jezus, a nie ty?"
             }
           ]
         },
@@ -319,45 +371,19 @@
           "level": "advanced",
           "id": "n3",
           "noteType": "term",
-          "label": "„nowe przymierze” (kainē diathēkē)",
-          "content": "Greckie *diathēkē* w Mt 26,28 i Hbr 9,15 znaczy zarówno „przymierze”, jak i „testament”. Wskazuje, że przymierze wchodzi w pełną moc przez śmierć Tego, który je ustanawia – stąd związek krwi Jezusa z jego ważnością.",
+          "label": "*diatheke* – przymierze czy testament?",
+          "content": "W Nowym Testamencie przymierze to greckie *diatheke*. W codziennej grece tamtych czasów słowo to oznaczało zwykle testament, ostatnią wolę – stąd tradycyjne nazwy „Stary” i „Nowy Testament”. W Hbr 9,16-17 wiele przekładów, także ten, z którego tu korzystamy, wybiera słowo „testament”: „Testament przecież nabiera mocy po śmierci”. Cały wywód przed tymi zdaniami i po nich dotyczy jednak przymierza, dlatego i je można czytać w ten sposób: przymierze zawierano nad zabitą ofiarą. W obu odczytaniach myśl jest ta sama – przymierze łączy się ze śmiercią. Pierwsze „nie zostało zapoczątkowane bez krwi” (Hbr 9,18; por. Wj 24,8), a nowe potwierdziła śmierć Jezusa, który jest jego „pośrednikiem” (Hbr 9,15).",
           "original": [
             {
               "lang": "grc",
-              "text": "καινὴ διαθήκη",
-              "translit": "kainē diathēkē"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u13",
-          "passage": [
-            {
-              "osis": "Jer.31.31-33",
-              "ref": "Jr 31,31-33"
+              "text": "διαθήκη",
+              "translit": "diatheke"
             }
           ],
-          "comment": "Nowe przymierze to nie nowe przepisy, lecz to samo prawo wpisane w serce. Posłuszeństwo przestaje być przymusem z zewnątrz, staje się pragnieniem.",
           "questions": [
             {
-              "id": "q13",
-              "text": "Czym różni się prawo „na kamieniu” od prawa „w sercu”?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n7",
-          "noteType": "background",
-          "label": "prawo wpisane w serce przez Ducha",
-          "content": "Różnica między starym a nowym przymierzem nie leży w treści prawa (jest ta sama), lecz w miejscu jego zapisu i w rodzaju posłuszeństwa. Stare było „na kamieniu”, na zewnątrz człowieka; nowe Duch wypisuje w sercu i umyśle (Jr 31,33; Ez 36,26-27). Dlatego posłuszeństwo staje się aktem wolnej woli i owocem relacji, a nie legalizmem.",
-          "questions": [
-            {
-              "id": "q23",
-              "text": "Co się zmienia, gdy prawo jest nie tylko znane, ale „napisane” w sercu mocą Ducha?"
+              "id": "q18",
+              "text": "Dlaczego przymierze Boga z ludźmi zostało przypieczętowane śmiercią – i co mówi to o tym, ile Bóg był gotów dla tej więzi oddać?"
             }
           ]
         },
@@ -367,15 +393,29 @@
           "id": "u14",
           "passage": [
             {
-              "osis": "Heb.9.11-15",
-              "ref": "Hbr 9,11-15"
+              "osis": "Heb.8.6-8",
+              "ref": "Hbr 8,6-8"
             }
           ],
-          "comment": "Jezus jako Arcykapłan wszedł z własną krwią, zapewniając wieczne odkupienie. Stary system ofiar wskazywał na tę jedną, ostateczną ofiarę.",
+          "comment": "List do Hebrajczyków nazywa Jezusa „pośrednikiem lepszego Przymierza, które jest oparte na lepszych obietnicach”. Co było nie tak z pierwszym? Autor odpowiada w następnym zdaniu. Bóg mówi, „ganiąc ich” (w. 8) – zawiedli ludzie, nie Bóg. Bóg i pod Synajem zaczął od łaski (Wj 19,4). Lud polegał jednak na własnym „Uczynimy wszystko” (Wj 19,8) – i wkrótce tej obietnicy nie dotrzymał. Potem autor przytacza w całości zapowiedź Jeremiasza, którą czytaliśmy wyżej (Jr 31,31-34). Lepsze obietnice to właśnie tamte obietnice Boga: umieszczę, wypiszę, odpuszczę. Nowe przymierze nie stoi na naszych postanowieniach, lecz na Jego słowie.",
           "questions": [
             {
-              "id": "q14",
-              "text": "Dlaczego ofiara Jezusa nie musi być powtarzana, w odróżnieniu od dawnych ofiar?"
+              "id": "q19",
+              "text": "Ile razy obiecywałeś Bogu, że się poprawisz? Co zmienia myśl, że nowe przymierze opiera się na Jego obietnicach?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n7",
+          "noteType": "background",
+          "label": "Czy w Starym Testamencie Bóg zbawiał inaczej?",
+          "content": "Nie. Abram „uwierzył Panu, i policzono mu to za sprawiedliwość” (Rdz 15,6) – na długo przed Synajem. Pragnienie, by Boże słowa były w sercu, też nie jest nowe: „Niechaj pozostaną te słowa (...) w twoim sercu” (Pwt 6,6); „Twoje Prawo tkwi głęboko we mnie” (Ps 40,9). Od upadku Bóg ratuje w jeden sposób: przez łaskę przyjętą z wiarą. Dawne ofiary wskazywały na Baranka, który miał przyjść (studium 18). Nowe przymierze nie zmienia więc Boga, Jego woli ani drogi ratunku. Nowe jest to, że obietnice spełniły się w Jezusie. Przebaczenie, na które dawne ofiary tylko wskazywały, opiera się już na Jego śmierci, a Duch wypisuje Boże prawo „na żywych tablicach serc” (2 Kor 3,3; studium 16).",
+          "questions": [
+            {
+              "id": "q20",
+              "text": "Co znaczy dla ciebie, że ludzie Starego Testamentu – jak Abram – byli ratowani tak samo jak ty: przez zaufanie do Boga?"
             }
           ]
         }
@@ -383,7 +423,7 @@
     },
     {
       "id": "s5",
-      "heading": "Dekalog: objawienie charakteru, nie legalizm",
+      "heading": "Dekalog: słowa przymierza i portret Boga",
       "items": [
         {
           "type": "passage",
@@ -395,25 +435,11 @@
               "ref": "Wj 20,1-3"
             }
           ],
-          "comment": "Dekalog otwiera przypomnienie: „Ja jestem Pan, który cię wyprowadził”. Najpierw ratunek, potem przykazania – prawo jest odpowiedzią na wyzwolenie, nie warunkiem jego otrzymania.",
+          "comment": "Sercem prawa, które Bóg obiecuje wypisać w ludzkim wnętrzu (Jr 31,33), są słowa wypowiedziane pod Synajem. Jak się zaczynają? Nie od nakazu, lecz od przedstawienia się: „Ja jestem PAN, twój Bóg, który wyprowadził cię z ziemi egipskiej, z domu niewoli”. Najpierw wyzwolenie, potem przykazania – posłuszeństwo jest odpowiedzią na ratunek, nie warunkiem jego otrzymania. Bóg mówi „twój Bóg” – w liczbie pojedynczej, do każdego z osobna. Dlatego słowa „nie będziesz” (po hebrajsku tak zbudowane są wszystkie zakazy Dekalogu) można usłyszeć także jako obietnicę. Kto poznał Boga, który go uwolnił, nie będzie już szukał innych bogów.",
           "questions": [
             {
-              "id": "q15",
-              "text": "Co zmienia kolejność: najpierw uwolnienie, a dopiero potem przykazania?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n5",
-          "noteType": "term",
-          "label": "Dekalog jako „dziesięć słów” (aseret ha-devarim)",
-          "content": "Hebrajska nazwa Dekalogu to nie „dziesięć przykazań”, lecz „dziesięć słów” (Wj 34,28; Pwt 4,13). To nie przypadkowy zbiór nakazów, ale jedno spójne orędzie, które Bóg wypowiedział i własną ręką wyrył na kamiennych tablicach – znak, że pochodzi wprost od Niego.",
-          "questions": [
-            {
-              "id": "q24",
-              "text": "Jak nazwanie Dekalogu „dziesięcioma słowami” Boga, a nie „przepisami”, zmienia sposób, w jaki go czytasz?"
+              "id": "q21",
+              "text": "Jak brzmiałyby dla ciebie przykazania, gdyby zabrakło pierwszego zdania – o Bogu, który wyprowadził z niewoli?"
             }
           ]
         },
@@ -423,15 +449,15 @@
           "id": "u16",
           "passage": [
             {
-              "osis": "Deut.5.6-7",
-              "ref": "Pwt 5,6-7"
+              "osis": "Deut.5.2-3",
+              "ref": "Pwt 5,2-3"
             }
           ],
-          "comment": "Powtórzony Dekalog znów zaczyna się od wybawienia. Prawo jest częścią przymierza – opisuje, jak wygląda życie ludzi należących do wiernego Boga.",
+          "comment": "Czterdzieści lat po Synaju Mojżesz powtarza Dekalog pokoleniu, które wyrosło na pustyni. I mówi: „PAN zawarł to przymierze nie z naszymi ojcami, ale z nami. Z nami, którzy dziś wszyscy jesteśmy przy życiu”. Przymierze nie jest pamiątką po przodkach. Każde pokolenie – i ty dziś – słyszy „Ja jestem PAN, twój Bóg” jako słowa skierowane do siebie.",
           "questions": [
             {
-              "id": "q16",
-              "text": "Jeśli przykazania opisują charakter Boga, czego się z nich o Nim dowiadujesz?"
+              "id": "q22",
+              "text": "Co się zmienia, gdy słowa przymierza z Synaju czytasz jak słowa skierowane dziś do ciebie?"
             }
           ]
         },
@@ -441,11 +467,11 @@
           "id": "n4",
           "noteType": "background",
           "label": "Dekalog jako tekst przymierza",
-          "content": "Struktura Wj 20 i Pwt 5 (przedstawienie się Władcy, przypomnienie dobrodziejstw, warunki) przypomina starożytne traktaty przymierza. Dekalog funkcjonuje więc nie jako oderwany kodeks, lecz jako serce relacji przymierza między Bogiem a Jego ludem."
+          "content": "Biblia sama nazywa Dekalog przymierzem. Mojżesz przypomina ludowi: Bóg „oznajmił wam swoje przymierze (...) dziesięć słów, które napisał na dwóch kamiennych tablicach” (Pwt 4,13; por. Wj 34,1.28; studium 16). Układ Wj 20 i Pwt 5 przypomina starożytne traktaty, w których władca przedstawiał się, wyliczał, co zrobił dla drugiej strony, i dopiero potem ogłaszał swoje postanowienia. Jest jednak różnica. W tamtych traktatach władca był zwykle zdobywcą, który podporządkował sobie słabszego. Bóg przedstawia się jako Ten, który wyzwolił z niewoli. Dlatego Dekalog nie jest oderwanym kodeksem, lecz sercem więzi przymierza."
         },
         {
           "type": "passage",
-          "level": "base",
+          "level": "extended",
           "id": "u17",
           "passage": [
             {
@@ -453,11 +479,11 @@
               "ref": "Rdz 26,5"
             }
           ],
-          "comment": "Abraham „przestrzegał przykazań i praw” Boga na wieki przed Synajem. Boże prawo nie jest wynalazkiem Mojżesza – istniało wcześniej, bo wyraża niezmienny charakter Boga.",
+          "comment": "Bóg mówi o Abrahamie, że „posłuchał Mnie i przestrzegał Moich poleceń, przykazań, ustaw i praw” – na wieki przed Synajem. Boża wola nie jest wynalazkiem Mojżesza, bo wypływa z tego, kim Bóg jest. Zdanie zaczyna się od „bo” – czy więc Abraham zapracował na obietnicę? Nie. Dostał ją, zanim zrobił pierwszy krok (Rdz 12,1-3), a przymierze Bóg zawarł, gdy Abram spał (Rdz 15,12). Teraz Bóg potwierdza obietnicę synowi i wskazuje na życie ojca, w którym zaufanie stało się widoczne. Najpierw „posłuchał Mnie” – słuchał głosu Kogoś, komu uwierzył (Rdz 15,6). Posłuszeństwo nie kupiło obietnicy, lecz wyrosło z zaufania: „Dzięki wierze Abraham okazał posłuszeństwo” (Hbr 11,8).",
           "questions": [
             {
-              "id": "q17",
-              "text": "Co wynika z tego, że Abraham znał Boże prawa, choć Dekalog spisano dużo później?"
+              "id": "q23",
+              "text": "Co pokazuje przykład Abrahama? Skąd bierze się posłuszeństwo, które nie jest przymusem?"
             }
           ]
         },
@@ -466,18 +492,18 @@
           "level": "advanced",
           "id": "n9",
           "noteType": "background",
-          "label": "prawo Boże przed Synajem",
-          "content": "Zasady Dekalogu wyrastają z prawa miłości panującego we wszechświecie jeszcze przed pojawieniem się grzechu i dają się odnaleźć w okresie patriarchów. Synaj nie wprowadził nowej moralności – tylko spisał i potwierdził to, co od dawna wynikało z charakteru Boga. Świadectwo o Abrahamie (Rdz 26,5) pokazuje, że Boże prawo poprzedzało Mojżesza.",
+          "label": "Boża wola przed Synajem",
+          "content": "Księga Rodzaju pokazuje, że ludzie znali Bożą wolę na długo przed Synajem. Bóg ostrzega Kaina przed „grzechem czającym się w pobliżu” (Rdz 4,7), zanim ten zabije brata. Józef, kuszony przez żonę Potifara, odpowiada: „Jak więc mam dopuścić się takiej niegodziwości i zgrzeszyć przeciwko Bogu?” (Rdz 39,9). Nie mówi o złamanym przepisie, lecz o grzechu „przeciwko Bogu”, z którym żyje. Synaj nie wprowadził nowej moralności – spisał i potwierdził to, co od początku wynikało z charakteru Boga, i nadał temu kształt przymierza.",
           "questions": [
             {
-              "id": "q25",
-              "text": "Jeśli Boże prawo istniało na długo przed Synajem, co to mówi o jego źródle i trwałości?"
+              "id": "q24",
+              "text": "Józef widzi w pokusie zdradę wobec Boga, a nie tylko złamanie zasady. Jak takie spojrzenie pomogłoby tobie?"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "extended",
+          "level": "base",
           "id": "u18",
           "passage": [
             {
@@ -485,10 +511,10 @@
               "ref": "Rz 13,8-10"
             }
           ],
-          "comment": "Miłość jest „wypełnieniem prawa”. Przykazania nie są listą zakazów dla samych zakazów – opisują, jak wygląda miłość w praktyce.",
+          "comment": "Paweł streszcza przykazania o bliźnim w jednym zdaniu: „Będziesz miłował swego bliźniego, jak siebie samego”. Przykazania nie są listą zakazów dla samych zakazów – pokazują, jak wygląda miłość w praktyce. „Miłość bliźniemu nie wyrządza zła”. Kto kocha, ten nie zdradza, nie kradnie i nie kłamie o drugim. Dlatego „Miłość jest (...) wypełnieniem Prawa”.",
           "questions": [
             {
-              "id": "q18",
+              "id": "q25",
               "text": "Jak to, że „Miłość bliźniemu nie wyrządza zła”, pomaga zrozumieć sens przykazań?"
             }
           ]
@@ -498,12 +524,12 @@
           "level": "advanced",
           "id": "n6",
           "noteType": "other",
-          "label": "prawo jako transkrypt charakteru Boga (miłość)",
-          "content": "Dekalog jest odbiciem charakteru Boga, a fundamentalną zasadą tego prawa jest miłość. Dlatego Jezus streszcza całe Prawo i Proroków w dwóch przykazaniach miłości (Mt 22,37-40), a Paweł nazywa miłość „wypełnieniem prawa” (Rz 13,10). Skoro „Bóg jest miłością” (1 J 4,8), przykazania opisują, jak wygląda Jego charakter przełożony na życie – nie są przeszkodą dla miłości, lecz jej kształtem.",
+          "label": "Przykazania jako portret Boga",
+          "content": "Jezus streszcza całe Prawo i Proroków w dwóch przykazaniach: miłości do Boga i miłości do bliźniego (Mt 22,37-40). Skoro zaś „Bóg jest miłością” (1 J 4,8), przykazania mówią najpierw o Nim samym. Ten, który zakazuje fałszywego świadectwa, sam nie kłamie (Lb 23,19). Ten, który zakazuje cudzołóstwa, sam pozostaje wierny ludowi, który Go zdradzał (Oz 11,8-9). Ten, który chroni życie człowieka, sam jest jego Dawcą. Przykazania nie są więc przeszkodą dla miłości, lecz jej kształtem – i opisem Boga, któremu można wierzyć na słowo.",
           "questions": [
             {
               "id": "q26",
-              "text": "Jeśli każde przykazanie jest opisem miłości, którego z nich najtrudniej ci dziś czytać właśnie w ten sposób?"
+              "text": "Jeśli przykazania mówią najpierw o Bogu, które z nich najtrudniej ci dziś czytać jako opis Jego charakteru?"
             }
           ]
         },
@@ -513,14 +539,14 @@
           "id": "u19",
           "passage": [
             {
-              "osis": "1John.5.3",
-              "ref": "1 J 5,3"
+              "osis": "1John.5.3-4",
+              "ref": "1 J 5,3-4"
             }
           ],
-          "comment": "„Miłość względem Boga polega bowiem na przestrzeganiu Jego przykazań – a przykazania Jego nie są ciężkie”. Posłuszeństwo z miłości jest lekkie – przymus z lęku jest ciężarem.",
+          "comment": "Jan pisze, że Boże przykazania „nie są ciężkie”. Dlaczego? Odpowiada w następnym zdaniu: „wszystko, co zostało z Boga zrodzone, zwycięża świat”. Ciężarem jest prawo dźwigane w pojedynkę i z lęku. Dziecko, które zna miłość Ojca, nie odbiera Jego woli jak jarzma – a siłę, by według niej żyć, daje mu Ten, z którego się narodziło. Jan nazywa tę siłę po imieniu: „nasza wiara” – zaufanie Bogu, który dotrzymuje słowa.",
           "questions": [
             {
-              "id": "q19",
+              "id": "q27",
               "text": "Kiedy przestrzeganie przykazań staje się ciężarem, a kiedy radością? Od czego to zależy?"
             }
           ]
@@ -529,13 +555,14 @@
     }
   ],
   "application": {
-    "text": "Cała Biblia to opowieść o Bogu, który wiąże się z człowiekiem przymierzem, a gdy człowiek zrywa – szuka go i ponawia obietnicę. Sercem wielkiego boju jest pytanie: czy Bogu można zaufać. Odpowiedzią jest krzyż: Bóg sam zapłacił cenę przymierza własną krwią. Dekalog nie jest listą warunków, by zasłużyć na miłość – jest portretem charakteru Boga i opisem życia tych, którzy już są kochani.",
-    "challenge": "Przeczytaj w tym tygodniu Dekalog (Wj 20,1-17) nie jako listę zakazów, lecz jako opis charakteru Boga, którego chcesz poznać. Przy każdym przykazaniu zapisz jedno zdanie: „To pokazuje, że mój Bóg jest…”."
+    "text": "Cała Biblia to opowieść o Bogu, który wiąże się z człowiekiem przymierzem, a gdy człowiek je zrywa – szuka go i odnawia obietnicę. Sercem wielkiego boju jest pytanie, czy Bogu można wierzyć na słowo. Odpowiedzią jest krzyż. Bóg sam wziął na siebie ciężar przymierza, którego my nie dotrzymaliśmy. Nowe przymierze nie opiera się na twoich postanowieniach, lecz na Jego obietnicach: „umieszczę”, „wypiszę”, „odpuszczę”. A Dekalog nie jest listą warunków, by zasłużyć na miłość – jest portretem Boga i opisem życia tych, którzy już są kochani.",
+    "challenge": "Przeczytaj Dekalog (Wj 20,1-17) nie jako listę zakazów, lecz jako opis Boga, który cię uwolnił. Przy każdym przykazaniu zapisz jedno zdanie: „To pokazuje, że mój Bóg jest…”. Potem wybierz jedną Bożą obietnicę z tej lekcji i powiedz Mu w modlitwie, że chcesz się na niej oprzeć."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Założenia przyjęte przy braku danych: `category = basic_systematic`, `seriesId = zycie-w-przymierzu`, `order = 15` (Blok III wg briefu). Do sprawdzenia przez recenzenta: poprawność kodów OSIS (zwł. `Titus`, `1John`, `Num`, `Hos`); brzmienie odniesień w przyjętym przekładzie PL. Formy oryginalne (advanced) do weryfikacji: `בְּרִית` / *berît*, `καινὴ διαθήκη` / *kainē diathēkē*; potwierdzić zapis i transliterację u recenzenta. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

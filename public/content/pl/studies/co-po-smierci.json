@@ -5,22 +5,23 @@
   "category": "basic_practical",
   "seriesId": "zycie-z-bogiem",
   "order": 12,
-  "summary": "Biblia mówi o śmierci jako o „śnie”, z którego budzi zmartwychwstanie przy powrocie Jezusa – to nadzieja, nie powód do lęku. Poznajemy tę naukę, ostrzeżenie przed spirytyzmem i „kontaktami ze zmarłymi”, oraz biblijną odpowiedź na reinkarnację. Warstwa PRO odnosi się do nauki o czyśćcu i modlitwach za zmarłych.",
+  "summary": "Śmierć to wróg – przy grobie przyjaciela płakał sam Jezus. Ale ostatnie słowo nie należy do niej. Biblia nazywa ją „snem”. Umarli niczego nie wiedzą, a Bóg ich pamięta i obudzi głosem Jezusa. Życie wieczne nie jest czymś, co nosimy w sobie z natury, lecz darem w Jezusie: „Ten, kto ma Syna, ma życie”. Z tej nauki wynika ostrzeżenie przed „kontaktami ze zmarłymi” i odpowiedź na reinkarnację. Poziom Więcej: słowa do łotra na krzyżu. Poziom Ekspert: bogacz i Łazarz, Saul w Endor i nauka o czyśćcu.",
   "minutes": {
-    "base": 40,
-    "extended": 60
+    "base": 45,
+    "extended": 75
   },
   "tags": [
     "śmierć",
     "zmartwychwstanie",
     "stan umarłych",
     "nadzieja",
+    "żałoba",
     "spirytyzm"
   ],
   "sections": [
     {
       "id": "s1",
-      "heading": "Śmierć jako sen",
+      "heading": "„Łazarz, nasz przyjaciel, zasnął”",
       "items": [
         {
           "type": "passage",
@@ -32,11 +33,11 @@
               "ref": "J 11,11-14"
             }
           ],
-          "comment": "Jezus mówi o zmarłym Łazarzu: „zasnął, ale idę, aby wyrwać go ze snu” – a potem wyjaśnia wprost: „Łazarz umarł”. To sam Jezus nazywa śmierć snem, z którego można zostać obudzonym.",
+          "comment": "Jezus mówi o zmarłym jak o kimś bliskim: „Łazarz, nasz przyjaciel, zasnął, ale idę, aby wyrwać go ze snu”. Uczniowie biorą to dosłownie, więc Jezus mówi wprost: „Łazarz umarł”. To sam Jezus nazywa śmierć snem – a ze snu się budzi. Łazarz pozostaje dla Niego „naszym przyjacielem” także po śmierci.",
           "questions": [
             {
               "id": "q1",
-              "text": "Co zmienia w twoim myśleniu o śmierci obraz „snu”, którym posłużył się sam Jezus?"
+              "text": "Co zmienia w twoim myśleniu o śmierci to, że Jezus nazywa ją snem, a zmarłego – przyjacielem?"
             }
           ]
         },
@@ -46,7 +47,7 @@
           "id": "n1",
           "noteType": "term",
           "label": "„sen” jako obraz śmierci (J 11,11)",
-          "content": "Greckie *koimaomai* („zasnąć”) wielokrotnie opisuje w NT śmierć wierzących (J 11,11; 1 Tes 4,13-15; 1 Kor 15,6.18; Dz 7,60). Stąd „cmentarz” po grecku to *koimeterion* – dosłownie „sypialnia, miejsce snu”. Obraz snu zakłada przebudzenie: ktoś śpiący zostanie obudzony. To rdzeń nadziei zmartwychwstania – śmierć nie jest kresem, lecz „snem” przed Bożym wezwaniem.",
+          "content": "Greckie *koimaomai* („zasnąć”) wielokrotnie opisuje w Nowym Testamencie śmierć (J 11,11; 1 Tes 4,13-15; 1 Kor 15,6.18; Dz 7,60). Biblia Ekumeniczna oddaje je często słowami „umierać”, „pomarli”, „skonał”, a obraz snu zachowuje między innymi w J 11,11 i 1 Kor 15,18: „ci, którzy zasnęli w Chrystusie”. Od *koimaomai* pochodzi greckie *koimeterion* – „miejsce snu”, z którego wzięło się nasze słowo „cmentarz”. Tym samym obrazem posługuje się Stary Testament – psalmista prosi, by „snem śmiertelnym nie zasnął” (Ps 13,4) – a Jezus, innym greckim słowem, mówi o zmarłej dziewczynce: „Dziecko nie umarło, ale śpi” (Mk 5,39). Obraz snu dobrze oddaje to, czego uczą inne teksty. Zmarły nie wie, co dzieje się wokół (Koh 9,5), a Jezus ma moc go obudzić – dlatego mówi o śnie Łazarza, idąc do jego grobu. Śmierć wierzącego nie jest więc kresem, lecz snem przed Bożym wezwaniem.",
           "original": [
             {
               "lang": "grc",
@@ -56,8 +57,83 @@
           ],
           "questions": [
             {
-              "id": "q17",
-              "text": "Jak słowo „sen” (z założeniem przebudzenia) zmienia emocjonalny stosunek do śmierci?"
+              "id": "q2",
+              "text": "Cmentarz znaczy „miejsce snu”. Co zmienia ta nazwa, gdy stoisz nad grobem kogoś bliskiego?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u19",
+          "passage": [
+            {
+              "osis": "John.11.25-26",
+              "ref": "J 11,25-26"
+            }
+          ],
+          "comment": "Marta, siostra Łazarza, wierzy, że brat „zmartwychwstanie przy zmartwychwstaniu w dniu ostatecznym” (J 11,24). Jezus kieruje jej wzrok na siebie: „Ja jestem zmartwychwstaniem i życiem”. Nadzieja ma imię. To nie teoria o tym, co dzieje się po śmierci. To Osoba. Kto jest z Nim związany wiarą, „choćby i umarł, będzie żył” – może zasnąć, ale „nie umrze na wieki”. Jezus zadaje to pytanie także tobie: „Czy wierzysz w to?”",
+          "questions": [
+            {
+              "id": "q3",
+              "text": "Jak odpowiedziałbyś na pytanie Jezusa: „Czy wierzysz w to?” – i co zmienia to, że nadzieja ma imię?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u18",
+          "passage": [
+            {
+              "osis": "John.11.33-36",
+              "ref": "J 11,33-36"
+            }
+          ],
+          "comment": "Potem przychodzi druga siostra, Maria, i płacze. Jezus wie, że za chwilę wskrzesi Łazarza – a mimo to płacze razem z nią: „Jezus zapłakał”. Ludzie widzą w tym miłość: „Patrzcie, jak go kochał”. Śmierć nie jest czymś, co Bóg uważa za naturalne – Biblia nazywa ją wrogiem: „Jako ostatni wróg zostanie pokonana śmierć” (1 Kor 15,26). Dlatego boli także Jezusa. A żałoba nie jest brakiem wiary. Jezus jej nie zawstydza – przeżywa ją razem z nami.",
+          "questions": [
+            {
+              "id": "q4",
+              "text": "Co mówi ci o Bogu to, że Jezus płacze przy grobie przyjaciela, choć wie, że za chwilę go wskrzesi?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "heading": "Co dzieje się z człowiekiem, gdy umiera?",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u5",
+          "passage": [
+            {
+              "osis": "Gen.2.7",
+              "ref": "Rdz 2,7"
+            }
+          ],
+          "comment": "Bóg „ulepił człowieka z prochu ziemi i tchnął w jego nozdrza tchnienie życia, tak że człowiek stał się żywą istotą”. Człowiek nie dostaje tu duszy jako osobnej cząstki – cały staje się żywą istotą, gdy proch spotyka Boże tchnienie. Żyjemy, bo Bóg daje nam oddech. Życie od początku jest darem z Jego rąk, a nie naszą własnością. Śmierć weszła do świata, gdy człowiek odwrócił się od Tego, od którego ma oddech. Odcięty od Źródła życia, wraca do prochu: „prochem jesteś i do prochu powrócisz” (Rdz 3,19). Odtąd „na wszystkich ludzi przeszła śmierć” (Rz 5,12) – także na tych, którzy Bogu ufają. Śmierć kogoś bliskiego nie jest więc znakiem, że Bóg go odrzucił.",
+          "questions": [
+            {
+              "id": "q5",
+              "text": "Co zmienia w patrzeniu na życie to, że każdy oddech jest darem od Boga, a nie czymś, co mamy na własność?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n3",
+          "noteType": "term",
+          "label": "„żywa istota”, nie „nieśmiertelna dusza” (Rdz 2,7)",
+          "content": "Hebrajskie *nefesz chajja* znaczy „żywa istota” – i tak oddaje je Biblia Ekumeniczna. Słowo *nefesz* bywa tłumaczone jako „dusza”, ale oznacza przede wszystkim życie i osobę, czasem pragnienia i uczucia; nigdy nie opisuje odrębnej, nieśmiertelnej cząstki, która żyje dalej bez ciała. Tym samym zwrotem *nefesz chajja* Biblia nazywa zwierzęta (Rdz 1,20.21.24) – Biblia Ekumeniczna oddaje go tam tak samo: „żywe istoty”. Myśl, że dusza jest z natury nieśmiertelna, ma korzenie w filozofii greckiej, zwłaszcza u Platona; do teologii chrześcijańskiej weszła w pierwszych wiekach, gdy Ewangelię zaczęto wykładać językiem tej filozofii. Biblia mówi inaczej. Nieśmiertelność ma tylko Bóg – Paweł pisze o Nim: „jedyny, który jest nieśmiertelny” (1 Tm 6,16). Człowiek otrzyma ją w darze przy zmartwychwstaniu, gdy to, co śmiertelne, przyoblecze się w nieśmiertelność (1 Kor 15,53-54). A gdy Jezus mówi, że ludzie „duszy zabić nie mogą”, dodaje zaraz, że Bóg „duszę i ciało może zatracić w Gehennie” (Mt 10,28) – dusza nie jest więc niezniszczalna. Ludzie mogą odebrać życie ciała, ale nie życie, które Bóg przywróci przy zmartwychwstaniu (o karze ostatecznej – studium 28).",
+          "original": [
+            {
+              "lang": "hbo",
+              "text": "נֶפֶשׁ חַיָּה",
+              "translit": "nefesz chajja"
             }
           ]
         },
@@ -71,11 +147,11 @@
               "ref": "Koh 9,5-6"
             }
           ],
-          "comment": "„umarli zaś niczego już nie wiedzą (...) Nigdy nie będzie już dla nich miejsca pośród spraw, które dzieją się pod słońcem”. Stan śmierci to nieświadomość – nie dalsza, równoległa egzystencja gdzie indziej.",
+          "comment": "„umarli zaś niczego już nie wiedzą (...) Nigdy nie będzie już dla nich miejsca pośród spraw, które dzieją się pod słońcem”. Wraz ze śmiercią ustaje świadomość człowieka – jego myśli, miłość i nienawiść. Umarli nie obserwują nas, nie cierpią i nie błąkają się – śpią. Jest w tym pociecha. Nasi zmarli nie patrzą na ból, który zostawili. Hiob mówi o zmarłym ojcu: „Czy jego synowie zdobędą szacunek? On tego nie wie” (Hi 14,21). Kohelet opisuje to, co widać „pod słońcem”. Ludzie z czasem o umarłych zapominają. Bóg – nie. Wolą Ojca jest, mówi Jezus, „abym nie utracił nikogo z tych, których Mi dał, lecz wskrzesił ich w dniu ostatecznym” (J 6,39).",
           "questions": [
             {
-              "id": "q2",
-              "text": "Jak ta myśl – że umarli „nic nie wiedzą” – wpływa na popularne wyobrażenia o życiu „zaraz po śmierci”?"
+              "id": "q6",
+              "text": "Co czujesz, gdy czytasz, że umarli „niczego już nie wiedzą”? Co te słowa zabierają z tego, w co dotąd wierzyłeś, a co dają w zamian?"
             }
           ]
         },
@@ -89,11 +165,11 @@
               "ref": "Ps 146,4"
             }
           ],
-          "comment": "„Gdy bowiem duch go opuści, i powróci do ziemi, w tym dniu przepadną jego plany”. Wraz ze śmiercią ustaje świadoma aktywność człowieka – myśli, plany, uczucia.",
+          "comment": "„Gdy bowiem duch go opuści, i powróci do ziemi, w tym dniu przepadną jego plany”. „Duch” to tutaj tchnienie życia, które Bóg tchnął w człowieka (Rdz 2,7). Gdy ustaje oddech, człowiek wraca do ziemi, a jego plany przepadają. Psalm mówi to, by pokazać, komu warto ufać: „Nie ufajcie książętom ani żadnemu człowiekowi” (w. 3). Szczęśliwy ten, „dla kogo nadzieją jest PAN, jego Bóg” (w. 5), który „dochowuje wierności na wieki” (w. 6).",
           "questions": [
             {
-              "id": "q3",
-              "text": "Co dla pełności tej nauki znaczy stwierdzenie, że wraz ze śmiercią „giną zamysły” człowieka?"
+              "id": "q7",
+              "text": "Komu ufasz najbardziej – i co z tym zaufaniem robi myśl, że plany nawet najpotężniejszych ludzi „przepadną” w dniu ich śmierci?"
             }
           ]
         },
@@ -102,8 +178,8 @@
           "level": "advanced",
           "id": "n2",
           "noteType": "background",
-          "label": "co „wraca do Boga” w chwili śmierci (Koh 12,7)",
-          "content": "Koh 12,7 mówi: „proch wraca do ziemi… a duch wraca do Boga, który go dał”. „Duch” (hebr. *ruach*) to tu tchnienie życia, Boża iskra ożywiająca, a nie świadoma, samodzielna „dusza” odlatująca do nieba. To odwrócenie aktu stworzenia z Rdz 2,7: w śmierci rozłącza się proch i tchnienie, a człowiek (świadoma osoba) przestaje istnieć aż do zmartwychwstania. „Duch wraca do Boga” znaczy więc: życie wraca do swego Dawcy, nie że zmarły dalej świadomie żyje.",
+          "label": "co „powróci do Boga” w chwili śmierci (Koh 12,7)",
+          "content": "Kohelet pisze: „Proch powróci do ziemi, z której powstał, duch powróci do Boga, który go dał” (Koh 12,7). Hebrajskie *ruach* („duch”) znaczy też „wiatr” i „tchnienie”; tu oznacza Boże tchnienie życia z Rdz 2,7, a nie świadomą istotę, która dalej myśli i czuje. Kohelet mówi to o każdym człowieku – dobrym i złym – a o ludziach i zwierzętach pisze: „tak samo ustaje ich oddech” (Koh 3,19). Śmierć odwraca stworzenie. Proch wraca do ziemi, a życie do swego Dawcy. Człowiek przestaje żyć – umarli „niczego już nie wiedzą” (Koh 9,5) – ale nie znika z Bożej pamięci. Bóg o nim pamięta i go wezwie (Hi 14,13-15; J 5,28).",
           "original": [
             {
               "lang": "hbo",
@@ -118,55 +194,87 @@
           "id": "u4",
           "passage": [
             {
-              "osis": "Ps.115.17",
-              "ref": "Ps 115,17"
+              "osis": "Ps.115.17-18",
+              "ref": "Ps 115,17-18"
             }
           ],
-          "comment": "„To nie umarli chwalą Pana… lecz my będziemy błogosławić Pana”. Zmarli nie są świadomi ani aktywni – także religijnie. To spójny obraz całego Pisma.",
+          "comment": "„To nie umarli wychwalają PANA, nie ci, którzy zstępują do Szeolu, ale to my błogosławimy PANA, teraz i na wieki”. Umarli nie wielbią Boga – nie dlatego, że On ich opuścił, lecz dlatego, że śpią. Tym cenniejszy jest każdy dzień, w którym możemy z Nim rozmawiać. Psalmista mówi o śmierci jako o ciszy, a nie o dalszym ciągu życia gdzie indziej.",
           "questions": [
             {
-              "id": "q4",
-              "text": "Jak ten werset współgra z obrazem śmierci jako snu, a nie jako natychmiastowego przejścia do nieba lub piekła?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u5",
-          "passage": [
-            {
-              "osis": "Gen.2.7",
-              "ref": "Rdz 2,7"
-            }
-          ],
-          "comment": "Człowiek nie „ma” duszy jako osobnej, nieśmiertelnej cząstki – człowiek „stał się duszą żyjącą”, gdy proch połączył się z Bożym tchnieniem. Śmierć to rozłączenie tych elementów (por. Koh 12,7), a nie uwolnienie nieśmiertelnej duszy.",
-          "questions": [
-            {
-              "id": "q5",
-              "text": "Jak rozumienie człowieka jako całości (proch + tchnienie życia) zmienia obraz tego, co dzieje się w chwili śmierci?"
+              "id": "q8",
+              "text": "Jak ten werset współgra z obrazem śmierci jako snu – i co mówi o wartości dzisiejszego dnia z Bogiem?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n3",
-          "noteType": "term",
-          "label": "„dusza żyjąca”, nie „dusza nieśmiertelna” (Rdz 2,7)",
-          "content": "Hebrajskie *nefesz chajja* znaczy „istota / dusza żyjąca”. Człowiek nie *otrzymuje* duszy jako osobnej, nieśmiertelnej cząstki – on *staje się* żywą istotą (*nefesz*), gdy proch łączy się z „tchnieniem życia”. Tego samego słowa *nefesz* używa się o zwierzętach (Rdz 1,20-21). Co więcej, Biblia mówi, że nieśmiertelność ma tylko Bóg (1 Tm 6,16), a wierzący otrzymują ją jako dar dopiero przy zmartwychwstaniu (1 Kor 15,53-54) – nie jako wrodzoną cechę.",
+          "id": "n4",
+          "noteType": "background",
+          "label": "„kraina umarłych”: szeol i hades",
+          "content": "Hebrajskie *szeol* i greckie *hades* oznaczają krainę umarłych, czyli grób – wspólny los wszystkich, sprawiedliwych i niesprawiedliwych. Jakub, opłakując Józefa, mówi: „Teraz zejdę w żałobie do mojego syna, do Szeolu” (Rdz 37,35) – nie spodziewa się męki, tylko śmierci, w której dołączy do syna. Szeol to w Biblii miejsce ciszy, w którym nikt nie wielbi Boga (Ps 6,6; Ps 115,17 – tam hebrajski mówi dosłownie o zstępujących w milczenie, hebr. *duma*), a nie miejsce świadomego cierpienia czy nagrody. Późniejsze wyobrażenia zaświatów nakładają na te słowa treści, których w Biblii nie mają (w przypowieści o bogaczu i Łazarzu kraina umarłych jest obrazem – o tym niżej). I ta kraina nie leży poza zasięgiem Boga: „choćbym legł w Szeolu – i tam będziesz” (Ps 139,8). Klucze do niej ma Jezus: „mam klucze śmierci i Hadesu” (Ap 1,18).",
           "original": [
             {
               "lang": "hbo",
-              "text": "נֶפֶשׁ חַיָּה",
-              "translit": "nefesz chajja"
+              "text": "שְׁאוֹל",
+              "translit": "szeol"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u22",
+          "passage": [
+            {
+              "osis": "Job.14.12-15",
+              "ref": "Hi 14,12-15"
+            }
+          ],
+          "comment": "Hiob mówi o śmierci jak o śnie. Człowiek „nie zbudzi się i nie powstanie ze swego snu”, dopóki trwają niebiosa. Jest przekonany, że Bóg się na niego gniewa – a mimo to w tym samym miejscu budzi się w nim nadzieja: „Wówczas zawołałbyś, a ja bym odpowiedział, zatęskniłbyś za dziełem rąk swoich”. To jeszcze nie pewność, tylko „gdybyś” – ale Hiob dobrze przeczuwa serce Boga. Stwórca nie zapomina tego, co ulepił własnymi rękami. Później powie już bez wahania: „Ja wiem, że mój Wybawca żyje” (Hi 19,25). A Jezus zamieni jego „zawołałbyś” w obietnicę. Wszyscy, którzy są w grobach, „usłyszą Jego głos” (J 5,28).",
+          "questions": [
+            {
+              "id": "q9",
+              "text": "Co znaczy dla ciebie, że Stwórca nie zapomina „dzieła rąk swoich” – także tych, których straciłeś?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u21",
+          "passage": [
+            {
+              "osis": "1John.5.11-12",
+              "ref": "1 J 5,11-12"
+            }
+          ],
+          "comment": "„Bóg dał nam życie wieczne, a życie to jest w Jego Synu. Ten, kto ma Syna, ma życie”. Życie wieczne nie jest nieśmiertelną cząstką, którą każdy ma z natury, lecz darem, który mamy w Jezusie – w więzi z Nim. Zaczyna się już teraz, a jego pełnię przyniesie zmartwychwstanie. Dlatego pytanie „co jest po śmierci?” prowadzi do pytania: „czy znam Jezusa?”",
+          "questions": [
+            {
+              "id": "q10",
+              "text": "Co zmienia to, że życie wieczne nie jest czymś, co masz z natury, ale darem, który masz w Jezusie?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n5",
+          "noteType": "background",
+          "label": "przypowieść o bogaczu i Łazarzu (Łk 16,19-31)",
+          "content": "Ten fragment bywa przytaczany jako dowód świadomego życia zaraz po śmierci. Ma jednak cechy przypowieści. Po grecku zaczyna się tymi samymi słowami co przypowieść o nieuczciwym zarządcy (Łk 16,1.19) i posługuje się obrazem zaświatów znanym słuchaczom Jezusa. Jej szczegółów nie da się czytać dosłownie nawet wtedy, gdy wierzy się w duszę żyjącą bez ciała. Bogacz „został pogrzebany” (w. 22), a mimo to ma oczy i język i prosi, by Łazarz „umoczył koniec palca w wodzie”; zbawieni i potępieni rozmawiają ze sobą przez przepaść. Sceneria nie jest też niebem ani piekłem z późniejszych wyobrażeń. Bogacz jest „w krainie umarłych” (w. 23, gr. *hades*), a Łazarz zostaje zaniesiony „w objęcia Abrahama”. Nagrodę zaś Jezus łączy gdzie indziej ze zmartwychwstaniem: „nagrodę otrzymasz przy zmartwychwstaniu sprawiedliwych” (Łk 14,14). Puentę wypowiada Abraham: „Mają Mojżesza i Proroków, niech ich słuchają (...) choćby ktoś ze zmarłych powstał, nie dadzą się przekonać” (w. 29.31). Ewangelia Jana pokazuje, jak dosłownie się to sprawdziło. Gdy Jezus wskrzesił Łazarza z Betanii, arcykapłani „postanowili zabić również Łazarza” (J 12,10). Przypowieść mówi też o czymś bliższym. Bogacz codziennie mijał człowieka, który leżał „przed jego bramą” (w. 20), i go nie widział – przepaść zaczęła się za życia. Nie opisuje więc geografii śmierci, tylko wzywa, by słuchać Słowa i zobaczyć bliźniego teraz – bo po śmierci tej przepaści już się nie przekroczy (w. 26).",
+          "questions": [
+            {
+              "id": "q11",
+              "text": "Kto leży dziś przed twoją bramą – i co ta przypowieść mówi o słuchaniu Boga teraz, a nie kiedyś?"
             }
           ]
         }
       ]
     },
     {
-      "id": "s2",
+      "id": "s3",
       "heading": "Zmartwychwstanie przy powrocie Jezusa",
       "items": [
         {
@@ -179,11 +287,11 @@
               "ref": "1 Tes 4,13-14"
             }
           ],
-          "comment": "Paweł nie chce, byśmy „smucili się jak ci, którzy nie mają nadziei”. Chrześcijańska odpowiedź na śmierć to nie zaprzeczanie żałobie, lecz nadzieja oparta na zmartwychwstaniu Jezusa.",
+          "comment": "Paweł nie chce, by wierzący „się smucili, jak ci, którzy nie mają nadziei”. Na rzymskich nagrobkach z tamtych czasów powtarzał się napis: „Nie było mnie, byłem, nie ma mnie, nic mnie to nie obchodzi”. Paweł nie zabrania żałoby – mówi o smutku, który ma nadzieję. Jej podstawą jest Jezus: „Jeśli (...) wierzymy, że Jezus umarł i zmartwychwstał, to i tych, którzy umarli w Jezusie, Bóg poprowadzi razem z Nim”. Zmarli „w Jezusie” są w Jego rękach.",
           "questions": [
             {
-              "id": "q6",
-              "text": "Czym różni się smutek „bez nadziei” od smutku, który ma nadzieję zmartwychwstania?"
+              "id": "q12",
+              "text": "Czym różni się smutek tych, „którzy nie mają nadziei”, od smutku, który ma nadzieję zmartwychwstania?"
             }
           ]
         },
@@ -197,11 +305,25 @@
               "ref": "1 Tes 4,15-17"
             }
           ],
-          "comment": "„Umarli w Chrystusie powstaną najpierw”, a potem żywi zostaną pochwyceni – wszystko to dokona się przy powrocie Jezusa. Nadzieja zmarłych nie jest „zaraz po śmierci”, lecz w dniu powrotu Pana.",
+          "comment": "Kolejność jest jasna: „sam Pan zstąpi z nieba i najpierw powstaną ci, którzy umarli w Chrystusie”, a potem żyjący „razem z nimi” zostaną porwani „na spotkanie z Panem”. Paweł nie pociesza słowami „oni już są w niebie”, tylko zmartwychwstaniem. Także Piotr mówi o Dawidzie, że „umarł i został pogrzebany” i że „nie wstąpił do nieba” (Dz 2,29.34). Spotkanie z Panem czeka zmarłych w dniu Jego powrotu – razem z nami. Dla nich samych nie będzie to długie czekanie. Kto śpi, nie liczy czasu. Zamykają oczy, a pierwsze, co usłyszą, to głos Jezusa. I „odtąd już na zawsze będziemy z Panem” (o tym dniu – studium 11).",
           "questions": [
             {
-              "id": "q7",
-              "text": "Dlaczego ważne jest, że zmartwychwstanie wiąże się z konkretnym wydarzeniem – powrotem Jezusa – a nie następuje od razu po śmierci?"
+              "id": "q13",
+              "text": "Co znaczy dla ciebie „razem z nimi” – że Pana spotkamy wspólnie z tymi, za którymi tęsknimy, i nikt nikogo nie wyprzedzi?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "extended",
+          "id": "n8",
+          "noteType": "background",
+          "label": "„dziś będziesz ze Mną w raju” (Łk 23,43)",
+          "content": "To zdanie najczęściej przytacza się na dowód, że zaraz po śmierci idzie się do nieba. Łotr na krzyżu prosi: „Jezu, pamiętaj o mnie, gdy wejdziesz do Twojego Królestwa” – mówi o przyszłości. Jezus odpowiada: „Zapewniam cię, dziś będziesz ze Mną w raju”. Najstarsze rękopisy greckie nie mają przecinków, więc o tym, czy „dziś” łączy się z „zapewniam cię”, czy z „będziesz”, decyduje tłumacz. Większość przekładów wybiera to drugie, bo formuła „zapewniam cię” zwykle wprowadza dalszą treść; pierwsze wybrał już jeden ze starożytnych przekładów syryjskich („mówię ci dziś”), a sam zwrot jest biblijny: „oświadczam wam dzisiaj” (Pwt 30,18; Dz 20,26). Rozstrzyga jednak nie przecinek, lecz to, co Ewangelie mówią o tamtych dniach. Raj to w Nowym Testamencie miejsce, gdzie jest Bóg i drzewo życia (2 Kor 12,2-4; Ap 2,7). Jezus w piątek tam nie wszedł. Spoczął w grobie, a w niedzielę rano mówi: „nie wstąpiłem jeszcze do Ojca” (J 20,17). W dniu, w którym wszystko wyglądało na przegrane, daje więc umierającemu pewność: będziesz ze Mną. Łotr prosił tylko, by Jezus o nim pamiętał – a kogo pamięta Jezus, ten nie jest stracony.",
+          "questions": [
+            {
+              "id": "q14",
+              "text": "Co mówi ci o Jezusie to, że w godzinie własnej śmierci daje pewność człowiekowi, który nie ma Mu już nic do zaoferowania?"
             }
           ]
         },
@@ -215,11 +337,11 @@
               "ref": "J 5,28-29"
             }
           ],
-          "comment": "Nadejdzie godzina, gdy „wszyscy, którzy są w grobach, usłyszą Jego głos i wyjdą”. Zmartwychwstanie jest powszechne i konkretne – z grobu, na głos Jezusa.",
+          "comment": "Nadejdzie godzina, „kiedy wszyscy, którzy są w grobach, usłyszą Jego głos”. Zmarli są „w grobach”, a obudzi ich głos Jezusa – tak jak przy grobie Łazarza: „Łazarzu, wyjdź na zewnątrz!” (J 11,43). Jezus woła osobiście, po imieniu. Kilka wersetów wcześniej mówi, od czego zależy, do czego kto powstanie: „kto słucha Mojego słowa i wierzy Temu, który Mnie posłał, ma życie wieczne” (J 5,24). „Dobrze czynili” to nie rachunek zasług, lecz ślad tej więzi w życiu. Głos Jezusa obudzi do życia tych, którzy słuchali go już wcześniej.",
           "questions": [
             {
-              "id": "q8",
-              "text": "Co mówi o nadziei to, że zmartwychwstanie jest odpowiedzią na osobisty „głos” Jezusa wołającego z grobu?"
+              "id": "q15",
+              "text": "Co mówi o nadziei to, że zmarłych obudzi osobisty głos Jezusa, który woła po imieniu?"
             }
           ]
         },
@@ -229,11 +351,11 @@
           "id": "n7",
           "noteType": "background",
           "label": "dwa zmartwychwstania (J 5,28-29)",
-          "content": "Jezus mówi o dwóch grupach: o „zmartwychwstaniu życia” i „zmartwychwstaniu sądu”. Apokalipsa rozwija to obrazem „pierwszego zmartwychwstania” – sprawiedliwych przy powrocie Jezusa (Ap 20,4-6; 1 Tes 4,16) – oraz powszechnego zmartwychwstania pozostałych po tysiącleciu. To porządkuje nadzieję: nie wszyscy wstają w tej samej chwili, lecz każdy „w swojej kolejności” (1 Kor 15,23). Dla wierzącego liczy się to, że ma udział w „pierwszym zmartwychwstaniu”, nad którym „druga śmierć nie ma mocy” (Ap 20,6).",
+          "content": "Jezus mówi o dwóch grupach: jedni „powstaną do życia”, drudzy „na potępienie” (J 5,29). Paweł dodaje, że zmartwychwstanie ma swój porządek – „Każdy zaś we właściwej sobie kolejności: jako pierwszy Chrystus, następnie ci, którzy należą do Chrystusa w czasie Jego przyjścia” (1 Kor 15,23). Apokalipsa nazywa zmartwychwstanie sprawiedliwych przy powrocie Jezusa „pierwszym zmartwychwstaniem”, a o reszcie mówi: „Pozostali z umarłych nie ożyją, dopóki nie dopełni się tysiąc lat” (Ap 20,5; o tysiącu lat – studium 27). Dla wierzącego najważniejsze jest to, że należy do Chrystusa: „Nad takimi druga śmierć nie ma władzy” (Ap 20,6). Pierwsza śmierć jest snem, z którego Jezus budzi; druga – ostateczna, bez przebudzenia (studium 28).",
           "questions": [
             {
-              "id": "q20",
-              "text": "Co daje nadzieję w tym, że wierzący mają udział w „pierwszym zmartwychwstaniu”, nad którym „druga śmierć nie ma mocy”?"
+              "id": "q16",
+              "text": "Co daje nadzieję w tym, że nad tymi, którzy należą do Chrystusa, „druga śmierć nie ma władzy”?"
             }
           ]
         },
@@ -247,11 +369,25 @@
               "ref": "1 Kor 15,51-54"
             }
           ],
-          "comment": "„w mgnieniu oka, na dźwięk ostatniej trąby” umarli wstaną niezniszczalni, a śmiertelne przyoblecze się w nieśmiertelność. Nieśmiertelność jest darem otrzymanym przy zmartwychwstaniu, nie cechą, którą człowiek już posiada.",
+          "comment": "Przemiana przyjdzie nagle: „w jednej chwili, w mgnieniu oka, na dźwięk ostatniej trąby”. Umarli „będą wskrzeszeni jako istoty niezniszczalne”, a żyjący – przemienieni. Nieśmiertelność to dar, który dostaniemy w tym dniu, a nie cecha, którą już mamy. Paweł kończy okrzykiem zwycięstwa: „Śmierć została pochłonięta przez zwycięstwo”.",
           "questions": [
             {
-              "id": "q9",
-              "text": "Co znaczy, że nieśmiertelność jest darem „przy zmartwychwstaniu”, a nie czymś, co mamy z natury?"
+              "id": "q17",
+              "text": "Co słyszysz w okrzyku „Śmierć została pochłonięta przez zwycięstwo” – i co zmienia to, że Paweł mówi o śmierci jak o kimś pokonanym?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n10",
+          "noteType": "background",
+          "label": "„umrzeć i być z Chrystusem” (Flp 1,23; 2 Kor 5,8)",
+          "content": "Paweł pisze: „chciałbym umrzeć i być z Chrystusem, bo to znacznie lepsze” (Flp 1,23), a w innym liście: „chcemy raczej opuścić nasze ciało i zamieszkać z Panem” (2 Kor 5,8). Brzmi to tak, jakby jedno następowało zaraz po drugim – i dla umierającego tak właśnie jest. Kto śpi, nie liczy czasu, więc następną chwilą, której Paweł będzie świadomy, okaże się spotkanie z Chrystusem. Kiedy ono nastąpi, mówi sam Paweł. W tym samym Liście do Filipian czeka na Zbawiciela z nieba, który „przemieni nasze poniżone ciało” (Flp 3,20-21). W 2 Kor 5 opisuje trzy stany: ziemski „namiot”, stan bez ciała, którego nie pragnie („nie chcemy zdjąć z siebie, ale wdziać na siebie”), i „mieszkanie od Boga” – nowe ciało, gdy to, co śmiertelne, zostanie „wchłonięte przez życie” (w. 1-4). „Zamieszkać z Panem” znaczy więc dla niego: zostać przyobleczonym. Wieniec Pan wręczy mu „owego dnia” – i nie tylko jemu, ale też „tym wszystkim, którzy z miłością oczekują Jego objawienia” (2 Tm 4,8). Poza zmartwychwstaniem Paweł nie zna innej nadziei. Bez niego „ci, którzy zasnęli w Chrystusie, są zgubieni” (1 Kor 15,18).",
+          "questions": [
+            {
+              "id": "q18",
+              "text": "Co zmienia w lęku przed śmiercią myśl, że dla umierającego następną chwilą jest spotkanie z Chrystusem?"
             }
           ]
         },
@@ -265,20 +401,70 @@
               "ref": "Dn 12,2"
             }
           ],
-          "comment": "„wielu z tych, którzy śpią w prochu ziemi, się zbudzi” – już Stary Testament mówi o śmierci jako śnie i o przebudzeniu. To spójna, biblijna nadzieja od początku.",
+          "comment": "Już Stary Testament mówi o zmarłych jako o tych, „którzy śpią w prochu ziemi”, i zapowiada, że się zbudzą – jedni do życia wiecznego, drudzy ku hańbie. To ta sama nadzieja co u Jezusa i Pawła. Podobnie Izajasz: „spoczywający w prochu obudzą się i radośnie zawołają” (Iz 26,19).",
           "questions": [
             {
-              "id": "q10",
+              "id": "q19",
               "text": "Jak fakt, że ta sama nadzieja pojawia się już u Daniela, wzmacnia zaufanie do niej?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u23",
+          "passage": [
+            {
+              "osis": "Heb.2.14-15",
+              "ref": "Hbr 2,14-15"
+            }
+          ],
+          "comment": "Jezus stał się człowiekiem, „aby przez śmierć mógł pokonać tego, który ma władzę nad śmiercią, to jest diabła, i aby uwolnić tych, którzy z lęku przed śmiercią całe życie podlegali niewoli”. Lęk przed śmiercią potrafi rządzić całym życiem. Jezus nie usuwa go wykładem, lecz tym, że sam przeszedł przez śmierć i wyszedł z niej żywy. Kto jest z Nim, nie musi być już niewolnikiem tego lęku.",
+          "questions": [
+            {
+              "id": "q20",
+              "text": "Jak lęk przed śmiercią wpływa na decyzje ludzi – i co zmienia w tym Jezus, który przeszedł przez śmierć?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n6",
+          "noteType": "background",
+          "label": "czyściec i modlitwy za zmarłych",
+          "content": "Modlitwa za zmarłych wyrasta z miłości. Chcemy jeszcze coś dla nich zrobić. Nauka o czyśćcu mówi, że ci, którzy umierają w łasce Boga i są już pewni zbawienia, ale nie są jeszcze w pełni oczyszczeni, przechodzą oczyszczenie po śmierci, a modlitwy i ofiary żywych mogą im w tym pomóc. Jako podstawę wskazuje się zwykle 2 Mch 12,43-45 i 1 Kor 3,15: „będzie zbawiony, tak jednak jak przez ogień”. Druga Księga Machabejska nie należy do Biblii hebrajskiej (o kanonie – studium 9). Pochwala ofiarę za poległych, „aby zostali uwolnieni od grzechu” (w. 45), ale nie opisuje stanu oczyszczenia po śmierci. Juda składa ją, „myśląc o zmartwychwstaniu” (w. 43). W 1 Kor 3 ogień w dniu sądu sprawdza dzieło nauczycieli Kościoła, a nie oczyszcza człowieka. Dzieło może spłonąć, budowniczy zostanie ocalony. Umarli zaś śpią i „niczego już nie wiedzą” (Koh 9,5). Oczyszczenie, którego potrzebujemy, Jezus daje już teraz i w całości. Jego krew „oczyszcza nas z wszelkiego grzechu” (1 J 1,7), bo „przez tę jedną ofiarę (...) uczynił na zawsze doskonałymi tych, którzy dostępują uświęcenia” (Hbr 10,14). Ostatnią przemianę Bóg da „w jednej chwili”, przy powrocie Jezusa (1 Kor 15,52). Dlatego o zmarłych, którzy odeszli w zaufaniu do Boga, nie musimy się lękać ani niczego za nich dopełniać. Są bezpieczni w Jego ręku – „niech odpoczną od swoich trudów” (Ap 14,13). Z tego samego powodu próśb nie kierujemy do zmarłych, także tych, których pamiętamy jako ludzi wielkiej wiary. Śpią i nas nie słyszą. Drogę do Ojca mamy otwartą – „jeden też pośrednik między Bogiem a ludźmi, człowiek, Chrystus Jezus” (1 Tm 2,5; studia 8 i 18). Możemy Bogu za nich dziękować i powierzać Mu swoją tęsknotę, a miłość do nich okazywać tym, którzy płaczą: „Pocieszajcie się więc nawzajem tymi słowami” (1 Tes 4,18).",
+          "questions": [
+            {
+              "id": "q21",
+              "text": "Jeśli umarli śpią aż do zmartwychwstania, co staje się prawdziwym źródłem pociechy po stracie bliskiej osoby?"
             }
           ]
         }
       ]
     },
     {
-      "id": "s3",
-      "heading": "Ostrzeżenie: spirytyzm i „kontakty ze zmarłymi”",
+      "id": "s4",
+      "heading": "Do kogo iść z tęsknotą? O „kontaktach ze zmarłymi”",
       "items": [
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u24",
+          "passage": [
+            {
+              "osis": "Gen.3.4-5",
+              "ref": "Rdz 3,4-5"
+            }
+          ],
+          "comment": "Pierwsze kłamstwo w Biblii dotyczyło właśnie śmierci. Bóg powiedział: „umrzesz na pewno” (Rdz 2,17), a wąż: „Na pewno nie umrzecie”. Kłamstwo przyszło razem z podważeniem zaufania – jakby Bóg coś przed człowiekiem ukrywał (w. 5). Wraca ono w różnych postaciach do dziś, także wtedy, gdy ktoś zapewnia, że zmarli żyją dalej i można się z nimi porozumieć.",
+          "questions": [
+            {
+              "id": "q22",
+              "text": "Dlaczego pierwsze kłamstwo dotyczyło śmierci – i jak łączy się ono z podważeniem zaufania do Boga?"
+            }
+          ]
+        },
         {
           "type": "passage",
           "level": "base",
@@ -289,11 +475,11 @@
               "ref": "Iz 8,19-20"
             }
           ],
-          "comment": "„Czy jednak lud nie powinien radzić się swego Boga? Czy o żyjących pytać się trzeba zmarłych?” – Pismo wprost odrzuca szukanie kontaktu z umarłymi i odsyła „ku Prawu i ku świadectwu”. Skoro umarli śpią, każdy rzekomy „kontakt” nie pochodzi od nich.",
+          "comment": "„Czy jednak lud nie powinien radzić się swego Boga? Czy o żyjących pytać się trzeba zmarłych?” Tęsknota za kimś, kogo straciliśmy, jest ludzka – Bóg jej nie potępia. Prorok pyta o co innego: do kogo idziesz, gdy tęsknisz, boisz się i chcesz wiedzieć, co będzie? Szukanie kontaktu ze zmarłymi to odwrócenie się od żywego Boga, który sam chce do nas mówić. Skoro umarli śpią, to, co podaje się za ich głos, nie pochodzi od nich. Miarą jest słowo Boga: „Ku Prawu i ku świadectwu!”",
           "questions": [
             {
-              "id": "q11",
-              "text": "Jeśli umarli „nic nie wiedzą” i śpią, kto – według Biblii – może stać za rzekomymi „kontaktami ze zmarłymi”?"
+              "id": "q23",
+              "text": "Do kogo idziesz ze swoją tęsknotą i z pytaniami o przyszłość – i co chciałbyś wtedy usłyszeć od Boga?"
             }
           ]
         },
@@ -307,10 +493,10 @@
               "ref": "Pwt 18,10-12"
             }
           ],
-          "comment": "Bóg jednoznacznie zakazuje wróżbiarstwa, wywoływania duchów i „pytania umarłych”, nazywając to „obrzydliwością”. Nie jest to ciekawostka, lecz realne duchowe zagrożenie.",
+          "comment": "Bóg nazywa „obrzydliwością” wróżby, czary, wywoływanie duchów i szukanie „rady u zmarłych”. („Znachor” to tutaj nie zielarz, lecz ktoś, kto powołuje się na wiedzę od duchów.) Brzmi to ostro, ale stoi za tym troska. Bóg nie chce, by Jego lud oddawał swoją tęsknotę, lęki i decyzje w ręce sił, które go zwodzą. Kilka wersetów dalej obiecuje coś lepszego – proroka, przez którego sam będzie mówił: „Jego będziecie słuchać” (Pwt 18,15). Nowy Testament widzi w tej obietnicy Jezusa (Dz 3,22). Zamiast głosów zmarłych Bóg daje nam Żyjącego.",
           "questions": [
             {
-              "id": "q12",
+              "id": "q24",
               "text": "Dlaczego Bóg tak stanowczo ostrzega przed tymi praktykami – co chce w ten sposób chronić?"
             }
           ]
@@ -318,15 +504,14 @@
         {
           "type": "note",
           "level": "advanced",
-          "id": "n4",
+          "id": "n9",
           "noteType": "background",
-          "label": "„kraina umarłych”: szeol i hades",
-          "content": "Hebrajskie *szeol* i greckie *hades* oznaczają po prostu „kraina umarłych, grób” – wspólny los wszystkich zmarłych, sprawiedliwych i niesprawiedliwych (np. Jakub spodziewa się zejść do szeolu, Rdz 37,35). W Biblii nie jest to miejsce świadomego cierpienia ani nagrody, lecz stan śmierci-snu. Późniejsze, popularne wyobrażenia „zaświatów” jako miejsca aktywnej egzystencji nakładają na te słowa treści, których pierwotnie nie miały.",
-          "original": [
+          "label": "Saul w Endor (1 Sm 28)",
+          "content": "Czy Samuel naprawdę przyszedł do Saula? Ta historia uchodzi za dowód, że zmarli mogą się ukazywać. Warto zobaczyć, jak do niej doszło. Saul „radził się (...) PANA, ale PAN nie odpowiedział mu ani przez sny, ani przez Urim, ani przez proroków” (1 Sm 28,6), więc poszedł do kobiety wywołującej duchy – choć sam wcześniej „usunął z kraju wróżbitów i wywołujących duchy” (w. 3). Sam niczego nie widzi. Pyta: „Co widzisz?”, a kobieta odpowiada: „Widzę bóstwa, które wychodzą z ziemi” i opisuje starca w płaszczu; po tym opisie Saul „poznał, że to Samuel” (w. 13-14). Narrator opowiada scenę tak, jak przeżyli ją jej uczestnicy, i nazywa zjawę imieniem proroka. Czy jednak Bóg, który nie odpowiedział Saulowi przez proroków, przemówiłby przez praktykę, którą sam nazwał obrzydliwością (Pwt 18,10-12)? Zjawa powtarza wyrok, który Samuel ogłosił za życia (1 Sm 15,28), i zapowiada klęskę. Nie ma w jej słowach ani rady, o którą Saul prosił, ani wezwania do powrotu, ani nadziei – Saul odchodzi złamany i wkrótce ginie. Biblia ocenia ten seans jednoznacznie. Saul zginął, bo „szukał rady także u duchów zmarłych, a nie radził się PANA” (1 Krn 10,13-14). Tego, co usłyszał w Endor, nie uznaje więc za słowo od Boga. Umarli „niczego już nie wiedzą” (Koh 9,5) – to nie był Samuel, lecz zwodzenie.",
+          "questions": [
             {
-              "lang": "hbo",
-              "text": "שְׁאוֹל",
-              "translit": "szeol"
+              "id": "q25",
+              "text": "Czego uczy historia Saula o tym, dokąd prowadzi szukanie odpowiedzi poza Bogiem?"
             }
           ]
         },
@@ -340,11 +525,11 @@
               "ref": "2 Kor 11,14"
             }
           ],
-          "comment": "„Sam szatan przybiera postać anioła światłości”. Zjawiska podszywające się pod zmarłych bliskich mogą być przekonujące, a mimo to zwodnicze – dlatego miarą pozostaje Słowo.",
+          "comment": "„Sam szatan przybiera postać anioła światłości”. Paweł pisze to o fałszywych nauczycielach, ale zasada sięga dalej. Zwiedzenie nie musi wyglądać groźnie – może przyjść jako coś pięknego, ciepłego, „znajomego”: głos albo postać kochanej osoby. Dlatego miarą nie jest to, co czujemy czy widzimy, lecz Słowo Boga.",
           "questions": [
             {
-              "id": "q13",
-              "text": "Jak biblijna nauka o śmierci chroni przed daniem się oszukać „znajomemu” głosowi czy postaci zmarłego?"
+              "id": "q26",
+              "text": "Jak biblijna nauka o śmierci chroni przed tym, by dać się oszukać „znajomemu” głosowi czy postaci zmarłego?"
             }
           ]
         },
@@ -358,19 +543,19 @@
               "ref": "Ap 16,14"
             }
           ],
-          "comment": "U końca czasu działają „duchy demonów czyniące cuda”. Zwiedzenie udające kontakt ze zmarłymi wpisuje się w szerszą strategię zła w wielkim boju – stąd potrzeba trzymania się Pisma.",
+          "comment": "Apokalipsa zapowiada, że przed końcem będą działać „duchy demonów, które czynią znaki”. Sam cud niczego nie dowodzi – liczy się to, czy prowadzi do Boga i Jego słowa. Zwiedzenie udające kontakt ze zmarłymi jest częścią wielkiego boju, w którym stawką jest nasze zaufanie do Boga.",
           "questions": [
             {
-              "id": "q14",
-              "text": "Czemu zdolność czynienia „cudów” sama w sobie nie jest dowodem, że coś pochodzi od Boga?"
+              "id": "q27",
+              "text": "Dlaczego zdolność czynienia „znaków” sama w sobie nie jest dowodem, że coś pochodzi od Boga?"
             }
           ]
         }
       ]
     },
     {
-      "id": "s4",
-      "heading": "A co z reinkarnacją? Jedno życie i sąd",
+      "id": "s5",
+      "heading": "A co z reinkarnacją? Jedno życie i Zbawiciel",
       "items": [
         {
           "type": "passage",
@@ -378,29 +563,15 @@
           "id": "u15",
           "passage": [
             {
-              "osis": "Heb.9.27",
-              "ref": "Hbr 9,27"
+              "osis": "Heb.9.27-28",
+              "ref": "Hbr 9,27-28"
             }
           ],
-          "comment": "„Postanowione jest ludziom raz umrzeć, a potem sąd”. Biblia mówi o jednym życiu i jednym sądzie – nie o cyklu wcieleń. To wyklucza reinkarnację.",
+          "comment": "List do Hebrajczyków mówi, że „zostało postanowione w stosunku do ludzi, że raz umrą, a potem będzie sąd” – jedno życie i jedna śmierć, nie łańcuch wcieleń. Zdanie nie kończy się jednak na sądzie: „tak też Chrystus raz ofiarowany (...) po raz drugi (...) da się zobaczyć tym, którzy Go oczekują dla zbawienia”. Naprzeciw naszego „raz” stoi Jego „raz”: jedno życie, ale też jedna ofiara, która wystarcza, i Ten, który wraca, by zbawić.",
           "questions": [
             {
-              "id": "q15",
-              "text": "Jak myśl o „jednym życiu”, a nie wielu wcieleniach, wpływa na to, jak traktujesz czas, który masz?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n5",
-          "noteType": "background",
-          "label": "przypowieść o bogaczu i Łazarzu (Łk 16,19-31)",
-          "content": "Ten fragment bywa przytaczany jako „dowód” świadomego życia zaraz po śmierci. Ma jednak cechy przypowieści: posługuje się popularnym, ludowym obrazem zaświatów, by przekazać naukę – nie po to, by opisać geografię śmierci. Jej puenta jest wprost wypowiedziana: kto nie słucha „Mojżesza i Proroków” (Pisma), nie uwierzy, „choćby kto z umarłych powstał” (w. 31). Czytana w świetle jasnych tekstów (Koh 9,5; Ps 146,4) nie obala nauki o śnie śmierci, lecz wzywa, by słuchać Słowa już teraz.",
-          "questions": [
-            {
-              "id": "q18",
-              "text": "Dlaczego przy interpretacji obrazowej przypowieści bezpieczniej jest oprzeć naukę na jej wyraźnej puencie niż na szczegółach scenerii?"
+              "id": "q28",
+              "text": "Jak myśl o jednym życiu, a nie wielu wcieleniach, wpływa na to, jak traktujesz czas, który masz?"
             }
           ]
         },
@@ -414,11 +585,11 @@
               "ref": "2 Kor 5,10"
             }
           ],
-          "comment": "„Wszyscy musimy stanąć przed sądem Chrystusa”. Nadzieją wierzącego nie jest „kolejna szansa w następnym życiu”, lecz Chrystus, który na sądzie jest Obrońcą. Sąd to dobra nowina dla tych, którzy są w Nim.",
+          "comment": "„Wszyscy bowiem musimy stawić się przed trybunałem Chrystusa”. Biblia nie obiecuje kolejnej próby w następnym życiu – to życie ma wagę. Ale sędzią jest Chrystus, który za nas umarł. Kto jest z Nim związany, nie staje przed obcym sędzią, lecz przed swoim Zbawicielem (więcej – studium 25).",
           "questions": [
             {
-              "id": "q16",
-              "text": "Czym różni się nadzieja oparta na „następnym wcieleniu” od nadziei opartej na Chrystusie-Obrońcy?"
+              "id": "q29",
+              "text": "Czym różni się liczenie na „następne wcielenie” od zaufania Chrystusowi, przed którym staniemy?"
             }
           ]
         },
@@ -432,25 +603,11 @@
               "ref": "J 3,16"
             }
           ],
-          "comment": "Alternatywą śmierci nie jest „powrót w innej formie”, lecz „życie wieczne” jako dar dla wierzącego. To pozytywna odpowiedź na lęk przed przemijaniem.",
+          "comment": "Odpowiedzią na śmierć nie jest „powrót w innej postaci”, lecz życie wieczne jako dar: „Tak bowiem Bóg umiłował świat, że dał swego Jednorodzonego Syna”. W nauce o reinkarnacji człowiek dźwiga skutki swoich czynów przez kolejne wcielenia i szuka wyzwolenia z tego koła; Ewangelia mówi o Bogu, który daje Syna, „aby każdy, kto w Niego wierzy, nie zginął”.",
           "questions": [
             {
-              "id": "q17",
-              "text": "Co daje większą nadzieję: pomysł nieskończonych wcieleń czy obietnica życia wiecznego jako daru? Dlaczego?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n6",
-          "noteType": "background",
-          "label": "czyściec i modlitwy za zmarłych",
-          "content": "Pytanie wrażliwe: czy po śmierci istnieje „czyściec”, a modlitwy żywych mogą pomóc zmarłym? Biblia tego nie naucza. Po pierwsze, stan umarłych to nieświadomy sen (Koh 9,5-6.10; Ps 146,4), a nie miejsce oczyszczającego cierpienia. Po drugie, zbawienie jest darem łaski przyjmowanym wiarą w tym życiu (Ef 2,8-9; J 3,16), a nie czymś, co można „doczyścić” cierpieniem lub uzyskać przez modlitwy po śmierci. Po trzecie, decyzja o relacji z Bogiem zapada za życia (Hbr 9,27 – „raz umrą, a potem będzie sąd”). To nie umniejsza miłości do zmarłych bliskich – ich nadzieja jest pewna i piękna: zmartwychwstanie przy powrocie Jezusa (1 Tes 4,16). Krytyka dotyczy nauczania, nie ludzi, którzy w dobrej wierze modlą się za zmarłych; miarą jest Pismo (Iz 8,20).",
-          "questions": [
-            {
-              "id": "q19",
-              "text": "Jeśli zbawienie jest darem przyjmowanym za życia, a umarli śpią aż do zmartwychwstania, co staje się prawdziwym źródłem pociechy po stracie bliskiej osoby?"
+              "id": "q30",
+              "text": "Co daje większą nadzieję: droga przez kolejne wcielenia, na której sam dźwigasz skutki swoich czynów, czy życie wieczne przyjęte jako dar? Dlaczego?"
             }
           ]
         }
@@ -458,13 +615,14 @@
     }
   ],
   "application": {
-    "text": "Biblia odejmuje śmierci grozę, nazywając ją „snem”. Zmarli nie cierpią, nie wędrują, nie obserwują nas – śpią, by zostać obudzonymi przez Jezusa przy Jego powrocie. Dlatego nie szukaj kontaktu ze zmarłymi: skoro śpią, każdy taki „kontakt” jest zwiedzeniem, przed którym Pismo wprost ostrzega. Nie czeka cię też łańcuch wcieleń – masz jedno życie i Zbawiciela, który na sądzie jest twoim Obrońcą. To wszystko składa się na jedno: śmierć nie jest końcem nadziei, lecz snem przed przebudzeniem.",
-    "challenge": "Jeśli przeżywasz stratę bliskiej osoby, przeczytaj w spokoju 1 Tes 4,13-18 i zapisz, czym nadzieja zmartwychwstania różni się od „smutku bez nadziei”. Jeśli zdarzyło ci się zetknąć z praktykami kontaktu ze zmarłymi (seanse, wróżby, „znaki” od zmarłych), świadomie odrzuć je w modlitwie i oprzyj swoją nadzieję na obietnicy powrotu Jezusa."
+    "text": "Biblia nie udaje, że śmierć jest czymś naturalnym – nazywa ją wrogiem, a przy grobie przyjaciela płakał sam Jezus. Ale odbiera jej grozę. Umarli śpią. Nie cierpią, nie błąkają się, nie patrzą na nas. Nie są jednak dla Boga straceni – On ich pamięta, a obudzi ich głos Jezusa. Jeśli nie wiesz, co działo się w sercu kogoś, kogo straciłeś, nie musisz tego rozstrzygać. Zostaw go w rękach Tego, który za niego umarł. Z tęsknotą idź do Boga, a nie do tych, którzy obiecują „kontakt” ze zmarłymi – skoro umarli śpią, taki „kontakt” nie pochodzi od nich. (Sen o bliskiej osobie czy poczucie, że „jest obok”, to zwykła część żałoby, nie powód do lęku; Biblia ostrzega przed szukaniem u zmarłych rady i znaków.) Nie czeka cię też łańcuch wcieleń – masz jedno życie i Zbawiciela, który już teraz daje życie wieczne: „Ten, kto ma Syna, ma życie”. Najważniejsze pytanie nie brzmi więc „co jest po śmierci?”, ale „do kogo należę?”. Możesz na nie odpowiedzieć dziś: „Czy więc żyjemy, czy też umieramy, należymy do Pana” (Rz 14,8).",
+    "challenge": "Jeśli przeżywasz stratę bliskiej osoby, przeczytaj w spokoju J 11,17-44 i 1 Tes 4,13-18. Zapisz, co mówią ci o Jezusie Jego łzy przy grobie i Jego głos, który woła zmarłych. Jeśli zetknąłeś się z praktykami kontaktu ze zmarłymi (seanse, wróżby, „znaki” od zmarłych), powiedz Bogu w modlitwie, że oddajesz Mu swoją tęsknotę, lęki i pytania i że odtąd chcesz z nimi przychodzić do Niego. A jeśli nic z tego cię dziś nie dotyczy, pomyśl o kimś, kto jest w żałobie, i odezwij się do niego: „Pocieszajcie się więc nawzajem tymi słowami” (1 Tes 4,18)."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Ciekawostki PRO (6) rozłożone w sekcjach, przy tekstach, których dotyczą (nie na końcu). Źródła tła doktrynalnego: `books/_txt/00108 Death Origin Nature and Final Eradication`, `00109 Resurrection and Glorification` (handbook ADS). Numeracja do weryfikacji: Koh 9,5-6 oraz Ps 146,4 (numeracja wersetów bywa różna między przekładami) potwierdzić mapowanie ref-osis. Add-on PRO (II/5-D1) zrealizowany jako nota n6 (czyściec i modlitwy za zmarłych). Formy oryginalne (PRO) do weryfikacji u recenzenta: `κοιμάομαι` (J 11,11), `רוּחַ` (Koh 12,7), `נֶפֶשׁ חַיָּה` (Rdz 2,7), `שְׁאוֹל` (szeol) potwierdzić zapis i transliterację. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu; Handbook), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

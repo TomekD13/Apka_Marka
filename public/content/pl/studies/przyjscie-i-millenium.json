@@ -1,20 +1,23 @@
 {
   "id": "przyjscie-i-millenium",
   "lang": "pl",
-  "title": "Przyjście Jezusa i millenium",
+  "title": "Przyjście Jezusa i tysiąc lat",
   "category": "basic_systematic",
   "seriesId": "proroctwo-i-nadzieja",
   "order": 27,
-  "summary": "Pogłębione spojrzenie na powtórne przyjście: będzie widzialne, słyszalne, chwalebne i globalne. Towarzyszy mu zmartwychwstanie sprawiedliwych i przemiana żyjących, a potem tysiąc lat (millenium) – zbawieni w niebie, opustoszała ziemia, szatan związany i sąd nad bezbożnymi.",
+  "summary": "Studium 11 pokazało, że Jezus wróci; to studium pokazuje, jak to się stanie i co będzie potem. Jego powrót będzie jednym jawnym wydarzeniem, którego nie da się pomylić z żadną podróbką. Umarli w Chrystusie powstaną, żyjący zostaną przemienieni i razem zabrani do Niego, a ci, którzy Go odrzucili, nie zniosą Jego obecności. Potem tysiąc lat – zbawieni z Chrystusem, ziemia pusta, szatan uwięziony – i sąd, w którym Bóg odpowiada na każde pytanie, zanim zło zniknie na zawsze.",
   "minutes": {
-    "base": 40,
-    "extended": 60
+    "base": 45,
+    "extended": 68
   },
   "tags": [
     "powtórne przyjście",
-    "zmartwychwstanie",
+    "fałszywi mesjasze",
+    "porwanie",
     "pochwycenie",
-    "millenium",
+    "zmartwychwstanie",
+    "milenium",
+    "sąd",
     "Apokalipsa",
     "nadzieja"
   ],
@@ -33,29 +36,87 @@
               "ref": "Ap 1,7"
             }
           ],
-          "comment": "Jan zapowiada powrót Jezusa na obłokach, dostrzegalny dla całej ludzkości. Przyjście będzie widzialne dla całego świata – nie potajemne, nie symboliczne.",
+          "comment": "Studium 11 pokazało, że Jezus naprawdę wróci. Tu zobaczymy, jak to się stanie – i po czym rozpoznać prawdziwy powrót wśród wielu fałszywych zapowiedzi. Pierwsze zdanie Apokalipsy o przyjściu Jezusa podaje trzy szczegóły. Przychodzi „z obłokami” – tak, jak odszedł, gdy „obłok zabrał Go sprzed ich oczu” (Dz 1,9). „Ujrzy Go wszelkie oko” – nikt nie dowie się o tym z drugiej ręki. I poruszy to „wszystkie plemiona ziemi” – cały świat, a nie jedno miasto czy jedną wspólnotę. Każda wiadomość o przyjściu, którego nie widzi cały świat, już przez to samo okazuje się fałszywa.",
           "questions": [
             {
               "id": "q1",
-              "text": "Dlaczego to ważne, że ujrzą Go wszyscy – co taka powszechna widzialność wyklucza?"
+              "text": "Który z tych trzech szczegółów najlepiej chroni przed fałszywymi wiadomościami o przyjściu Jezusa – i dlaczego?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n15",
+          "noteType": "term",
+          "label": "„ujrzy Go wszelkie oko” (Ap 1,7)",
+          "content": "Ap 1,7 splata dwa proroctwa: Dn 7,13 (przychodzący „na obłokach niebios”) i Za 12,10 („Będą spoglądać na Mnie, którego przebili”). Zwrot *opsetai… pas ophthalmos* („ujrzy… wszelkie oko”) w takim otoczeniu – obłoki i „wszystkie plemiona ziemi”, które „opłakiwać Go będą” – mówi o widzeniu rzeczywistym i powszechnym, a nie o wewnętrznym „dostrzeżeniu duchem”. Jan pisze „przychodzi” w czasie teraźniejszym, jakby to już się działo, i zamyka zapowiedź podwójnym „Tak, amen”: to pewne.",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "ὄψεται… πᾶς ὀφθαλμός",
+              "translit": "opsetai… pas ophthalmos"
             }
           ]
         },
         {
           "type": "passage",
           "level": "base",
-          "id": "u2",
+          "id": "u5",
           "passage": [
             {
-              "osis": "Matt.24.27",
-              "ref": "Mt 24,27"
+              "osis": "Matt.24.23-27",
+              "ref": "Mt 24,23-27"
             }
           ],
-          "comment": "Jezus porównuje swój powrót do błyskawicy widocznej na całym niebie – jawnego, nagłego, niemożliwego do przeoczenia. To zabezpieczenie przed fałszywymi, „cichymi” przyjściami.",
+          "comment": "Jezus nie straszy wymyślonym niebezpieczeństwem. Żydowski historyk Józef Flawiusz opisuje ludzi, którzy już za życia apostołów wyprowadzali tłumy na pustynię i obiecywali tam cudowne znaki; jednego z nich wspominają Dzieje Apostolskie – Egipcjanina, który „wyprowadził na pustynię cztery tysiące” ludzi (Dz 21,38). Jezus mówi, że fałszywi mesjasze „będą dokonywać wielkich znaków i cudów, żeby, o ile to możliwe, zwieść nawet wybranych”. Cud więc niczego nie dowodzi. Rozstrzyga sposób przyjścia. Fałszywy mesjasz jest zawsze gdzieś – „na pustyni” albo „w domu” – i trzeba do niego pójść. Prawdziwy przychodzi jak błyskawica, która „pojawia się na wschodzie i jaśnieje aż na zachodzie”. Dlatego Jezus nie każe sprawdzać każdej pogłoski. Mówi krótko: „nie idźcie tam”, „nie wierzcie”.",
           "questions": [
             {
               "id": "q2",
-              "text": "Jak ten obraz chroni przed plotkami w stylu „Chrystus już potajemnie przyszedł tu lub tam”?"
+              "text": "Dlaczego według Jezusa nawet wielki cud nie wystarczy, by uwierzyć, że ktoś jest Chrystusem? Co rozstrzyga?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u17",
+          "passage": [
+            {
+              "osis": "2Thess.2.8-10",
+              "ref": "2 Tes 2,8-10"
+            }
+          ],
+          "comment": "Paweł mówi tu o dwóch „przyjściach” – po grecku w wersetach 8 i 9 stoi to samo słowo, którym Nowy Testament nazywa powrót Jezusa. Nieprawy to moc, która „wynosi się ponad wszystko, co dotyczy Boga” (w. 4); działa od dawna, ale przed końcem wystąpi otwarcie: „działaniem szatana (...) wśród znaków i fałszywych cudów”. To podróbka – zło, które naśladuje przyjście Chrystusa, by zająć Jego miejsce (o mocy, która stawia się na miejscu Boga – studium 24). Potem przychodzi prawdziwy Pan i kończy podróbkę jednym tchnieniem: „zgładzi tchnieniem swoich ust i unicestwi objawieniem swojego przyjścia”. Kogo podróbka zwiedzie? Tych, którzy „nie przyjęli prawdy miłości” – w oryginale: miłości do prawdy. Przed zwiedzeniem nie chroni więc spryt ani znajomość wszystkich szczegółów, tylko serce, które kocha prawdę, bo kocha Tego, który powiedział: „Ja jestem drogą i prawdą, i życiem” (J 14,6).",
+          "questions": [
+            {
+              "id": "q3",
+              "text": "Paweł mówi, że przed zwiedzeniem chroni miłość do prawdy, a nie sama wiedza. Jak można tę miłość pielęgnować na co dzień?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n4",
+          "noteType": "term",
+          "label": "trzy słowa o powrocie – i jedna podróbka",
+          "content": "Nowy Testament nazywa powrót Jezusa trzema słowami. Greckie *parousia* znaczyło w świecie antycznym „obecność”, ale też „przybycie” – zwłaszcza uroczysty, publiczny przyjazd władcy (Mt 24,3.27.37; 1 Tes 4,15). *Epiphaneia* to „ukazanie się”, „jawne wystąpienie”. Wierzący czeka na dzień, w którym Pan, dotąd niewidzialny, ukaże się jawnie (Tt 2,13). Trzecie, *apokalypsis*, znaczy „zdjęcie zasłony”. Wierni doznają ulgi, „gdy Pan Jezus objawi się z nieba” (2 Tes 1,7). Jezus jest ze swoim ludem już dziś, ale niewidzialnie; tego dnia zasłona opadnie. W 2 Tes 2,8 Paweł łączy dwa z tych słów: dosłownie „blaskiem Jego przyjścia” (gr. *te epiphaneia tes parousias autou*) – ten powrót nie będzie cichą obecnością, lecz wybuchem światła. Samo słowo nie rozstrzyga jednak sprawy. *Parousia* może znaczyć zwykłą obecność („podczas mojej obecności”, Flp 2,12), a w 2 Tes 2,9 Paweł nazywa tak także przyjście Nieprawego; jego wystąpienie opisuje czasownikiem *apokalypto* (w. 3.6.8) – z tej samej rodziny co *apokalypsis* Jezusa. Rozstrzyga to, co tekst mówi o przyjściu: błyskawica widoczna od wschodu do zachodu (Mt 24,27), obłoki, trąba i to, że „ujrzą Syna Człowieczego” (Mt 24,30-31). To opis przybycia Króla, nie niewidzialnej obecności.",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "παρουσία",
+              "translit": "parousia"
+            },
+            {
+              "lang": "grc",
+              "text": "ἐπιφάνεια",
+              "translit": "epiphaneia"
+            },
+            {
+              "lang": "grc",
+              "text": "ἀποκάλυψις",
+              "translit": "apokalypsis"
             }
           ]
         },
@@ -69,47 +130,29 @@
               "ref": "Mt 24,30-31"
             }
           ],
-          "comment": "Przyjściu towarzyszy dźwięk trąby i aniołowie zbierający Boży lud z całej ziemi. Wydarzenie jest słyszalne, chwalebne i kosmiczne w skali.",
-          "questions": [
-            {
-              "id": "q3",
-              "text": "Co mówi o randze tego wydarzenia fakt, że bierze w nim udział całe niebo?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u4",
-          "passage": [
-            {
-              "osis": "Acts.1.9-11",
-              "ref": "Dz 1,9-11"
-            }
-          ],
-          "comment": "Aniołowie zapewniają uczniów, że Jezus powróci w taki sam sposób, w jaki na ich oczach wstąpił do nieba – osobiście, widzialnie, cieleśnie. Sposób odejścia wyznacza sposób powrotu.",
+          "comment": "Jezus opisuje ten dzień po kolei. Najpierw „na niebie ukaże się znak Syna Człowieczego” – Jezus nie mówi, jaki to znak, mówi, gdzie się ukaże: „na niebie”, nie w czyimś domu. Potem wszyscy „ujrzą Syna Człowieczego, przychodzącego na obłokach nieba z mocą i wielką chwałą”. Wreszcie aniołowie „donośnie zatrąbią i zgromadzą Jego wybranych z czterech stron świata”. Zwróć uwagę, kto zbiera: nie ludzie, którzy ogłaszają, dokąd trzeba się udać, lecz aniołowie. Nikt nie musi nigdzie jechać ani nikogo pytać o drogę. To jest żniwo, które Apokalipsa pokazuje zaraz po poselstwie trzech aniołów (Ap 14,14-16; o poselstwie – studium 26). Pan przychodzi po swoich.",
           "questions": [
             {
               "id": "q4",
-              "text": "Skoro Jezus „tak przyjdzie, jak widzieliście Go wstępującego do nieba”, jakie wyobrażenia o Jego przyjściu trzeba odrzucić?"
+              "text": "Jezus opisuje kolejno znak, widok i trąbę. Dlaczego tak wyraźny opis uwalnia od lęku, że ten dzień można przeoczyć?"
             }
           ]
         },
         {
           "type": "passage",
           "level": "extended",
-          "id": "u5",
+          "id": "u21",
           "passage": [
             {
-              "osis": "Matt.24.23-26",
-              "ref": "Mt 24,23-26"
+              "osis": "Matt.24.37-41",
+              "ref": "Mt 24,37-41"
             }
           ],
-          "comment": "Jezus przestrzega, by nie dawać wiary tym, którzy będą wskazywać Chrystusa ukrytego gdzieś na pustyni czy w komnatach. Widzialność i globalność Jego przyjścia jest tarczą przed zwiedzeniem.",
+          "comment": "Te słowa często czyta się jako zapowiedź cichego zniknięcia wierzących: jeden nagle znika, drugi zostaje i nie wie, co się stało. Kontekst mówi co innego. Jezus porównuje swoje przyjście do potopu, a potopu, który „przyszedł (...) i pochłonął wszystkich”, nikt nie mógł przeoczyć, choć wcześniej mało kto się nim przejmował – „jedli i pili, żenili się i za mąż wychodziły”. Czy „zabrany” znaczy porwany przez sąd, jak ludzie przez wodę, czy zabrany do Pana, jak Noe do arki – czytelnicy tego tekstu rozumieją to różnie. Za drugim odczytaniem przemawia to, że kilka wersetów wcześniej aniołowie „zgromadzą Jego wybranych” (w. 31), a w obietnicy „zabiorę was do siebie” (J 14,3) stoi to samo słowo – i po polsku, i po grecku. Jedno jest pewne w obu odczytaniach: chodzi o zaskoczenie, nie o tajemnicę. Problemem tamtych ludzi nie było jedzenie ani wesela, lecz to, że „nie poznali” (w. 39) – żyli tak, jakby Bóg nic nie mówił. Dlatego Jezus dodaje: „Czuwajcie więc” (w. 42). Tak samo obraz złodzieja w następnym wersecie mówi o zaskoczeniu, nie o ukryciu (w. 43).",
           "questions": [
             {
               "id": "q5",
-              "text": "Po czym – według samego Jezusa – rozpoznać, że dana „zapowiedź przyjścia” jest fałszywa?"
+              "text": "Ludzie w czasach Noego nie robili niczego niezwykłego – jedli, pili, zakładali rodziny. Co więc było ich problemem i czego to uczy ciebie?"
             }
           ]
         }
@@ -117,7 +160,7 @@
     },
     {
       "id": "s2",
-      "heading": "Zmartwychwstanie i przemiana",
+      "heading": "Co wydarzy się w dniu Jego powrotu?",
       "items": [
         {
           "type": "passage",
@@ -129,11 +172,11 @@
               "ref": "1 Tes 4,16-17"
             }
           ],
-          "comment": "Paweł opisuje, że przy powrocie Jezusa najpierw powstaną zmarli wierzący, a żyjący zostaną wraz z nimi pochwyceni na spotkanie Pana. Nadzieja chrześcijan to zmartwychwstanie przy przyjściu, nie odejście dusz wcześniej.",
+          "comment": "Paweł podaje kolejność, jak w porządku uroczystości. Najpierw „sam Pan zstąpi z nieba” – przy głosie archanioła i dźwięku trąby. Wtedy „najpierw powstaną ci, którzy umarli w Chrystusie”. Potem żyjący zostaną porwani „razem z nimi”; Paweł zaznacza: „my, którzy żyjemy (...) nie wyprzedzimy tych, którzy umarli” (w. 15). Nikt nie idzie do Pana osobno ani wcześniej niż inni – wszyscy spotykają Go razem, w jednym dniu. Nikt nie musi Go szukać „na pustyni” ani „w domu” (Mt 24,26). To On przychodzi, a my zostajemy porwani „w powietrze, na spotkanie z Panem”. A dokąd potem? Odpowiedział sam Jezus w ostatni wieczór przed krzyżem: „znowu przyjdę i zabiorę was do siebie, abyście tam, gdzie Ja jestem i wy byli” (J 14,3) – do domu Ojca.",
           "questions": [
             {
               "id": "q6",
-              "text": "Co daje pociechę myśl, że rozłąka ze zmarłymi w Chrystusie jest tymczasowa – do dnia przyjścia?"
+              "text": "Paweł nie odpowiada na pytanie „kiedy?”, tylko na pytanie „z kim?” – „razem z nimi” i „z Panem”. Co w tym jest dla ciebie najważniejsze?"
             }
           ]
         },
@@ -142,16 +185,34 @@
           "level": "advanced",
           "id": "n2",
           "noteType": "term",
-          "label": "„pochwycenie / porwani” (1 Tes 4,17)",
-          "content": "Grecki czasownik w 1 Tes 4,17 (harpazō) oznacza nagłe, mocne zabranie, „pochwycenie”. NT nie zna jednak cichego, tajnego pochwycenia: następuje ono na dźwięk trąby, przy widzialnym przyjściu (Ap 1,7; Mt 24,27.30-31). Pochwycenie i powtórne przyjście to w Biblii jedno wydarzenie, nie dwie odrębne fazy. Formę grecką podano ostrożnie – transliterację i znaczenie do potwierdzenia przy recenzji."
+          "label": "„porwani” (*harpazo*) i „spotkanie” (*apantesis*) – 1 Tes 4,17",
+          "content": "„Zostaniemy porwani” to gr. *harpazo* – „porwać, pochwycić z mocą”. Łacińska Wulgata oddała to słowem *rapiemur* (od *rapere* – „porywać”); od tego czasownika pochodzi angielskie „rapture”, którym dziś nazywa się naukę o „porwaniu”, po polsku częściej: o „pochwyceniu Kościoła”. Ważne jest jednak, kiedy to następuje: w tym samym opisie, przy „głosie archanioła i dźwięku trąby” (w. 16) – podczas najgłośniejszego, najbardziej jawnego wydarzenia w historii. Paweł mówi też o „spotkaniu” – gr. *apantesis*. Tym słowem opisywano między innymi wyjście mieszkańców miasta na uroczyste powitanie przybywającego władcy; pada też w przypowieści o pannach: „wyjdźcie mu na spotkanie” (Mt 25,6). Niektórzy wnioskują z tego zwyczaju, że wierzący zaraz zawrócą z Panem na ziemię, tak jak delegacja wracała z władcą do miasta. Samo słowo tego nie rozstrzyga, a Paweł nie mówi, dokąd orszak idzie dalej. Mówi to Jezus: „zabiorę was do siebie” – do domu Ojca, gdzie przygotowuje miejsce (J 14,2-3). Biblijne „porwanie” jest więc częścią widzialnego powrotu Jezusa. Wierzący nie znikają po cichu, lecz wychodzą na spotkanie Królowi, który zabiera ich do siebie.",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "ἁρπάζω",
+              "translit": "harpazo"
+            },
+            {
+              "lang": "grc",
+              "text": "ἀπάντησις",
+              "translit": "apantesis"
+            }
+          ]
         },
         {
           "type": "note",
-          "level": "advanced",
-          "id": "n4",
-          "noteType": "term",
-          "label": "„przyjście” jako parousia, epifaneia, apokalypsis",
-          "content": "NT opisuje powrót Jezusa trzema głównymi słowami: parousia (przyjście, obecność królewska), epiphaneia (jawne ukazanie się) i apokalypsis (odsłonięcie). Wszystkie trzy podkreślają, że wydarzenie będzie jawne i dostrzegalne, a nie ukryte czy duchowe – parousia odwołuje się wprost do uroczystego, widzialnego przybycia króla. To językowy fundament prawdy, że Jego przyjście „ujrzy wszelkie oko” (Ap 1,7). Formy greckie podano ostrożnie – do potwierdzenia przy recenzji."
+          "level": "extended",
+          "id": "n12",
+          "noteType": "background",
+          "label": "odpowiedź na „tajemne porwanie” i „niewidzialną obecność”",
+          "content": "Niektórzy nauczają o „cichym porwaniu” Kościoła. Jezus miałby zabrać wierzących tak, że świat Go nie zobaczy – po tym miałby nastąpić czas ucisku, a dopiero potem widzialny powrót. Inni mówią o „niewidzialnej obecności” Chrystusa, która już się zaczęła. Pismo opisuje powrót Jezusa jako widzialny (Ap 1,7; Dz 1,11), słyszalny (1 Tes 4,16 – „głos archanioła i dźwięk trąby”), obejmujący całą ziemię (Mt 24,27 – błyskawica od wschodu po zachód) i jako jedno wydarzenie. Wybrani zostają zgromadzeni przy tym samym widzialnym przyjściu (Mt 24,30-31), a przemiana następuje „na dźwięk ostatniej trąby” (1 Kor 15,52). Obraz złodzieja (1 Tes 5,2; Mt 24,43) mówi o zaskoczeniu, nie o ukryciu: „Wy, bracia, jednak nie przebywacie w ciemności, aby ten dzień zaskoczył was jak złodziej” (1 Tes 5,4). Piotr łączy oba obrazy w jednym zdaniu. Dzień Pana przyjdzie „jak złodziej”, a zarazem niebiosa „z hukiem przeminą” (2 P 3,10). Nauka o porwaniu wierzących po cichu, przed czasem ucisku, ukształtowała się dopiero w XIX wieku, a szeroko rozeszła się w XX wieku. Chrześcijanie od wieków wyznają po prostu: „I powtórnie przyjdzie w chwale” (wyznanie wiary z 381 roku, odmawiane do dziś). Nie oceniamy ludzi, którzy w dobrej wierze przyjęli te poglądy – miarą jest samo Pismo (Iz 8,20).",
+          "questions": [
+            {
+              "id": "q7",
+              "text": "Którą z czterech cech biblijnego opisu (widzialne, słyszalne, obejmujące całą ziemię, jedno wydarzenie) najtrudniej pogodzić z ideą „tajemnego porwania”?"
+            }
+          ]
         },
         {
           "type": "passage",
@@ -159,138 +220,68 @@
           "id": "u7",
           "passage": [
             {
-              "osis": "1Cor.15.51-52",
-              "ref": "1 Kor 15,51-52"
+              "osis": "1Cor.15.51-54",
+              "ref": "1 Kor 15,51-54"
             }
           ],
-          "comment": "Paweł zapowiada, że na dźwięk ostatniej trąby wszyscy wierzący zostaną przemienieni w jednej chwili. Śmiertelne ciało zostanie w mgnieniu oka przeobrażone – to moment, nie proces.",
+          "comment": "Paweł zdradza „tajemnicę”, której nikt by się nie domyślił: „Nie wszyscy umrzemy”. Wierni Chrystusowi, którzy doczekają Jego powrotu, przejdą do wieczności bez grobu – „w jednej chwili, w mgnieniu oka”. Umarli powstaną, a żyjący zostaną przemienieni. Paweł mówi o tym językiem ubrania. To, co śmiertelne, ma się „przyoblec” w nieśmiertelność. Bóg nie zastąpi cię kimś innym – przemieni ciebie: ten sam człowiek, z tą samą więzią z Nim, ale już bez słabości i śmierci (o nieśmiertelności jako darze – studium 12). Wszystko to dzieje się „na dźwięk ostatniej trąby” – tej samej, o której mówią 1 Tes 4,16 i Mt 24,31. Ostatniej: nie będzie po niej drugiego, osobnego przyjścia.",
           "questions": [
             {
-              "id": "q7",
-              "text": "Co znaczy dla ciebie obietnica, że słabe, śmiertelne ciało może zostać przemienione w jednej chwili?"
+              "id": "q8",
+              "text": "Paweł opisuje przemianę jak włożenie nowego ubrania. Co daje ci świadomość, że Bóg nie wymieni cię na kogoś innego, tylko przemieni ciebie?"
             }
           ]
         },
         {
           "type": "passage",
           "level": "base",
-          "id": "u8",
+          "id": "u18",
           "passage": [
             {
-              "osis": "1Cor.15.53-54",
-              "ref": "1 Kor 15,53-54"
+              "osis": "2Thess.1.7-10",
+              "ref": "2 Tes 1,7-10"
             }
           ],
-          "comment": "To, co śmiertelne, zostanie przyobleczone w nieśmiertelność, a śmierć zostanie ostatecznie pochłonięta przez zwycięstwo. Przyjście Jezusa to dzień pokonania śmierci.",
+          "comment": "A co z tymi, którzy Jezusa odrzucili? Paweł pisze do ludzi prześladowanych za wiarę (w. 4-6). Dla nich ten dzień to przede wszystkim „ulga”. Mówi o nim bez okrucieństwa, ale i bez złudzeń. Pan przyjdzie, „aby być uwielbiony w swoich świętych”, a tych, „którzy nie uznają Boga” – dosłownie: „nie znają Boga” – „ukarze”. Sąd jest prawdziwym działaniem Boga, a nie samoczynnym skutkiem. Zwróć jednak uwagę, jak Paweł opisuje karę: „wieczna zagłada z dala od oblicza Pana” – w oryginale krócej: „od oblicza Pana”. To język Izajasza, u którego ludzie kryją się w skałach „ze strachu przed PANEM i blaskiem Jego majestatu” (Iz 2,10). Przez całe życie Bóg zapraszał tych ludzi do siebie, a oni nie chcieli Go znać. Tego dnia Jego oblicze ukaże się w pełni chwały. Kto zawsze przed Nim uciekał, nie zniesie tego blasku i zostanie od Boga odcięty na zawsze. Paweł ujmuje tu w jednym obrazie to, co Apokalipsa rozkłada na etapy. Przy powrocie Jezusa ci ludzie giną, bo nie zniosą Jego chwały, a po tysiącu lat powstaną na sąd i spotka ich ostateczna zagłada – druga śmierć (Ap 20,5.14-15). „Wieczna zagłada” to zguba, z której nie ma powrotu, a nie męka bez końca (studia 26 i 28). Po drugiej stronie Paweł nie stawia lepszych, tylko tych, „którzy uwierzyli” (w. 10) – a ta droga jest dziś otwarta dla każdego.",
           "questions": [
             {
-              "id": "q8",
-              "text": "Jak żyje się inaczej, gdy wiesz, że śmierć nie jest ostatnim słowem, lecz pokonanym wrogiem?"
+              "id": "q9",
+              "text": "Paweł mówi dosłownie o ludziach, którzy „nie znają Boga”. Czym różni się wiedza o Bogu od znania Go – i jak to wygląda u ciebie?"
             }
           ]
         },
         {
           "type": "passage",
           "level": "extended",
-          "id": "u9",
+          "id": "u19",
           "passage": [
             {
-              "osis": "John.5.28-29",
-              "ref": "J 5,28-29"
+              "osis": "Rev.6.15-17",
+              "ref": "Ap 6,15-17"
             }
           ],
-          "comment": "Jezus zapowiada godzinę, w której wszyscy spoczywający w grobach usłyszą Jego głos i powstaną – jedni do życia, drudzy na potępienie. To Jego głos budzi umarłych, nie ich własna nieśmiertelność.",
+          "comment": "Jan widzi ludzi wszystkich stanów – od królów po niewolników – którzy chowają się w skałach i wołają: „ukryjcie nas przed obliczem Tego, który siedzi na tronie, i przed gniewem Baranka”. To echo jednej z pierwszych scen Biblii. Po pierwszym grzechu Adam i jego żona „ukryli się przed obliczem PANA Boga pośród drzew ogrodu”, a Bóg ich szukał: „Gdzie jesteś?” (Rdz 3,8-9). Pierwszym skutkiem grzechu było ukrywanie się przed Bogiem – i tak samo kończy się on u tych, którzy nigdy nie wyszli z ukrycia. Zastanawia też wyrażenie „gniew Baranka”: baranek to najłagodniejsze ze zwierząt, a gniewa się Ten, który oddał życie za tych, którzy teraz przed Nim uciekają. To nie wybuch złości, lecz odpowiedź miłości odrzuconej do końca. Na pytanie „któż może się ostać?” Apokalipsa odpowiada w następnym rozdziale: ci, którzy „opłukali swoje szaty i wybielili je we krwi Baranka” (Ap 7,14). Nie ostoją się lepsi, tylko ci, którzy przyszli do Baranka.",
           "questions": [
             {
-              "id": "q9",
-              "text": "Co mówi o mocy Jezusa to, że sam Jego głos przywraca umarłych do życia?"
+              "id": "q10",
+              "text": "Bóg wciąż pyta człowieka: „Gdzie jesteś?”. Co dla ciebie znaczy przestać się przed Nim ukrywać już teraz?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n5",
+          "id": "n13",
           "noteType": "background",
-          "label": "dwa zmartwychwstania: „do życia” i „na sąd”",
-          "content": "Słowa Jezusa o „zmartwychwstaniu do życia” i „zmartwychwstaniu na sąd” (J 5,29) odpowiadają dwóm zmartwychwstaniom Apokalipsy 20. „Pierwsze zmartwychwstanie” (Ap 20,5-6), przy powtórnym przyjściu, to właśnie „zmartwychwstanie do życia” – udział w nim biorą wszyscy wierni Boży od początku dziejów ziemi. „Pozostali umarli” powstają dopiero po tysiącu lat (Ap 20,5). Spójność tych obrazów (J 5; 1 Tes 4; Ap 20) do potwierdzenia przy recenzji."
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u10",
-          "passage": [
-            {
-              "osis": "Titus.2.13",
-              "ref": "Tt 2,13"
-            }
-          ],
-          "comment": "Paweł nazywa oczekiwanie na objawienie chwały Jezusa błogosławioną nadzieją wierzących. Przyjście jest dla wierzącego nadzieją, nie groźbą.",
-          "questions": [
-            {
-              "id": "q10",
-              "text": "Czy powrót Jezusa jest dla ciebie raczej „błogosławioną nadzieją”, czy źródłem lęku – i dlaczego?"
-            }
-          ]
+          "label": "Jeździec na białym koniu i dwie uczty (Ap 19)",
+          "content": "Apokalipsa 19 pokazuje powrót Jezusa obrazem wodza. Niebo się otwiera, a na białym koniu siedzi Ten, którego nazwano „Wiernym i Prawdziwym”, który „sprawiedliwie sądzi i walczy” (w. 11). Jego imię to „Słowo Boga” (w. 13), a jedyną bronią jest „ostry miecz”, który wychodzi z Jego ust (w. 15; por. Ap 1,16). Tak samo mówi Paweł: Pan zgładzi Nieprawego „tchnieniem swoich ust” (2 Tes 2,8), a Izajasz o Mesjaszu: „tchnieniem warg zabije niegodziwego” (Iz 11,4). To nie bitwa z użyciem broni. Zło upada przed słowem Tego, przez którego wszystko powstało. To ten sam koniec, który Daniel widział jako kamień, który „bez udziału człowieka oderwał się” i zmiażdżył posąg (Dn 2,34; studium 22), i jako róg, który „zostanie złamany bez udziału człowieka” (Dn 8,25; studium 24). Ten sam rozdział zestawia dwie uczty. Jedna to uczta weselna Baranka: „Szczęśliwi ci, którzy zostali zaproszeni” (w. 9). Druga to „wielka uczta Boga” dla ptaków nad polem bitwy (w. 17-18; por. Ez 39,17-20). Apokalipsa nie zna trzeciej możliwości – i dlatego do końca zaprasza na pierwszą: „kto chce, niech darmo weźmie wodę życia” (Ap 22,17)."
         }
       ]
     },
     {
       "id": "s3",
-      "heading": "Millenium: tysiąc lat",
+      "heading": "Tysiąc lat: gdzie, po co i co potem?",
       "items": [
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u11",
-          "passage": [
-            {
-              "osis": "Rev.20.4-5",
-              "ref": "Ap 20,4-5"
-            }
-          ],
-          "comment": "Tekst mówi o zbawionych, którzy ożywają i królują z Chrystusem przez tysiąc lat, podczas gdy pozostali umarli nie powstają aż do końca tego okresu. Są więc dwa zmartwychwstania, rozdzielone millenium.",
-          "questions": [
-            {
-              "id": "q11",
-              "text": "Co znaczy, że pierwsze zmartwychwstanie (sprawiedliwych) i drugie (pozostałych) dzieli tysiąc lat?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n6",
-          "noteType": "term",
-          "label": "skąd słowo „millennium” i „tysiąc lat”",
-          "content": "Określenie „millennium” pochodzi od dwóch łacińskich słów: mille („tysiąc”) i annus („rok”), czyli „tysiąc lat”. Sam zwrot „tysiąc lat” pojawia się w Apokalipsie 20 sześciokrotnie (w. 2.3.4.5.6.7) i tylko tu w całym Piśmie nauka o millenium jest wprost sformułowana. Co ciekawe, E.G. White rozróżniała błędną ideę „doczesnego millenium” na ziemi od biblijnego „tysiąca lat”, które zbawieni spędzają w niebie z Chrystusem."
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n1",
-          "noteType": "background",
-          "label": "dwa zmartwychwstania i struktura millenium",
-          "content": "Apokalipsa 20 zakłada DWA zmartwychwstania rozdzielone tysiącem lat: pierwsze – sprawiedliwych, przy powtórnym przyjściu (Ap 20,4-6; 1 Tes 4,16); drugie – pozostałych, po millenium (Ap 20,5.7-9). Układa się to tak: przy przyjściu Jezusa zbawieni zostają wzięci do nieba, bezbożni giną, ziemia pozostaje opustoszała (por. Jr 4,23-26), a szatan jest unieruchomiony brakiem kogokolwiek do zwodzenia. Po tysiącu lat następuje zmartwychwstanie i ostateczny sąd nad złem (rozwijany w studium 28). Spójność wymaga czytania Ap 20 łącznie z 1 Tes 4 i J 5,28-29 – do potwierdzenia przy recenzji."
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u12",
-          "passage": [
-            {
-              "osis": "Rev.20.6",
-              "ref": "Ap 20,6"
-            }
-          ],
-          "comment": "Uczestnik pierwszego zmartwychwstania jest nazwany błogosławionym, bo druga śmierć nie ma już nad nim mocy. Zbawieni spędzają millenium z Chrystusem, bezpieczni.",
-          "questions": [
-            {
-              "id": "q12",
-              "text": "Co daje pewność obietnica, że nad uczestnikiem pierwszego zmartwychwstania „druga śmierć nie ma władzy”?"
-            }
-          ]
-        },
         {
           "type": "passage",
           "level": "base",
@@ -301,11 +292,11 @@
               "ref": "Ap 20,1-3"
             }
           ],
-          "comment": "Szatan zostaje na tysiąc lat unieruchomiony – nie ma już kogo zwodzić, bo bezbożni są martwi, a zbawieni w niebie. Jego „związanie” to odcięcie od działania na opustoszałej ziemi.",
+          "comment": "Rozdział 20 Apokalipsy zaczyna się tam, gdzie kończy się rozdział 19. Jezus przyszedł, zbawieni są z Nim, a ci, którzy Go odrzucili, zginęli (Ap 19,21). Na ziemi zostaje szatan – „Smok, Wąż starodawny, którym jest diabeł i szatan” – ze swoimi aniołami. Anioł wiąże go na tysiąc lat, „aby już nie zwodził narodów”. Łańcuch jest obrazem. Istoty duchowej nie skuwa się żelazem. Związują go okoliczności. Ten, który „zwodzi cały świat” (Ap 12,9), nie ma już kogo zwodzić. Zostaje z aniołami, którzy poszli za nim, pośród ruin świata, który sam zrujnował – i przez tysiąc lat może tylko patrzeć, dokąd zaprowadził go bunt przeciw Bogu.",
           "questions": [
             {
-              "id": "q13",
-              "text": "Co znaczy, że „związanie szatana” to brak ofiar do zwodzenia, a nie tylko łańcuch dosłowny?"
+              "id": "q11",
+              "text": "Szatan obiecywał wolność bez Boga, a zostaje na pustej ziemi. Co ten obraz mówi o tym, dokąd prowadzi życie z dala od Boga?"
             }
           ]
         },
@@ -314,16 +305,8 @@
           "level": "advanced",
           "id": "n3",
           "noteType": "background",
-          "label": "„związanie szatana” jako bezczynność, nie nawrócenie (Ap 20,1-3)",
-          "content": "Unieruchomienie szatana na tysiąc lat nie oznacza jego poprawy ani zbawienia, lecz przymusową bezczynność: na opustoszałej ziemi nie ma już nikogo, kogo mógłby zwodzić (zbawieni są w niebie, bezbożni martwi). Apokalipsa nadaje mu cztery imiona – smok, wąż starodawny, diabeł i szatan – te same co w Ap 12,7-9. Ponieważ jest istotą duchową, „klucz” i „łańcuch” są również symboliczne: to okoliczności, które odbierają mu pole działania. To nie druga szansa dla zła, lecz jego izolacja przed ostatecznym osądzeniem."
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n7",
-          "noteType": "background",
-          "label": "„otchłań” (abyssos) jako stan chaosu i pustki",
-          "content": "Greckie abyssos („otchłań”, „bezdenna przepaść”), do której trafia szatan (Ap 20,1.3), to to samo słowo, którego LXX używa w Rdz 1,2 o ziemi „bezładnej i pustej” przed stworzeniem. Obraz mówi więc nie tyle o dosłownym lochu, ile o stanie spustoszenia: ziemia po przyjściu Jezusa wraca do chaosu, a szatan jest na niej uwięziony, bez możliwości jakiegokolwiek twórczego czy organizacyjnego działania. To przejmujący obraz całkowitej bezsilności zła.",
+          "label": "związanie szatana i „otchłań” (Ap 20,1-3)",
+          "content": "Apokalipsa nadaje szatanowi te same cztery imiona co w Ap 12,9 – smok, wąż starodawny, diabeł i szatan – żeby nie było wątpliwości, o kogo chodzi. Związanie nie oznacza jego poprawy ani drugiej szansy, tylko przymusową bezczynność. Gr. *abyssos* („otchłań”) to miejsce, którego boją się demony – prosiły Jezusa, „żeby nie nakazywał im odejść do otchłani” (Łk 8,31). Tym samym słowem grecki przekład Starego Testamentu oddaje „głębinę” z drugiego wersetu Biblii: „Ziemia była bezładna i pusta; ciemność panowała nad głębiną” (Rdz 1,2). Ziemia po powrocie Jezusa wraca do bezładu z początku i staje się więzieniem szatana. Anioł otchłań „opieczętował” – jak kiedyś opieczętowano grób Jezusa (Mt 27,66). Tamta pieczęć nie zatrzymała Syna Bożego; ta zatrzyma szatana. Obraz przypomina też Dzień Pojednania. Kozła, którego nie składano w ofierze, wypędzano z winami ludu „do ziemi pustynnej” (Kpł 16,22) – grzech wraca do tego, od kogo się zaczął (studium 25). Niektórzy czytają związanie szatana jako coś, co dokonało się już na krzyżu (por. Mt 12,29; J 12,31). W tym ujęciu szatan nie może już powstrzymać Ewangelii, która idzie do narodów. Krzyż rzeczywiście przesądził o jego klęsce, ale w Apokalipsie narody są zwodzone aż do końca (Ap 13,14; 18,23), a szatan nie jest bezczynny: „zszedł do was diabeł, owładnięty wielkim gniewem, gdyż wie, że ma niewiele czasu” (Ap 12,12), „jak lew ryczący krąży i szuka, kogo pożreć” (1 P 5,8). Związanie, po którym „już nie zwodził narodów” (Ap 20,3), jest jeszcze przed nami.",
           "original": [
             {
               "lang": "grc",
@@ -340,15 +323,83 @@
             {
               "osis": "Jer.4.23-26",
               "ref": "Jr 4,23-26"
+            },
+            {
+              "osis": "Isa.24.21-22",
+              "ref": "Iz 24,21-22"
             }
           ],
-          "comment": "Prorok widzi ziemię pustą i bezładną, pozbawioną ludzi – obraz spustoszenia przypominający stan sprzed stworzenia. To pasuje do opustoszałej ziemi w czasie millenium.",
+          "comment": "Jak wygląda ziemia w czasie tysiąca lat? Apokalipsa mówi niewiele. Szatan jest zamknięty, a ci, którzy poszli za bestią, nie żyją – „Pozostali zaś zostali zabici” (Ap 19,21) i nie ożyją, „dopóki nie dopełni się tysiąc lat” (Ap 20,5). Prorocy ukazali to w obrazach. Jeremiasz opisuje najpierw spustoszenie Judy przez najeźdźcę z północy (Jr 4,6-7), ale robi to słowami stworzenia odwróconego: „bezład i pustka” – jak w Rdz 1,2 – niebo bez światła, ziemia bez ludzi i ptaków, miasta w gruzach. Apokalipsa maluje ostatnie wstrząsy ziemi tymi samymi barwami: trzęsienie, miasta w gruzach, góry, których już nie ma (por. Ap 16,18-20). Izajasz dodaje obraz więzienia. Zbuntowani „będą stłoczeni jak więźniowie w lochu (...) a po wielu dniach ukarani”. Grzech, czyli odwrócenie się od Stwórcy, kończy się rozpadem stworzenia. Ale Bóg mówi zaraz potem: „Cały kraj zostanie spustoszony, lecz nie zniszczę go całkowicie” (Jr 4,27) – ruiny nie są Jego ostatnim słowem (studium 28).",
+          "questions": [
+            {
+              "id": "q12",
+              "text": "Nad obrazem ruin Bóg mówi: „nie zniszczę go całkowicie”. Gdzie w swoim życiu potrzebujesz usłyszeć, że ruiny nie są Jego ostatnim słowem?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u11",
+          "passage": [
+            {
+              "osis": "Rev.20.4-5",
+              "ref": "Ap 20,4-5"
+            }
+          ],
+          "comment": "Gdzie są w tym czasie zbawieni? Jan widzi trony i ludzi, którym „dano władzę sądzenia”. Wymienia tych, których wierność kosztowała najwięcej: zabitych za świadectwo Jezusa i tych, którzy nie przyjęli znamienia bestii (studia 24 i 26). Ale „pierwsze zmartwychwstanie” to nie nagroda dla bohaterów – obejmuje wszystkich, „którzy umarli w Chrystusie” (1 Tes 4,16). „I ożyli, i królowali z Chrystusem tysiąc lat”. Jan nie mówi wprost, gdzie stoją te trony, ale reszta Pisma odpowiada. Jezus zabiera swoich „do siebie” (J 14,3), a odtąd są „już na zawsze” z Panem (1 Tes 4,17). W Apokalipsie zbawieni stoją „przed tronem i przed Barankiem” (Ap 7,9), trony Starszych otaczają tron Boga w niebie (Ap 4,4), a Jezus obiecuje: „Zwycięzcy pozwolę usiąść ze Mną na Moim tronie” (Ap 3,21). Spełnia się też zapowiedź Daniela: „oddano sąd świętym Najwyższego” (Dn 7,22; studium 25). Ten sąd nie rozstrzyga już, kto jest zbawiony – to wiadomo, odkąd Jezus przyszedł. Bóg otwiera przed swoimi ludźmi własne decyzje. Mogą zobaczyć, dlaczego postąpił tak, a nie inaczej, i zapytać o wszystko, czego nie rozumieli. Zbawieni spędzają więc tysiąc lat nie na zniszczonej ziemi, lecz z Chrystusem. „Pozostali z umarłych” czekają. Nie ożyją, „dopóki nie dopełni się tysiąc lat”.",
+          "questions": [
+            {
+              "id": "q13",
+              "text": "Ludzie, którzy na ziemi stracili wszystko dla Jezusa, siedzą z Nim na tronach. Co ta scena mówi o tym, jak Bóg patrzy na wierność, której nikt nie docenił?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n14",
+          "noteType": "term",
+          "label": "„dusze” i „ożyli” (Ap 20,4)",
+          "content": "Wielu czytelników, słysząc o duszach ściętych, wyobraża sobie dusze bez ciał, które już teraz królują w niebie. Słowo „dusza” (gr. *psyche*, hebr. *nefesz*) oznacza w Biblii zwykle całego żywego człowieka, a nie część, która przeżywa śmierć (studium 12). Jan zresztą sam wyjaśnia, co widzi: „I ożyli”. To powrót do życia – „pierwsze zmartwychwstanie” (w. 5). Ten sam czasownik (gr. *zao*, tu w formie *ezesan*) pada w następnym zdaniu o pozostałych – „nie ożyją, dopóki nie dopełni się tysiąc lat” – i w Ap 2,8 o Jezusie: „Ten, który stał się martwy, a ożył”. Skoro tam chodzi o prawdziwy powrót do życia, to i tu. Trudno więc czytać pierwsze „ożyli” jako duchowe odrodzenie, a drugie jako powstanie z grobu. A dusze zabitych, które Jan widzi pod ołtarzem i które wołają o sprawiedliwość (Ap 6,9-10)? To obraz – jak krew Abla, która „woła do Mnie z ziemi” (Rdz 4,10).",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "ψυχή",
+              "translit": "psyche"
+            },
+            {
+              "lang": "grc",
+              "text": "ἔζησαν",
+              "translit": "ezesan"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u12",
+          "passage": [
+            {
+              "osis": "Rev.20.6",
+              "ref": "Ap 20,6"
+            }
+          ],
+          "comment": "„Szczęśliwy i święty” – to piąte z siedmiu błogosławieństw Apokalipsy. Kto ma udział w pierwszym zmartwychwstaniu, nie musi się już niczego bać: „nad takimi druga śmierć nie ma władzy”. Pierwsza śmierć jest snem, z którego budzi głos Jezusa (studium 12); druga jest końcem bez przebudzenia – i tej zbawieni nigdy nie zaznają. Jezus mówił o tym samym podziale. Jedni „powstaną do życia”, drudzy „powstaną na potępienie” (J 5,29). Apokalipsa pokazuje, że między tymi dwoma zmartwychwstaniami jest tysiąc lat. A zbawieni nie są w tym czasie widzami: „będą kapłanami Boga i Chrystusa”. Kapłan to ktoś, kto może podejść do Boga – po tysiącach lat oddalenia człowiek znowu stoi blisko Niego.",
           "questions": [
             {
               "id": "q14",
-              "text": "Jak ten obraz spustoszonej ziemi pomaga zrozumieć, gdzie NIE toczy się życie podczas tysiąca lat?"
+              "text": "Co dla ciebie znaczy, że Bóg chce cię mieć tak blisko siebie?"
             }
           ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n6",
+          "noteType": "term",
+          "label": "„milenium” – skąd słowo i jak rozumiano tysiąc lat",
+          "content": "Słowo „milenium” pochodzi z łacińskiego *millennium*: *mille* („tysiąc”) i *annus* („rok”). Zwrot „tysiąc lat” pada w Apokalipsie 20 sześć razy (w. 2-7) i tylko tu Nowy Testament mówi o takim okresie. Nic dziwnego, że rozumiano go różnie. Część chrześcijańskich pisarzy pierwszych wieków oczekiwała tysiącletniego królestwa na ziemi – Justyn Męczennik pisał o „tysiącu lat w Jerozolimie”, która zostanie odbudowana. W pierwszych dziesięcioleciach V wieku Augustyn, idąc za Tykoniuszem, wyłożył w dziele *O państwie Bożym*, że tysiąc lat to czas Kościoła między pierwszym a drugim przyjściem Jezusa, a „pierwsze zmartwychwstanie” to duchowe odrodzenie człowieka. Ten wykład zapanował w zachodnim chrześcijaństwie i do dziś jest w nim bardzo rozpowszechniony. Spotyka się też oczekiwanie ziemskiego królestwa po powrocie Jezusa, z odbudowaną Jerozolimą w centrum, albo przekonanie, że to Ewangelia stopniowo przemieni świat, a Jezus przyjdzie dopiero na koniec. Tekst Apokalipsy prowadzi jednak inaczej. Tysiąc lat zaczyna się od powrotu Jezusa (Ap 19) i od zmartwychwstania, które jest prawdziwym powrotem do życia (nota o „duszach”). Zbawieni spędzają je z Chrystusem, ziemia leży pusta, a dopiero potem przychodzi nowa ziemia (Ap 21)."
         },
         {
           "type": "passage",
@@ -360,11 +411,11 @@
               "ref": "1 Kor 6,2-3"
             }
           ],
-          "comment": "Paweł przypomina, że to świętym przyjdzie sądzić świat. Podczas millenium zbawieni uczestniczą w przeglądzie Bożych wyroków – sąd jest jawny i sprawiedliwy, nie arbitralny.",
+          "comment": "Paweł pisze to do Koryntian, którzy pozywali się nawzajem do sądów pogańskich. Argumentuje od rzeczy wielkiej do małej: „Czy nie wiecie, że święci będą sądzić świat? (...) Czy nie wiecie, że będziemy sądzić aniołów” – tych, „którzy zgrzeszyli” (2 P 2,4). Skoro czeka was coś tak wielkiego, czy nie potraficie rozstrzygnąć „spraw tak małej wagi”? Paweł mówi o tym jak o czymś, co każdy wierzący powinien wiedzieć. Tę samą obietnicę dał Jezus – uczniowie zasiądą „na dwunastu tronach, aby sądzić dwanaście plemion Izraela” (Mt 19,28) – i powtarza ją Ap 20,4. Zbawionym „dano władzę sądzenia”. Razem mówią, że przyszłość z Bogiem to nie tylko odpoczynek, ale udział w Jego sprawach. A kto ma kiedyś sądzić aniołów, już dziś może uczyć się sprawiedliwości i pojednania tam, gdzie żyje.",
           "questions": [
             {
               "id": "q15",
-              "text": "Dlaczego dobrze, że zbawieni mogą „przejrzeć” Boże wyroki, zanim zapadnie ostateczny sąd?"
+              "text": "Paweł przypomina o przyszłym sądzie, żeby skłonić Koryntian do zgody. Jak myśl o tym, co Bóg ci kiedyś powierzy, może zmienić to, jak rozwiązujesz spory dziś?"
             }
           ]
         },
@@ -373,12 +424,12 @@
           "level": "advanced",
           "id": "n8",
           "noteType": "background",
-          "label": "po co sąd zbawionych, skoro los już rozstrzygnięty?",
-          "content": "Skoro losy ludzi rozstrzygają się już przy powtórnym przyjściu, sąd zbawionych w czasie millenium (Ap 20,4; 1 Kor 6,2-3) nie ustala wyroków, lecz służy ich zrozumieniu i potwierdzeniu. Z uwagi na kosmiczny wymiar problemu grzechu (Hi 1-2; Ef 3,10) cały wszechświat – odkupieni, aniołowie, istoty z nieupadłych światów – ma się upewnić, że Bóg postąpił sprawiedliwie. To także odpowiedź na ból odkupionych pytających o los bliskich: sąd daje pełną jasność co do Bożego charakteru."
+          "label": "po co sąd w czasie tysiąca lat, skoro wszystko jest już rozstrzygnięte?",
+          "content": "Gdy Jezus przychodzi, losy ludzi są już rozstrzygnięte – przynosi zapłatę ze sobą (Ap 22,12). Sąd w czasie tysiąca lat nie ustala więc, kto zostanie zbawiony. Daje zbawionym wgląd w to, jak Bóg prowadził dzieje i dlaczego postąpił tak, a nie inaczej – także z tymi, których nie będzie w niebie. Wielu zbawionych zapyta o bliskich. Bóg nie zbędzie ich słowami „tak musiało być”, tylko otworzy księgi. To w Jego stylu. Już przez Izajasza zapraszał ludzi, by Go osądzili: „rozsądźcie pomiędzy Mną a Moją winnicą. Co jeszcze można było uczynić dla Mojej winnicy, a czego nie uczyniłem?” (Iz 5,3-4). Sprawa grzechu nie dotyczy zresztą tylko ludzi. Od początku patrzy na nią niebo (Hi 1–2), a Boża mądrość ma stać się jawna „wobec zwierzchności i władz na wyżynach niebiańskich” (Ef 3,10). Bóg nie chce posłuszeństwa ze strachu ani zaufania na ślepo. Chce, żeby Jego przyjaciele rozumieli Go i mogli powiedzieć z przekonaniem: „Sprawiedliwe i prawdziwe są Twoje drogi” (Ap 15,3)."
         },
         {
           "type": "passage",
-          "level": "extended",
+          "level": "base",
           "id": "u16",
           "passage": [
             {
@@ -386,11 +437,11 @@
               "ref": "Ap 20,7-9"
             }
           ],
-          "comment": "Po tysiącu lat szatan zostaje uwolniony, bezbożni zmartwychwstają (drugie zmartwychwstanie), lecz ich ostatni bunt kończy się sądem. Millenium domyka wielki bój.",
+          "comment": "Po tysiącu lat Nowe Jeruzalem zstępuje z nieba, a w nim zbawieni (Jan opisze to dokładniej w Ap 21,2) – stąd „obóz świętych i miasto umiłowane”. Wtedy ożywają „pozostali z umarłych” (w. 5), a szatan zostaje uwolniony, bo znów ma kogo zwodzić. I robi to natychmiast. Gromadzi ich, „a liczba ich jak piasek morski”, i prowadzi przeciw miastu. To przejmujący szczegół. Tysiąc lat nie zmieniło szatana, a zmartwychwstanie nie zmieniło serc tych, którzy za nim poszli. Stoją przed miastem Boga i nie tęsknią za Nim – chcą zdobyć miasto siłą. Bóg nikogo nie wciągnie do nieba wbrew jego woli – i nie pozwoli, by zło trwało wiecznie: „zstąpił ogień z nieba i pochłonął ich”. Jan mówi tu o końcu jednym zdaniem, a zaraz potem pokazuje go szerzej. Zanim spadnie ogień, wszyscy stają przed wielkim białym tronem (w. 11-15). Bóg nie kończy ich historii zaocznie – każdy staje przed Nim i widzi swoją sprawę. O tym, jak kończą się zło i śmierć – studium 28.",
           "questions": [
             {
               "id": "q16",
-              "text": "Co znaczy, że nawet ostatni bunt nie zaskakuje Boga, lecz prowadzi do sprawiedliwego końca zła?"
+              "text": "Po tysiącu lat bunt wraca natychmiast. Co to mówi o źródle zła: czy jest nim brak wiedzy o Bogu, czy coś głębszego?"
             }
           ]
         },
@@ -399,36 +450,55 @@
           "level": "advanced",
           "id": "n9",
           "noteType": "background",
-          "label": "„Gog i Magog” jako obraz powszechnego buntu",
-          "content": "„Gog i Magog” z Ap 20,8 nie są nazwami konkretnych narodów ani współczesnych państw, lecz symbolem powszechnego buntu przeciw Bogu (por. Ez 38,2). Liczba zbuntowanych „jak piasek morski” podkreśla ogrom, ale i daremność tego ostatniego ataku na „miasto umiłowane” (Nowe Jeruzalem). To, że bezbożni po zmartwychwstaniu natychmiast znów obracają się przeciw Bogu, potwierdza słuszność wcześniejszego Bożego wyroku."
+          "label": "„Gog i Magog” – obraz ostatniego buntu (Ap 20,8)",
+          "content": "„Gog i Magog” pochodzą z proroctwa Ezechiela (Ez 38–39), który opisał najazd wielkiej koalicji na lud Boży i jej klęskę z ręki Boga. Magog to w Biblii jeden z narodów wymienionych po potopie (Rdz 10,2), a Gog przychodzi „z dalekiej północy”, z nim zaś „liczne narody” (Ez 38,15) – Ezechiel kreśli wroga o zasięgu ogólnoświatowym. Apokalipsa bierze te imiona jako obraz ostatniego, powszechnego buntu: narody „z czterech krańców ziemi”. Nie chodzi więc o żadne dzisiejsze państwo, choć w historii wiele razy próbowano tak te imiona odczytywać. U Ezechiela klęska Goga kończy się tym, że narody „poznają, że Ja jestem PANEM” (Ez 38,23). Podobnie tu: ostatni szturm nie dochodzi do skutku, a jego jedynym owocem jest to, że wszyscy widzą, kim są ci, którzy go podjęli – i kim jest Bóg."
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u20",
+          "passage": [
+            {
+              "osis": "Rev.20.11-12",
+              "ref": "Ap 20,11-12"
+            }
+          ],
+          "comment": "To finał Bożego sądu (studium 25). Jan wraca do chwili, gdy zbuntowani otaczają miasto, i pokazuje ją dokładniej. Przed „wielkim białym tronem” – biel jest w tej księdze znakiem czystości – stają „umarli, wielcy i mali”: ci, którzy odrzucili Boże miłosierdzie. Nikt nie jest zbyt ważny, by uniknąć tej chwili, ani zbyt mały, by go pominięto. Otwierają się zwoje z zapisem życia i osobno „księga życia”. Zwróć uwagę, że to różne księgi. Uczynki pokazują, jak kto żył, ale o ocaleniu rozstrzyga to, czy jego imię jest w księdze życia – w księdze tych, którzy należą do Baranka (Ap 21,27; por. Flp 4,3). Kto zaufał Jezusowi, nie musi bać się tej sceny. Jego imię wpisał tam Ten, który za niego umarł.",
+          "questions": [
+            {
+              "id": "q17",
+              "text": "Uczynki opisują życie, ale o ocaleniu rozstrzyga księga życia Baranka. Co to mówi o tym, na czym opiera się twoja nadzieja?"
+            }
+          ]
         },
         {
           "type": "note",
           "level": "advanced",
           "id": "n10",
           "noteType": "background",
-          "label": "„wielki biały tron” i „druga śmierć” (Ap 20,11-15)",
-          "content": "Po millenium odbywa się sąd przy „wielkim białym tronie” (Ap 20,11-15): księgi zostają otwarte, a bezbożni osądzeni według uczynków. „Druga śmierć”, utożsamiona z „jeziorem ognia”, jest śmiercią ostateczną i nieodwracalną, a nie wiecznymi mękami – człowiek nie jest z natury nieśmiertelny, więc zostaje strawiony (por. Ml 4,1; Mt 10,28). Nawet kara szatana ma kres, bo on także jest istotą stworzoną. Skutek jest wieczny, lecz samo działanie ognia się kończy – a z popiołów Bóg stwarza nową ziemię (2 P 3,13)."
+          "label": "„każde kolano” – sąd, który kończy spór (Flp 2,10-11)",
+          "content": "Sąd przed wielkim białym tronem nie jest tylko ogłoszeniem kary. Bóg wywyższył Jezusa, „aby na imię Jezusa zgięło się każde kolano w niebiosach, na ziemi i pod ziemią i aby każdy język wyznał, że Jezus Chrystus jest Panem” (Flp 2,10-11; por. Rz 14,11). Ten dzień jest jeszcze przed nami. Także ci, którzy Go odrzucili, zobaczą zapis własnego życia i ogrom Bożej miłości – i przyznają, że Bóg był sprawiedliwy. Wielki bój, który zaczął się od oskarżenia Boga, kończy się tym, że nikt w całym wszechświecie nie ma już przeciw Niemu zarzutu. Zgięte kolano nie oznacza jednak przemiany serca. Ci sami ludzie stoją przecież zbrojnie pod miastem (Ap 20,9). Potem przychodzi „śmierć druga” (Ap 20,14). Co ona znaczy i dlaczego jest końcem, a nie wieczną męką – studium 28; o słowach „na wieki wieków” – studia 26 i 28."
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n11",
-          "noteType": "term",
-          "label": "„pożarł / strawił” (katesthiō) a koniec zła",
-          "content": "W Ap 20,9 bezbożni zostają „pożarci” przez ogień – grecki czasownik (katesthiō, „pochłonąć, strawić”) wskazuje na całkowite unicestwienie, nie na nieskończone trwanie męki. To samo dzieje się ze śmiercią i krainą umarłych (Hadesem), wrzuconymi w jezioro ognia (Ap 20,14): usunięty zostaje nie tylko grzech, ale i sama śmierć. Stąd obietnica, że łez, śmierci i bólu już nie będzie (Ap 21,4). Formę grecką podano ostrożnie – do potwierdzenia przy recenzji."
+          "id": "n1",
+          "noteType": "background",
+          "label": "kolejność wydarzeń: od powrotu Jezusa do nowej ziemi",
+          "content": "Gdy zestawić teksty tej lekcji, układają się w jedną kolejność. Przed powrotem Jezusa w niebie toczy się sąd, którego wyrok Pan przynosi ze sobą: „Moja zapłata wraz ze Mną” (Ap 22,12; studium 25). Przy powrocie umarli w Chrystusie powstają, żyjący wierni zostają przemienieni i razem zabrani do Pana (1 Tes 4,16-17; 1 Kor 15,51-52), a żyjący, którzy Go odrzucili, giną (2 Tes 1,9; Ap 19,21). Przez tysiąc lat zbawieni są z Chrystusem i otrzymują „władzę sądzenia” (Ap 20,4), a ziemia leży pusta i jest więzieniem szatana (Ap 20,1-3). Po tysiącu lat Nowe Jeruzalem zstępuje z nieba (Ap 21,2), pozostali umarli powstają (Ap 20,5), szatan znów ich zwodzi i prowadzi przeciw miastu (Ap 20,7-9). Do szturmu nie dochodzi. Wszyscy stają przed wielkim białym tronem (Ap 20,11-13), a potem ogień z nieba kończy bunt (Ap 20,9.14-15) – Jan opowiada ten koniec dwa razy, najpierw krótko, potem szerzej. Na końcu Bóg czyni wszystko nowe (Ap 21,1-5; studium 28). Apokalipsa nie opowiada tego w jednym ciągu – kolejność wynika z porównania tekstów. Jezus pokazuje zmartwychwstanie i sąd w jednym obrazie (J 5,28-29; Mt 25,31-32); Apokalipsa rozkłada ten obraz w czasie (o dwóch zmartwychwstaniach – studium 12). Tysiąc lat to realny okres po powrocie Jezusa, a nie obraz całych dziejów Kościoła."
         }
       ]
     }
   ],
   "application": {
-    "text": "Powtórne przyjście nie jest mglistą ideą ani prywatnym przeżyciem – będzie widzialne, słyszalne i globalne, dostrzegalne dla każdego człowieka. Dla wierzącego to błogosławiona nadzieja: dzień, w którym umarli w Chrystusie powstaną, żyjący zostaną przemienieni, a śmierć zostanie pokonana. Potem tysiąc lat z Chrystusem – bezpieczni, biorący udział w jawnym, sprawiedliwym sądzie, podczas gdy zło zostaje odizolowane. Wielki bój zmierza ku końcowi, w którym Bóg nie tylko zwycięża, ale i wszystko wyjaśnia. To nadzieja, która porządkuje życie dziś.",
-    "challenge": "Przeczytaj w tym tygodniu 1 Tes 4,16-18 i zauważ, że Paweł kończy ten fragment wezwaniem, by wzajemnie się tymi słowami pocieszać. Jeśli straciłeś kogoś, kto ufał Jezusowi, użyj tej obietnicy jako pociechy. Zapisz też jedno pytanie, które chciałbyś zrozumieć w czasie millenium – i powierz je Bogu sprawiedliwemu."
+    "text": "Powrót Jezusa nie będzie ani cichy, ani ukryty – i żadna podróbka mu nie dorówna. Nie trzeba będzie nikogo pytać, gdzie On jest – wystarczy podnieść oczy. W tym jednym dniu umarli w Chrystusie powstaną, żyjący wierni zostaną przemienieni, a wszyscy razem zostaną zabrani do Niego. Ci, którzy całe życie unikali Jego oblicza, nie zniosą go, a ci, którzy Go poznali, zobaczą wreszcie Tego, za którym tęsknili. Potem tysiąc lat z Chrystusem – czas, w którym Bóg odpowie na każde pytanie i pokaże, że Jego drogi są „sprawiedliwe i prawdziwe” (Ap 15,3). Zło zostaje zamknięte, osądzone i usunięte, a Bóg nikogo nie zmusza do nieba. Dlatego najważniejsze pytanie tej lekcji nie brzmi „jak dokładnie to będzie?”, tylko „czy znam Tego, który przychodzi?”. A poznać Go można już dziś: „Na tym zaś polega życie wieczne, aby poznali Ciebie, jedynego prawdziwego Boga, i Tego, którego posłałeś, Jezusa Chrystusa” (J 17,3).",
+    "challenge": "Przeczytaj spokojnie Apokalipsę 19 i 20 (trudne słowa z Ap 20,10 wyjaśnia studium 28) i zapisz jedno pytanie, które chciałbyś zadać Bogu w czasie tysiąca lat. Powierz je Mu już teraz w modlitwie – On nie boi się twoich pytań. A jeśli znasz kogoś, kogo przeraża „koniec świata”, opowiedz mu, że dla przyjaciół Jezusa to dzień spotkania."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Założenia przyjęte przy braku danych: `category = basic_systematic`, `seriesId = proroctwo-i-nadzieja`, `order = 27` (Blok proroczy, głębokość „głębiej”). Do sprawdzenia przez recenzenta: poprawność kodów OSIS (zwł. `Rev`, `Matt`, `Acts`, `1Thess`, `1Cor`, `John`, `Titus`, `Jer`) i brzmienie odniesień w przyjętym przekładzie PL. Pogłębienie wobec studium 11: cechy powtórnego przyjścia (widzialne, słyszalne, globalne) ujęte jako rozwinięcie wcześniejszego studium o powrocie Jezusa (order 11) spójność do potwierdzenia, gdy studium 11 powstanie. Forma grecka `harpazō` (1 Tes 4,17) podana ostrożnie w nocie advanced n2; transliterację i znaczenie oznaczono do weryfikacji. Inne formy oryginalne celowo pominięte jako niepewne. Eschatologia millenium (dwa zmartwychwstania, ziemia opustoszała, związanie szatana, sąd zbawionych) podana zgodnie z wykładnią ADS; ostateczne zniszczenie zła i nowa ziemia rozwijane w studium 28. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść (w tym wszelkie cytaty) dociągana z przekładu. Komentarze i noty zawierają wyłącznie parafrazę/opis sensu, bez zacytowanej treści biblij"
+    "notes": "Przegląd 26.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu; Mateusz 24, 1–2 Tesaloniczan, 1 Koryntian 15, Apokalipsa 6, 19 i 20, Ezechiel 38–39, Kapłańska 16 wg ABC), baza smaczków, krytyka i korekta językowa. Przebieg powrotu (fałszywe przyjście, porwanie, los odrzucających), tysiąc lat w niebie z Chrystusem, pusta ziemia, sąd świętych, koniec tysiąca lat; druga śmierć – studium 28. Transliteracja PL: grecki łacińskim bez znaków diakrytycznych, hebrajski zapisem polskim. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-26"
   }
 }

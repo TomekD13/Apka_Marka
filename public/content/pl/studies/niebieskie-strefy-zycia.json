@@ -5,10 +5,10 @@
   "category": "basic_systematic",
   "seriesId": "zycie-w-przymierzu",
   "order": 19,
-  "summary": "Ciało jest darem Boga i świątynią Ducha. Zdrowie ujmujemy holistycznie: odżywianie, ruch, odpoczynek, woda, słońce, wstrzemięźliwość i zaufanie Bogu, a także emocje, przebaczenie, wdzięczność, radość i służba. „Niebieskie strefy” (m.in. Loma Linda) pokazują, że Boże zasady życia naprawdę służą długowieczności.",
+  "summary": "Zdrowie w Biblii zaczyna się od więzi z Bogiem. Ciało jest Jego darem i świątynią Ducha, a Bóg przedstawia się jako Ten, który leczy – i ciało, i serce, które się od Niego odwróciło. Jego wskazania o jedzeniu i piciu, pracy i odpoczynku, umiarze i zaufaniu są troską Ojca, a nie ceną za Jego miłość – także wtedy, gdy mówią o pokarmach czystych i nieczystych i o abstynencji. Zdrowiu służy też wnętrze: radość, wdzięczność, przebaczenie i służba. Choroba nie jest dowodem winy, a pełne uzdrowienie przyjdzie na nowej ziemi. Poziom Więcej: Mk 7 i widzenie Piotra, próba Daniela. Poziom Ekspert: słowa hebrajskie i greckie, Paweł o jedzeniu, wino w Biblii, „niebieskie strefy”.",
   "minutes": {
-    "base": 45,
-    "extended": 65
+    "base": 50,
+    "extended": 75
   },
   "tags": [
     "zdrowie",
@@ -21,7 +21,7 @@
   "sections": [
     {
       "id": "s1",
-      "heading": "Ciało jako dar i świątynia",
+      "heading": "Ciało – dar i świątynia",
       "items": [
         {
           "type": "passage",
@@ -33,11 +33,11 @@
               "ref": "1 Kor 6,19-20"
             }
           ],
-          "comment": "Ciało jest „świątynią obecnego w was Ducha Świętego” – nie moją prywatną własnością, lecz darem, w którym mieszka Bóg. Dbanie o nie jest aktem czci, nie kultem ciała.",
+          "comment": "Paweł pisze, że ciało jest „świątynią obecnego w was Ducha Świętego”. Świątynia to miejsce, w którym Bóg chce mieszkać – nie budynek pod nadzorem, lecz dom, w którym jest obecny. Dodaje też: „już nie należycie do samych siebie”, bo „zostaliście (...) nabyci za wielką cenę”. Paweł mówi to, ostrzegając przed rozpustą (1 Kor 6,18). To, co robimy z ciałem, nie jest Bogu obojętne. Ta sama zasada obejmuje troskę o zdrowie. Taka troska nie jest kultem wyglądu ani pogonią za sprawnością, lecz odpowiedzią na miłość Tego, który za nas zapłacił.",
           "questions": [
             {
               "id": "q1",
-              "text": "Co zmienia w trosce o zdrowie myśl, że ciało jest „świątynią”, a nie tylko moją własnością?"
+              "text": "Co zmienia w trosce o zdrowie myśl, że w moim ciele chce mieszkać Bóg, który zapłacił za mnie tak wysoką cenę?"
             }
           ]
         },
@@ -46,8 +46,8 @@
           "level": "advanced",
           "id": "n1",
           "noteType": "term",
-          "label": "„świątynia” ciała (naos)",
-          "content": "W 1 Kor 6,19 Paweł używa *naos* – to nie cały kompleks świątynny, lecz wewnętrzne sanktuarium, miejsce realnej obecności Boga. Ciało wierzącego jest więc przedstawione jako miejsce zamieszkania Ducha, co nadaje trosce o zdrowie wymiar duchowy, nie kosmetyczny.",
+          "label": "„świątynia” ciała (gr. naos)",
+          "content": "W 1 Kor 6,19 Paweł używa gr. *naos*. Słowo to nie oznacza całego kompleksu świątynnego, lecz sam przybytek – miejsce Bożej obecności. Ciało wierzącego jest więc przedstawione jako mieszkanie Ducha, co nadaje trosce o zdrowie wymiar duchowy, nie kosmetyczny.",
           "original": [
             {
               "lang": "grc",
@@ -57,7 +57,7 @@
           ],
           "questions": [
             {
-              "id": "q16",
+              "id": "q2",
               "text": "Jak rozumienie ciała jako *naos* (sanktuarium Ducha) zmienia motywację do dbania o zdrowie?"
             }
           ]
@@ -67,12 +67,30 @@
           "level": "advanced",
           "id": "n4",
           "noteType": "background",
-          "label": "„nie należycie do siebie”",
-          "content": "Paweł dwukrotnie w tym samym liście (1 Kor 3,16-17 i 6,19-20) nazywa wierzących świątynią Boga, a kluczem jest zdanie: „nie należycie do siebie, zostaliście kupieni za cenę”. Ciało należy do Boga podwójnie – przez stworzenie i przez odkupienie – dlatego troska o nie jest kwestią moralną, a nie tylko higieną czy estetyką.",
+          "label": "„już nie należycie do samych siebie”",
+          "content": "Paweł dwa razy w tym samym liście nazywa wierzących świątynią. W 1 Kor 3,16-17 mówi o całej wspólnocie: „jesteście świątynią Boga i (...) Duch Boga w was mieszka”. W 1 Kor 6,19-20 przenosi ten obraz na ciało każdego z nas. Kluczem jest zdanie: „już nie należycie do samych siebie”. Ciało należy do Boga podwójnie – przez stworzenie i przez odkupienie. Dlatego troska o nie jest częścią życia z Bogiem. Jest odpowiedzią Temu, do kogo należę, a nie tylko sprawą higieny czy estetyki.",
           "questions": [
             {
-              "id": "q17",
-              "text": "Co zmienia w codziennych wyborach świadomość, że ciało jest Boże „przez stworzenie i przez odkupienie”?"
+              "id": "q3",
+              "text": "Co zmienia w codziennych wyborach świadomość, że ciało należy do Boga dwa razy – bo On je stworzył i odkupił?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u16",
+          "passage": [
+            {
+              "osis": "Rom.12.1-2",
+              "ref": "Rz 12,1-2"
+            }
+          ],
+          "comment": "Paweł prosi o coś bardzo konkretnego: o „ciała”. Wiara nie jest sprawą samej duszy – Bogu oddaje się też ręce, sen, stół i zmęczenie. Prosi o to „przez wzgląd na miłosierdzie Boga”: najpierw dar, potem odpowiedź (studium 6). I nie zostawia nas z tym samych: „dajcie się przemienić” – przemienia Bóg, a my Mu na to pozwalamy.",
+          "questions": [
+            {
+              "id": "q4",
+              "text": "Dlaczego to ważne, że Paweł prosi o oddanie ciała Bogu dopiero po przypomnieniu o Jego miłosierdziu?"
             }
           ]
         },
@@ -86,11 +104,11 @@
               "ref": "1 Kor 10,31"
             }
           ],
-          "comment": "„Czy jecie, czy pijecie… wszystko czyńcie na chwałę Bożą”. Codzienne wybory – także te przy stole – mogą być oddawaniem czci Bogu.",
+          "comment": "„Czy więc jecie, czy pijecie, czy cokolwiek innego czynicie, wszystko czyńcie ku chwale Boga”. Paweł pisze to na końcu sporu o mięso ofiarowane bożkom, ale zasada sięga dalej. Żadna dziedzina życia nie leży poza relacją z Bogiem. Nawet zwykły posiłek może być sposobem oddania Mu czci.",
           "questions": [
             {
-              "id": "q2",
-              "text": "Jak zwykłe jedzenie i picie mogą stać się oddawaniem chwały Bogu?"
+              "id": "q5",
+              "text": "Jak zwykłe jedzenie i picie mogą stać się sposobem oddawania chwały Bogu?"
             }
           ]
         },
@@ -98,13 +116,13 @@
           "type": "note",
           "level": "advanced",
           "id": "n5",
-          "noteType": "term",
-          "label": "zasada „chwały Bożej” jako cel życia",
-          "content": "1 Kor 10,31 wyraża „zasadę chwały Bożej”: całe życie – słowa, czyny i myśli – ma jeden najwyższy cel. Wybory dotyczące jedzenia i picia nie są więc neutralne ani błahe, lecz mogą albo oddawać Bogu cześć, albo szkodzić człowiekowi stworzonemu na Jego obraz. To zdrowy ster, nie ciężar legalizmu.",
+          "noteType": "background",
+          "label": "chwała Boga jako cel życia",
+          "content": "1 Kor 10,31 zamyka długi wywód o mięsie z ofiar składanych bożkom (1 Kor 8–10). Chwała Boga przy stole ma tu dwie strony. Pierwsza to wdzięczność, bo „Pana jest (...) ziemia i wszystko, co ją napełnia” (1 Kor 10,26), a Paweł spożywa „z dziękczynieniem” (1 Kor 10,30). Druga to miłość do bliźniego. Od tego, co wolno mi jeść, mogę się powstrzymać „przez wzgląd na tego, który to oznajmił, i ze względu na sumienie” (1 Kor 10,28). Tak też patrzymy na wybory dotyczące zdrowia. Nie kierujemy się w nich listą zakazów do odhaczania, lecz pytaniem kogoś, kto kocha: czy to, co wybieram, wyraża wdzięczność Bogu i służy życiu – mojemu i innych?",
           "questions": [
             {
-              "id": "q18",
-              "text": "Jak hasło „wszystko na chwałę Bożą” chroni przed dwiema skrajnościami: obojętnością i przesadną drobiazgowością?"
+              "id": "q6",
+              "text": "Jak pytanie o wdzięczność Bogu i dobro drugiego człowieka zmienia twoje codzienne wybory przy stole?"
             }
           ]
         },
@@ -118,10 +136,10 @@
               "ref": "3 J 1,2"
             }
           ],
-          "comment": "Apostoł życzy, by adresat „miał się dobrze i był zdrów, tak jak dobrze się ma jego dusza”. Bóg pragnie zdrowia całego człowieka – ciała i wnętrza razem.",
+          "comment": "Starożytne listy często zaczynały się od życzenia zdrowia. U Jana to jednak prawdziwa modlitwa: „aby we wszystkim dobrze ci się wiodło i abyś był tak zdrowy, jak dobrze wiedzie się twojej duszy”. Bóg nie interesuje się tylko „duchową” częścią człowieka. Zależy Mu na całym człowieku – na ciele i wnętrzu razem.",
           "questions": [
             {
-              "id": "q3",
+              "id": "q7",
               "text": "Co mówi o Bogu to, że zależy Mu zarówno na zdrowiu ciała, jak i duszy?"
             }
           ]
@@ -132,17 +150,17 @@
           "id": "n6",
           "noteType": "term",
           "label": "zdrowie jako szalom (pełnia)",
-          "content": "Hebrajskie *szalom* – jedno z kluczowych słów Biblii – znaczy znacznie więcej niż „pokój”: to całość, pełnia, harmonia obejmująca ciało, emocje, ducha i relacje. Dlatego biblijne zdrowie nie jest tylko brakiem choroby, lecz zintegrowanym dobrostanem całego człowieka żyjącego w zgodzie z Bogiem. To biblijny fundament holistycznego ujęcia zdrowia.",
+          "content": "Hebrajskie *szalom* – jedno z kluczowych słów Biblii – znaczy znacznie więcej niż „pokój”: to całość, pełnia, pomyślność i zdrowie. Biblijne zdrowie nie jest więc tylko brakiem choroby, lecz pełnią życia człowieka, który żyje w zgodzie z Bogiem, z innymi i z samym sobą. Gdy Józef „zapytał ich o zdrowie”, a potem – czy ojciec „jest zdrowy” (Rdz 43,27), po hebrajsku dwa razy pada *szalom*.",
           "original": [
             {
               "lang": "hbo",
               "text": "שָׁלוֹם",
-              "translit": "šalom"
+              "translit": "szalom"
             }
           ],
           "questions": [
             {
-              "id": "q19",
+              "id": "q8",
               "text": "Jak zmienia się troska o zdrowie, gdy celem jest *szalom* (pełnia całego człowieka), a nie tylko sprawne ciało?"
             }
           ]
@@ -151,7 +169,92 @@
     },
     {
       "id": "s2",
-      "heading": "Holistyczne zdrowie: Boże zasady życia",
+      "heading": "Bóg, który leczy",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u14",
+          "passage": [
+            {
+              "osis": "Exod.15.26",
+              "ref": "Wj 15,26"
+            }
+          ],
+          "comment": "Te słowa padają w Mara, gdzie Bóg uczynił gorzką wodę słodką (Wj 15,25). Zanim nadał tam Izraelowi „prawa i ustawy”, pokazał, że troszczy się o jego życie. Potem obiecał: „Ja, PAN, będę cię leczyć”. Boże wskazania nie są więc przypadkowymi zakazami, lecz zaleceniem Lekarza, który chce dobra swojego ludu. To obietnica dla ludu, który idzie z Bogiem, a nie reguła, według której każdy chory zawinił – taki wniosek Jezus sam odrzucił (J 9,3).",
+          "questions": [
+            {
+              "id": "q9",
+              "text": "Jak zmienia się mój stosunek do Bożych wskazań, gdy widzę w nich zalecenie Lekarza, a nie listę zakazów?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n11",
+          "noteType": "term",
+          "label": "Bóg – „twój lekarz” (hebr. rafa)",
+          "content": "W hebrajskim tekście Wj 15,26 Bóg mówi o sobie dosłownie: „Ja jestem PAN, twój lekarz”. Czasownik *rafa* znaczy „leczyć, naprawiać, przywracać”. W Biblii obejmuje nie tylko ciało. Bóg mówi przez Jeremiasza: „uleczę wasze odstępstwa” (Jr 3,22), a przez Ozeasza: „Uleczę ich odstępstwo, pokocham ich dobrowolnie” (Oz 14,5). Najgłębszą chorobą człowieka jest odwrócenie się od Boga – i to także On leczy. Zdrowienie pozostaje Jego darem, nie naszą zasługą.",
+          "original": [
+            {
+              "lang": "hbo",
+              "text": "רֹפְאֶךָ",
+              "translit": "rofecha"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q10",
+              "text": "Co znaczy dla ciebie, że Bóg chce leczyć nie tylko ciało, ale także serce, które się od Niego oddaliło?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u17",
+          "passage": [
+            {
+              "osis": "Matt.4.23",
+              "ref": "Mt 4,23"
+            },
+            {
+              "osis": "Matt.8.16-17",
+              "ref": "Mt 8,16-17"
+            },
+            {
+              "osis": "Mark.2.17",
+              "ref": "Mk 2,17"
+            }
+          ],
+          "comment": "Jezus nie tylko nauczał. Chodził po Galilei, głosił Dobrą Nowinę „i uzdrawiał ludzi z wszystkich chorób i dolegliwości”. Mateusz widzi w tym spełnienie zapowiedzi Izajasza o Słudze Pana: „On wziął na siebie nasze słabości i poniósł nasze choroby”. W Nim widać, jaki jest Bóg: nie obojętny na ból ciała, lecz bliski choremu człowiekowi. Jezus sam nazwał siebie lekarzem: „Zdrowi nie potrzebują lekarza, lecz ci, którzy się źle mają. Nie przyszedłem wzywać sprawiedliwych, ale grzeszników”. Najgłębszą chorobą jest życie z dala od Boga – i z nią też można do Niego przyjść. Uzdrowienia były znakami Królestwa: zapowiedzią tego, co Bóg zamierza zrobić z całym stworzeniem.",
+          "questions": [
+            {
+              "id": "q11",
+              "text": "Co mówi ci o Bogu to, że Jezus poświęcał tyle czasu na uzdrawianie chorych?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n12",
+          "noteType": "background",
+          "label": "czy choroba jest karą?",
+          "content": "Obietnica z Wj 15,26 nie znaczy, że każdy chory zawinił. Jezus odrzucił myśl, że niewidomy od urodzenia cierpi za czyjś grzech (J 9,2-3). Paweł trzy razy prosił, by Pan oddalił od niego „cierń dla ciała”, i usłyszał: „Wystarczy ci Mojej łaski” (2 Kor 12,7-9). Tymoteusz, wierny współpracownik apostoła, miał „częste niedomagania”, a Paweł doradził mu zwykły środek leczniczy tamtych czasów – trochę wina na żołądek (1 Tm 5,23; zob. notę o winie). Paweł zostawił chorego Trofima w Milecie (2 Tm 4,20). Wśród najbliższych współpracowników Pawła był „Łukasz, umiłowany lekarz” (Kol 4,14). Choroba należy do świata zranionego przez grzech, ale nie jest miarą czyjejś wiary. Jezus traktował ją jak wroga. O pochylonej kobiecie powiedział, że „szatan trzymał” ją „spętaną” przez osiemnaście lat (Łk 13,16), i uwolnił ją. Modlitwa o zdrowie i korzystanie z pomocy lekarza nie wykluczają się (o modlitwie za chorych: studium 20).",
+          "questions": [
+            {
+              "id": "q12",
+              "text": "Jak mówić z kimś chorym tak, by nie obarczać go winą, a jednocześnie wskazywać na Bożą troskę?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "heading": "Zasady życia od Stwórcy",
       "items": [
         {
           "type": "passage",
@@ -163,11 +266,11 @@
               "ref": "Rdz 1,29"
             }
           ],
-          "comment": "Pierwotna dieta w Edenie oparta jest na roślinach, zbożach i owocach. Bóg od początku troszczy się o to, czym żywi się człowiek – to część Jego dobrego planu.",
+          "comment": "Jednym z pierwszych darów, o których Bóg mówi ludziom po ich stworzeniu, jest pokarm: rośliny wydające nasiona i owoce drzew. Dieta Edenu była roślinna. Zanim człowiek o cokolwiek poprosił, Bóg już zatroszczył się o to, czym będzie się żywił. Jedzenie jest Jego darem, a pierwotny jadłospis pokazuje, co od początku służyło życiu.",
           "questions": [
             {
-              "id": "q4",
-              "text": "Co wynika z tego, że Bóg sam zatroszczył się o pożywienie człowieka już w raju?"
+              "id": "q13",
+              "text": "Co mówi o Bogu to, że jednym z pierwszych Jego darów dla człowieka było pożywienie?"
             }
           ]
         },
@@ -176,12 +279,74 @@
           "level": "advanced",
           "id": "n7",
           "noteType": "background",
-          "label": "dieta jako jedyny szczegółowy temat zdrowotny",
-          "content": "Co ciekawe, Biblia nie podaje systematycznego „poradnika zdrowia”, a jednak właśnie dieta jest jednym z nielicznych obszarów omawianych dość szczegółowo – już od Rdz 1,29. Eden pozostaje wzorcem: pożywienie roślinne, ruch, odpoczynek, czyste powietrze i słońce. To nie nakaz pod groźbą, lecz przywracanie tego, co dobre z pierwotnego planu Stwórcy.",
+          "label": "pokarm w Biblii: od Edenu do Noego",
+          "content": "Biblia nie jest podręcznikiem dietetyki, a jednak o jedzeniu mówi zaskakująco często. Pierwotny pokarm był roślinny (Rdz 1,29). Po upadku Bóg dodaje „polne rośliny” (Rdz 3,18). Dopiero po potopie pozwala jeść mięso – Noemu, który znał już różnicę między zwierzętami czystymi i nieczystymi (Rdz 7,2) – i od razu zakazuje spożywania krwi (Rdz 9,3-4). Pismo nigdzie nie nakazuje powrotu do diety Edenu, ale pozostaje ona wzorem tego, co Stwórca zaplanował na początku. Dlatego polecamy dietę opartą na roślinach – jako dar Stwórcy, nie jako warunek przyjęcia przez Boga.",
           "questions": [
             {
-              "id": "q20",
-              "text": "Które elementy „edeńskiego stylu życia” najłatwiej, a które najtrudniej przywrócić w twojej codzienności?"
+              "id": "q14",
+              "text": "Co pomaga traktować zdrowe jedzenie jako dar od Stwórcy, a nie jako sposób na zasłużenie u Niego?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u19",
+          "passage": [
+            {
+              "osis": "Gen.7.2",
+              "ref": "Rdz 7,2"
+            },
+            {
+              "osis": "Lev.11.44-47",
+              "ref": "Kpł 11,44-47"
+            }
+          ],
+          "comment": "Mięso pojawia się na stole dopiero po potopie (Rdz 9,3) – na stole ludzi, którzy znają już rozróżnienie na zwierzęta czyste i nieczyste. To rozróżnienie jest starsze niż Izrael i jego świątynia. Zna je już Noe. Z czystych zwierząt złożył po potopie ofiarę (Rdz 8,20), a pozwolenie na mięso Bóg dał człowiekowi, który tę różnicę znał. Prawo Mojżesza ją spisało i odniosło wprost do stołu. Są zwierzęta, „które wolno spożywać”, i te, „których nie wolno” – wśród nich świnia, zając i wodne stworzenia bez płetw i łusek (Kpł 11,4-12). Uzasadnienie zaczyna się od więzi, nie od zakazu: „Ja bowiem jestem PANEM, który wyprowadził was z ziemi egipskiej, aby być waszym Bogiem. Bądźcie więc świętymi, bo Ja jestem święty”. Najpierw wybawienie, potem wskazanie – dla ludzi, którzy już do Niego należą. Te same słowa Nowy Testament powtarza chrześcijanom: „Świętymi bądźcie, bo Ja jestem święty” (1 P 1,16). Dlatego nie zaliczamy tego wskazania do przepisów ofiarnych, które wypełniły się w Jezusie (studium 16), i nie jemy mięsa zwierząt nieczystych. Nie po to, by zasłużyć na łaskę, ani po to, by oceniać innych. „Nieczyste” mówi tu o zwierzęciu, nigdy o człowieku (Dz 10,28). Ufamy Temu, który nas stworzył i zna najlepiej.",
+          "questions": [
+            {
+              "id": "q15",
+              "text": "Co zmienia w podejściu do tego wskazania myśl, że pochodzi od Stwórcy, który nas zna i chce dla nas życia?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "extended",
+          "id": "n13",
+          "noteType": "background",
+          "label": "Mk 7 i widzenie Piotra – czy Biblia znosi to rozróżnienie?",
+          "content": "Dwa teksty bywają czytane jako zniesienie tego rozróżnienia. W Mk 7 spór dotyczy jedzenia nieobmytymi rękami, wbrew „tradycji starszych” (Mk 7,2-5), a nie rodzaju mięsa. Jezus mówi Żydom o żydowskim stole, na którym nie było zwierząt nieczystych. To, co wchodzi w człowieka z zewnątrz, „nie wchodzi do jego serca, lecz do żołądka”, a skalać może dopiero to, co z serca wychodzi (studium 4). W wielu przekładach w. 19 kończy się dopowiedzeniem narratora, że Jezus uznał w ten sposób wszystkie potrawy za czyste. W greckim tekście stoi tu sam imiesłów – „oczyszczając wszystkie pokarmy”. Jego forma w najstarszych rękopisach przemawia za dopowiedzeniem narratora, choć tłumacze przyporządkowują go różnie. Tak czy inaczej „wszystkie pokarmy” to te, o które toczył się spór: jedzenie, które rzekomo skalały nieobmyte ręce. W całej tej rozmowie (Mk 7,1-23) padają tylko gr. *koinos* („pospolity”, „skalany”) i pokrewny czasownik – ani razu *akathartos* („nieczysty”), słowo z Kpł 11. Te same dwa słowa rozróżnia Piotr w Dz 10. Nie jadł „nic skalanego i nieczystego” (Dz 10,14). Za skalane uważano także to, co samo w sobie było dozwolone, ale zetknęło się z nieczystym. Głos z nieba odpowiada, używając tylko pierwszego słowa: „Nie nazywaj skalanym tego, co Bóg oczyścił”. A Piotr sam objaśnia widzenie: „Bóg pokazał mi, że nie wolno żadnego człowieka nazywać skalanym lub nieczystym” (Dz 10,28). Chodziło o ludzi z innych narodów, nie o jadłospis.",
+          "questions": [
+            {
+              "id": "q16",
+              "text": "Co w samej opowieści o widzeniu Piotra pokazuje, że chodziło o ludzi, a nie o jadłospis (Dz 10,28)?"
+            }
+          ],
+          "original": [
+            {
+              "lang": "grc",
+              "text": "κοινός",
+              "translit": "koinos"
+            },
+            {
+              "lang": "grc",
+              "text": "ἀκάθαρτος",
+              "translit": "akathartos"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n15",
+          "noteType": "background",
+          "label": "Paweł o jedzeniu: 1 Kor 10, Rz 14, 1 Tm 4",
+          "content": "Trzy miejsca u Pawła brzmią tak, jakby jadłospis nie miał znaczenia. „Jedzcie wszystko, co sprzedają w jatce” (1 Kor 10,25) to odpowiedź na pytanie o mięso, które mogło wcześniej trafić na ołtarz bożka (1 Kor 8–10). W Rz 14 spór toczy się o to, czy w ogóle jeść mięso – „słaby zaś je tylko jarzyny” (Rz 14,2) – a „skalane” w w. 14 to znów *koinos*. W 1 Tm 4,3-5 Paweł broni małżeństwa i pokarmów, „które Bóg stworzył (...), aby były przyjmowane z wdzięcznością”, przed nauczycielami, którzy ich zakazywali. Żaden z tych tekstów nie pyta o zwierzęta z Kpł 11. Apostołowie zachowali natomiast dla chrześcijan z pogan zakaz starszy niż Synaj. Mają się powstrzymać „od krwi, od tego, co uduszone” (Dz 15,29; por. Rdz 9,4). O Kol 2,16 – studium 16.",
+          "questions": [
+            {
+              "id": "q17",
+              "text": "Co łączy te trzy teksty – i dlaczego żaden z nich nie rozstrzyga sprawy zwierząt z Kpł 11?"
             }
           ]
         },
@@ -195,11 +360,11 @@
               "ref": "Wj 20,9-10"
             }
           ],
-          "comment": "Boży rytm to praca i odpoczynek – sześć dni pracy i dzień wytchnienia. Regularny odpoczynek nie jest lenistwem, lecz wpisanym w stworzenie prawem zdrowia.",
+          "comment": "Bóg wpisał w życie rytm: sześć dni pracy i dzień odpoczynku – dla całego domu, a nawet dla zwierząt. Ciało i umysł potrzebują przerwy, a odpoczynek nie jest lenistwem, lecz darem – także zwykły sen. Kto zasypia, zostawia świat w rękach Boga: „Tyle On daje i we śnie temu, kogo miłuje” (Ps 127,2). Jezus też mówił zmęczonym uczniom: „Idźcie na pustkowie i trochę odpocznijcie” (Mk 6,31). Szabat jest czymś więcej niż przerwą – to czas z Bogiem (studium 17) – ale ten rytm służy także zdrowiu.",
           "questions": [
             {
-              "id": "q5",
-              "text": "Jak rytm pracy i odpoczynku wpływa na twoje zdrowie ciała i umysłu?"
+              "id": "q18",
+              "text": "Co mówi o twoim zaufaniu do Boga to, jak pracujesz i jak odpoczywasz?"
             }
           ]
         },
@@ -213,11 +378,11 @@
               "ref": "1 Kor 9,25"
             }
           ],
-          "comment": "Kto dąży do celu, „od wszystkiego się wstrzymuje” (BW) – wstrzemięźliwość. Wolność chrześcijanina to nie brak granic, lecz panowanie nad sobą.",
+          "comment": "Kto dąży do celu, „od wszystkiego się wstrzymuje” (Biblia Warszawska). Sportowiec rezygnuje z wielu rzeczy dla wieńca, który szybko więdnie. Chrześcijanin ma przed sobą wieniec, który nie więdnie. Nie kupuje go wyrzeczeniami – życie wieczne jest „darem łaski Boga” (Rz 6,23). Ale kto wie, dokąd biegnie, nie chce nieść niczego, co by go po drodze spętało. Takie opanowanie Paweł nazywa owocem Ducha (Ga 5,23). Ono nie odbiera wolności, lecz ją chroni.",
           "questions": [
             {
-              "id": "q6",
-              "text": "W czym dziś najtrudniej ci o „powściągliwość”, a gdzie najbardziej by pomogła?"
+              "id": "q19",
+              "text": "W czym dziś najtrudniej ci o umiar, a gdzie najbardziej by ci pomógł?"
             }
           ]
         },
@@ -226,8 +391,8 @@
           "level": "advanced",
           "id": "n8",
           "noteType": "term",
-          "label": "enkrateia: opanowanie jako owoc Ducha",
-          "content": "Greckie *enkrateia* („powściągliwość”, „opanowanie”) to jednocześnie cnota sportowca z 1 Kor 9,25 i owoc Ducha z Ga 5,23. Wstrzemięźliwość ma dwie strony: powstrzymanie się od tego, co szkodzi, oraz umiarkowane korzystanie z tego, co dobre. Nie jest to zasługa ani ascetyzm dla samego siebie, lecz dzieło Ducha porządkujące pragnienia.",
+          "label": "„opanowanie” (gr. enkrateia) – owoc Ducha",
+          "content": "W 1 Kor 9,25 Paweł używa czasownika *enkrateuomai* – „panować nad sobą”. Rzeczownik z tej samej rodziny, *enkrateia*, zamyka listę owocu Ducha (Ga 5,23: „opanowanie”). Ma dwie strony: rezygnację z tego, co szkodzi, i umiar w tym, co dobre – także w tym, ile jemy; Przysłowia stawiają pijaka i żarłoka obok siebie (Prz 23,20-21). Sportowiec rozwija opanowanie przez trening; w życiu chrześcijańskim opanowanie jest zarazem owocem działania Ducha – rośnie w człowieku, który żyje blisko Boga i pozwala Mu porządkować swoje pragnienia.",
           "original": [
             {
               "lang": "grc",
@@ -237,25 +402,127 @@
           ],
           "questions": [
             {
+              "id": "q20",
+              "text": "Gdzie bardziej jest ci dziś potrzebna *enkrateia*: w powstrzymaniu się od czegoś czy w umiarze wobec rzeczy dobrych?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u20",
+          "passage": [
+            {
+              "osis": "Prov.23.31-32",
+              "ref": "Prz 23,31-32"
+            },
+            {
+              "osis": "Eph.5.18",
+              "ref": "Ef 5,18"
+            }
+          ],
+          "comment": "Biblia zna wino jako zwykły napój swoich czasów, ale o tym, co robi z człowiekiem, mówi bez złudzeń: „błyszczy w kielichu i spływa gładko”, a „w końcu ukąsi jak wąż”. Paweł przedstawia to jako wybór tego, czym się napełniać: „Nie upijajcie się winem (...), ale pozwólcie się napełniać Duchem”. Alkohol, tytoń i narkotyki osłabiają ciało, zaciemniają umysł i łatwo zniewalają – a Paweł mówi: „nie dam się niczemu zniewolić” (1 Kor 6,12). Kapłanom Bóg polecił nie pić wina przed wejściem do Namiotu Spotkania, by umieli „odróżniać między tym, co święte, a tym, co nieświęte” (Kpł 10,9-10). Wszyscy wierzący są „królewskim kapłaństwem” (1 P 2,9), a ich ciało jest świątynią, w której Duch mieszka stale. Dlatego wybieramy abstynencję. Nie po to, by być lepszymi od innych, lecz by mieć jasny umysł dla Boga i ludzi – i by to Duch, a nie używka, napełniał nasze życie.",
+          "questions": [
+            {
               "id": "q21",
-              "text": "Gdzie bardziej dziś potrzebujesz *enkrateia*: w powstrzymaniu się od czegoś, czy w umiarze wobec rzeczy dobrych?"
+              "text": "Czym w trudnych chwilach „napełniam” swoje życie – i co by się zmieniło, gdybym oddał to miejsce Bogu?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n9",
+          "id": "n14",
           "noteType": "background",
-          "label": "próba Daniela (Dn 1,8-16)",
-          "content": "Na dworze Babilonu Daniel i jego towarzysze „postanowili w sercu”, że pozostaną wierni Bożym zasadom, i poprosili o prostą roślinną dietę zamiast wykwintnej kuchni króla. Biblia łączy ich wybór z większą jasnością umysłu i lepszą kondycją. To przykład wstrzemięźliwości jako wyrazu wierności Bogu w obcym środowisku, a nie kultu zdrowia czy popisu woli.",
+          "label": "wino w Biblii – dlaczego abstynencja?",
+          "content": "Biblia nie ukrywa, że wino było w Izraelu zwykłym napojem, a jednocześnie bardzo stanowczo ostrzega przed jego skutkami (Prz 20,1; 23,29-35). Hebr. *jajin* i gr. *oinos* to zwykłe słowa na wino; bywa nimi nazwany także sok dopiero wytłaczany z gron – „Wina w tłoczniach nie wygniatają depczący” (Iz 16,10). Z samego słowa nie da się więc rozstrzygnąć, co podano w Kanie (J 2), ale wiele przemawia za świeżym, niesfermentowanym sokiem. Sok winogronowy umiano wtedy przechowywać, a „dobre wino” z w. 10 mogło oznaczać właśnie czysty sok, a nie mocniejszy trunek. Słowa gospodarza wesela: „a gdy sobie popiją, gorsze”, opisują ogólny zwyczaj – nie mówią, że tak było na tym weselu. Trudno też przypuścić, by Jezus dał gościom – wśród nich także dzieciom – tak wiele napoju, który upaja, skoro Pismo tak mocno przed nim ostrzega. W opisach Wieczerzy Pańskiej słowo „wino” nie pada. Jest „kielich” i „owoc winnego krzewu” (Mt 26,27.29). Dawne wino często rozcieńczano wodą, a mocnych alkoholi z destylacji nie znano. Kapłani przed służbą i nazirejczycy w czasie ślubu nazireatu nie pili wina wcale (Kpł 10,9; Lb 6,3). Rada Pawła dla Tymoteusza, który dotąd pił „tylko wodę”, dotyczyła środka na chory żołądek (1 Tm 5,23). Abstynencję wybieramy z trzech powodów: jasny umysł w relacji z Bogiem, wolność od tego, co łatwo zniewala, i miłość do słabszego – „Dobrą rzeczą jest (...) nie pić wina, a także nie robić tego, o co twój brat się potyka” (Rz 14,21).",
+          "original": [
+            {
+              "lang": "hbo",
+              "text": "יַיִן",
+              "translit": "jajin"
+            },
+            {
+              "lang": "grc",
+              "text": "οἶνος",
+              "translit": "oinos"
+            }
+          ],
           "questions": [
             {
               "id": "q22",
-              "text": "Co dla ciebie znaczy dziś „postanowić w sercu” w obszarze stylu życia, gdy otoczenie ciągnie w inną stronę?"
+              "text": "Który z trzech powodów abstynencji – jasny umysł, wolność czy miłość do słabszego – najbardziej do ciebie przemawia?"
             }
           ]
         },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u21",
+          "passage": [
+            {
+              "osis": "Dan.1.8",
+              "ref": "Dn 1,8"
+            },
+            {
+              "osis": "Dan.1.12-15",
+              "ref": "Dn 1,12-15"
+            },
+            {
+              "osis": "Dan.1.17",
+              "ref": "Dn 1,17"
+            }
+          ],
+          "comment": "Daniel trafił jako młody jeniec na dwór Babilonu. Tam „postanowił nie kalać się spożywaniem potraw królewskich ani wina”. Na stół króla trafiały najpewniej pokarmy nieczyste i mięso ofiarowane babilońskim bóstwom, a jadłospis ustalał król, nie Bóg. Daniel poprosił więc o „jarzyny do jedzenia i wodę do picia” – pokarm bliski temu, który Bóg dał w Edenie. Po dziesięciu dniach on i jego przyjaciele wyglądali lepiej niż inni, a wiedzę i mądrość dał im Bóg. Prosta dieta nie była popisem siły woli, lecz wiernością Bogu w miejscu, gdzie wszystko ciągnęło w inną stronę.",
+          "questions": [
+            {
+              "id": "q23",
+              "text": "Co znaczy dla ciebie dziś pozostać wiernym Bogu w stylu życia, gdy otoczenie ciągnie w inną stronę?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u15",
+          "passage": [
+            {
+              "osis": "1Tim.4.8",
+              "ref": "1 Tm 4,8"
+            }
+          ],
+          "comment": "Paweł pisze, że „cielesne ćwiczenie (...) na niewiele się przyda”, „prawdziwa zaś pobożność jest zawsze pożyteczna”. Nie zachęca tu do treningu, ale też nim nie gardzi. Ruch daje korzyść, choć ograniczoną do tego życia. Pobożność „zawiera obietnicę zarówno życia doczesnego, jak i przyszłego”. Dbanie o ciało jest dobre, ale nie może zająć miejsca Boga.",
+          "questions": [
+            {
+              "id": "q24",
+              "text": "Jak utrzymać równowagę: dbać o ciało, nie czyniąc z niego bożka?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u22",
+          "passage": [
+            {
+              "osis": "Rom.14.17",
+              "ref": "Rz 14,17"
+            }
+          ],
+          "comment": "Chrześcijanie w Rzymie spierali się o jedzenie i oceniali się nawzajem po talerzu. Paweł ustawia proporcje: „Królestwo Boga przecież nie jest pokarmem i napojem, ale sprawiedliwością, pokojem i radością w Duchu Świętym”. Nie unieważnia tym Bożych wskazań – sam pisze, że ciało jest świątynią Ducha. Pokazuje, gdzie leży środek ciężkości: nie w tym, co mam na stole, lecz w tym, z Kim żyję. Dlatego zasad zdrowia trzymamy się jako daru, a nie jako miary cudzej wiary.",
+          "questions": [
+            {
+              "id": "q25",
+              "text": "Co się dzieje z dobrą zasadą, gdy zaczynam nią mierzyć siebie albo innych?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "heading": "Zdrowie zaczyna się w sercu",
+      "items": [
         {
           "type": "passage",
           "level": "extended",
@@ -266,10 +533,10 @@
               "ref": "Prz 17,22"
             }
           ],
-          "comment": "„Radosne serce zapewnia zdrowie, przygnębiony duch wysusza kości”. Biblia dawno temu łączy stan ducha ze zdrowiem ciała.",
+          "comment": "Biblia od dawna łączy stan wnętrza ze zdrowiem ciała: „Spokojne serce jest życiem ciała” (Prz 14,30). Przysłowie opisuje, nie oskarża. Przygnębienie nie jest winą, a kto w nim tkwi, potrzebuje pomocy, nie wyrzutów (studium 32). Radość, o której tu mowa, nie jest dobrym humorem na zawołanie – rośnie z zaufania.",
           "questions": [
             {
-              "id": "q7",
+              "id": "q26",
               "text": "Jak twoje emocje i nastawienie odbijają się na twoim ciele i sile?"
             }
           ]
@@ -280,10 +547,10 @@
           "id": "n10",
           "noteType": "background",
           "label": "umysł i ciało: jedność osoby",
-          "content": "Hebrajskie przysłowie o „wesołym sercu” zakłada coś, co Biblia powtarza wszędzie: człowiek jest jednością, a nie zlepkiem oddzielonych części „duszy” i „ciała”. Stan umysłu realnie wpływa na ciało i odwrotnie. Stąd Paweł modli się, by Bóg uświęcił wierzących „w całości: ducha, duszę i ciało” (1 Tes 5,23) – to nie trzy rywalizujące warstwy, lecz jeden uświęcany człowiek.",
+          "content": "Przysłowie o „radosnym sercu” zakłada coś, co Biblia powtarza wiele razy. Człowiek jest jednością, a nie dwiema oddzielnymi częściami – „duszą” i „ciałem” (studium 12). Stan umysłu wpływa na ciało, a stan ciała na umysł. Dlatego Paweł modli się, aby „cały wasz duch, dusza i ciało zostały zachowane bez zarzutu” (1 Tes 5,23). To nie trzy rywalizujące warstwy, lecz jeden człowiek, którego Bóg uświęca w całości.",
           "questions": [
             {
-              "id": "q23",
+              "id": "q27",
               "text": "Gdzie ostatnio widziałeś u siebie, że stan ducha odbił się na ciele – albo stan ciała na duchu?"
             }
           ]
@@ -298,20 +565,14 @@
               "ref": "Prz 3,7-8"
             }
           ],
-          "comment": "Bojaźń Boża i odstąpienie od zła to „zdrowiem dla twojego ciała i pokrzepieniem dla twoich kości”. Życie według Bożej mądrości realnie służy ciału.",
+          "comment": "Te słowa stoją tuż po wezwaniu: „Zaufaj PANU z całego serca” (Prz 3,5). Bojaźń Pana to nie lęk, lecz pełne szacunku zaufanie. Przysłowie mówi, że życie w zaufaniu Bogu i z dala od zła jest „zdrowiem dla twojego ciała i pokrzepieniem dla twoich kości”. Przysłowia pokazują, jak zwykle toczy się życie, a nie wystawiają gwarancji. Bliskość z Bogiem służy także ciału, ale choroba wierzącego nie dowodzi, że ufał za mało.",
           "questions": [
             {
-              "id": "q8",
+              "id": "q28",
               "text": "Gdzie w twoim życiu widać, że duchowe wybory przekładają się na fizyczne samopoczucie?"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "s3",
-      "heading": "Wnętrze, które leczy: wdzięczność, przebaczenie, radość",
-      "items": [
+        },
         {
           "type": "passage",
           "level": "base",
@@ -322,10 +583,10 @@
               "ref": "1 Tes 5,16-18"
             }
           ],
-          "comment": "„Zawsze się radujcie… za wszystko dziękujcie”. Wdzięczność i radość to nie tylko duchowość – to nawyki, które uzdrawiają wnętrze.",
+          "comment": "„Zawsze się radujcie, (...) za wszystko dziękujcie”. Paweł nie każe dziękować za zło ani udawać, że wszystko jest dobrze. W grece stoi dosłownie „we wszystkim”, czyli w każdym położeniu. Radość i wdzięczność mają źródło w Bogu – to „wola Boga w Jezusie Chrystusie wobec was”. Wdzięczny człowiek widzi więcej darów niż braków, a to leczy także wnętrze.",
           "questions": [
             {
-              "id": "q9",
+              "id": "q29",
               "text": "Za co konkretnie mógłbyś dziękować dziś, nawet jeśli nie wszystko jest po twojej myśli?"
             }
           ]
@@ -340,11 +601,11 @@
               "ref": "Ef 4,31-32"
             }
           ],
-          "comment": "Bóg wzywa, by porzucić gorycz i gniew, a przebaczać sobie nawzajem, „tak jak i Bóg przebaczył wam w Chrystusie”. Niewybaczona krzywda zatruwa nie tylko relacje, ale i ciało.",
+          "comment": "Bóg wzywa, by usunąć „wszelką gorycz” i gniew oraz przebaczać sobie nawzajem, „tak jak i Bóg przebaczył wam w Chrystusie”. Najpierw przyjmuję przebaczenie od Boga, potem mogę je dać innym. Niewybaczona krzywda potrafi zatruć nie tylko relacje, ale i ciało (o przebaczeniu szerzej: studium 10).",
           "questions": [
             {
-              "id": "q10",
-              "text": "Jaki ciężar nosisz, którego przebaczenie mogłoby cię uwolnić – także fizycznie?"
+              "id": "q30",
+              "text": "Jaki ciężar nosisz, od którego przebaczenie mogłoby cię uwolnić – także fizycznie?"
             }
           ]
         },
@@ -358,10 +619,10 @@
               "ref": "Mt 6,25-27"
             }
           ],
-          "comment": "Jezus uczy nie zamartwiać się – bo troską „nikt nie przedłuży swojego życia”. Zaufanie Bogu odejmuje stres, który realnie wyniszcza zdrowie.",
+          "comment": "Jezus pyta: „Kto z was, martwiąc się, może przedłużyć własne życie choćby o jeden dzień?”. Zamartwianie się nie dodaje dni, za to odbiera siły. Jezus wskazuje na ptaki, które karmi „wasz Ojciec, który jest w niebie”. Zaufanie Ojcu zdejmuje z serca ciężar, który wyniszcza także ciało (o lęku i zaufaniu szerzej: studium 1).",
           "questions": [
             {
-              "id": "q11",
+              "id": "q31",
               "text": "Jak zaufanie Bogu mogłoby zmniejszyć twój poziom lęku i napięcia na co dzień?"
             }
           ]
@@ -376,19 +637,33 @@
               "ref": "Dz 20,35"
             }
           ],
-          "comment": "„Więcej szczęścia jest w dawaniu niż w braniu”. Służba innym, jak pokazują i badania, sprzyja długiemu i sensownemu życiu.",
+          "comment": "Paweł przypomina słowa Jezusa: „Więcej szczęścia jest w dawaniu niż w braniu”. Bóg jest Tym, który daje, a człowiek stworzony na Jego obraz żyje pełniej, gdy sam się dzieli. Służba innym nadaje życiu sens i wyprowadza z zamknięcia w sobie.",
           "questions": [
             {
-              "id": "q12",
+              "id": "q32",
               "text": "Komu mógłbyś dziś usłużyć – i jak myślisz, co to zmieniłoby także w tobie?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n3",
+          "noteType": "background",
+          "label": "zdrowe więzi: małżeństwo, rodzina, wychowanie",
+          "content": "Biblia osadza zdrowie człowieka także w zdrowych więziach. Rdz 2,24 ukazuje małżeństwo jako trwałą jedność: „będą jednym ciałem”. Ef 5,21-6,4 opisuje rodzinę, w której wszyscy są „poddani jedni drugim, trwając w bojaźni Chrystusa”. Mąż kocha ofiarnie, a rodzice wychowują dzieci „w karności i nauce Pana”, nie doprowadzając ich do gniewu. Psalm nazywa dzieci „darem PANA” (Ps 127,3). W domu, w którym panują bezpieczeństwo i miłość, człowiek uczy się ufać – ludziom i Bogu. A kto takiego domu nie miał, nie jest skazany na gorsze życie: „Bóg daje dom opuszczonym” (Ps 68,7), także we wspólnocie wierzących (studium 13).",
+          "questions": [
+            {
+              "id": "q33",
+              "text": "Które z tych wskazań (wzajemne poddanie, ofiarna miłość, wychowanie bez doprowadzania do gniewu) najbardziej wzmocniłoby twoją rodzinę?"
             }
           ]
         }
       ]
     },
     {
-      "id": "s4",
-      "heading": "Niebieskie strefy: gdy Boże zasady spotykają życie",
+      "id": "s5",
+      "heading": "Wybierz życie",
       "items": [
         {
           "type": "passage",
@@ -400,68 +675,11 @@
               "ref": "Pwt 30,19-20"
             }
           ],
-          "comment": "Bóg stawia przed człowiekiem „życie i śmierć” i wzywa: „wybierz życie”. Trzymanie się Boga jest tu wprost związane z długim życiem – nie magicznie, lecz jako owoc mądrych wyborów.",
+          "comment": "Mojżesz stawia lud przed wyborem: „kładę przed tobą życie i śmierć”, i prosi: „Wybierz życie”. Wybrać życie to wybrać Boga (studium 3): „On jest twoim życiem i przedłużeniem twoich dni”. Długie życie nie jest tu nagrodą za dobre nawyki – jest Kimś, do kogo można lgnąć. Chwilę wcześniej Mojżesz zapowiada, że Bóg sam „dokona obrzezania twego serca (...), abyś miłował PANA” (Pwt 30,6). Bóg usunie z serca to, co je przed Nim zamyka. Źródłem życia nie jest styl życia, lecz Bóg, a zdrowe wybory są owocem bliskości z Nim.",
           "questions": [
             {
-              "id": "q13",
-              "text": "Co praktycznie znaczy dla ciebie „wybrać życie” w codziennych decyzjach?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u14",
-          "passage": [
-            {
-              "osis": "Exod.15.26",
-              "ref": "Wj 15,26"
-            }
-          ],
-          "comment": "Bóg objawia się jako „ten, który leczy”. Boże zasady życia nie są arbitralnymi zakazami – wypływają z troski Lekarza o nasze dobro.",
-          "questions": [
-            {
-              "id": "q14",
-              "text": "Jak zmienia się stosunek do Bożych wskazań, gdy widzimy w nich receptę Lekarza, a nie zakazy?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n11",
-          "noteType": "term",
-          "label": "Bóg „twój lekarz” (rafa)",
-          "content": "W Wj 15,26 Bóg mówi o sobie dosłownie: „Ja, JHWH, twój lekarz”. Hebrajski czasownik *rafa* znaczy „leczyć, naprawiać, przywracać” – i w Biblii obejmuje nie tylko ciało, lecz także relacje, wnętrze i pojednanie z Bogiem. Boże zasady zdrowia płyną więc z troski Uzdrowiciela, a samo zdrowienie pozostaje ostatecznie Jego darem, nie naszą zasługą.",
-          "original": [
-            {
-              "lang": "hbo",
-              "text": "רֹפְאֶךָ",
-              "translit": "rofeḵa"
-            }
-          ],
-          "questions": [
-            {
-              "id": "q24",
-              "text": "Co zmienia w przyjmowaniu Bożych wskazań to, że pochodzą od „twojego Lekarza”, a nie od surowego prawodawcy?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u15",
-          "passage": [
-            {
-              "osis": "1Tim.4.8",
-              "ref": "1 Tm 4,8"
-            }
-          ],
-          "comment": "Ćwiczenie ciała „ma wartość”, ale pobożność jest pożyteczna „dla życia obecnego i przyszłego”. Zdrowie ciała jest dobre – lecz najtrwalszy owoc daje życie z Bogiem.",
-          "questions": [
-            {
-              "id": "q15",
-              "text": "Jak utrzymać równowagę: dbać o ciało, nie czyniąc z niego bożka?"
+              "id": "q34",
+              "text": "Co praktycznie znaczy dla ciebie „wybrać życie”, skoro źródłem życia jest sam Bóg?"
             }
           ]
         },
@@ -471,33 +689,48 @@
           "id": "n2",
           "noteType": "background",
           "label": "„niebieskie strefy” i Loma Linda",
-          "content": "„Blue Zones” to termin spopularyzowany przez badania nad regionami o ponadprzeciętnej liczbie stulatków (m.in. Okinawa, Sardynia, Ikaria, Nicoya). Jednym z nich jest społeczność Loma Linda w Kalifornii, w dużej mierze religijna, o zdrowym stylu życia; obserwacje wiążą długowieczność m.in. z dietą roślinną, regularnym odpoczynkiem, wstrzemięźliwością, wsparciem wspólnoty i życiem wiary. To dane obserwacyjne (korelacje), które ilustrują, a nie „dowodzą” – należy więc formułować wnioski ostrożnie.",
+          "content": "„Niebieskie strefy” (ang. *Blue Zones*) to nazwa nadana kilku miejscom na świecie, w których wyjątkowo wielu ludzi dożywa sędziwego wieku w dobrym zdrowiu – m.in. Okinawie, Sardynii, Ikarii, Nicoyi. Wśród nich jest Loma Linda w Kalifornii, gdzie mieszka liczna wspólnota adwentystów dnia siódmego. Sposób wyznaczania tych stref bywa krytykowany, ale pewniejsze są długoletnie badania prowadzone w Loma Linda. Jedno z nich, *Adventist Health Study*, objęło ponad 34 tysiące adwentystów z całej Kalifornii w latach 1976–1988. Oczekiwana długość życia trzydziestolatków była u mężczyzn o 7,3 roku, a u kobiet o 4,4 roku dłuższa niż u pozostałych białych mieszkańców Kalifornii. Badacze wiążą to nie z samą przynależnością, lecz z wyborami: dietą bez mięsa, częstym jedzeniem orzechów, ruchem, prawidłową wagą i niepaleniem – w samej badanej grupie dawały one do dziesięciu lat różnicy. Opisy „niebieskich stref” dodają do tej listy cotygodniowy odpoczynek i wsparcie wspólnoty; tego badanie nie mierzyło. To dane obserwacyjne. Ilustrują Boże zasady, ale ich nie „dowodzą”. Wartość tych zasad nie zależy od statystyk – wynika z tego, że pochodzą od Stwórcy.",
           "questions": [
             {
-              "id": "q25",
-              "text": "Które z tych wskazań (wzajemne poddanie, ofiarna miłość, wychowanie bez rozgoryczania) najbardziej wzmocniłoby twoją rodzinę?"
+              "id": "q35",
+              "text": "Co zmienia w twoim spojrzeniu na te zasady to, że ich wartość nie zależy od statystyk, lecz od Tego, kto je dał?"
             }
           ]
         },
         {
-          "type": "note",
-          "level": "advanced",
-          "id": "n3",
-          "noteType": "background",
-          "label": "zdrowa rodzina: małżeństwo, rodzina, wychowanie",
-          "content": "Biblia osadza zdrowie człowieka także w zdrowych więziach. Rdz 2,24 ukazuje małżeństwo jako trwałe „jedno ciało”, ustanowione przy stworzeniu. Ef 5,21-6,4 opisuje rodzinę opartą na wzajemnym poddaniu „w bojaźni Chrystusa”, ofiarnej miłości męża, szacunku i wychowaniu dzieci „w karności i napominaniu Pańskim” – bez rozgoryczania ich. Ps 127-128 ukazuje dzieci jako dar i błogosławieństwo domu, w którym czci się Boga. Zdrowa, bezpieczna relacja rodzinna jest jednym z filarów długiego i pełnego życia."
+          "type": "passage",
+          "level": "extended",
+          "id": "u18",
+          "passage": [
+            {
+              "osis": "Rev.21.4",
+              "ref": "Ap 21,4"
+            },
+            {
+              "osis": "Rev.22.2",
+              "ref": "Ap 22,2"
+            }
+          ],
+          "comment": "Wszystko, co dziś robimy dla zdrowia, ma granice. Ciało się starzeje i choruje. Biblia nie obiecuje wiecznej młodości tutaj, lecz zapowiada dzień, w którym „śmierci już nie będzie ani żałoby, ani krzyku, ani bólu”. Przy drzewie życia liście „służą do leczenia narodów” – nic już nie będzie raniło ani dzieliło ludzi. Bóg, który leczył w Galilei, dokończy swoje dzieło na nowej ziemi. Troska o zdrowie jest dziś przedsmakiem tego dnia, a nie próbą zastąpienia go.",
+          "questions": [
+            {
+              "id": "q36",
+              "text": "Jak nadzieja pełnego uzdrowienia na nowej ziemi pomaga przyjmować dzisiejsze ograniczenia ciała?"
+            }
+          ]
         }
       ]
     }
   ],
   "application": {
-    "text": "Bóg nie dzieli człowieka na „duchowy” i „cielesny”. Twoje ciało jest darem i świątynią Ducha, a Boże zasady życia – odżywianie, ruch, odpoczynek, woda, słońce, wstrzemięźliwość, zaufanie – to nie zakazy, lecz recepta Lekarza, który cię kocha. Do tego dochodzi wnętrze: wdzięczność, przebaczenie, radość i służba innym realnie przedłużają i wzbogacają życie, co potwierdzają obserwacje „niebieskich stref”. Najgłębszym filarem zdrowia jest jednak zaufanie Bogu i zdrowe więzi – zwłaszcza w rodzinie.",
-    "challenge": "Wybierz w tym tygodniu jeden obszar Bożej recepty zdrowia (np. więcej wody i ruchu, regularny odpoczynek, gest przebaczenia albo codzienna chwila wdzięczności) i wprowadź go świadomie jako dar dla Boga w twojej „świątyni”. Zapisz, co się zmieniło po siedmiu dniach."
+    "text": "Bóg nie dzieli człowieka na część „duchową” i „cielesną”. Twoje ciało jest Jego darem i miejscem, w którym chce mieszkać Duch. Bóg jest Lekarzem. Leczy ciało, ale przede wszystkim serce, które się od Niego oddaliło. Jego wskazania o jedzeniu i piciu, pracy i odpoczynku, umiarze i zaufaniu nie są ceną za Jego miłość, lecz troską Ojca, który chce dla ciebie życia. Zdrowiu służy też wnętrze: wdzięczność, przebaczenie, radość i służba innym. A gdy ciało zawodzi, nie jesteś przez to gorszy w Bożych oczach. Módl się i korzystaj z pomocy lekarza – jedno nie wyklucza drugiego, bo Bóg leczy także rękami ludzi. Pełne uzdrowienie obiecał na nowej ziemi. Źródłem życia nie jest styl życia, lecz On sam.",
+    "challenge": "Wybierz jeden obszar z tej lekcji (jedzenie, odpoczynek i sen, umiar, rezygnacja z używki, przebaczenie albo codzienna chwila wdzięczności). Przedstaw go Bogu w modlitwie i poproś o pomoc, a potem wprowadź jedną konkretną zmianę – nie po to, by coś u Niego zyskać, lecz w odpowiedzi na Jego troskę. Zapisz, co zauważasz w relacji z Bogiem i w ciele. Jeśli to nałóg, który cię przerasta, poszukaj też pomocy człowieka – także lekarza lub terapeuty (studium 34)."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Założenia przyjęte przy braku danych: `category = basic_systematic`, `seriesId = zycie-w-przymierzu`, `order = 19` (Blok III wg briefu). Do sprawdzenia przez recenzenta: poprawność kodów OSIS (zwł. `1Cor`, `3John`, `Prov`, `1Thess`, `Acts`, `1Tim`, `Eph`); brzmienie odniesień w przyjętym przekładzie PL. Formy oryginalne (advanced) do weryfikacji: `ναὸς` / *naos*; potwierdzić zapis i transliterację u recenzenta. Add-on III/5-D1 („Zdrowa rodzina małżeństwo, rodzina, wychowanie\") umieszczony jako nota advanced n3 (extended-dostępny w warstwie), zgodnie ze zleceniem. Uwaga rzetelnościowa: dane o „Blue Zones\"/Loma Linda mają charakter obserwacyjny (korelacje, nie dowód przyczynowy); nie podano konkretnych liczb ani nazwisk, by nie zmyślać statystyk recenzent niech potwierdzi ostrożność sformułowań. Ujęcie tematu przeglądowe, zgodnie ze zleceniem. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Dane o „niebieskich strefach” mają charakter obserwacyjny. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

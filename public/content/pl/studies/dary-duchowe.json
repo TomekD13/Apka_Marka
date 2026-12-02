@@ -5,23 +5,24 @@
   "category": "basic_systematic",
   "seriesId": "zycie-w-przymierzu",
   "order": 20,
-  "summary": "Bóg wyposaża każdego wierzącego do służby. Duch rozdziela różne dary, a jedno ciało – Kościół – łączy je w całość. Każdy ma odkryć i używać swojego daru. Biblia podaje też kryteria rozpoznawania prawdziwego daru i proroka. Dar uzdrawiania przypomina, że Bóg działa dziś – w ramach swojej woli i tajemnicy cierpienia. Cel wszystkich darów: budowanie Kościoła.",
+  "summary": "Dary duchowe zaczynają się od Dawcy. Bóg najpierw daje samego siebie – swojego Ducha – a potem wyposaża każdego wierzącego do służby. Duch rozdziela różne dary, a jedno ciało, Kościół, łączy je w całość. Dar nie jest nagrodą ani powodem do pychy; jest powierzony, by go używać, a nie zakopać ze strachu. Bez miłości nawet najbardziej niezwykły dar jest niczym. Biblia uczy też rozeznania i pokazuje, że Bóg uzdrawia dziś – według swojej woli, a gdy nie uzdrawia, Jego łaska wystarcza. Poziom Więcej: dar języków. Poziom Ekspert: słowa greckie, talent a zdolności, sprawdziany proroka.",
   "minutes": {
-    "base": 45,
-    "extended": 65
+    "base": 50,
+    "extended": 78
   },
   "tags": [
     "dary duchowe",
     "Duch Święty",
     "służba",
     "jedno ciało",
+    "miłość",
     "rozeznanie",
     "uzdrowienie"
   ],
   "sections": [
     {
       "id": "s1",
-      "heading": "Bóg wyposaża do służby",
+      "heading": "Dawca i Jego dary",
       "items": [
         {
           "type": "passage",
@@ -33,11 +34,32 @@
               "ref": "1 Kor 12,4-7"
             }
           ],
-          "comment": "Różne dary, różne posługi – ale „ten sam Duch” i „ten sam Bóg”. Każdemu dane jest „objawienie Ducha dla wspólnego dobra”. Nikt nie jest pominięty.",
+          "comment": "Paweł wymienia trzy rzeczy: „dary łaski”, „posługi” i „działania” – i przy każdej wskazuje to samo źródło: „ten sam Duch”, „ten sam Pan”, „ten sam Bóg”. Za różnorodnością darów stoi jeden Bóg. A dalej: „W każdym jednak Duch objawia się dla wspólnego dobra”. Każdy coś dostaje, ale w tym darze objawia się sam Duch. Daru nie można mieć bez Dawcy. Najpierw Bóg daje siebie, a potem to, czym mamy służyć. Nikt nie jest pominięty, ale też nikt nie dostaje daru tylko dla siebie.",
           "questions": [
             {
               "id": "q1",
-              "text": "Co znaczy, że dar dostajesz nie dla siebie, lecz „dla wspólnego dobra”?"
+              "text": "Co znaczy, że Duch objawia się w tobie „dla wspólnego dobra”, a nie dla twojej pozycji?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n6",
+          "noteType": "term",
+          "label": "najpierw Dawca, potem dary",
+          "content": "Dzieje Apostolskie nazywają darem (gr. *dorea*) samego Ducha Świętego danego wierzącym (Dz 2,38; 10,45; 11,17). Kolejność jest znacząca. Najpierw Bóg daje siebie – Dawcę, a dopiero potem przychodzą *charismata*, czyli poszczególne dary (1 Kor 12). Tym samym słowem Paweł nazywa „dar Chrystusa” (Ef 4,7). Szukanie daru zaczyna się więc od więzi z Dawcą, nie od polowania na konkretną zdolność.",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "δωρεά",
+              "translit": "dorea"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q2",
+              "text": "Jak zmienia się szukanie „swojego daru”, gdy najpierw prosisz o samego Dawcę, a nie o konkretną umiejętność?"
             }
           ]
         },
@@ -51,11 +73,29 @@
               "ref": "1 Kor 12,11"
             }
           ],
-          "comment": "To Duch „rozdziela każdemu tak, jak chce”. Dar nie jest nagrodą za zasługi ani powodem do pychy – jest darem, czyli czymś otrzymanym.",
+          "comment": "To Duch udziela darów „każdemu z osobna tak, jak chce”. Dar nie jest nagrodą za zasługi ani odznaką duchowości – jest czymś otrzymanym. To tak jak z dzieckiem, które kupuje tacie prezent za pieniądze od taty, a tata i tak się cieszy. Wszystko, czym służymy Bogu, najpierw dostaliśmy od Niego. Dlatego porównywanie się z innymi traci sens. Każdy dar ma tego samego Dawcę.",
           "questions": [
             {
-              "id": "q2",
+              "id": "q3",
               "text": "Skoro to Duch wybiera i rozdziela dary, co to mówi o porównywaniu się z innymi?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u20",
+          "passage": [
+            {
+              "osis": "Acts.2.17-18",
+              "ref": "Dz 2,17-18"
+            }
+          ],
+          "comment": "W dniu Pięćdziesiątnicy Piotr przypomina zapowiedź Joela, że Bóg wyleje Ducha „na wszelkie ciało”. Wymienia synów i córki, młodzieńców i starców, a nawet „niewolników i niewolnice”. Duch nie wybiera według płci, wieku ani pozycji społecznej. Kobiety i mężczyźni, młodzi i starzy, ludzie bez znaczenia w oczach świata dostają tego samego Ducha. (O tej zapowiedzi w czasach końca mówi studium 26.)",
+          "questions": [
+            {
+              "id": "q4",
+              "text": "Kogo w twojej wspólnocie łatwo pominąć, gdy mowa o darach Ducha – i co mówi o nim ten tekst?"
             }
           ]
         },
@@ -69,11 +109,11 @@
               "ref": "1 P 4,10"
             }
           ],
-          "comment": "„Jako dobrzy szafarze… usługujcie sobie nawzajem” darem, który każdy otrzymał. Dar to powierzony skarb do użycia, nie do schowania.",
+          "comment": "Piotr pisze: „Służcie jedni drugim takim darem łaski, jaki każdy otrzymał, jako dobrzy szafarze różnorodnej łaski Boga”. Szafarz zarządza tym, co należy do kogoś innego. Dar nie jest więc moją własnością ani moją zasługą – jest powierzony, żeby przez niego łaska Boga docierała do innych. (O szafarstwie czasu, zdolności i pieniędzy mówi studium 21.)",
           "questions": [
             {
-              "id": "q3",
-              "text": "Czym różni się „szafarz daru” od „właściciela talentu”?"
+              "id": "q5",
+              "text": "Co się zmienia, gdy swój dar traktujesz jako powierzony, a nie jako własny?"
             }
           ]
         },
@@ -83,7 +123,7 @@
           "id": "n1",
           "noteType": "term",
           "label": "„dary łaski” (charismata)",
-          "content": "Greckie *charisma* (l.mn. *charismata*, 1 Kor 12; Rz 12) pochodzi od *charis* – „łaska”. Dary duchowe to z definicji „przejawy łaski”: coś darmo otrzymanego, nie zasłużonego. Już samo słowo wyklucza pychę i porównywanie się – dar to nie odznaczenie, lecz wyposażenie do służby.",
+          "content": "Gr. *charisma* (lm. *charismata*, 1 Kor 12,4; Rz 12,6) pochodzi od *charis* – „łaska”. Dar duchowy to z definicji przejaw łaski: coś darmo otrzymanego, niezasłużonego. Już samo słowo wyklucza pychę i porównywanie się – dar to nie odznaczenie, lecz wyposażenie do służby. Dlatego w Nowym Testamencie cały Kościół jest „charyzmatyczny”: obdarowany, by pełnić misję (Dz 1,8; 4,31). Dziś to słowo kojarzy się z porywającą osobowością albo z żywiołowym nabożeństwem, ale pochodzi od biblijnego *charisma* i znaczy po prostu „obdarowany łaską”.",
           "original": [
             {
               "lang": "grc",
@@ -93,8 +133,8 @@
           ],
           "questions": [
             {
-              "id": "q20",
-              "text": "Jak związek *charisma-charis* (dar-łaska) chroni przed dwoma skrajnościami: pychą i poczuciem bezwartościowości?"
+              "id": "q6",
+              "text": "Jak związek *charisma* – *charis* (dar – łaska) chroni przed dwiema skrajnościami: pychą i poczuciem, że nic nie jestem wart?"
             }
           ]
         },
@@ -103,19 +143,19 @@
           "level": "advanced",
           "id": "n2",
           "noteType": "term",
-          "label": "dwa słowa: „duchowe” i „dary”",
-          "content": "Paweł rozpoczyna wykład słowem *pneumatika* – „rzeczy duchowe” (1 Kor 12,1), lecz niemal natychmiast przechodzi na *charismata* – „dary łaski” (1 Kor 12,4). Komentatorzy sugerują, że *pneumatika* było terminem samych Koryntian, którym podkreślali własną „duchowość”; Paweł świadomie zmienia słowo, by przesunąć akcent z przeżycia na łaskę Dawcy i na służbę.",
+          "label": "„duchowe” czy „duchowi”? (1 Kor 12,1)",
+          "content": "Paweł zaczyna wykład słowami „A co do darów duchowych” (1 Kor 12,1). Gr. *pneumatikon* to forma wspólna dla rodzaju nijakiego i męskiego, więc można ją odnieść do „rzeczy duchowych”, ale też do „ludzi duchowych”. W Koryncie byli tacy, którzy uważali się za bardziej duchowych od innych – do nich Paweł mówi na końcu: „Jeżeli ktoś uważa, że jest prorokiem albo że posiada dary Ducha” (1 Kor 14,37). W grece stoi tu to samo słowo: „że jest duchowy” (*pneumatikos*). Tak rodził się podział na lepszych i gorszych. Paweł od razu kładzie nacisk na *charismata* – „dary łaski” (12,4). Przesuwa uwagę z przeżycia i statusu na Dawcę i na służbę. I przypomina, że „o wiele bardziej potrzebne są te członki ciała, które uchodzą za słabsze” (12,22).",
           "original": [
             {
               "lang": "grc",
-              "text": "πνευματικά",
-              "translit": "pneumatika"
+              "text": "πνευματικῶν",
+              "translit": "pneumatikon"
             }
           ],
           "questions": [
             {
-              "id": "q21",
-              "text": "Co zmienia spojrzenie, gdy „dar duchowy” nazwiemy najpierw „darem łaski”, a nie „moim duchowym przeżyciem”?"
+              "id": "q7",
+              "text": "Co się zmienia, gdy „dar duchowy” nazwiemy najpierw „darem łaski”, a nie „moim duchowym przeżyciem” albo dowodem, że jestem kimś lepszym?"
             }
           ]
         }
@@ -135,11 +175,11 @@
               "ref": "Rz 12,4-8"
             }
           ],
-          "comment": "Jak ciało ma wiele członków o różnych funkcjach, tak Kościół. Wymienione dary (służenie, nauczanie, zachęcanie, dzielenie się, miłosierdzie) są zwyczajne i praktyczne – większość z nas już je w sobie nosi.",
+          "comment": "Jak ciało ma wiele członków o różnych zadaniach, tak Kościół: „jesteśmy jednym ciałem w Chrystusie, a dla siebie nawzajem członkami”. Wśród darów Paweł wymienia prorokowanie, ale też dary bardzo zwyczajne: „dar służby”, „nauczania”, „napominania”, „wspomagania”, a na końcu: „kto okazuje miłosierdzie – niech czyni to z radością”. Dar Ducha nie musi być spektakularny. Może nim być cicha służba, cierpliwe uczenie dzieci albo hojność wobec potrzebujących.",
           "questions": [
             {
-              "id": "q4",
-              "text": "Który z wymienionych darów brzmi najbliżej tego, co przychodzi ci naturalnie?"
+              "id": "q8",
+              "text": "Który z wymienionych darów jest najbliższy temu, co już robisz dla innych z miłością?"
             }
           ]
         },
@@ -153,11 +193,11 @@
               "ref": "1 Kor 12,14-20"
             }
           ],
-          "comment": "Stopa nie jest gorsza od ręki, ucho od oka. Gdyby całe ciało było okiem – nie byłoby ciała. Różnorodność nie jest problemem do wyrównania, lecz Bożym zamysłem.",
+          "comment": "Paweł daje głos członkom ciała. Noga mówi: „Ponieważ nie jestem ręką, nie należę do ciała”, a ucho: „Ponieważ nie jestem okiem”. To głos kogoś, kto porównuje się z innymi i uznaje, że jest niepotrzebny. Paweł odpowiada: „Bóg umieścił członki w ciele, każdy z nich tak, jak chciał”. Gdyby całe ciało było okiem, nie byłoby słuchu. Różnorodność nie jest problemem do wyrównania, lecz Bożym zamysłem – a twoje miejsce w ciele wybrał Bóg.",
           "questions": [
             {
-              "id": "q5",
-              "text": "Kiedy czułeś się „mniej ważny” we wspólnocie? Jak odpowiada na to ten obraz ciała?"
+              "id": "q9",
+              "text": "Kiedy czułeś się „mniej ważny” wśród wierzących albo w ogóle wśród ludzi? Co mówi ci to, że twoje miejsce w ciele wybrał Bóg?"
             }
           ]
         },
@@ -166,24 +206,12 @@
           "level": "advanced",
           "id": "n3",
           "noteType": "term",
-          "label": "„żaden dar nie jest mniej wart”",
-          "content": "Obraz ciała (1 Kor 12; Rz 12) służy Pawłowi do pokazania, że dary wzajemnie się dopełniają i żaden nie jest zbędny. Gdy brakuje tych uznawanych za „najmniejsze”, cierpi całe ciało. Jak ujęto to w komentarzu: „żaden z darów łaski nie jest bezwartościowy i żaden nie jest wart mniej niż inny” – hierarchia ważności jest tu obca myśli Pawła."
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u6",
-          "passage": [
-            {
-              "osis": "1Cor.12.21-26",
-              "ref": "1 Kor 12,21-26"
-            }
-          ],
-          "comment": "Oko nie może powiedzieć ręce: „Nie jesteś mi potrzebna” – żaden członek nie jest zbędny, a o słabszych dba się tym bardziej. Gdy cierpi jeden, cierpią wszyscy; gdy jeden jest uczczony, radują się wszyscy.",
+          "label": "czy są dary lepsze i gorsze?",
+          "content": "Obraz ciała (1 Kor 12; Rz 12) pokazuje, że dary się dopełniają i żaden nie jest zbędny. Noga i ucho zaniżają swoją wartość (1 Kor 12,15-16); oko, które mówi ręce: „Nie jesteś mi potrzebna” (12,21), zawyża ją. Przed tą drugą pokusą Paweł ostrzega wprost: „abyście nie myśleli o sobie więcej niż należy” (Rz 12,3). Zachęca wprawdzie do starania się o „większe dary łaski” (1 Kor 12,31) i stawia proroctwo wyżej niż mówienie językami, bo bardziej buduje Kościół (14,5). Miarą jest jednak pożytek dla innych, nie prestiż tego, kto dar ma. Wartość człowieka nie zależy od jego daru. Paweł pyta też: „Czy wszyscy mają dar uzdrawiania? Czy wszyscy mówią językami?” (1 Kor 12,30) – i zakłada odpowiedź „nie”. Brak któregoś daru nie czyni nikogo wierzącym drugiej kategorii ani nie dowodzi, że nie ma w nim Ducha. (O trosce o słabszych członków wspólnoty mówi studium 13.)",
           "questions": [
             {
-              "id": "q6",
-              "text": "Co znaczyłoby w twojej wspólnocie traktować „słabszych” z większą troską, nie mniejszą?"
+              "id": "q10",
+              "text": "Do czego masz większą skłonność: do zawyżania czy do zaniżania swojej wartości we wspólnocie?"
             }
           ]
         },
@@ -193,15 +221,19 @@
           "id": "u7",
           "passage": [
             {
-              "osis": "Eph.4.11-13",
-              "ref": "Ef 4,11-13"
+              "osis": "Eph.4.7-8",
+              "ref": "Ef 4,7-8"
+            },
+            {
+              "osis": "Eph.4.11-12",
+              "ref": "Ef 4,11-12"
             }
           ],
-          "comment": "Chrystus dał Kościołowi różne posługi, „aby przysposobić świętych do dzieła posługiwania”. Cel: dojrzałość i jedność całego ciała – by każdy mógł służyć, nie tylko liderzy.",
+          "comment": "Zanim Paweł wymieni posługi, pisze: „Każdemu też z nas została dana łaska według miary daru Chrystusa”. Dawcą jest zmartwychwstały i wywyższony Chrystus: „Gdy wstąpił na wysokości, (...) rozdał dary ludziom”. Apostołowie, prorocy, głosiciele, pasterze i nauczyciele są Jego darem dla Kościoła – nie po to, by służyli zamiast innych, lecz by „uzdolnić świętych do wykonywania dzieła służby”. „Święci” to w Nowym Testamencie po prostu wierzący. Przywódca w Kościele jest więc bardziej trenerem niż solistą. (O tym, że służy cały lud, mówi też studium 13.)",
           "questions": [
             {
-              "id": "q7",
-              "text": "Jaki jest, według tego tekstu, prawdziwy cel istnienia liderów i nauczycieli w Kościele?"
+              "id": "q11",
+              "text": "Czego oczekujesz od tych, którzy prowadzą wspólnotę: żeby służyli za ciebie, czy żeby uczyli cię służyć?"
             }
           ]
         },
@@ -211,22 +243,50 @@
           "id": "n4",
           "noteType": "background",
           "label": "różne listy darów w Nowym Testamencie",
-          "content": "Listy darów (1 Kor 12,8-10.28; Rz 12,6-8; Ef 4,11; 1 P 4,11) różnią się między sobą i częściowo się pokrywają. Wskazuje to, że żadna z nich nie jest zamkniętym katalogiem – Duch wyposaża Kościół stosownie do potrzeb, a celem zawsze jest budowanie ciała, nie spektakularność daru."
+          "content": "Listy darów (1 Kor 12,8-10.28; Rz 12,6-8; Ef 4,11; 1 P 4,10-11) różnią się między sobą i częściowo się pokrywają. Żadna z nich nie jest zamkniętym katalogiem – to przykłady. Duch wyposaża Kościół stosownie do potrzeb, a celem zawsze jest budowanie ciała, nie efektowność daru."
         },
         {
-          "type": "note",
-          "level": "advanced",
-          "id": "n5",
-          "noteType": "background",
-          "label": "„charyzmatyczny” znaczy „uzdolniony do służby”",
-          "content": "W Nowym Testamencie cały Kościół jest „charyzmatyczny”, bo cały został obdarowany do misji. Słowo to w dzisiejszym języku kojarzy się z emocjonalnym przeżyciem podczas nabożeństwa, lecz w sensie biblijnym „charyzmatyczny” znaczy po prostu „uposażony do służby” – osobiście i wspólnotowo (Dz 1,8; 4,31).",
+          "type": "passage",
+          "level": "extended",
+          "id": "u21",
+          "passage": [
+            {
+              "osis": "Acts.2.6-8",
+              "ref": "Dz 2,6-8"
+            },
+            {
+              "osis": "Acts.2.11",
+              "ref": "Dz 2,11"
+            }
+          ],
+          "comment": "W dniu Pięćdziesiątnicy uczniowie napełnieni Duchem zaczęli mówić w obcych językach (Dz 2,4; studium 7). Ludzie z wielu krajów byli zdumieni, „bo każdy słyszał, jak przemawiali w jego własnym języku”. Pytali: „Czy ci wszyscy, którzy przemawiają, nie są Galilejczykami?”. Dar języków był tu darem dla misji. Przybysze mówili: „słyszymy ich, jak w naszych językach głoszą wielkie dzieła Boga”. Duch pokonał barierę, która dzieliła ludzi, żeby Dobra Nowina mogła do nich dotrzeć.",
           "questions": [
             {
-              "id": "q22",
-              "text": "Jak zmienia się obraz Kościoła, gdy „charyzmatyczny” rozumiemy jako „uzdolniony do służby”, a nie „ekspresyjny w przeżyciach”?"
+              "id": "q12",
+              "text": "Jakie bariery – językowe, kulturowe, pokoleniowe – Duch chciałby dziś pokonać przez ciebie, żeby ktoś usłyszał o Bogu?"
             }
           ]
         },
+        {
+          "type": "note",
+          "level": "extended",
+          "id": "n11",
+          "noteType": "background",
+          "label": "dar języków",
+          "content": "W Dziejach Apostolskich dar języków to mowa w prawdziwych językach ludzkich, których mówiący się nie uczył. Każdy słyszał, „jak przemawiali w jego własnym języku” (Dz 2,6). Apostołowie mówili jasno i przytomnie – zaraz potem Piotr wygłosił mowę zrozumiałą dla wszystkich (Dz 2,14). Starożytność znała mowę w uniesieniu. Już Platon pisał o wieszczach, którzy prorokowali, nie panując nad własnym umysłem. Duch Boży tak nie działa. Mówiący mogą zabierać głos po kolei albo zamilknąć (1 Kor 14,27-28), bo „Bóg (...) nie jest Bogiem nieładu, lecz pokoju” (14,33). W Koryncie dar stał się powodem do dumy. Ktoś mówił w zgromadzeniu językiem, którego nikt z obecnych nie znał. Taki człowiek „nie mówi do ludzi, lecz do Boga”, bo „nikt go przecież nie rozumie” (14,2) – rozumie go tylko Bóg. To opis sytuacji, a nie przeznaczenie daru. Gdy nikt nie tłumaczy, mówiący „samego siebie buduje”, a nie Kościół (14,4-5). Na to, że i tu chodzi o języki ludzkie, wskazuje zapowiedź, którą Paweł przytacza: „Przez ludzi, którzy mówią innymi językami (...) będę mówił do tego ludu” (14,21) – u Izajasza to mowa obcego narodu. Paweł nie gardzi tym darem – sam mówił językami „więcej od was wszystkich” (14,18) – i każe: „nie zabraniajcie mówić językami” (14,39). Woli jednak „pięć słów przemyślanych, aby i innych pouczyć”, niż „dziesięć tysięcy słów” niezrozumiałych (14,19). Zwrot „językami ludzi i aniołów” (13,1) to przypuszczenie posunięte do granic – jak wiara, która przenosi góry – a nie opis daru. Także modlitwę „językami”, przy której „umysł jest bezczynny” (14,14), Paweł mierzy pożytkiem innych. Nikt nie odpowie na nią „Amen”, „skoro nie rozumie tego, co mówisz” (14,16). Dar języków z Pisma to nie mowa w uniesieniu ani osobny język modlitwy, lecz prawdziwy język, dany po to, by inni usłyszeli i zrozumieli.",
+          "questions": [
+            {
+              "id": "q13",
+              "text": "Dlaczego Paweł tak mocno wiąże każdy dar ze zrozumieniem i zbudowaniem innych?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "heading": "Dar, którego nie wolno zakopać",
+      "items": [
         {
           "type": "passage",
           "level": "base",
@@ -235,19 +295,37 @@
             {
               "osis": "Matt.25.14-18",
               "ref": "Mt 25,14-18"
+            },
+            {
+              "osis": "Matt.25.24-25",
+              "ref": "Mt 25,24-25"
             }
           ],
-          "comment": "Pan rozdziela talenty „każdemu według jego zdolności”. Dwaj słudzy pomnażają, trzeci zakopuje. Dar nieużywany marnieje – został dany, by działać.",
+          "comment": "Pan powierza sługom swój majątek: „Jednemu dał pięć talentów, drugiemu dwa, trzeciemu jeden, każdemu według jego zdolności”. Dwaj obracają powierzonym majątkiem i zyskują drugie tyle. Trzeci zakopuje talent w ziemi. Dlaczego? Sam to mówi: „poznałem cię i wiem, że jesteś człowiekiem surowym (...). Z obawy przed tobą poszedłem i ukryłem twój talent w ziemi”. Zakopany dar zaczyna się od fałszywego obrazu Pana. Kto widzi w Bogu surowego nadzorcę, boi się zaryzykować i nie robi nic. Kto poznał Jego dobroć, odważa się działać. (O rozliczeniu wiernych sług mówi studium 21.)",
           "questions": [
             {
-              "id": "q8",
-              "text": "Co najczęściej sprawia, że ludzie „zakopują” swój dar, zamiast go użyć?"
+              "id": "q14",
+              "text": "Jaki obraz Boga sprawia, że ludzie „zakopują” swój dar – i jaki pomaga go użyć?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n12",
+          "noteType": "term",
+          "label": "talent to nie zdolność",
+          "content": "W przypowieści talent to nie uzdolnienie, lecz ogromna suma pieniędzy: około sześciu tysięcy denarów, czyli mniej więcej dwadzieścia lat pracy robotnika (denar był dniówką, Mt 20,2). Pan daje talenty „każdemu według jego zdolności” (Mt 25,15) – zdolności sługa już ma, a talent dostaje do obrotu. Nasze słowo „talent” w znaczeniu „uzdolnienie” wzięło się właśnie z tej przypowieści. Pomaga ona rozróżnić dwie rzeczy: naturalne uzdolnienia, które każdy człowiek ma od Stwórcy, i dary Ducha, powierzone wierzącym do służby. Jedno i drugie pochodzi od Boga, ale inną drogą i w innym celu. Uzdolnienia dostajemy przy stworzeniu, dar – od Ducha, do budowania Kościoła i do misji. Duch może też przejąć i uświęcić to, co już umiesz.",
+          "questions": [
+            {
+              "id": "q15",
+              "text": "Co w twoim życiu jest naturalnym uzdolnieniem, a co – być może – darem, który Bóg powierzył ci do służby innym?"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "base",
+          "level": "extended",
           "id": "u9",
           "passage": [
             {
@@ -255,17 +333,17 @@
               "ref": "1 Tm 4,14"
             }
           ],
-          "comment": "„Nie zaniedbuj daru, który w tobie jest”. Dar bywa dostrzeżony i potwierdzony przez wspólnotę – warto go pielęgnować, nie tłumić.",
+          "comment": "Paweł pisze do młodego Tymoteusza: „Nie zaniedbuj swojego charyzmatu, który otrzymałeś na podstawie proroctwa wraz z nałożeniem rąk starszych”. Dar Tymoteusza („charyzmat” to właśnie dar łaski) wskazało proroctwo i potwierdzili starsi zboru. Często inni widzą w nas to, czego sami nie dostrzegamy – warto słuchać tych, którzy znają nas i kochają. A dar najczęściej rozpoznaje się w działaniu. Gdy zaczynasz służyć, widać, do czego Bóg cię uzdolnił.",
           "questions": [
             {
-              "id": "q9",
+              "id": "q16",
               "text": "Kto w twoim życiu mógłby pomóc ci rozpoznać dar, którego sam u siebie nie widzisz?"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "extended",
+          "level": "base",
           "id": "u10",
           "passage": [
             {
@@ -273,50 +351,53 @@
               "ref": "2 Tm 1,6-7"
             }
           ],
-          "comment": "Paweł wzywa, by „rozniecić na nowo” dar Boży, bo Bóg dał „ducha mocy, miłości i trzeźwego myślenia”, nie lęku. Często to lęk gasi dar.",
+          "comment": "Paweł przypomina Tymoteuszowi, by „rozpalił na nowo charyzmat Boży” – czyli dar łaski. Nie musi to znaczyć, że ogień już gasł. Każdy ogień płonie tylko wtedy, gdy się go podsyca. Tak samo dar – rośnie, gdy się go używa. Paweł dodaje: „Nie dał nam bowiem Bóg ducha bojaźni, ale mocy i miłości, i rozsądku”. Lęk – przed porażką, przed oceną innych, przed własną niedoskonałością – potrafi skutecznie hamować dar. Bóg nie czeka, aż będziesz doskonały; daje Ducha, który dodaje odwagi.",
           "questions": [
             {
-              "id": "q10",
-              "text": "Jaki dar w tobie potrzebuje dziś „rozniecenia na nowo” – i co go w tobie przygasza?"
+              "id": "q17",
+              "text": "Co w tobie hamuje dar – i co by się zmieniło, gdybyś zaufał, że Bóg dał ci ducha mocy, a nie bojaźni?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "heading": "Miłość i rozeznanie",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u22",
+          "passage": [
+            {
+              "osis": "1Cor.12.31",
+              "ref": "1 Kor 12,31"
+            },
+            {
+              "osis": "1Cor.13.1-3",
+              "ref": "1 Kor 13,1-3"
+            }
+          ],
+          "comment": "Między rozdziałem o darach (1 Kor 12) a rozdziałem o ich używaniu (1 Kor 14) Paweł pisze o miłości i zapowiada ją słowami: „A ja wam wskażę drogę jeszcze doskonalszą”. To nie dygresja, lecz klucz do całości: „Jeśli mówiłbym językami ludzi i aniołów, lecz miłości bym nie miał, stałbym się jak miedź brzęcząca”. Dar prorokowania, wiedza, wiara, która przenosi góry, nawet oddanie wszystkiego ubogim – bez miłości „byłbym niczym”, „nic bym nie zyskał”. Dar mówi o tym, do czego Bóg mnie uzdolnił. Miłość mówi o tym, czy naprawdę jestem związany z Nim i z ludźmi. Bez niej nawet najbardziej niezwykły dar jest tylko hałasem. Tej miłości nie trzeba z siebie wykrzesać – daje ją ten sam Duch, który daje dary: „miłość Boża jest wylana w naszych sercach przez Ducha Świętego” (Rz 5,5; studium 7).",
+          "questions": [
+            {
+              "id": "q18",
+              "text": "Po czym poznajesz u siebie, że służysz z miłości, a nie po to, by zabłysnąć?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n6",
-          "noteType": "term",
-          "label": "najpierw Dawca, potem dary",
-          "content": "Dzieje Apostolskie używają słowa *dorea* („dar”) na określenie samego Ducha Świętego danego wierzącym (Dz 2,38; 10,45; 11,17). Kolejność jest znacząca: najpierw przychodzi Dawca – Duch, a dopiero wtedy pojawiają się *charismata*, czyli poszczególne dary (1 Kor 12). Szukanie daru zaczyna się więc od otwarcia na samego Ducha, nie od polowania na konkretną zdolność.",
-          "original": [
-            {
-              "lang": "grc",
-              "text": "δωρεά",
-              "translit": "dorea"
-            }
-          ],
+          "id": "n13",
+          "noteType": "background",
+          "label": "co przeminie, a co zostanie",
+          "content": "Owoc Ducha – „miłość, radość, pokój, cierpliwość” (Ga 5,22) – ma rosnąć w każdym wierzącym; dary są różne i rozdzielone (1 Kor 12,11; o owocu Ducha mówi studium 7). Paweł dodaje, że dary są na czas drogi: „proroctwa przeminą, dar języków zaniknie” (1 Kor 13,8), „kiedy nadejdzie pełnia” (13,10). Bywa, że tę pełnię utożsamia się z chwilą, gdy powstał cały Nowy Testament, i wnioskuje się stąd, że dary ustały razem z apostołami. Paweł mówi jednak o dniu, gdy „ujrzymy twarzą w twarz” (13,12). Dlatego dary trwają w Kościele do powrotu Jezusa. Pomagają nam poznawać Boga i służyć, dopóki nie zobaczymy Go wprost. „Miłość nigdy nie ustaje” (13,8), bo nie jest drogą do spotkania z Bogiem, lecz samą więzią z Nim.",
           "questions": [
             {
-              "id": "q23",
-              "text": "Jak zmienia się szukanie „swojego daru”, gdy najpierw prosi się o samego Dawcę, a nie o konkretną umiejętność?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u11",
-          "passage": [
-            {
-              "osis": "Isa.8.20",
-              "ref": "Iz 8,20"
-            }
-          ],
-          "comment": "„Ku Prawu i ku świadectwu!” – jeśli ktoś mówi inaczej niż Słowo, brak w nim światła. Pierwsze kryterium prawdziwego daru: zgodność z Pismem.",
-          "questions": [
-            {
-              "id": "q11",
-              "text": "Dlaczego zgodność z Biblią musi być pierwszym sprawdzianem każdego „natchnionego” przesłania?"
+              "id": "q19",
+              "text": "Co znaczy dla ciebie, że dary kiedyś przeminą, a miłość zostanie?"
             }
           ]
         },
@@ -330,47 +411,67 @@
               "ref": "Mt 7,15-20"
             }
           ],
-          "comment": "„Po owocach ich poznacie”. Prawdziwy dar i prawdziwy prorok poznaje się nie po efektowności, lecz po owocach życia i nauki.",
+          "comment": "Jezus ostrzega przed fałszywymi prorokami, którzy przychodzą „w owczej skórze”. Jak ich rozpoznać? „Poznacie ich po owocach”. Zdrowe drzewo rodzi dobre owoce, chore – złe. Prawdziwego proroka – i prawdziwy dar – poznaje się nie po efektowności, lecz po owocach. Czy ludzie są bliżej Boga? Czy rośnie w nich pokora i miłość – czy raczej pycha, chciwość i przywiązanie do człowieka zamiast do Boga?",
           "questions": [
             {
-              "id": "q12",
-              "text": "Jakie „owoce” odróżniają autentyczną służbę od pozornej?"
+              "id": "q20",
+              "text": "Kto pomógł ci zbliżyć się do Boga? Jakie owoce widziałeś w jego życiu?"
             }
           ]
         },
         {
           "type": "passage",
           "level": "base",
+          "id": "u23",
+          "passage": [
+            {
+              "osis": "Matt.7.21-23",
+              "ref": "Mt 7,21-23"
+            }
+          ],
+          "comment": "Zaraz potem Jezus mówi o ludziach, którzy w dniu sądu powołają się na swoje dokonania: „czy nie prorokowaliśmy w Twoim imieniu, czy w Twoim imieniu nie wypędzaliśmy demonów i w Twoim imieniu nie dokonywaliśmy wielu cudów?”. Odpowiedź jest wstrząsająca: „Nigdy was nie znałem”. Można mieć imponujące dokonania religijne i nie mieć więzi z Jezusem. Najważniejsze pytanie nie brzmi: „Co potrafię?”, lecz: „Czy znam Jezusa – i czy On zna mnie?”. To pytanie nie ma straszyć. Jezus sam zapewnia, że „tego, który do Mnie przychodzi, nie odrzucę” (J 6,37). Prawdziwe dary wyrastają z tej więzi i prowadzą do pełnienia „woli Mego Ojca”.",
+          "questions": [
+            {
+              "id": "q21",
+              "text": "Co znaczy dla ciebie, że Jezus pyta nie o dokonania, lecz o to, czy Go znamy?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
           "id": "u13",
           "passage": [
             {
-              "osis": "1John.4.1",
-              "ref": "1 J 4,1"
+              "osis": "1John.4.1-2",
+              "ref": "1 J 4,1-2"
             }
           ],
-          "comment": "„Badajcie duchy, czy są z Boga”. Rozeznanie to nie brak wiary ani podejrzliwość – to biblijny obowiązek, bo „wielu fałszywych proroków pojawiło się na świecie”.",
+          "comment": "Jan pisze: „nie wierzcie każdemu duchowi, ale badajcie duchy, czy są z Boga”. „Duch” to tutaj każdy głos, który powołuje się na Boże natchnienie – nauczyciel, przesłanie, przeżycie. Rozeznanie to nie brak wiary ani podejrzliwość – to biblijne polecenie, bo „wielu fałszywych proroków pojawiło się na świecie”. Jan od razu podaje sprawdzian. Duch z Boga „wyznaje, że Jezus Chrystus przyszedł w ciele”. Prawdziwe działanie Ducha zawsze prowadzi do Jezusa i stawia Go w centrum.",
           "questions": [
             {
-              "id": "q13",
+              "id": "q22",
               "text": "Czym różni się zdrowe „badanie duchów” od łatwowierności i od cynicznej podejrzliwości?"
             }
           ]
         },
         {
-          "type": "note",
-          "level": "advanced",
-          "id": "n7",
-          "noteType": "background",
-          "label": "kryteria rozeznania prawdziwego proroka",
-          "content": "Biblia podaje spójny zestaw sprawdzianów: zgodność z Pismem (Iz 8,20), spełnianie się zapowiedzi (Pwt 18,21-22), owoce życia i nauki (Mt 7,15-20) oraz wyznanie Chrystusa przychodzącego w ciele (1 J 4,2-3). To kryteria obiektywne – nie zależą od wrażeń czy charyzmy mówcy. (Dar proroctwa jako szczególny wyróżnik ostatka jest tematem osobnego studium 26; tu omawiamy go ogólnie, bez odwołań do Ellen White.)"
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n8",
-          "noteType": "term",
-          "label": "„świadectwo Jezusa to duch proroctwa”",
-          "content": "W Ap 19,10 anioł mówi o tych, „którzy mają świadectwo Jezusa”, a Jan wyjaśnia: „świadectwo Jezusa to duch proroctwa”. W grece *tēn martyrian Iēsou* to dopełniacz „podmiotowy” – świadectwo pochodzące OD Jezusa. W Ap 22,9 ten sam anioł zamiast „świadectwo Jezusa” mówi „prorocy”, co pokazuje, że oba wyrażenia łączą się z darem proroctwa. (Związek tego daru z ludem ostatka rozwija studium 26.)"
+          "type": "passage",
+          "level": "extended",
+          "id": "u11",
+          "passage": [
+            {
+              "osis": "Isa.8.20",
+              "ref": "Iz 8,20"
+            }
+          ],
+          "comment": "„Ku Prawu i ku świadectwu!” – wołał Izajasz do ludu, który szukał rady u wróżbitów i wywoływaczy duchów (Iz 8,19). Kto mówi niezgodnie ze Słowem, nie przynosi światła: „nie będzie dla nich jutrzenki”. To pierwszy sprawdzian każdego przejawu daru – także uzdrowienia czy cudu: czy zgadza się z tym, co Bóg już objawił w Piśmie? Duch, który natchnął Pismo, nie przeczy sam sobie.",
+          "questions": [
+            {
+              "id": "q23",
+              "text": "Dlaczego zgodność z Pismem musi być pierwszym sprawdzianem każdego „natchnionego” przesłania czy niezwykłego zjawiska?"
+            }
+          ]
         },
         {
           "type": "passage",
@@ -382,10 +483,10 @@
               "ref": "Pwt 18,21-22"
             }
           ],
-          "comment": "Sprawdzianem proroka jest spełnianie się jego słów. Bóg sam podaje kryterium – prawda się broni, nie boi się weryfikacji.",
+          "comment": "Izraelici mieli prawo zapytać: „Jak poznam słowo, którego PAN nie powiedział?”. Bóg sam daje kryterium. Jeśli słowo proroka „się nie spełni i nie ziści”, nie pochodzi od Niego. I dodaje: „Nie obawiaj się go”. Bóg nie żąda ślepego posłuszeństwa każdemu, kto mówi w Jego imieniu. Prawda nie boi się sprawdzenia.",
           "questions": [
             {
-              "id": "q14",
+              "id": "q24",
               "text": "Co mówi o Bogu to, że pozwala, a nawet każe sprawdzać tych, którzy mówią w Jego imieniu?"
             }
           ]
@@ -396,17 +497,31 @@
           "id": "n9",
           "noteType": "background",
           "label": "proroctwo warunkowe (Niniwa)",
-          "content": "Sprawdzian z Pwt 18,22 trzeba czytać razem z zasadą proroctwa warunkowego (Jr 18,7-10). Jonasz głosił: „jeszcze czterdzieści dni, a Niniwa będzie zburzona” – i miasto nie zostało zburzone, bo się nawróciło. Jonasz pozostał jednak prawdziwym prorokiem: zapowiedź sądu zawiera ukryty warunek, a jej niespełnienie po nawróceniu nie czyni proroka fałszywym.",
+          "content": "Jonasz głosił: „Jeszcze czterdzieści dni, a Niniwa zostanie zburzona!” (Jon 3,4) – i miasto nie zostało zburzone, bo jego mieszkańcy „zawrócili ze swoich złych dróg” (Jon 3,10). Sprawdzian z Pwt 18,22 trzeba czytać razem z zasadą, którą Bóg ogłosił przez Jeremiasza. Gdy naród, któremu zapowiedział nieszczęście, „odwróci się od swego zła”, Bóg mówi: „pożałuję nieszczęścia, które miałem zamiar mu zgotować” (Jr 18,8). Jonasz pozostał prawdziwym prorokiem. Zapowiedź sądu zawierała ukryty warunek, a jej celem było nawrócenie – Bóg woli ratować niż karać. Hebrajski czasownik użyty w Jon 3,4 (*hafach*) znaczy „obalić”, ale też „odwrócić, przemienić” – i w tym sensie Niniwa rzeczywiście została „przemieniona”.",
           "questions": [
             {
-              "id": "q24",
+              "id": "q25",
               "text": "Dlaczego nawrócenie Niniwy nie podważa Bożego sprawdzianu proroka z Pwt 18,22, lecz go dopełnia?"
             }
           ]
         },
         {
+          "type": "note",
+          "level": "advanced",
+          "id": "n7",
+          "noteType": "background",
+          "label": "jak Biblia sprawdza proroków i znaki",
+          "content": "Pismo podaje kilka sprawdzianów, które się wzajemnie uzupełniają: zgodność z tym, co Bóg już objawił (Iz 8,20), spełnianie się zapowiedzi (Pwt 18,21-22), owoce życia i nauki (Mt 7,15-20) i wyznanie Jezusa Chrystusa, który przyszedł w ciele (1 J 4,2-3). Już Mojżesz ostrzegał, że nawet prorok, którego zapowiedziany „znak lub cud” się spełni, jest fałszywy, jeśli potem mówi: „Pójdźmy za innymi bogami” (Pwt 13,2-3). Jezus zapowiedział, że fałszywi prorocy „będą dokonywać wielkich znaków i cudów” (Mt 24,24). Cud sam w sobie niczego nie dowodzi – za podróbkami stoi przeciwnik, który działa „z całą mocą wśród znaków i fałszywych cudów” (2 Tes 2,9). Żaden z tych sprawdzianów nie wystarcza też sam, a owoce dojrzewają z czasem – dlatego nie trzeba się spieszyć z uznaniem czyjegoś daru. Ostatecznie rozstrzyga to, dokąd dany prorok czy dar prowadzi: do Boga i Jego Słowa czy od Niego. (O darze proroctwa w Kościele czasów końca mówi studium 26.)",
+          "questions": [
+            {
+              "id": "q26",
+              "text": "Dlaczego niezwykłość zjawiska nie może być dla nas dowodem, że pochodzi od Boga?"
+            }
+          ]
+        },
+        {
           "type": "passage",
-          "level": "extended",
+          "level": "base",
           "id": "u15",
           "passage": [
             {
@@ -414,18 +529,18 @@
               "ref": "1 Tes 5,19-21"
             }
           ],
-          "comment": "„Ducha nie gaście, proroctw nie lekceważcie, wszystko badajcie, zachowujcie to, co dobre”. Równowaga: otwartość na działanie Ducha i jednoczesne rozeznanie.",
+          "comment": "Paweł zestawia polecenia, które łatwo rozdzielić: „Ducha nie gaście, proroctw nie lekceważcie” i „wszystko badajcie, zachowujcie to, co dobre”. Jedni tak boją się podróbek, że gaszą każde działanie Ducha. Inni przyjmują wszystko bez rozeznania. Paweł chce obu rzeczy naraz: otwartości na to, co Bóg robi dziś, i trzeźwego sprawdzania. Strach przed fałszywym darem nie może zgasić prawdziwego.",
           "questions": [
             {
-              "id": "q15",
-              "text": "Jak utrzymać równowagę między „nie gaście Ducha” a „wszystko badajcie”?"
+              "id": "q27",
+              "text": "Jak utrzymać równowagę między „Ducha nie gaście” a „wszystko badajcie”?"
             }
           ]
         }
       ]
     },
     {
-      "id": "s3",
+      "id": "s5",
       "heading": "Dar uzdrawiania i działanie Boga dziś",
       "items": [
         {
@@ -438,11 +553,25 @@
               "ref": "Jk 5,14-16"
             }
           ],
-          "comment": "Chory ma wezwać starszych, by modlili się i namaścili go olejem; „modlitwa płynąca z wiary uzdrowi chorego” (BW). Bóg zaprasza, byśmy przynosili Mu choroby – modlitwa o uzdrowienie jest normalną częścią życia Kościoła.",
+          "comment": "Jakub pisze: „Choruje kto między wami? Niech przywoła starszych zboru i niech się modlą nad nim, namaściwszy go oliwą w imieniu Pańskim” (Biblia Warszawska). Chory nie zostaje sam – przychodzi do niego wspólnota. „Starsi zboru” to zaufani, dojrzali w wierze ludzie, którzy prowadzą miejscową wspólnotę. Moc nie tkwi w starszych ani w oliwie, lecz w Panu, do którego się modlą: „modlitwa płynąca z wiary uzdrowi chorego i Pan go podźwignie”. Bóg zaprasza, byśmy przynosili Mu nasze choroby. Modlitwa o uzdrowienie jest zwyczajną częścią życia Kościoła i nie wyklucza pomocy lekarza (studium 19).",
           "questions": [
             {
-              "id": "q16",
+              "id": "q28",
               "text": "Co powstrzymuje cię przed proszeniem wspólnoty o modlitwę w chorobie – i co mówi o tym ten tekst?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n14",
+          "noteType": "background",
+          "label": "namaszczenie chorych",
+          "content": "Uczniowie Jezusa już za Jego życia „namaszczali olejem licznych chorych i uzdrawiali” (Mk 6,13). Jakub każe namaszczać „w imieniu Pańskim” – to więcej niż zabieg leczniczy, choć oliwą opatrywano też rany (Łk 10,34). W Starym Testamencie namaszczenie oznaczało oddanie kogoś Bogu (Wj 28,41), może więc wyrażać powierzenie chorego Bogu i obecność Ducha w czasie modlitwy. Jakub poleca je choremu – nie tylko umierającemu – i łączy z nadzieją powrotu do zdrowia. Dopiero w średniowieczu namaszczenie zaczęto łączyć z przygotowaniem na śmierć (dziś znów udziela się go także ciężko chorym) i zastrzeżono je dla kapłana. Tekst Jakuba tego nie mówi. Wzywa „starszych” (gr. *presbyteroi*) – tak Nowy Testament nazywa przełożonych miejscowej wspólnoty, ustanawianych „w każdym Kościele” (Dz 14,23). Niektóre przekłady oddają tu to słowo jako „kapłanów”, ale kapłanem (gr. *hiereus*) Nowy Testament nie nazywa przełożonych zboru – kapłanami nazywa wszystkich wierzących (1 P 2,9; Ap 1,6). Także słowa „Wyznawajcie więc sobie wzajemnie grzechy” (Jk 5,16) mówią o pojednaniu we wspólnocie, a nie o spowiedzi przed kapłanem (studium 10).",
+          "questions": [
+            {
+              "id": "q29",
+              "text": "Co mówi o Bogu to, że chorego nie zostawia samego, lecz posyła do niego wspólnotę?"
             }
           ]
         },
@@ -456,11 +585,11 @@
               "ref": "1 Kor 12,9-10"
             }
           ],
-          "comment": "Wśród darów Ducha są też „dary uzdrawiania” i „czynienie cudów”. Bóg działa dziś – uzdrowienie jest darem Ducha, a nie tylko dawną historią.",
+          "comment": "Wśród darów Ducha Paweł wymienia „łaskę uzdrawiania” i „dar czynienia cudów”, a obok nich prorokowanie, rozpoznawanie duchów, „różne rodzaje języków” – mówienie w obcych językach, jak w dniu Pięćdziesiątnicy (Dz 2,6-11) – i „dar tłumaczenia języków”. Bóg nie przestał działać po czasach apostołów – dary trwają w Kościele, dopóki Jezus nie wróci (1 Kor 1,7). Uzdrowienie pozostaje jednak darem, który Bóg daje, kiedy chce, a nie umiejętnością, którą ktoś ma na zawołanie.",
           "questions": [
             {
-              "id": "q17",
-              "text": "Jak myślisz, dlaczego uzdrowienie jest tu nazwane „darem”, a nie „nagrodą” czy „prawem”?"
+              "id": "q30",
+              "text": "Dlaczego uzdrowienie jest tu nazwane „łaską”, a nie „nagrodą” czy „prawem”?"
             }
           ]
         },
@@ -469,18 +598,25 @@
           "level": "advanced",
           "id": "n10",
           "noteType": "background",
-          "label": "dar uzdrawiania: zwykła droga i wyjątki",
-          "content": "Paweł mówi o „darach uzdrawiania” w liczbie mnogiej (1 Kor 12,9). Zwykłą, wskazaną przez Boga drogą szukania uzdrowienia jest modlitwa i namaszczenie olejem (Jk 5,14-15), choć uzdrowienie bywa też udzielane przez samą modlitwę. „Czynienie cudów” (1 Kor 12,10) wiąże się z darem uzdrawiania, lecz jest szersze – obejmuje to, co po ludzku wydaje się niemożliwe.",
+          "label": "„dary uzdrowień” – w Bożych rękach",
+          "content": "W grece 1 Kor 12,9 mówi dosłownie o „darach uzdrowień” (*charismata iamaton*) – w liczbie mnogiej. Może to wskazywać, że każde uzdrowienie jest osobnym darem. Bóg w konkretnej chwili posługuje się człowiekiem jako narzędziem, ale nie daje mu władzy, by uzdrawiał, kogo i kiedy zechce. Widać to w życiu Pawła. Przez jego ręce Bóg czynił „niezwykłe cuda” (Dz 19,11), Paweł uzdrowił ojca Publiusza (Dz 28,8), a jednak napisał: „Trofima pozostawiłem chorego w Milecie” (2 Tm 4,20). Dar „czynienia cudów” (1 Kor 12,10) jest szerszy niż uzdrawianie – obejmuje to, co po ludzku niemożliwe.",
           "questions": [
             {
-              "id": "q25",
-              "text": "Dlaczego dobrze, że Biblia podaje „zwykłą drogę” (modlitwa i namaszczenie), a zarazem nie zamyka Bogu innych sposobów działania?"
+              "id": "q31",
+              "text": "Jak przyjmujesz to, że nawet Paweł nie mógł uzdrawiać, kogo chciał – z ulgą czy z rozczarowaniem?"
+            }
+          ],
+          "original": [
+            {
+              "lang": "grc",
+              "text": "χαρίσματα ἰαμάτων",
+              "translit": "charismata iamaton"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "extended",
+          "level": "base",
           "id": "u18",
           "passage": [
             {
@@ -488,11 +624,11 @@
               "ref": "2 Kor 12,7-9"
             }
           ],
-          "comment": "Paweł trzykrotnie prosił o uzdrowienie, lecz usłyszał: „Wystarczy ci mojej łaski”. Bóg nie zawsze uzdrawia od razu i nie zawsze tak, jak prosimy – Jego moc działa też w słabości. To tajemnica cierpienia, nie brak Bożej miłości.",
+          "comment": "Bóg uzdrawiał przez Pawła chorych, a on sam miał „nadzwyczajne objawienia”. Właśnie z ich powodu, jak pisze, „został mi dany cierń dla ciała” – prawdopodobnie jakaś trwała, dotkliwa dolegliwość – „abym się zbytnio nie wynosił”. Nazywa ten cierń „wysłannikiem szatana”. Cierpienie nie jest prezentem od Boga, ale Bóg może je dopuścić, a nawet obrócić w dobro. Paweł prosił trzy razy – i usłyszał: „Wystarczy ci Mojej łaski. Moc bowiem osiąga swój cel w słabości”. Nie zabrakło mu wiary – Bóg miał dla niego inną odpowiedź. Czasem uzdrawia, a czasem daje łaskę, byśmy przeszli przez chorobę razem z Nim. W obu przypadkach nie zostawia nas samych i nie przestaje się nami posługiwać. (O modlitwie, na którą Bóg odpowiada inaczej, niż prosimy, mówi studium 8.)",
           "questions": [
             {
-              "id": "q18",
-              "text": "Jak pogodzić wiarę w uzdrowienie z tym, że czasem Bóg mówi „wystarczy ci mojej łaski”?"
+              "id": "q32",
+              "text": "Jak pogodzić ufną modlitwę o uzdrowienie z tym, że czasem Bóg odpowiada: „Wystarczy ci Mojej łaski”?"
             }
           ]
         },
@@ -506,10 +642,10 @@
               "ref": "J 9,1-3"
             }
           ],
-          "comment": "Jezus odrzuca prosty schemat „choroba = kara za grzech”. Cierpienie pozostaje tajemnicą, w której jednak „objawiły się dzieła Boga”.",
+          "comment": "Uczniowie pytają: „Rabbi, kto zgrzeszył, on czy jego rodzice, że urodził się niewidomym?”. Zakładają, że choroba musi być karą. Jezus odrzuca ten schemat: „Ani on nie zgrzeszył, ani jego rodzice”. Choroba należy do świata zranionego przez grzech, ale nie jest dowodem, że chory zawinił. Zamiast szukać winnego, Jezus przychodzi z pomocą – i w tym człowieku „objawiły się dzieła Boga”. (O chorobie jako wrogu, a nie karze, mówi też studium 19.)",
           "questions": [
             {
-              "id": "q19",
+              "id": "q33",
               "text": "Co zmienia odrzucenie myślenia „choruję, bo zawiniłem” w spojrzeniu na cierpienie?"
             }
           ]
@@ -518,13 +654,14 @@
     }
   ],
   "application": {
-    "text": "Bóg nie dzieli wierzących na „zawodowców” i „widzów”. Duch wyposaża każdego do służby i daje przynajmniej jeden dar – dla wspólnego dobra. Twój dar jest potrzebny ciału Chrystusa: bez ciebie czegoś brakuje. Warto go odkryć (często z pomocą wspólnoty) i używać, a nie zakopać z lęku. Biblia uczy też mądrego rozeznania prawdziwych darów i proroków – zawsze według Słowa i owoców. A gdy chorujemy, możemy śmiało prosić o modlitwę o uzdrowienie, ufając, że Bóg działa dziś – nawet jeśli Jego odpowiedź bywa tajemnicą, a Jego łaska wystarcza także w słabości.",
-    "challenge": "Zapytaj w tym tygodniu dwie osoby, które cię znają: „Jaki dar lub mocną stronę we mnie widzicie?”. Wybierz jeden sposób, by w najbliższym czasie użyć tego daru w służbie komuś konkretnemu. Jeśli zmagasz się z chorobą – poproś wspólnotę lub starszych o modlitwę (Jk 5,14)."
+    "text": "Bóg nie dzieli wierzących na „zawodowców” i „widzów”. Najpierw daje samego siebie – swojego Ducha – a potem wyposaża każdego do służby. Twój dar jest potrzebny ciału Chrystusa. Bez ciebie czegoś w nim brakuje. Nie zakopuj go z lęku – Bóg nie jest surowym nadzorcą, lecz dobrym Panem, który ci zaufał. Najważniejsza jest jednak miłość. Bez niej nawet najbardziej niezwykły dar jest niczym. Rozeznawaj mądrze, według Słowa i owoców, ale nie gaś Ducha. A gdy chorujesz, poproś o modlitwę i ufaj, że Bóg działa dziś. Nawet gdy Jego odpowiedź jest inna, niż się spodziewasz, Jego łaska wystarcza.",
+    "challenge": "Zacznij od Dawcy. Poproś Ojca o Jego Ducha, zanim zapytasz o swój dar (Łk 11,13). Potem zapytaj dwie osoby, które dobrze cię znają: „Kiedy widzieliście, że komuś naprawdę pomogłem?”. Wybierz jedną rzecz, którą możesz zrobić dla kogoś konkretnego, zrób ją i poproś Boga, by uczył cię służyć z miłością. Jeśli zmagasz się z chorobą, poproś o modlitwę starszych swojej wspólnoty (Jk 5,14) – a jeśli nie należysz jeszcze do wspólnoty, wierzącą osobę, której ufasz."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Założenia przyjęte przy braku danych: `category = basic_systematic`, `seriesId = zycie-w-przymierzu`, `order = 20` (Blok III wg briefu). Do sprawdzenia przez recenzenta: poprawność kodów OSIS (zwł. `1Cor`, `1Pet`, `2Tim`, `Jas`, `1John`, `2Cor`, `1Thess`); brzmienie odniesień w przyjętym przekładzie PL. Formy oryginalne (advanced) do weryfikacji: `χαρίσματα` / *charismata*; potwierdzić zapis i transliterację u recenzenta. Uwaga teologiczna: dar proroctwa potraktowany ogólnie (kryteria rozeznania), BEZ odwołań do Ellen White pełne omówienie wyróżnika ostatka przeniesione do studium 26, zgodnie ze zleceniem i briefem. Temat wrażliwy (uzdrowienie/cierpienie): ujęty z równowagą Bóg działa dziś, ale uzdrowienie to dar, nie „prawo\"; tajemnica cierpienia (2 Kor 12; J 9) bez obwiniania chorych. Recenzent niech potwierdzi wyważenie tonu. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE (Jk 5,14-16 z BW), filtr SDA (ABC do każdego wersetu), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Dar proroctwa w Kościele czasów końca – studium 26. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

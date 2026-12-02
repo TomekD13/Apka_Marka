@@ -1,21 +1,22 @@
 {
   "id": "szafarstwo-i-misja",
   "lang": "pl",
-  "title": "Moja misja i talenty",
+  "title": "Co mi Bóg powierzył?",
   "category": "basic_systematic",
   "seriesId": "zycie-w-przymierzu",
   "order": 21,
-  "summary": "Wszystko należy do Boga – jestem zarządcą, nie właścicielem. Wierne zarządzanie obejmuje czas, zdolności i pieniądze (dziesięcina i dary) i wypływa z wdzięczności, nie z przymusu. Z tego rodzi się moja osobista i lokalna misja: jak konkretnie służę Bogu i ludziom w mojej wspólnocie i otoczeniu.",
+  "summary": "Wszystko, co mam – życie, czas, zdolności, pieniądze, a przede wszystkim dobrą nowinę – należy do Boga i zostało mi powierzone. Zarządzanie zaczyna się od oddania Bogu samego siebie i wypływa z wdzięczności, nie z przymusu. Dziesięcina i dary są znakiem powrotu do Boga i zaufania Mu, a nie zapłatą za błogosławieństwo. Z tej samej więzi rodzi się misja. Patrzę na ludzi oczami Jezusa i zapraszam ich do Niego – najpierw w domu i wśród bliskich. Poziom Ekspert: słowa greckie i hebrajskie, dziesięcina przed Synajem, jak oddajemy dziesięcinę i dary, wspólnota dóbr w pierwszym Kościele.",
   "minutes": {
-    "base": 45,
-    "extended": 65
+    "base": 50,
+    "extended": 75
   },
   "tags": [
-    "włodarstwo",
+    "szafarstwo",
     "zarządzanie",
+    "czas",
     "dziesięcina",
+    "dary",
     "misja",
-    "służba",
     "świadectwo"
   ],
   "sections": [
@@ -33,11 +34,33 @@
               "ref": "Ps 24,1"
             }
           ],
-          "comment": "„Do PANA należy ziemia i to, co ją zapełnia”. Punkt wyjścia wiernego zarządzania: nic z tego, czym dysponuję, nie jest ostatecznie moje – wszystko jest powierzone.",
+          "comment": "„Do PANA należy ziemia i to, co ją zapełnia, świat i jego mieszkańcy”. Psalm mówi nie tylko o ziemi i rzeczach, ale także o ludziach. Do Boga należę ja sam, razem ze wszystkim, co mam. To nie jest obraz surowego właściciela, który pilnuje swojego, lecz Boga, który powierza. Już w Edenie umieścił człowieka w ogrodzie, „aby go uprawiał i strzegł” (Rdz 2,15). Zarządca nie jest kimś bez znaczenia – jest kimś, komu Gospodarz zaufał.",
           "questions": [
             {
               "id": "q1",
-              "text": "Co zmienia w podejściu do pieniędzy i rzeczy myśl, że jesteś zarządcą, a nie właścicielem?"
+              "text": "Co zmienia myśl, że ty sam – razem ze wszystkim, co masz – należysz do Boga, który ci ufa?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u20",
+          "passage": [
+            {
+              "osis": "2Cor.8.1-5",
+              "ref": "2 Kor 8,1-5"
+            },
+            {
+              "osis": "2Cor.8.9",
+              "ref": "2 Kor 8,9"
+            }
+          ],
+          "comment": "Kościoły Macedonii żyły w „skrajnym ubóstwie”, a mimo to dawały hojnie, „ponad możliwości, dobrowolnie”. Paweł nazywa to „łaską Boga, którą otrzymały”, i podaje klucz: „same siebie ofiarowały najpierw Panu, a następnie nam”. Wierne zarządzanie nie zaczyna się od portfela, lecz od oddania siebie. A źródło tkwi jeszcze głębiej. Jezus „dla was stał się ubogim, będąc bogaty”. Kto przyjął taki dar, nie liczy z żalem, co traci.",
+          "questions": [
+            {
+              "id": "q2",
+              "text": "Co znaczy, że najpierw oddajesz Bogu siebie, a dopiero potem to, co masz?"
             }
           ]
         },
@@ -47,15 +70,15 @@
           "id": "u2",
           "passage": [
             {
-              "osis": "1Cor.4.2",
-              "ref": "1 Kor 4,2"
+              "osis": "1Cor.4.1-2",
+              "ref": "1 Kor 4,1-2"
             }
           ],
-          "comment": "„Od szafarzy żąda się, aby każdy okazał się wierny”. Bóg nie pyta najpierw o wielkość powierzonego, lecz o wierność w zarządzaniu nim.",
+          "comment": "Paweł chce, by uważano apostołów „za sługi Chrystusa i szafarzy tajemnic Boga”. Szafarz to dawne słowo na zarządcę cudzego majątku, a szafarstwo – na jego zadanie. Najcenniejsze, co Pawłowi powierzono, to nie pieniądze, lecz Ewangelia – dobra nowina o Bogu. Od szafarza oczekuje się jednego: „aby każdy okazał się wierny”. Bóg nie pyta najpierw, ile dostałem, lecz czy jestem wierny. A wiernym jest się komuś, nie czemuś – to słowo z języka więzi, nie rachunków. Ten sam fragment kończy się obietnicą: „Wtedy każdy otrzyma pochwałę od Boga” (1 Kor 4,5).",
           "questions": [
             {
-              "id": "q2",
-              "text": "Jak myślisz, w czym najłatwiej, a w czym najtrudniej być „wiernym zarządcą”?"
+              "id": "q3",
+              "text": "W czym najłatwiej, a w czym najtrudniej jest ci być wiernym zarządcą?"
             }
           ]
         },
@@ -65,14 +88,18 @@
           "id": "u3",
           "passage": [
             {
+              "osis": "1Chr.29.9",
+              "ref": "1 Krn 29,9"
+            },
+            {
               "osis": "1Chr.29.14",
               "ref": "1 Krn 29,14"
             }
           ],
-          "comment": "Dawid wyznaje: „Od Ciebie bowiem otrzymaliśmy to wszystko i co otrzymaliśmy z Twojej ręki, Tobie oddajemy”. Nawet nasze dary dla Boga są najpierw Jego darem dla nas.",
+          "comment": "Na budowę świątyni Dawid oddał także własny majątek, a za nim lud. „Radował się lud ze swych ofiar, ze szczerego serca bowiem ofiarowali je PANU”. Potem Dawid modli się: „Od Ciebie bowiem otrzymaliśmy to wszystko i co otrzymaliśmy z Twojej ręki, Tobie oddajemy”. Nawet nasze dary dla Boga są najpierw Jego darem dla nas. Dawanie nie czyni nas dobroczyńcami Boga – czyni nas wdzięcznymi dziećmi.",
           "questions": [
             {
-              "id": "q3",
+              "id": "q4",
               "text": "Co znaczy dla twojej hojności świadomość, że oddajesz Bogu to, co wcześniej od Niego dostałeś?"
             }
           ]
@@ -82,8 +109,8 @@
           "level": "advanced",
           "id": "n1",
           "noteType": "term",
-          "label": "„zarządca / włodarstwo” (oikonomos / oikonomia)",
-          "content": "Greckie *oikonomos* to zarządca cudzego domu i majątku (*oikonomia* – zarząd). Zarządca dysponuje powierzonym mieniem w interesie właściciela i przed nim się rozlicza. Już samo słowo przesądza, że nie jestem właścicielem życia i dóbr, lecz zaufanym zarządcą Bożej własności.",
+          "label": "„zarządca” (*oikonomos*)",
+          "content": "Gr. *oikonomos* to zarządca cudzego domu i majątku (od *oikos* – „dom”), a *oikonomia* to zarząd domem; stąd nasze słowo „ekonomia”. Zarządca dysponuje powierzonym mieniem w interesie właściciela i przed nim się rozlicza (Łk 12,42; 16,1-2). Tym słowem Nowy Testament nazywa sługi Boga: „szafarzy tajemnic Boga” (1 Kor 4,1) i „dobrych szafarzy różnorodnej łaski Boga” (1 P 4,10). Słowo przesądza dwie rzeczy: nie jestem właścicielem swojego życia, ale jestem kimś, komu Bóg zaufał.",
           "original": [
             {
               "lang": "grc",
@@ -93,8 +120,8 @@
           ],
           "questions": [
             {
-              "id": "q20",
-              "text": "Jak obraz *oikonomos* (zarządcy cudzego domu) porządkuje twoje myślenie o pieniądzach, czasie i zdolnościach?"
+              "id": "q5",
+              "text": "Jak obraz zarządcy cudzego domu porządkuje twoje myślenie o pieniądzach, czasie i zdolnościach?"
             }
           ]
         },
@@ -103,14 +130,14 @@
           "level": "advanced",
           "id": "n4",
           "noteType": "background",
-          "label": "„postawiony nad domem” w Starym Testamencie",
-          "content": "Biblijny obraz wiernego zarządcy wyrasta z postaci zaufanego włodarza „postawionego nad domem” pana: sługa Abrahama zawiadywał całym jego mieniem (Rdz 24,2), a Józef zarządzał najpierw domem Potifara, potem więzieniem, w końcu całym Egiptem (Rdz 39,4; 41,40). „Dom” oznacza tu majątek, rodzinę, a nawet całe królestwo. Zarządca to sługa, ale sługa z realną władzą – i z odpowiedzialnością przed panem."
+          "label": "zarządca w Starym Testamencie",
+          "content": "Obraz zarządcy wyrasta ze Starego Testamentu. Abraham miał najstarszego sługę, „zarządzającego całym jego majątkiem” (Rdz 24,2). Józef „cieszył się względami swego pana”, a Potifar „przekazał mu władzę nad swoim domem i nad całym swoim majątkiem” (Rdz 39,4); później faraon mówi do niego: „Ty więc będziesz rządcą nad moim domem” (Rdz 41,40). „Dom” oznacza tu majątek, rodzinę, a nawet całe królestwo. Zarządca jest sługą, ale sługą z realną władzą. Wszystko zaczyna się od zaufania. Pan powierza, bo ufa, a zarządca odpowiada mu wiernością. A tajemnica powodzenia Józefa nie leżała w jego zdolnościach: „PAN jednak był z Józefem, dlatego dobrze mu się powodziło” (Rdz 39,2). Te słowa odnoszą się do niewolnika, a potem – prawie bez zmian – do więźnia (Rdz 39,21-23). Powodzenie nie oznacza tu wygodnego życia, lecz obecność Boga."
         }
       ]
     },
     {
       "id": "s2",
-      "heading": "Zarządzanie czasem i zdolnościami",
+      "heading": "Czas i wierność w małych rzeczach",
       "items": [
         {
           "type": "passage",
@@ -122,11 +149,25 @@
               "ref": "Ef 5,15-16"
             }
           ],
-          "comment": "„Wykorzystujcie czas” (dosłownie „wykupujcie”), bo dni są złe. Czas to powierzony zasób, który wydaję tylko raz – także on podlega wiernemu zarządzaniu.",
+          "comment": "„Wykorzystujcie czas, bo dni są złe” – po grecku dosłownie „wykupujcie czas”. Paweł używa tu słowa *kairos*: chodzi nie tyle o godziny na zegarze, ile o chwile sposobności, których nie wolno przepuścić. Bóg nie zostawia nas z tym zadaniem samych. W rytmie tygodnia daje dzień przeznaczony na spotkanie z Nim (o szabacie mówi studium 17). Mądre gospodarowanie czasem zaczyna się od pytania, komu oddaję jego najlepszą część.",
           "questions": [
             {
-              "id": "q4",
-              "text": "Na co „wydajesz” najwięcej czasu, a na co chciałbyś go świadomie przeznaczać?"
+              "id": "q6",
+              "text": "Komu i czemu oddajesz najlepszą część swojego czasu – i co chciałbyś w tym zmienić?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n6",
+          "noteType": "background",
+          "label": "czas jako powierzony dar",
+          "content": "Pismo wiele razy mówi o krótkości czasu i o mądrym gospodarowaniu nim: „Naucz nas liczyć dni nasze, abyśmy zyskali mądre serce” (Ps 90,12); „Na ile sił ci starczy, dokonaj dzieł, których się podejmiesz” (Koh 9,10); „Przychodzi noc, gdy nikt nie może działać” (J 9,4). Czas jest tworzywem, z którego składa się życie. Kto zarządza czasem, zarządza życiem. Odpoczynek i spotkanie z Bogiem nie są jednak stratą czasu, lecz jego sercem.",
+          "questions": [
+            {
+              "id": "q7",
+              "text": "Co w twoim tygodniu pokazuje, że czas spędzony z Bogiem jest dla ciebie darem, a nie obowiązkiem?"
             }
           ]
         },
@@ -140,11 +181,25 @@
               "ref": "Mt 25,19-23"
             }
           ],
-          "comment": "Pan rozlicza sługów z powierzonych talentów; wiernym mówi: „Znakomicie, sługo dobry i wierny”. Liczy się nie ilość talentów, lecz to, czy zostały użyte w służbie.",
+          "comment": "Po długim czasie pan wraca i rozlicza sługi. Dwaj obracali powierzonym majątkiem i słyszą to samo: „Znakomicie, sługo dobry i wierny, w małych rzeczach byłeś wierny, nad wieloma cię ustanowię”. Ten, który dostał dwa talenty, słyszy dokładnie te same słowa co ten, który dostał pięć. Pan nie porównuje wyników – ceni wierność. A nagrodą nie jest zapłata, lecz zaproszenie: „Wejdź do radości swego pana”. Rozliczenie jest prawdziwe, ale dla wiernego sługi kończy się nie rachunkiem, lecz wspólną radością z Panem. (Dlaczego trzeci sługa zakopał swój talent – studium 20.)",
           "questions": [
             {
-              "id": "q5",
-              "text": "Jakie „talenty” (zdolności) powierzył ci Bóg – i jak je dziś używasz?"
+              "id": "q8",
+              "text": "Co Bóg powierzył właśnie tobie – i co znaczy dla ciebie, że na końcu czeka zaproszenie do Jego radości?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n5",
+          "noteType": "background",
+          "label": "co Bóg nam powierza",
+          "content": "Przypowieść o talentach mówi o majątku powierzonym do obrotu, ale Pismo pokazuje, że Bóg powierza nam znacznie więcej: życie i ciało (1 Kor 6,19-20; studium 19), czas (Ef 5,16), naturalne uzdolnienia i dary Ducha (gr. *charismata*, 1 Kor 12,4-11; Rz 12,6-8; czym się różnią – studium 20), dobra materialne (Ps 24,1) i wreszcie samą Ewangelię (1 Kor 4,1). Kilka wersetów po słowach o szafarzach Paweł pyta: „Co też masz, czego byś nie otrzymał?” (1 Kor 4,7). Wszystko jest powierzone – dlatego miejsce dumy z posiadania zajmuje wdzięczność.",
+          "questions": [
+            {
+              "id": "q9",
+              "text": "Które z tych powierzonych dóbr najłatwiej uznać za „swoje”?"
             }
           ]
         },
@@ -158,42 +213,19 @@
               "ref": "1 P 4,10-11"
             }
           ],
-          "comment": "Kto usługuje, niech to czyni „mocą, której udziela Bóg” – aby „we wszystkim był uwielbiony Bóg”. Cel zarządzania to nie nasza chwała, lecz Boża.",
+          "comment": "Piotr wymienia dwie podstawowe formy służby: mówienie i działanie. Kto przemawia, niech mówi „jakby Słowa Boga”. Kto służy, niech to czyni „mocą, której udziela Bóg”. Ani słowa, ani siły nie pochodzą od nas – są powierzone. Dlatego cel jest jeden: „aby we wszystkim był uwielbiony Bóg przez Jezusa Chrystusa”. Służba, która ma przynieść chwałę mnie, przestaje być szafarstwem, a staje się występem. (O darach Ducha – studium 20.)",
           "questions": [
             {
-              "id": "q6",
+              "id": "q10",
               "text": "Co się zmienia, gdy służba ma prowadzić do chwały Boga, a nie do mojego uznania?"
             }
           ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n5",
-          "noteType": "term",
-          "label": "dary łaski jako *charismata*",
-          "content": "Paweł nazywa zdolności do służby *charismata* – „to, co dane jako dar łaski” (1 Kor 12,4-11; Rz 12,6-8). Tak zwane naturalne uzdolnienia stają się *charismata* dopiero wtedy, gdy są używane dla zbudowania wspólnoty. Kościół to „społeczność obdarowanych”, którzy służą światu – zarządzanie talentami oznacza więc konkretną misję i służbę w imieniu Chrystusa.",
-          "original": [
-            {
-              "lang": "grc",
-              "text": "χαρίσματα",
-              "translit": "charismata"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n6",
-          "noteType": "background",
-          "label": "czas jako powierzony dar",
-          "content": "Pismo wielokrotnie podkreśla krótkość czasu i potrzebę mądrego nim gospodarowania: „naucz nas liczyć dni nasze” (Ps 90,12), „cokolwiek twoja ręka napotka do zrobienia, czyń” (Koh 9,10), „noc nadchodzi, gdy nikt nie może działać” (J 9,4). Czas należy wymienić obok talentów, środków i ciała jako jeden z powierzonych zasobów, z których zdamy sprawę. Czas to „tworzywo, z którego utkane jest życie”."
         }
       ]
     },
     {
       "id": "s3",
-      "heading": "Zarządzanie pieniędzmi: dziesięcina i dary",
+      "heading": "Dziesięcina – powrót i zaufanie",
       "items": [
         {
           "type": "passage",
@@ -201,84 +233,29 @@
           "id": "u7",
           "passage": [
             {
-              "osis": "Mal.3.8-10",
-              "ref": "Ml 3,8-10"
+              "osis": "Mal.3.6-10",
+              "ref": "Ml 3,6-10"
             }
           ],
-          "comment": "Bóg mówi o dziesięcinach i darach jako o czymś, co do Niego należy, i zaprasza: „Wystawcie Mnie w ten sposób na próbę!” Dziesięcina to nie podatek, lecz wyznanie zaufania, że to Bóg jest źródłem.",
+          "comment": "Ten fragment zaczyna się nie od pieniędzy, lecz od Boga: „Ja, PAN, się nie zmieniam”, i od Jego zaproszenia: „Powróćcie do Mnie, i Ja też do was powrócę”. Lud pyta: „W jaki sposób mamy powrócić?” – jakby nie było z czego wracać. Bóg odpowiada konkretem: „Mnie oszukujecie” – „Dziesięciną i darem ofiarnym!”. Dziesięcina to dziesiąta część dochodu, oddawana Bogu. Jest starsza niż Prawo dane na Synaju – oddał ją już Abram (Rdz 14,20) – a Jezus jej nie przekreślił (Mt 23,23). Z dziesięciny żyli ci, którzy służyli w świątyni (dziś – ci, którzy głoszą Ewangelię; 1 Kor 9,13-14), więc pusty spichlerz pokazywał, jak daleko naród odszedł od Boga. Do całego narodu, a nie do człowieka w biedzie, odnoszą się też słowa o przekleństwie. Dziesięcina nie jest opłatą za Boże względy. Jest znakiem powrotu i zaufania. Oddaję Bogu to, co do Niego należy, i wierzę, że On zatroszczy się o resztę. Bóg obiecuje błogosławieństwo i sam zaprasza: „Wystawcie Mnie w ten sposób na próbę!” – ale to nie handel, lecz więź z Bogiem, który pozostał wierny, choć lud odchodził.",
           "questions": [
             {
-              "id": "q7",
-              "text": "Co znaczy Boże zaproszenie „Wystawcie Mnie (...) na próbę” w sprawie zaufania w dziedzinie finansów?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u8",
-          "passage": [
-            {
-              "osis": "2Cor.9.6-8",
-              "ref": "2 Kor 9,6-8"
-            }
-          ],
-          "comment": "„Każdy niech da tak, jak postanowił w sercu, nie z żalem… radosnego dawcę Bóg miłuje”. Dawanie ma płynąć z wdzięczności i wolności, nie z przymusu.",
-          "questions": [
-            {
-              "id": "q8",
-              "text": "Czym różni się dawanie „z żalem/obowiązku” od dawania „radosnego”? Co rodzi tę różnicę?"
+              "id": "q11",
+              "text": "Dlaczego Bóg łączy dziesięcinę z wezwaniem „Powróćcie do Mnie”?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n7",
-          "noteType": "term",
-          "label": "„radosny dawca” (hilaros)",
-          "content": "W zdaniu „radosnego dawcę bowiem miłuje Bóg” (2 Kor 9,7) greckie *hilaros* znaczy „pogodny, ochoczy, rozradowany” – to od niego pochodzi polskie „hilarny”. Bóg nie szuka dawcy przymuszonego ani liczącego z żalem, lecz takiego, który daje z wewnętrznej radości. Hojność jest tu owocem wdzięczności, a nie sposobem na „kupienie” Bożej przychylności.",
-          "original": [
-            {
-              "lang": "grc",
-              "text": "ἱλαρόν",
-              "translit": "hilaron"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u9",
-          "passage": [
-            {
-              "osis": "Matt.6.19-21",
-              "ref": "Mt 6,19-21"
-            }
-          ],
-          "comment": "„Gdzie jest twój skarb, tam będzie i twoje serce”. To, w co inwestuję, pokazuje i kształtuje, co naprawdę kocham.",
+          "id": "n9",
+          "noteType": "background",
+          "label": "przekleństwo i błogosławieństwo (Ml 3,9-12)",
+          "content": "Słowa „Ciąży na was przekleństwo” (Ml 3,9) odnoszą się do przymierza Boga z Izraelem. Prawo zapowiadało błogosławieństwa za wierność i przekleństwa za odejście (Pwt 28). Malachiasz mówi do całego narodu, który odwrócił się od Boga – a to odejście widać było także w pustym spichlerzu świątyni. Podobny obraz daje Księga Nehemiasza. Gdy lud cieszył się służbą świątyni, składnice były pełne: „Radością Judy byli bowiem kapłani i lewici pełniący służbę” (Ne 12,44). Gdy dziesięcin zabrakło, lewici i śpiewacy „uciekli – każdy na swoje pole” (Ne 13,10). Przekleństwo nie jest więc groźbą wobec człowieka, który z trudem wiąże koniec z końcem, lecz Bożym sądem nad odejściem całego narodu – i zarazem wezwaniem: „Powróćcie do Mnie” (Ml 3,7). Obietnica „okien nieba” nie jest też gwarancją bogactwa ani automatyczną zapłatą. W rolniczym kraju oznacza deszcz i plony (w. 11; Pwt 28,12) – chleb, nie luksus. Zwykle to człowiek wystawia Boga na próbę, żądając dowodu, zanim zaufa (Mt 4,7); tu Bóg sam zaprasza do zaufania. A kilka wersetów dalej ten sam prorok cytuje ludzi, którzy pytają: „jaka z tego korzyść, że przestrzegaliśmy Jego przykazań” (Ml 3,14) – i nazywa takie słowa mocnymi przeciwko Bogu.",
           "questions": [
             {
-              "id": "q9",
-              "text": "Co twoje wydatki z ostatniego miesiąca mówią o tym, gdzie jest twój „skarb”?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u10",
-          "passage": [
-            {
-              "osis": "Luke.21.1-4",
-              "ref": "Łk 21,1-4"
-            }
-          ],
-          "comment": "Uboga wdowa wrzuca „dwie drobne monety”, a Jezus ceni jej dar wyżej niż wielkie sumy bogaczy – bo dała „ze swego niedostatku wszystko”. Bóg patrzy na proporcję serca, nie na kwotę.",
-          "questions": [
-            {
-              "id": "q10",
-              "text": "Co ta historia mówi komuś, kto myśli, że „za mało ma, by dawać”?"
+              "id": "q12",
+              "text": "Jak odróżnić zaufanie do Bożej obietnicy od próby „zarobienia” na Bogu?"
             }
           ]
         },
@@ -292,11 +269,29 @@
               "ref": "Prz 3,9-10"
             }
           ],
-          "comment": "„Czcij Pana z twego mienia i z pierwocin”. Oddanie Bogu tego, co pierwsze i najlepsze, jest aktem czci i zaufania, nie utratą.",
+          "comment": "„Czcij PANA tym, co posiadasz i pierwocinami wszystkich swoich plonów”. Pierwociny to pierwsze i najlepsze – oddane, zanim wiadomo, ile zostanie. To akt czci i zaufania, nie utrata. Obietnica pełnych spichlerzy nie jest jednak umową handlową. Przysłowie mówi, jak zwykle bywa, gdy człowiek żyje z Bogiem – nie wystawia gwarancji. Zaraz potem ten sam fragment mówi o Bożym karceniu (w. 11-12). Życie dzieci Bożych nie zawsze układa się łatwo. Bóg obiecuje, że nie zabraknie nam tego, czego potrzebujemy, by Go czcić.",
           "questions": [
             {
-              "id": "q11",
+              "id": "q13",
               "text": "Co znaczy dać Bogu „pierwociny”, a nie to, co zostaje na końcu?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u21",
+          "passage": [
+            {
+              "osis": "Matt.23.23",
+              "ref": "Mt 23,23"
+            }
+          ],
+          "comment": "Jezus mówi do ludzi bardzo religijnych, którzy oddawali dziesięcinę nawet z ziół z przydomowego ogródka: „z mięty, kopru i kminku”. Nie gani ich za to. Gani za coś innego: „zaniedbaliście to, co najważniejsze w Prawie: sprawiedliwość, miłosierdzie i wierność”. I dodaje: „Tego zaś należało przestrzegać i tamtego nie zaniedbywać”. Dziesięcina oddana bez miłosierdzia wobec ludzi traci sens, ale miłosierdzie nie zastępuje dziesięciny. Jezus jej nie przekreśla – stawia ją na właściwym miejscu, w życiu, w którym najważniejsza jest więź z Bogiem i z ludźmi.",
+          "questions": [
+            {
+              "id": "q14",
+              "text": "Co Jezus nazywa tym, „co najważniejsze w Prawie” – i jak to zmienia sposób, w jaki dajesz?"
             }
           ]
         },
@@ -305,13 +300,102 @@
           "level": "advanced",
           "id": "n2",
           "noteType": "term",
-          "label": "„dziesięcina” (maʿăśēr)",
-          "content": "Hebrajskie *maʿăśēr* znaczy po prostu „dziesiąta część”. W Starym Testamencie oddanie dziesięciny (Rdz 14,20 – Abraham; Rdz 28,22 – Jakub) poprzedza Prawo Mojżeszowe, co wskazuje, że jest to zasada starsza niż system ceremonialny i wyraża uznanie Boga za źródło wszystkiego.",
+          "label": "„dziesięcina” (*maaser*)",
+          "content": "Hebr. *maaser* znaczy po prostu „dziesiąta część”. Dziesięcina pojawia się w Piśmie na długo przed Prawem danym na Synaju. Abram „dał mu dziesięcinę ze wszystkiego” – Melchizedekowi, kapłanowi Boga Najwyższego – tuż po tym, jak ten go pobłogosławił (Rdz 14,18-20). Dziesięcina jest tu odpowiedzią, nie zapłatą. Jakub w Betel ślubował: „ze wszystkiego, co mi dasz, oddam Ci dziesiątą część” (Rdz 28,22). Jego ślub brzmi jeszcze jak umowa – „Jeżeli Bóg będzie ze mną (...)” – choć Bóg chwilę wcześniej obiecał mu to bez żadnych warunków (Rdz 28,15.20). Prawo mówi o dziesięcinie: „należy do PANA. Jest rzeczą poświęconą dla PANA” (Kpł 27,30). Dlatego mówimy, że się ją oddaje. Nie jest darem z tego, co moje, lecz zwrotem tego, co już należy do Boga. W Izraelu utrzymywała lewitów, którzy nie dostali własnego działu ziemi, by mogli służyć (Lb 18,20-24). Paweł z tego samego wzoru wyprowadza prawo głosicieli do utrzymania: „Pan postanowił, żeby ci, którzy głoszą Ewangelię, żyli z Ewangelii” (1 Kor 9,13-14). Dziesięcina nie zaczęła się więc razem ze świątynią i nie skończyła się razem z nią. Jest starsza niż Synaj, Jezus jej nie odwołał (Mt 23,23), a to, czemu służy, trwa.",
           "original": [
             {
               "lang": "hbo",
               "text": "מַעֲשֵׂר",
-              "translit": "maʿăśēr"
+              "translit": "maaser"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n12",
+          "noteType": "worship",
+          "label": "jak oddajemy dziesięcinę i dary",
+          "content": "Dziesięcinę liczymy jako dziesiątą część dochodu. Każdy oblicza ją sam i oddaje w zborze, do którego należy – nikt jej nie nalicza ani nie ściąga. Zbór nie zatrzymuje jej dla siebie, lecz przekazuje w całości do wspólnego funduszu Kościoła, z którego utrzymywani są duszpasterze i prowadzona jest misja w różnych miejscach świata. Dzięki temu każdy, kto oddaje dziesięcinę, gdziekolwiek mieszka, ma udział w głoszeniu Ewangelii na całej ziemi. Dary dobrowolne – ponad dziesięcinę – wspierają życie zboru, misję i pomoc potrzebującym; o nich każdy decyduje sam, „jak w sercu zdecydował” (2 Kor 9,7), a zapał dającego „jest dobrze przyjmowany, gdy odpowiada temu, co się ma, a nie temu, czego się nie ma” (2 Kor 8,12). Dziesięciną nie kupujemy Bożej przychylności. Jest odpowiedzią tych, którzy już należą do Boga.",
+          "questions": [
+            {
+              "id": "q15",
+              "text": "Co sprawia, że oddawanie dziesięciny staje się wyrazem zaufania, a nie tylko obowiązkiem?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "heading": "Hojność, która rodzi się w sercu",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u9",
+          "passage": [
+            {
+              "osis": "Matt.6.19-21",
+              "ref": "Mt 6,19-21"
+            }
+          ],
+          "comment": "„Gdzie bowiem jest twój skarb, tam będzie i twoje serce”. Jezus nie mówi, że skarb idzie za sercem – mówi odwrotnie. To, w co inwestuję, pociąga za sobą moje serce. Skarb w niebie to nie konto zasług; chwilę później Jezus mówi, czego szukać „najpierw”: „Królestwa Boga i Jego sprawiedliwości” (Mt 6,33). Pieniądze nie są obojętne. Mogą wiązać z Bogiem albo od Niego oddalać. Dlatego dawanie nie jest tylko pomocą dla innych – jest też sposobem, w jaki Bóg uwalnia moje serce.",
+          "questions": [
+            {
+              "id": "q16",
+              "text": "Co twoje wydatki mówią o tym, gdzie jest twój „skarb” – i czego naprawdę szuka twoje serce?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u8",
+          "passage": [
+            {
+              "osis": "2Cor.9.6-8",
+              "ref": "2 Kor 9,6-8"
+            }
+          ],
+          "comment": "Paweł zbiera dar dla ubogich wierzących w Jerozolimie – mówi więc o darze dobrowolnym, nie o dziesięcinie. Nie wyznacza kwoty: „Każdy niech tak postąpi, jak w sercu zdecydował, bez żalu i nie pod przymusem, radosnego dawcę bowiem miłuje Bóg”. Siew i żniwo z w. 6 to nie przepis na zysk. Plonem są „dobre dzieła” i „liczne dziękczynienia składane Bogu” (w. 12). Bóg „ma moc dać wam obficie wszelką łaskę” – nie po to, byśmy gromadzili, lecz „abyście (...) obfitowali we wszelkie dobre dzieła”. Bóg daje, żebyśmy mogli dawać dalej.",
+          "questions": [
+            {
+              "id": "q17",
+              "text": "Czym różni się dawanie pod przymusem od dawania „bez żalu”? Co rodzi tę różnicę?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n7",
+          "noteType": "term",
+          "label": "„radosny dawca” (*hilaros*)",
+          "content": "W zdaniu „radosnego dawcę bowiem miłuje Bóg” (2 Kor 9,7) gr. *hilaros* znaczy „pogodny, ochoczy, rozradowany”. Bóg nie szuka dawcy przymuszonego ani liczącego z żalem, lecz takiego, który daje z wewnętrznej radości. Hojność jest owocem wdzięczności, a nie sposobem na „kupienie” Bożej przychylności. Zdanie Pawła jest echem greckiego przekładu Księgi Przysłów. W Prz 22,8 – wersecie o siewie i żniwie – przekład ten ma dodatkowe zdanie, którego nie ma w tekście hebrajskim ani w naszych Bibliach: Bóg błogosławi człowieka radosnego i hojnego. Paweł pisze „miłuje” zamiast „błogosławi”. Nie znaczy to, że Bóg kocha tylko hojnych – mówi, w kim ma upodobanie. Tej radości nie trzeba jednak w sobie wywoływać na siłę. U Macedończyków to „ogromna radość” zaobfitowała hojnością (2 Kor 8,2), a nie odwrotnie. Radość rodzi się z pamięci o tym, co Bóg dał nam pierwszy. Paweł kończy ten wykład słowami: „Bogu niech będą dzięki za Jego nieoceniony dar” (2 Kor 9,15).",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "ἱλαρός",
+              "translit": "hilaros"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u10",
+          "passage": [
+            {
+              "osis": "Luke.21.1-4",
+              "ref": "Łk 21,1-4"
+            }
+          ],
+          "comment": "Chwilę wcześniej Jezus ostrzegał przed tymi, którzy „wyzyskują domy wdów” (Łk 20,47). Teraz patrzy na ubogą wdowę, która wrzuca „dwie drobne monety”. Ciężkie monety bogaczy brzęczały w skarbonie, jej dar był ledwie słyszalny. A Jezus mówi: „ta uboga wdowa wrzuciła więcej niż wszyscy”, bo „wrzuciła ze swego niedostatku wszystko, co miała na życie”. Bóg nie mierzy daru kwotą, lecz tym, ile kosztuje i z jakiego serca płynie. Jezus nikomu nie każe oddawać ostatniego grosza – widzi i docenia ufność, której nikt inny nie zauważył. Najhojniejsi w tej lekcji – Kościoły Macedonii, wdowa i sam Jezus, który „stał się ubogim” – nie dali po to, by się wzbogacić.",
+          "questions": [
+            {
+              "id": "q18",
+              "text": "Co ta historia mówi komuś, kto myśli, że ma za mało, by dawać?"
             }
           ]
         },
@@ -319,31 +403,55 @@
           "type": "note",
           "level": "advanced",
           "id": "n8",
-          "noteType": "term",
-          "label": "„dar/ofiara” (mattānāh)",
-          "content": "Obok dziesięciny Bóg prosił o dobrowolne dary; hebr. *mattānāh* (od czasownika *nātan*, „dawać”) to dar płynący z dobrej i życzliwej postawy serca. Tym samym słowem opisano dar ojca dla dziecka (Rdz 25,5) i Boży dar kapłaństwa dla Aarona (Lb 18,7). Ofiara nie jest więc daniną, lecz gestem miłości – odpowiedzią na łaskę Tego, „który daje wszystkim hojnie” (Jk 1,5).",
+          "noteType": "background",
+          "label": "dary dobrowolne – z wdzięczności",
+          "content": "Obok dziesięciny Pismo zna dary dobrowolne (hebr. *nedawa*). Przy budowie przybytku „każdy mężczyzna i każda kobieta, których skłoniło serce, składali dobrowolne dary dla PANA” (Wj 35,29). Lud przynosił „o wiele więcej niż potrzeba”, aż Mojżesz musiał ogłosić, by przestali (Wj 36,5-7). Skąd taka hojność? Działo się to wkrótce po złotym cielcu. Izrael właśnie doświadczył, że Bóg mu przebaczył i nadal chce zamieszkać pośród niego (Wj 25,8; 34,6-9). Dary płynęły z wdzięczności za przywróconą więź. Tak samo Kościoły Macedonii nie czekały na prośbę, lecz same nalegały, „prosząc nas o łaskę współuczestniczenia w służbie na rzecz świętych” (2 Kor 8,4).",
           "original": [
             {
               "lang": "hbo",
-              "text": "מַתָּנָה",
-              "translit": "mattānāh"
+              "text": "נְדָבָה",
+              "translit": "nedawa"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q19",
+              "text": "Za co w twojej więzi z Bogiem jesteś Mu tak wdzięczny, że chciałbyś dać więcej, niż trzeba?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n9",
+          "id": "n10",
           "noteType": "background",
-          "label": "dziesięcina przeciw fałszywemu podziałowi na „duchowe” i „materialne”",
-          "content": "Dziesięcina jest namacalna – przypomina, że materialne stworzenie zostało nazwane „dobrym”. Oddawanie jej ratuje wierzącego przed fałszywym rozdziałem sfery duchowej i materialnej: Bóg Izraela jest dawcą każdego dobra i nie dzieli go na „święte” i „zwykłe”. Co ważne, w czasach Nehemiasza ofiarność płynęła z radości – lud „cieszył się” ze służby kapłanów i lewitów (Ne 12,44)."
+          "label": "pierwszy Kościół – dzielenie się dobrami",
+          "content": "Wspólnota w Jerozolimie żyła tym, czego uczył Jezus: „Wszyscy, którzy uwierzyli, przebywali razem i wszystko mieli wspólne. Sprzedawali majątki i dobra i rozdzielali je każdemu według potrzeby” (Dz 2,44-45). Nie był to przymus ani program ustrojowy – Piotr pyta Ananiasza: „Czy dopóki ją miałeś, nie była twoja (...)?” (Dz 5,4). Był to dobrowolny owoc nowej więzi z Bogiem i ze sobą nawzajem. Gdy prorok zapowiedział wielki głód, uczniowie w Antiochii postanowili, „że każdy z nich według możności pośpieszy z pomocą braciom, którzy mieszkają w Judei” (Dz 11,28-29), a później Kościoły Macedonii i Achai zebrały składkę dla ubogich w Jerozolimie (Rz 15,26). Dzielenie się dobrami nie jest dodatkiem do życia Kościoła – wynika z samej Ewangelii."
         }
       ]
     },
     {
-      "id": "s4",
-      "heading": "Moja misja: osobista i lokalna",
+      "id": "s5",
+      "heading": "Moja misja – posłany tam, gdzie jestem",
       "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u22",
+          "passage": [
+            {
+              "osis": "Matt.9.36-38",
+              "ref": "Mt 9,36-38"
+            }
+          ],
+          "comment": "Bóg powierza nam nie tylko czas i pieniądze. Najcenniejsze, co mamy od Niego, to dobra nowina o Nim samym (1 Kor 4,1) – a ta jest dla innych. Dlatego misja zaczyna się od spojrzenia. Jezus patrzył na tłumy i „litował się nad nimi, gdyż ludzie byli znękani i porzuceni, jak owce bez pasterza”. W greckim tekście to samo słowo opisuje miłosiernego Samarytanina i ojca, który wybiega na spotkanie syna marnotrawnego (Łk 10,33; 15,20): poruszenie do głębi, nie chłodne współczucie. Jezus nie widzi liczb ani celu akcji, lecz zagubionych ludzi. Zanim kogokolwiek wyśle, mówi: „Proście więc Pana żniwa, aby wysłał robotników na swoje żniwo”. Żniwo należy do Pana, nie do nas. A ci, którzy usłyszeli tę prośbę, za chwilę sami zostają posłani (Mt 10,1.5).",
+          "questions": [
+            {
+              "id": "q20",
+              "text": "Na kogo w swoim otoczeniu chciałbyś nauczyć się patrzeć tak, jak Jezus patrzył na tłumy?"
+            }
+          ]
+        },
         {
           "type": "passage",
           "level": "base",
@@ -354,29 +462,37 @@
               "ref": "Mt 28,18-20"
             }
           ],
-          "comment": "„Idąc więc, czyńcie uczniami wszystkie narody” – to zlecenie dla każdego wierzącego, nie tylko dla pastorów. Misja zaczyna się tam, gdzie jestem.",
+          "comment": "Wcześniej Jezus posyłał uczniów tylko do Izraela (Mt 10,5-6). Teraz mówi: „czyńcie uczniami wszystkie narody”. Podstawą jest Jego władza: „Została Mi dana wszelka władza w niebie i na ziemi” – misja nie opiera się na naszej sile ani wymowie. Celem nie jest zjednanie zwolenników, lecz to, by ludzie stawali się uczniami. Polecenie usłyszało jedenastu, ale obietnica sięga „aż do końca świata” – więc i zadanie należy do każdego, kto idzie za Jezusem, nie tylko do duchownych. A Jezus nie wysyła nas samych: „oto Ja jestem z wami przez wszystkie dni”. (O chrzcie, o którym mówi ten nakaz – studium 14.)",
           "questions": [
             {
-              "id": "q12",
-              "text": "Gdzie jest twoje konkretne „idźcie” – w jakim otoczeniu Bóg cię postawił?"
+              "id": "q21",
+              "text": "W jakim otoczeniu Bóg postawił właśnie ciebie, żebyś pomagał innym stawać się uczniami Jezusa?"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "base",
+          "level": "extended",
           "id": "u13",
           "passage": [
             {
               "osis": "Acts.1.8",
               "ref": "Dz 1,8"
+            },
+            {
+              "osis": "Acts.8.1",
+              "ref": "Dz 8,1"
+            },
+            {
+              "osis": "Acts.8.4",
+              "ref": "Dz 8,4"
             }
           ],
-          "comment": "Świadkami mamy być „w Jeruzalem” (tu, blisko) i „aż po krańce ziemi”. Misja ma porządek: najpierw moje najbliższe otoczenie.",
+          "comment": "Jezus zakreśla kręgi: „w Jeruzalem i w całej Judei, w Samarii i aż po krańce ziemi”. Tak są ułożone Dzieje Apostolskie: najpierw Jerozolima, potem Judea i Samaria, w końcu Rzym. Samaria to sąsiedzi, z którymi Żydom było nie po drodze – misja przekracza uprzedzenia. A kto ją niósł? Gdy wybuchło prześladowanie, apostołowie zostali w Jerozolimie, a pozostali „rozproszyli się po okolicach Judei i Samarii” – dokładnie tam, dokąd wskazał Jezus. „Ci, którzy się rozproszyli, zwiastowali Słowo w drodze”. Ewangelię nieśli zwykli wierzący. (O mocy Ducha do świadectwa – studium 7.)",
           "questions": [
             {
-              "id": "q13",
-              "text": "Kto jest twoją „Jerozolimą” – najbliższym kręgiem, do którego Bóg cię posyła?"
+              "id": "q22",
+              "text": "Kto jest w twoim najbliższym kręgu, a kto jest twoją Samarią – kimś, do kogo trudno ci pójść?"
             }
           ]
         },
@@ -390,11 +506,11 @@
               "ref": "Mt 5,14-16"
             }
           ],
-          "comment": "„Wy jesteście światłością świata… Tak niech jaśnieje wasza światłość”. Misja to nie tylko słowa, lecz dobre czyny, przez które ludzie „chwalą Ojca”.",
+          "comment": "Jezus nie zachęca, byśmy starali się być światłem. Mówi: „Wy jesteście światłością świata”. Najpierw tożsamość, potem zadanie. Uczeń nie świeci własnym blaskiem. Jezus mówi o sobie: „Ja jestem światłością świata” (J 8,12) – nasza lampa została zapalona od Jego światła. Lampy nie chowa się pod korcem, ale dobre uczynki nie mają zwracać uwagi na nas – ludzie mają je widzieć i oddawać „chwałę waszemu Ojcu w niebie”. Światło, które prowadzi do Ojca, a nie do mnie – to jest misja.",
           "questions": [
             {
-              "id": "q14",
-              "text": "Jakim „dobrym czynem” w tym tygodniu mogłoby zaświecić twoje światło wobec konkretnej osoby?"
+              "id": "q23",
+              "text": "Jakim dobrym czynem mogłoby zaświecić twoje światło wobec konkretnej osoby – tak, by zobaczyła Ojca, a nie ciebie?"
             }
           ]
         },
@@ -408,11 +524,29 @@
               "ref": "Ga 6,9-10"
             }
           ],
-          "comment": "„Dobrze czyńmy wszystkim… nie ustawając”. Misja lokalna to wytrwałe, codzienne dobro wobec ludzi wokół, zwłaszcza we wspólnocie wiary.",
+          "comment": "„Nie ustawajmy w czynieniu dobra, zbierzemy bowiem plon we właściwym czasie, jeśli nie osłabniemy”. Misja w codziennym otoczeniu rzadko składa się ze spektakularnych wydarzeń. Częściej to wytrwałe, zwyczajne dobro, którego owoc przychodzi później. „Dopóki więc mamy czas, czyńmy dobrze wszystkim, a zwłaszcza najbliższym w wierze”. Dobro nie wybiera tylko swoich, choć szczególnie pamięta o tych, z którymi dzielimy wiarę. A w słowach „Dopóki więc mamy czas” znów pada gr. *kairos* – sposobność, jak w Ef 5,16.",
           "questions": [
             {
-              "id": "q15",
+              "id": "q24",
               "text": "Co pomaga ci „nie ustawać” w czynieniu dobra, gdy nie widać szybkich efektów?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u23",
+          "passage": [
+            {
+              "osis": "2Cor.5.20",
+              "ref": "2 Kor 5,20"
+            }
+          ],
+          "comment": "Paweł pisze: „Jesteśmy więc posłani w imię Chrystusa. Sam Bóg niejako zachęca przez nas”. Świadek Jezusa jest jak poseł. Nie mówi we własnym imieniu i nie przekazuje własnych opinii. Jego przesłanie jest jedno: „Dajcie się pojednać z Bogiem!”. Misja nie polega na wygrywaniu sporów ani na zapisywaniu ludzi do organizacji. Jest zaproszeniem do przywróconej więzi z Bogiem, który pierwszy wyciągnął rękę. (O tym, jak Bóg pojednał nas ze sobą – studium 4.)",
+          "questions": [
+            {
+              "id": "q25",
+              "text": "Co się zmienia w twoich rozmowach o wierze, gdy ich celem jest pojednanie z Bogiem, a nie wygranie sporu?"
             }
           ]
         },
@@ -421,14 +555,14 @@
           "level": "advanced",
           "id": "n3",
           "noteType": "background",
-          "label": "misja jako naturalny owoc wiernego zarządzania",
-          "content": "W Nowym Testamencie misja nie jest zadaniem wyspecjalizowanej grupy, lecz funkcją całego ciała Chrystusa (Mt 28,18-20; Dz 1,8; 1 P 2,9 – „lud na własność… abyście rozgłaszali”). Zarządzanie czasem, zdolnościami i środkami oraz misja to dwie strony tej samej postawy: wszystko, co mam, służy Bożemu celowi – dotarciu do ludzi z dobrą nowiną. Najskuteczniejsza forma to relacyjne, lokalne świadectwo („przyjdź i zobacz”), nie nacisk."
+          "label": "Ewangelia – też powierzona",
+          "content": "Szafarstwo i misja to nie dwa osobne tematy. Paweł nazywa apostołów szafarzami „tajemnic Boga” (1 Kor 4,1) i pisze: „przez Boga zostaliśmy wypróbowani i uznani za godnych powierzenia nam Ewangelii” (1 Tes 2,4). Najcenniejsze, co Bóg nam powierza, to dobra nowina o Nim samym. Nie jest dana wąskiej grupie. Piotr pisze do wszystkich wierzących: „Wy jednak jesteście (...) ludem wykupionym, abyście opowiadali o cnotach Tego, który was wezwał z ciemności do swojej niezwykłej światłości” (1 P 2,9; studium 13). Dobra nowina ma być ogłoszona „wszystkim narodom, plemionom, językom i ludom” (Ap 14,6; o tym poselstwie – studia 25 i 26). Zarządzanie czasem, zdolnościami i pieniędzmi służy temu samemu celowi: by inni mogli poznać Boga, którego my poznaliśmy."
         }
       ]
     },
     {
-      "id": "s5",
-      "heading": "Jak dzielić się wiarą i poprowadzić kogoś do Jezusa",
+      "id": "s6",
+      "heading": "Jak dzielić się wiarą",
       "items": [
         {
           "type": "passage",
@@ -436,21 +570,21 @@
           "id": "u16",
           "passage": [
             {
-              "osis": "1Pet.3.15",
-              "ref": "1 P 3,15"
+              "osis": "1Pet.3.15-16",
+              "ref": "1 P 3,15-16"
             }
           ],
-          "comment": "„gotowi zawsze do obrony wobec każdego, kto od was żąda słowa o tej nadziei”. Dzielenie się wiarą to nie narzucanie, lecz gotowość, by z szacunkiem opowiedzieć o nadziei, którą mam.",
+          "comment": "Piotr zaczyna od serca: „Pana zaś, Chrystusa, uświęćcie w waszych sercach”. Świadectwo wypływa z więzi z Jezusem, a nie z wyuczonych formułek. Dopiero potem: bądźcie „gotowi zawsze do obrony wobec każdego, kto od was żąda słowa o tej nadziei, która jest w was”. Ludzie pytają, gdy widzą nadzieję, której sami nie mają. Sposób jest równie ważny jak treść: „Czyńcie to jednak łagodnie i z bojaźnią” – czyli z szacunkiem: wobec Boga, o którym mówię, i wobec człowieka, który pyta. Gr. *apologia* to odpowiedź na zarzut albo pytanie, nie atak. Prawda podana bez łagodności przestaje brzmieć jak dobra nowina.",
           "questions": [
             {
-              "id": "q16",
-              "text": "Jaką „nadzieję, która jest w tobie” mógłbyś dziś opisać komuś w kilku zdaniach?"
+              "id": "q26",
+              "text": "Jak w kilku zdaniach opowiedziałbyś komuś o nadziei, która jest w tobie?"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "extended",
+          "level": "base",
           "id": "u17",
           "passage": [
             {
@@ -458,11 +592,11 @@
               "ref": "J 1,40-46"
             }
           ],
-          "comment": "Andrzej idzie po brata, Filip po przyjaciela – najprostsza metoda misji to „Chodź i zobacz”. Nie trzeba mieć wszystkich odpowiedzi; wystarczy zaprosić do Jezusa.",
+          "comment": "Andrzej poznał Jezusa i odszukał „najpierw swojego brata”. Filip spotyka Natanaela. Ten odpowiada sceptycznie: „Czy z Nazaretu może być coś dobrego?”. Filip nie wdaje się w spór. Mówi tylko: „Chodź i zobacz”. Nie musi mieć wszystkich odpowiedzi – resztę robi Jezus, który znał Natanaela, zanim ten Go zobaczył (w. 47-49). Najprostsza droga misji prowadzi przez bliskie relacje: brata, przyjaciela, sąsiada. Nie trzeba nikogo przekonywać na siłę – wystarczy zaprosić do Jezusa.",
           "questions": [
             {
-              "id": "q17",
-              "text": "Kogo – wzorem Andrzeja i Filipa – mógłbyś po prostu zaprosić, by „przyszedł i zobaczył”?"
+              "id": "q27",
+              "text": "Czyje „Chodź i zobacz” zaważyło na twojej drodze wiary – i kogo ty mógłbyś tak zaprosić?"
             }
           ]
         },
@@ -474,12 +608,16 @@
             {
               "osis": "John.4.28-30",
               "ref": "J 4,28-30"
+            },
+            {
+              "osis": "John.4.39-42",
+              "ref": "J 4,39-42"
             }
           ],
-          "comment": "Samarytanka, ledwie spotkawszy Jezusa, biegnie do miasta: „Idźcie, zobaczcie”. Świadectwo nie wymaga teologicznego wykształcenia – wystarczy własne, świeże doświadczenie spotkania.",
+          "comment": "Samarytanka zostawia dzban i idzie do miasta: „Idźcie, zobaczcie Człowieka, który powiedział mi wszystko, co uczyniłam”. Kobieta z trudną przeszłością (w. 16-18) staje się pierwszą głosicielką w swoim mieście. Nie ma teologicznego wykształcenia – ma za sobą świeże spotkanie z Jezusem. A cel świadectwa widać na końcu. Mieszkańcy mówią jej: „Już nie z powodu tego, co powiedziałaś, wierzymy. Sami bowiem usłyszeliśmy”. Dobre świadectwo nie przywiązuje ludzi do nas, lecz prowadzi ich do własnej więzi z Jezusem.",
           "questions": [
             {
-              "id": "q18",
+              "id": "q28",
               "text": "Co w twoim własnym spotkaniu z Bogiem jest na tyle realne, że chciałbyś się tym podzielić?"
             }
           ]
@@ -490,37 +628,15 @@
           "id": "u19",
           "passage": [
             {
-              "osis": "Mark.5.19",
-              "ref": "Mk 5,19"
+              "osis": "Mark.5.18-20",
+              "ref": "Mk 5,18-20"
             }
           ],
-          "comment": "Uzdrowionemu Jezus mówi: „Wracaj do domu, do swoich, i opowiedz im, co Pan uczynił dla ciebie”. Najbliższe, naturalne pole misji to własny dom i znajomi.",
+          "comment": "Uwolniony człowiek prosi Jezusa, „aby mógł z Nim zostać”. Jezus odmawia – nie dlatego, że go odrzuca, ale dlatego, że ma dla niego zadanie: „Wracaj do domu, do swoich, i opowiedz im, co Pan uczynił dla ciebie i jak okazał ci miłosierdzie”. Jego świadectwo to opowieść o miłosierdziu, które sam przeżył. Jezus mówi: „co Pan uczynił dla ciebie”, a uwolniony człowiek opowiada „to, co Jezus uczynił dla niego”. Dzieło Jezusa jest dla niego dziełem samego Pana. I nie poprzestał na domu: „zaczął rozgłaszać w Dekapolu”, krainie miast w większości pogańskich. Pierwszym polem misji jest często własny dom, ale Bóg może poprowadzić dalej.",
           "questions": [
             {
-              "id": "q19",
+              "id": "q29",
               "text": "Co Pan dla ciebie uczynił, co warto opowiedzieć najpierw „swoim”?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n10",
-          "noteType": "background",
-          "label": "pierwszy Kościół jako wzór dzielenia się",
-          "content": "Wspólnota apostolska była żywym pokazem włodarstwa: wierzący „mieli wszystko wspólne” i dzielili się według potrzeby (Dz 2,44-45), a chrześcijanie z pogan hojnie wsparli głodujący Kościół w Judei (Dz 11,29-30). Kościół apostolski można nazwać „wzorcem wiernego zarządzania na wszystkie czasy” – dzielenie się dobrami i wiarą to nie dodatek, lecz sama natura wspólnoty, która „nie istnieje dla siebie”."
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n11",
-          "noteType": "background",
-          "label": "świadectwo „przyjdź i zobacz” jako metoda misji",
-          "content": "Najprostszy model dzielenia się wiarą w Ewangeliach to osobiste zaproszenie: Andrzej idzie po brata, Filip mówi „przyjdź i zobacz” (J 1,40-46), Samarytanka woła miasto (J 4,28-30), a uzdrowiony wraca „do swoich” (Mk 5,19). Nie trzeba mieć wszystkich odpowiedzi ani teologicznego wykształcenia – wystarczy świeże, własne doświadczenie spotkania z Jezusem i relacja z konkretnym człowiekiem.",
-          "questions": [
-            {
-              "id": "q21",
-              "text": "Czyje „przyjdź i zobacz” zaważyło na twojej drodze wiary – i komu mógłbyś dziś powiedzieć to samo?"
             }
           ]
         }
@@ -528,13 +644,14 @@
     }
   ],
   "application": {
-    "text": "Nie jestem właścicielem swojego życia – jestem zarządcą tego, co Bóg mi powierzył: czasu, zdolności i pieniędzy. Wierne zarządzanie, łącznie z dziesięciną i darami, nie wypływa z przymusu ani lęku, lecz z wdzięczności wobec Tego, od którego wszystko pochodzi. A skoro wszystko należy do Boga i służy Jego celom, naturalnie rodzi się misja – bardzo konkretna i lokalna: moje otoczenie, moja wspólnota, mój dom. Nie muszę mieć wszystkich odpowiedzi. Wystarczy, że z wdzięcznością zarządzam tym, co mam, i z szacunkiem zapraszam innych: „przyjdź i zobacz”.",
-    "challenge": "Zrób w tym tygodniu prosty „przegląd zarządcy”: zapisz, jak realnie dysponujesz czasem, zdolnościami i pieniędzmi, i wskaż jeden obszar, który chcesz świadomie oddać Bogu. Dodatkowo wybierz jedną osobę ze swojej „Jerozolimy” i w tym tygodniu zrób wobec niej jeden konkretny krok misji – gest dobra albo zaproszenie „przyjdź i zobacz”."
+    "text": "Nie jestem właścicielem swojego życia – należę do Boga i zarządzam tym, co mi powierzył: czasem, zdolnościami, pieniędzmi, a przede wszystkim dobrą nowiną. Zaczyna się od tego, że oddaję Mu samego siebie. Wtedy dziesięcina i dary nie są przymusem ani handlem, lecz wyrazem zaufania i wdzięczności wobec Tego, który dla mnie stał się ubogim. Z tej samej więzi rodzi się misja. Patrzę na ludzi tak, jak patrzy na nich Jezus, i opowiadam o tym, co dla mnie uczynił – najpierw w domu i wśród bliskich. Nie muszę mieć wszystkich odpowiedzi. Wystarczy, że zaproszę: „Chodź i zobacz”.",
+    "challenge": "Usiądź z Bogiem do spokojnej rozmowy. Podziękuj Mu za to, co ci powierzył – czas, zdolności, pieniądze – i powiedz Mu, że to wszystko, razem z tobą, należy do Niego. Zapytaj, w czym chce cię nauczyć większego zaufania. Potem pomyśl o jednej osobie ze swojego najbliższego kręgu, módl się za nią i zrób jeden konkretny krok w jej stronę – gest dobra albo zaproszenie „Chodź i zobacz”."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Założenia przyjęte przy braku danych: `category = basic_systematic`, `seriesId = zycie-w-przymierzu`, `order = 21` (Blok III wg briefu). Do sprawdzenia przez recenzenta: poprawność kodów OSIS (zwł. `1Cor`, `1Chr`, `1Pet`, `Mal`, `2Cor`, `Prov`, `Acts`, `Gal`, `Mark`); brzmienie odniesień w przyjętym przekładzie PL. Formy oryginalne (advanced) do weryfikacji: `οἰκονόμος / οἰκονομία` / *oikonomos / oikonomiaoraz `מַעֲשֵׂר` / *maʿăśēr*; potwierdzić zapis (zwł. wokalizację hebr.) i transliterację u recenzenta. Add-on III/7-D1 („Jak dzielić się wiarą / poprowadzić kogoś do Jezusa\") umieszczony jako Sekcja 5 (extended), z naciskiem na świadectwo relacyjne i prosty model „przyjdź i zobacz\", zgodnie ze zleceniem. Akcent teologiczny: dziesięcina i dary z wdzięczności, nie z przymusu (2 Kor 9); misja jako powołanie każdego wierzącego, osobista i lokalna zgodnie z briefem. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu; dziesięcina wg ABC), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

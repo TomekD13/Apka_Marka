@@ -5,10 +5,10 @@
   "category": "basic_systematic",
   "seriesId": "zycie-w-przymierzu",
   "order": 18,
-  "summary": "Ziemska świątynia była modelem planu zbawienia: jej ofiary wskazywały na Jezusa-Baranka, a kapłaństwo na Jego służbę. Dziś Jezus jest Arcykapłanem w niebiańskiej świątyni – naszym jedynym Pośrednikiem. Świątynia łączy się z przymierzem: prawo w arce, łaska na przebłagalni; mamy pewny dostęp do Boga.",
+  "summary": "Świątynia opowiada o tym, że Bóg chce mieszkać z ludźmi. Jej ofiary wskazywały na Jezusa – Baranka, a kapłaństwo na Jego służbę. Dziś Jezus jest Arcykapłanem w niebiańskiej świątyni i naszym jedynym Pośrednikiem. Nosi nas na sercu i otwiera nam pewny dostęp do Ojca. W sercu świątyni prawo spotyka się z miłosierdziem, a Dzień Pojednania pokazuje, że sąd jest dobrą nowiną dla tych, którzy ufają Bogu. Poziom Ekspert: słowa hebrajskie i greckie, Melchizedek, rozdarta zasłona, szczegóły dwóch części służby kapłana i nowe Jeruzalem jako Miejsce Najświętsze.",
   "minutes": {
     "base": 45,
-    "extended": 65
+    "extended": 70
   },
   "tags": [
     "świątynia",
@@ -21,7 +21,7 @@
   "sections": [
     {
       "id": "s1",
-      "heading": "Świątynia jako Boży model zbawienia",
+      "heading": "Bóg, który chce mieszkać z ludźmi",
       "items": [
         {
           "type": "passage",
@@ -33,11 +33,37 @@
               "ref": "Wj 25,8-9"
             }
           ],
-          "comment": "Bóg prosi o świątynię, „aby zamieszkał wśród” ludu, i poleca zbudować ją „według wzoru”. To nie ludzki pomysł na religię – to Boży plan obrazujący, jak Bóg chce być z człowiekiem.",
+          "comment": "Przybytek był namiotem, który Izrael niósł ze sobą przez pustynię. Miał dziedziniec z ołtarzem i dwa pomieszczenia: Miejsce Święte oraz – za zasłoną – Miejsce Najświętsze z arką przymierza. Bóg nie zaczyna od planów budowy, lecz od pragnienia: „abym zamieszkał wśród nich”. Mówi nawet, że po to wyprowadził lud z Egiptu: „aby zamieszkać między nimi” (Wj 29,46). Świątynia nie jest ludzkim sposobem na zjednanie sobie Boga, lecz Bożym sposobem na to, by być blisko człowieka. Dlatego ma powstać „według wzoru”, który pokazuje sam Bóg.",
           "questions": [
             {
               "id": "q1",
-              "text": "Czego głównie pragnie Bóg, prosząc o świątynię – rytuału czy zamieszkania wśród ludu?"
+              "text": "Co mówi ci o Bogu to, że, prosząc o świątynię, zaczyna od słów „abym zamieszkał wśród nich”?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n4",
+          "noteType": "term",
+          "label": "„świątynia”: hebr. miszkan i mikdasz",
+          "content": "Biblia nazywa przybytek dwoma głównymi słowami: hebr. *miszkan* („mieszkanie”, od czasownika „mieszkać, przebywać”) i *mikdasz* („miejsce święte”, od „być świętym”). Razem mówią o sednie: święty Bóg chce mieszkać pośród ludzi (Wj 25,8). Wymowna jest też kolejność. Polecenie budowy pada dopiero po wyjściu z Egiptu i zawarciu przymierza (Wj 24,8). Najpierw Bóg wybawia, potem zamieszkuje wśród wybawionych – świątynia nie jest warunkiem, by Bóg przyjął człowieka, lecz owocem tego, że już go przyjął. Ta sama myśl wraca w Nowym Testamencie. Słowo „zamieszkało wśród nas”, dosłownie „rozbiło namiot” (J 1,14; studium 2).",
+          "original": [
+            {
+              "lang": "hbo",
+              "text": "מִשְׁכָּן",
+              "translit": "miszkan"
+            },
+            {
+              "lang": "hbo",
+              "text": "מִקְדָּשׁ",
+              "translit": "mikdasz"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q2",
+              "text": "Dlaczego to ważne, że Bóg najpierw wybawił swój lud, a dopiero potem dał mu świątynię?"
             }
           ]
         },
@@ -51,68 +77,21 @@
               "ref": "Hbr 8,5"
             }
           ],
-          "comment": "Ziemska świątynia była „obrazem i cieniem” rzeczywistości niebiańskich. To model, który uczy – wskazuje na coś większego niż ona sama.",
-          "questions": [
-            {
-              "id": "q2",
-              "text": "Jeśli świątynia jest „cieniem”, to na jaką rzeczywistość ma wskazywać?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u3",
-          "passage": [
-            {
-              "osis": "Ps.77.13",
-              "ref": "Ps 77,14"
-            }
-          ],
-          "comment": "„Twoja droga, Boże, jest w świątyni” – przybytek przedstawia drogę, jaką Bóg zbawia człowieka. Każdy jego element coś znaczy.",
+          "comment": "List do Hebrajczyków mówi, że kapłani ziemskiego przybytku służyli „obrazowi i cieniowi rzeczywistości niebiańskich”. Cień nie jest celem – świadczy o tym, co go rzuca (por. studium 16). Ziemski przybytek uczył Izraela, jak Bóg ratuje człowieka i przywraca mu bliskość z sobą. Rzeczywistość, na którą wskazywał, jest w niebie – tam, gdzie dziś służy Jezus.",
           "questions": [
             {
               "id": "q3",
-              "text": "Co znaczy, że Bóg objawia swoją „drogę” zbawienia przez przedmioty i obrzędy?"
+              "text": "Jeśli świątynia jest „cieniem”, to na jaką rzeczywistość ma wskazywać?"
             }
           ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n4",
-          "noteType": "term",
-          "label": "„świątynia”: miszkan i mikdasz",
-          "content": "Biblia używa dwóch głównych słów na przybytek: *miszkan* („mieszkanie”, od rdzenia „mieszkać, przebywać”) oraz *mikdasz* („miejsce święte”, od „święty”). Razem oddają sedno: Bóg święty pragnie zamieszkać pośród ludu. Wprost mówi o tym polecenie z Wj 25,8: „Uczyńcie mi świątynię, abym mieszkał wśród nich”. Co istotne, prośba o przybytek pojawia się dopiero po wyjściu z Egiptu i zawarciu przymierza – odkupienie poprzedza dostęp do świątyni.",
-          "original": [
-            {
-              "lang": "hbo",
-              "text": "מִשְׁכָּן",
-              "translit": "miszkan"
-            }
-          ],
-          "questions": [
-            {
-              "id": "q19",
-              "text": "Jeśli Bóg polecił: „Zbudują Mi też świątynię, abym zamieszkał wśród nich”, to co to mówi o tym, czego najbardziej pragnie wobec ciebie?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n2",
-          "noteType": "background",
-          "label": "struktura przybytku a plan zbawienia",
-          "content": "Dziedziniec (ołtarz ofiarny, kadź), miejsce święte (chleby, świecznik, ołtarz kadzenia) i najświętsze (arka) bywają odczytywane jako kolejne etapy zbawienia: ofiara/krzyż, codzienne wstawiennictwo i społeczność, wreszcie sąd i pełnia obecności Boga. Świątynia jest więc czytelnym „diagramem” ewangelii."
         },
         {
           "type": "note",
           "level": "advanced",
           "id": "n5",
           "noteType": "term",
-          "label": "„według wzoru” (tabnit)",
-          "content": "Mojżesz miał zbudować przybytek „według wzoru” pokazanego mu na górze (Wj 25,9.40). Hebrajskie *tabnit* (od „budować”) oznacza model lub odwzorowanie czegoś, co zwykle zakłada istnienie oryginału. Warto zauważyć, że tym oryginałem jest świątynia niebiańska: ziemska jest jej „odbiciem i cieniem” (Hbr 8,5), wskazującym poza siebie.",
+          "label": "„według wzoru” (hebr. tabnit)",
+          "content": "Mojżesz miał zbudować przybytek „według wzoru” pokazanego mu na górze (Wj 25,9.40). Hebr. *tabnit* (od czasownika „budować”) oznacza model albo plan – tym samym słowem Biblia nazywa plany świątyni, które Dawid przekazał Salomonowi (1 Krn 28,11-12). Samo słowo nie mówi, czego odwzorowaniem jest przybytek. Wyjaśnia to List do Hebrajczyków. Ziemski przybytek jest „obrazem i cieniem rzeczywistości niebiańskich” (Hbr 8,5), a jego wzorem jest „prawdziwy przybytek zbudowany przez Pana, a nie przez człowieka” (Hbr 8,2).",
           "original": [
             {
               "lang": "hbo",
@@ -122,8 +101,40 @@
           ],
           "questions": [
             {
-              "id": "q20",
-              "text": "Co zmienia w patrzeniu na ziemskie obrzędy świadomość, że są „cieniem” realnej, niebiańskiej rzeczywistości?"
+              "id": "q4",
+              "text": "Co mówi ci to, że przybytek nie powstał według ludzkiego pomysłu, lecz „według wzoru”, który pokazał Bóg?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n2",
+          "noteType": "background",
+          "label": "trzy części przybytku – droga do Bożej obecności",
+          "content": "Przybytek miał trzy części. Na dziedzińcu stał ołtarz całopalenia i kadź z wodą; w Miejscu Świętym – stół z chlebami, świecznik i złoty ołtarz kadzenia, ustawiony „przed zasłoną (...) naprzeciw przebłagalni” (Wj 30,6); w Miejscu Najświętszym – arka z przebłagalnią (Wj 40,20-30). Droga od bramy w głąb prowadziła od ofiary i obmycia, przez światło, chleb i modlitwę (studium 8), aż do miejsca, gdzie Bóg objawiał swoją obecność. Ciekawe jest jednak, od czego Bóg zaczyna opis przybytku: nie od bramy, lecz od arki (Wj 25,10-22), czyli od miejsca swojej obecności, i dopiero potem przechodzi na zewnątrz. Człowiek idzie z zewnątrz do środka, ale pierwszy krok wykonuje Bóg. To On wychodzi do człowieka.",
+          "questions": [
+            {
+              "id": "q5",
+              "text": "Co mówi o Bogu to, że opis przybytku zaczyna od swojej obecności, a nie od drogi człowieka?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u3",
+          "passage": [
+            {
+              "osis": "Ps.73.16-17",
+              "ref": "Ps 73,16-17"
+            }
+          ],
+          "comment": "Asaf przyznaje, że omal nie stracił wiary. Zazdrościł bezbożnym, „widząc ich pomyślność” (w. 3), i nie umiał tego pojąć. „Dopiero gdy wszedłem do świątyni Boga, zrozumiałem”. Odpowiedź nie przyszła podczas samotnych rozmyślań, lecz w Bożej obecności – psalm kończy się wyznaniem: „Dla mnie zaś dobrze jest być blisko Boga” (w. 28). Podobnie mówi Ps 77,14. Hebrajskie wyrażenie oddane w BE słowami „święta jest Twoja droga” można też przetłumaczyć jako „Twoja droga jest w świątyni”. W świątyni człowiek uczył się rozumieć, jak postępuje Bóg.",
+          "questions": [
+            {
+              "id": "q6",
+              "text": "Czy zdarzyło ci się, że coś, czego nie rozumiałeś, ułożyło się dopiero w Bożej obecności – w modlitwie, w Słowie, we wspólnocie?"
             }
           ]
         }
@@ -131,7 +142,7 @@
     },
     {
       "id": "s2",
-      "heading": "Ofiary wskazujące na Baranka",
+      "heading": "Baranek, który zajmuje moje miejsce",
       "items": [
         {
           "type": "passage",
@@ -143,11 +154,11 @@
               "ref": "Kpł 4,27-31"
             }
           ],
-          "comment": "Grzesznik kładł rękę na zwierzęciu, wyznawał winę, a ono ginęło na jego miejscu. Obraz jest jasny: grzech prowadzi do śmierci, lecz ktoś niewinny może zająć moje miejsce.",
+          "comment": "Izraelita, który zgrzeszył, sam przyprowadzał zwierzę, kładł rękę na jego głowie i sam je zabijał. Ofiara umierała zamiast niego. Ten obraz wstrząsa, bo grzech nie jest drobiazgiem. Odcina od Boga, źródła życia (Iz 59,2), i prowadzi do śmierci. Ale opis nie kończy się na śmierci, lecz na słowach: „grzech będzie mu odpuszczony”. Przebacza Bóg – On sam ustanowił tę ofiarę, więc „przebłaganie” nie znaczy, że człowiek musi Go udobruchać (studium 4). Celem ofiary był powrót człowieka do Boga. Dar spalony na ołtarzu był „wonią przyjemną dla PANA” – Bóg przyjmował i dar, i tego, kto go przyniósł.",
           "questions": [
             {
-              "id": "q4",
-              "text": "Co miało zrozumieć serce człowieka, który własną ręką wskazywał ofiarę umierającą za niego?"
+              "id": "q7",
+              "text": "Co miało zrozumieć serce człowieka, który własnymi rękami składał ofiarę umierającą zamiast niego?"
             }
           ]
         },
@@ -161,11 +172,11 @@
               "ref": "J 1,29"
             }
           ],
-          "comment": "Jan wskazuje Jezusa: „Baranek Boży, który gładzi grzech świata”. Wszystkie zabite baranki wskazywały na ten jeden – prawdziwą Ofiarę.",
+          "comment": "Jan Chrzciciel był synem kapłana (Łk 1,5) i wiedział, co dzień po dniu dzieje się w świątyni. Wskazuje na Jezusa: „Oto Baranek Boży, który gładzi grzech świata”. Baranek jest „Boży” – nie człowiek przyprowadza go Bogu, lecz Bóg daje go ludziom (por. studium 16). I gładzi nie tylko pojedyncze winy, lecz także „grzech świata” – to, co oddziela ludzi od Boga (studium 4). I jeszcze coś, czego dawna świątynia nie znała: ten sam Jezus jest zarazem kapłanem i ofiarą. Nie przynosi cudzej krwi – złożył w ofierze „samego siebie”, i to „raz na zawsze” (Hbr 7,27). Tej ofiary nie trzeba powtarzać ani uzupełniać.",
           "questions": [
             {
-              "id": "q5",
-              "text": "Jeśli każda ofiara była zapowiedzią, to co wydarzyło się, gdy przyszedł Jezus-Baranek?"
+              "id": "q8",
+              "text": "Co znaczy dla ciebie, że Baranek przychodzi usunąć nie tylko twoje upadki, lecz także „grzech świata” – wszystko, co oddziela ludzi od Boga?"
             }
           ]
         },
@@ -175,15 +186,19 @@
           "id": "u6",
           "passage": [
             {
-              "osis": "Isa.53.5-6",
-              "ref": "Iz 53,5-6"
+              "osis": "Isa.53.7",
+              "ref": "Iz 53,7"
+            },
+            {
+              "osis": "Isa.53.10",
+              "ref": "Iz 53,10"
             }
           ],
-          "comment": "Setki lat wcześniej prorok opisuje Sługę, na którego „PAN go obarczył winą nas wszystkich”. To serce systemu ofiarniczego: zastępstwo.",
+          "comment": "Izajasz opisuje Sługę językiem świątyni. Sługa idzie „jak baranek na rzeź prowadzony” i nie broni się: „ust nie otworzył”. Do tego obrazu najpewniej nawiązuje Jan Chrzciciel, gdy mówi o „Baranku Bożym”. Sługa oddaje swoje życie „na ofiarę zadośćuczynienia” – tak samo Księga Kapłańska nazywa jedną z ofiar (Kpł 5,15). Trudne zdanie „PAN jednak chciał go zmiażdżyć cierpieniem” nie opisuje Ojca, który wyładowuje gniew na Synu. Sługa sam „odda swe życie”, a „wola PANA” spełni się w tym, co z tej ofiary wyrośnie. Ojciec i Syn działają razem: „W Chrystusie bowiem Bóg pojednał świat z sobą” (2 Kor 5,19). Ofiara nie kończy się śmiercią. Sługa „ujrzy potomstwo”, a pod koniec rozdziału czytamy, że „orędował za przestępcami” (w. 12) – ten, który był ofiarą, staje się Orędownikiem. O wersetach 4-6 – studium 4.",
           "questions": [
             {
-              "id": "q6",
-              "text": "Które słowa z tego tekstu najmocniej mówią, że ktoś poniósł karę zamiast ciebie?"
+              "id": "q9",
+              "text": "Co mówi ci o Jezusie to, że szedł na śmierć „jak baranek” – w milczeniu, bez obrony?"
             }
           ]
         },
@@ -197,10 +212,10 @@
               "ref": "1 P 1,18-19"
             }
           ],
-          "comment": "Zostaliśmy wykupieni „drogocenną krwią Chrystusa, jako Baranka niewinnego i bez skazy”. Język świątyni przeniesiony wprost na Jezusa – to On jest rzeczywistością ofiar.",
+          "comment": "Zostaliśmy wykupieni „drogocenną krwią Chrystusa, jako Baranka niewinnego i bez skazy”. To język świątyni. Zwierzę na ofiarę musiało być „bez skazy” (Kpł 4,28). Wykup oznacza wyjście z niewoli – z „bezużytecznego postępowania przekazanego przez ojców” – do nowego życia z Bogiem.",
           "questions": [
             {
-              "id": "q7",
+              "id": "q10",
               "text": "Co mówi o wartości człowieka cena, jaką Bóg zapłacił za jego wykup?"
             }
           ]
@@ -211,10 +226,10 @@
           "id": "n6",
           "noteType": "background",
           "label": "„raz na zawsze”",
-          "content": "List do Hebrajczyków podkreśla, że powtarzalne ofiary zwierzęce „nie mogły zgładzić grzechów” (Hbr 10,4); były jedynie cieniem. Chrystus natomiast ofiarował siebie „raz na zawsze” (Hbr 7,27; 10,10) i „przez własną krew” wszedł „raz na zawsze do miejsca świętego, zdobywszy wieczne odkupienie” (Hbr 9,12). Krzyż jest doskonały i niepowtarzalny – nic nie trzeba do niego dodawać.",
+          "content": "List do Hebrajczyków podkreśla, że ofiary zwierzęce same nie usuwały grzechu: „Niemożliwe bowiem, aby grzechy gładziła krew wołów i kozłów” (Hbr 10,4). Były cieniem, a ten, kto składał je z wiarą, polegał na Bożej obietnicy, która spełniła się w Chrystusie (Hbr 9,15). Bez skruszonego serca ofiara nic nie znaczyła: „Moją ofiarą, Boże, jest duch skruszony” (Ps 51,19). Chrystus nie musiał ofiary ponawiać. Uczynił to „raz na zawsze, składając w ofierze samego siebie” (Hbr 7,27), i „przez własną krew, wszedł raz na zawsze do świątyni i uzyskał wieczne odkupienie” (Hbr 9,12). Ofiara krzyża jest doskonała i jednorazowa – nie trzeba jej powtarzać ani niczego do niej dodawać.",
           "questions": [
             {
-              "id": "q21",
+              "id": "q11",
               "text": "Skoro ofiara Jezusa była złożona „raz na zawsze”, czego nie musisz już dokładać, by zostać przyjętym przez Boga?"
             }
           ]
@@ -235,11 +250,29 @@
               "ref": "Hbr 4,14-16"
             }
           ],
-          "comment": "Mamy „wielkiego Arcykapłana, który przeszedł niebiosa” i współczuje naszym słabościom. Dlatego możemy „śmiało przystąpić do tronu łaski”. Kapłan nie jest tu strażnikiem dystansu, lecz tym, kto otwiera dostęp.",
+          "comment": "Arcykapłan Izraela, najwyższy z kapłanów, wchodził do przybytku, by stanąć przed Bogiem w imieniu całego ludu. Jezus „przeszedł przez niebiosa” – służy przed samym Bogiem. A Boży tron jest dla nas „tronem łaski”. W przybytku Bóg objawiał się nad przebłagalnią – złotą pokrywą arki, miejscem przebaczenia. Dlatego zachęta brzmi: „Śmiało więc zbliżajmy się”. Pomoc przychodzi „we właściwym czasie” – także w chwili pokusy, bo nasz Arcykapłan był „doświadczony we wszystkim, oprócz grzechu” (studium 10).",
           "questions": [
             {
-              "id": "q8",
-              "text": "Co zmienia w modlitwie świadomość, że Arcykapłan rozumie twoją słabość i nie potępia?"
+              "id": "q12",
+              "text": "Z czym przychodzisz do „tronu łaski” – z lękiem przed oceną czy z ufnością, że czeka tam pomoc?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u19",
+          "passage": [
+            {
+              "osis": "Exod.28.29",
+              "ref": "Wj 28,29"
+            }
+          ],
+          "comment": "Na piersi arcykapłana lśnił pektorał – ozdobny napierśnik z dwunastoma drogimi kamieniami (Biblia Ekumeniczna nazywa go „pektorałem do wyroczni”, bo służył do pytania Boga o Jego wolę, w. 30). Na każdym kamieniu wyryto imię jednego z plemion (Wj 28,21); te same imiona arcykapłan nosił też na ramionach (Wj 28,12). Gdy wchodził do Miejsca Świętego, niósł „imiona Izraelitów na swym sercu”, „na stałą pamiątkę przed PANEM”. Nie stawał przed Bogiem sam, lecz z całym ludem. Tak Jezus staje dziś przed Ojcem: z twoim imieniem na sercu. Sam to obiecuje: „wyznam jego imię przed Moim Ojcem” (Ap 3,5).",
+          "questions": [
+            {
+              "id": "q13",
+              "text": "Co zmienia w twojej modlitwie myśl, że Jezus staje przed Ojcem z twoim imieniem na sercu?"
             }
           ]
         },
@@ -253,11 +286,29 @@
               "ref": "Hbr 7,25"
             }
           ],
-          "comment": "Jezus „w każdej chwili żyje po to, aby wstawiać się” za nami i dlatego może „na zawsze zbawiać”. Jego pośrednictwo jest nieustanne i skuteczne do końca.",
+          "comment": "Kapłani w Izraelu umierali i ich służba się kończyła (w. 23). Jezus „w każdej chwili żyje po to, aby wstawiać się” za nami. Słowa oddane w Biblii Ekumenicznej jako „na zawsze” znaczą też „całkowicie, do końca”. Jezus zbawia w pełni i na zawsze. Wstawiać się to stawać w czyjejś sprawie. Jezus staje przed Ojcem jako jeden z nas i jako Ten, który za nas umarł (Rz 8,34). Nie przekonuje niechętnego Ojca – Ojciec sam nas kocha (J 16,27; studium 8 i 10). Jezus otwiera drogę „tym, którzy przez Niego zbliżają się do Boga”.",
           "questions": [
             {
-              "id": "q9",
-              "text": "Co daje pewność, że Jezus może zbawić „zupełnie”, a nie tylko częściowo?"
+              "id": "q14",
+              "text": "Co daje ci pewność, że Jezus może zbawić „na zawsze” – i całkowicie, a nie tylko częściowo?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u20",
+          "passage": [
+            {
+              "osis": "1Tim.2.5-6",
+              "ref": "1 Tm 2,5-6"
+            }
+          ],
+          "comment": "„Jeden też pośrednik między Bogiem a ludźmi, człowiek, Chrystus Jezus”. Paweł podkreśla słowo „człowiek”. Pośrednik jest jednym z nas – „musiał we wszystkim upodobnić się do braci” (Hbr 2,17), więc zna nas od środka – a zarazem jest Synem Boga (Hbr 4,14). Stoi po obu stronach. I jest Tym, który „wydał samego siebie na okup za wszystkich”. Dlatego między sobą a Bogiem nie potrzebujemy innych pośredników: ani zmarłych świętych (studium 12), ani ludzkiego pośrednictwa w odpuszczaniu grzechów (studium 10). Możemy modlić się za siebie nawzajem (1 Tm 2,1), a wszyscy wierzący są „królewskim kapłaństwem” (1 P 2,9). Każdy przychodzi do Ojca wprost – przez Jezusa.",
+          "questions": [
+            {
+              "id": "q15",
+              "text": "Skoro Jezus jest człowiekiem jak my, zawsze żyje i nikogo, kto do Niego przychodzi, nie odrzuca – co znaczy dla ciebie, że możesz przyjść do Boga wprost, przez Niego?"
             }
           ]
         },
@@ -266,30 +317,19 @@
           "level": "advanced",
           "id": "n7",
           "noteType": "background",
-          "label": "kapłan „według porządku Melchizedeka”",
-          "content": "Hbr 7 wykazuje wyższość kapłaństwa Chrystusa, sięgając do Ps 110,4: „Tyś kapłanem na wieki według porządku Melchizedeka”. Jezus jest kapłanem nie z tytułu pochodzenia z rodu Aarona (nie był Lewitą), lecz „mocą niezniszczalnego życia” i Bożej przysięgi. Dlatego Jego kapłaństwo jest nieprzemijające – skoro „trwa na wieki”, może zbawiać zupełnie.",
+          "label": "kapłan „na wzór Melchizedeka”",
+          "content": "Hbr 7 pokazuje wyższość kapłaństwa Chrystusa, sięgając do Ps 110,4: „Ty jesteś kapłanem na wieki na wzór Melchizedeka”. Melchizedek, „król Szalemu” i „kapłan Boga Najwyższego”, pobłogosławił Abrahama (Rdz 14,18-20; Hbr 7,1-3). Jezus pochodził z plemienia Judy, a nie z rodu Aarona (Hbr 7,14). Jest kapłanem nie z tytułu pochodzenia, lecz „na mocy niezniszczalnego życia” (Hbr 7,16) i Bożej przysięgi: „PAN przysiągł i nie będzie żałował” (Ps 110,4). A ponieważ „trwa na wieki, ma kapłaństwo nieprzemijające” (Hbr 7,24) – Jego służby nie przerwie śmierć. Podwójny sens ma też zwrot z Hbr 7,25 (gr. *eis to panteles*): „na zawsze” i zarazem „całkowicie”.",
           "questions": [
             {
-              "id": "q22",
-              "text": "Co znaczy dla twojego bezpieczeństwa, że Jezus jest Arcykapłanem „na wieki”, którego służba nigdy się nie skończy?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u10",
-          "passage": [
-            {
-              "osis": "1John.2.1",
-              "ref": "1 J 2,1"
+              "id": "q16",
+              "text": "Kapłani się zmieniali, a twój Arcykapłan jest ten sam „na wieki”. Co to zmienia w tym, jak myślisz o swojej przyszłości z Bogiem?"
             }
           ],
-          "comment": "Gdy upadniemy, „mamy Orędownika przed Ojcem – sprawiedliwego Jezusa Chrystusa”. Mamy Obrońcę, nie oskarżyciela.",
-          "questions": [
+          "original": [
             {
-              "id": "q10",
-              "text": "Kto według tego tekstu jest po twojej stronie, gdy zgrzeszysz – i jak to wpływa na poczucie winy?"
+              "lang": "grc",
+              "text": "εἰς τὸ παντελές",
+              "translit": "eis to panteles"
             }
           ]
         },
@@ -303,15 +343,11 @@
               "ref": "Hbr 8,1-2"
             }
           ],
-          "comment": "Jezus „zasiadł po prawej stronie tronu Majestatu w niebiosach” i pełni służbę w „prawdziwym przybytku, zbudowanym przez Pana”. Niebiańska świątynia to nie metafora – to realne miejsce Jego służby dla nas.",
+          "comment": "Autor sam wskazuje, co w jego wywodzie jest najważniejsze. Mamy arcykapłana, który „zasiadł po prawej stronie tronu Majestatu w niebiosach”. W Izraelu tron i ołtarz były rozdzielone. Król z rodu Dawida nie był kapłanem, a kapłan z rodu Aarona nie zasiadał na tronie. Jezus łączy jedno i drugie. Zasiada na tronie i służy. Jego miejscem służby jest „prawdziwy przybytek zbudowany przez Pana, a nie przez człowieka”. Niebiańska świątynia nie jest więc tylko przenośnią. Biblia nie opisuje, jak wygląda, ale mówi wyraźnie, że Jezus naprawdę tam działa – dla nas i teraz.",
           "questions": [
             {
-              "id": "q11",
-              "text": "Co znaczy dla ciebie, że Jezus pełni teraz konkretną służbę dla ciebie w niebie?"
-            },
-            {
-              "id": "q23",
-              "text": "Skoro Jezus rozumie nas, zawsze żyje i nigdy nie odrzuca przychodzących, czego brakowałoby Mu, by potrzebny był dodatkowy pośrednik?"
+              "id": "q17",
+              "text": "Jak zmienia twój zwykły dzień myśl, że Jezus nie tylko kiedyś umarł za ciebie, ale też teraz pełni dla ciebie służbę w niebie?"
             }
           ]
         }
@@ -319,26 +355,8 @@
     },
     {
       "id": "s4",
-      "heading": "Świątynia połączona z przymierzem",
+      "heading": "Prawo i miłosierdzie w sercu świątyni",
       "items": [
-        {
-          "type": "passage",
-          "level": "base",
-          "id": "u12",
-          "passage": [
-            {
-              "osis": "Exod.25.16",
-              "ref": "Wj 25,16"
-            }
-          ],
-          "comment": "W sercu świątyni, w arce, złożono „Świadectwo” – tablice Dekalogu. Prawo Boże jest w samym centrum przybytku: to fundament przymierza.",
-          "questions": [
-            {
-              "id": "q12",
-              "text": "Co znaczy, że prawo Boże znajduje się w samym sercu świątyni?"
-            }
-          ]
-        },
         {
           "type": "passage",
           "level": "base",
@@ -349,10 +367,10 @@
               "ref": "Wj 25,17-22"
             }
           ],
-          "comment": "Nad prawem, na arce, leży „przebłagalnia” (wieko pojednania), gdzie Bóg się spotyka z ludem. Nad prawem jest łaska – sprawiedliwość i miłosierdzie spotykają się dokładnie tam, gdzie Bóg mówi do człowieka.",
+          "comment": "Arka była sercem przybytku i obrazem Bożego tronu. Wewnątrz leżało „Świadectwo” – tablice z dziesięcioma słowami przymierza (w. 21; studium 16). Na arce spoczywała złota płyta, przebłagalnia, a na jej krawędziach dwa cheruby. Cheruby, które w Edenie strzegły drogi do drzewa życia (Rdz 3,24), tu okrywają skrzydłami miejsce, w którym Bóg obiecuje: „Tam będę się z tobą spotykał”. Prawo nie zostaje odsunięte – leży w samym środku. Ale spotkanie z Bogiem odbywa się nad przebłagalnią, którą raz w roku kropiono krwią ofiary (Kpł 16,14; o tym – niżej). Sprawiedliwość i miłosierdzie nie mieszkają w dwóch różnych miejscach, lecz w jednym (por. Ps 85,11).",
           "questions": [
             {
-              "id": "q13",
+              "id": "q18",
               "text": "Co mówi o Bogu obraz: prawo wewnątrz arki, a nad nim miejsce przebłagania i spotkania?"
             }
           ]
@@ -362,19 +380,24 @@
           "level": "advanced",
           "id": "n1",
           "noteType": "term",
-          "label": "„przebłagalnia” (kappōret / hilastērion)",
-          "content": "Hebrajskie *kappōret* (wieko arki) wiąże się z rdzeniem „przykryć, dokonać przebłagania”; Septuaginta i Nowy Testament używają *hilastērion* (Rz 3,25 odnosi je do Chrystusa). Miejsce, gdzie krew zakrywała prawo, staje się obrazem Chrystusa, w którym sprawiedliwość i miłosierdzie się spotykają.",
+          "label": "„przebłagalnia” (hebr. kapporet, gr. hilasterion)",
+          "content": "Hebr. *kapporet* – złota płyta na arce – wiąże się z czasownikiem *kipper*, „dokonać przebłagania” (Kpł 16,16.30). Co to znaczy, podpowiada sam tekst: „dokona się przebłaganie za was, aby was oczyścić z wszelkich waszych grzechów” (Kpł 16,30). Przebłaganie nie polega więc na tym, że człowiek zjednuje sobie zagniewanego Boga – to Bóg usuwa to, co oddziela od Niego człowieka (studium 4). Grecki przekład Starego Testamentu oddaje *kapporet* słowem *hilasterion*; tak nazywa przebłagalnię Hbr 9,5, a Paweł w Rz 3,25 odnosi to słowo do Chrystusa. Nad przebłagalnią Bóg ukazywał się „w obłoku” (Kpł 16,2), a krew, którą ją kropiono (Kpł 16,14-15), mówiła o Jego miłosierdziu wobec człowieka, który złamał przymierze. Dlatego przebłagalnia jest obrazem Chrystusa. W Nim sprawiedliwość i miłosierdzie się spotykają.",
           "original": [
             {
               "lang": "hbo",
               "text": "כַּפֹּרֶת",
-              "translit": "kappōret"
+              "translit": "kapporet"
+            },
+            {
+              "lang": "grc",
+              "text": "ἱλαστήριον",
+              "translit": "hilasterion"
             }
           ],
           "questions": [
             {
-              "id": "q24",
-              "text": "Jak obraz „przykrycia prawa krwią” pomaga zrozumieć, czym jest przebłaganie w Chrystusie?"
+              "id": "q19",
+              "text": "Co mówi ci obraz krwi na przebłagalni – między słowami przymierza, których człowiek nie dotrzymał, a Bogiem, który mimo to chce się z nim spotkać?"
             }
           ]
         },
@@ -388,11 +411,11 @@
               "ref": "Hbr 9,11-15"
             }
           ],
-          "comment": "Jezus jako Arcykapłan wszedł z własną krwią i stał się „pośrednikiem nowego przymierza”. Świątynia i przymierze to jedno: Pośrednik gwarantuje, że prawo i łaska nie są sobie przeciwne.",
+          "comment": "W ziemskim przybytku kapłan składał w ofierze zwierzę. Chrystus jest i kapłanem, i ofiarą: „siebie samego jako niewinnego ofiarował Bogu” i „przez własną krew” wszedł do świątyni. Co osiąga Jego krew? „Oczyści nasze sumienie z martwych uczynków, abyśmy służyli Bogu żyjącemu”. Celem nie jest samo czyste konto, lecz wolne sumienie i życie z żywym Bogiem. Dlatego Jezus jest „pośrednikiem Nowego Przymierza”, w którym Bóg obiecuje wypisać swoje prawa „na ich sercach” (Hbr 8,10; studium 15).",
           "questions": [
             {
-              "id": "q14",
-              "text": "Jak Jezus łączy w sobie i prawo (sprawiedliwość), i łaskę (przebaczenie)?"
+              "id": "q20",
+              "text": "Co według w. 14 jest celem oczyszczenia – i co to mówi o tym, czego Bóg najbardziej pragnie dla ciebie?"
             }
           ]
         },
@@ -406,10 +429,10 @@
               "ref": "Hbr 10,19-22"
             }
           ],
-          "comment": "Dzięki krwi Jezusa mamy „otwarte wejście do świątyni” i możemy „podejść (...) ze szczerym sercem, z pełną wiarą”. Zasłona, która dawniej zagradzała, została otwarta.",
+          "comment": "Dzięki krwi Jezusa mamy „otwarte wejście do świątyni” – „drogę nową i żywą przez zasłonę”. W przybytku do Miejsca Najświętszego wchodził tylko arcykapłan, raz w roku i „nie bez krwi” (Hbr 9,7). Teraz zaproszenie dostaje każdy: „Podejdźmy więc ze szczerym sercem, z pełną wiarą”. Nie z doskonałym życiorysem, lecz ze szczerym sercem.",
           "questions": [
             {
-              "id": "q15",
+              "id": "q21",
               "text": "Co zmienia w twojej relacji z Bogiem prawda, że dostęp do Niego jest już otwarty i pewny?"
             }
           ]
@@ -420,11 +443,11 @@
           "id": "n8",
           "noteType": "background",
           "label": "rozdarta zasłona",
-          "content": "W chwili śmierci Jezusa zasłona świątyni „rozdarła się na dwoje, z góry na dół” (Mt 27,51). W przybytku zasłona oddzielała miejsce święte od najświętszego i strzegła dystansu. Jej rozdarcie – i to właśnie w momencie ofiary Chrystusa – obrazuje, że przez Jego krew droga do Boga została otwarta; to ta sama prawda, którą głosi Hbr 10,19-20 o „nowej i żywej drodze przez zasłonę”.",
+          "content": "W chwili śmierci Jezusa „zasłona w świątyni rozdarła się na dwie części, od góry aż do dołu” (Mt 27,51). Zasłona z wyhaftowanymi cherubami oddzielała Miejsce Święte od Najświętszego (Wj 26,31-33) i przypominała, że do Boga nie wchodzi się na własną rękę. Rozdarła się w chwili ofiary – i to „od góry”, jakby ręką samego Boga. Hbr 10,20 mówi o tej samej prawdzie. Jezus otworzył nam „drogę nową i żywą przez zasłonę, to jest przez swoje ciało”.",
           "questions": [
             {
-              "id": "q25",
-              "text": "Co znaczy dla twojej modlitwy, że zasłona oddzielająca od Boga została rozdarta „z góry” – z Bożej inicjatywy?"
+              "id": "q22",
+              "text": "Co znaczy dla twojej modlitwy, że zasłona oddzielająca od Boga rozdarła się „od góry” – z Bożej inicjatywy?"
             }
           ]
         }
@@ -432,23 +455,23 @@
     },
     {
       "id": "s5",
-      "heading": "Faza sądu: dobra nowina (callback do „Godziny sądu”)",
+      "heading": "Dzień Pojednania – sąd, który jest dobrą nowiną",
       "items": [
         {
           "type": "passage",
           "level": "base",
-          "id": "u16",
+          "id": "u22",
           "passage": [
             {
-              "osis": "Dan.7.9-10",
-              "ref": "Dn 7,9-10"
+              "osis": "Lev.16.29-31",
+              "ref": "Kpł 16,29-31"
             }
           ],
-          "comment": "Daniel widzi tron, otwarte księgi i zasiadający sąd. W kontekście świątyni to nie scena grozy – to moment, w którym sprawa ludu Bożego zostaje rozstrzygnięta. (Nawiązanie do studium „Godzina sądu”.)",
+          "comment": "Służba w przybytku miała dwie części. Przez cały rok trwała służba codzienna. Grzesznik przynosił ofiarę i odchodził z przebaczeniem. A raz w roku, w Dniu Pojednania (w Biblii Ekumenicznej: Dzień Przebłagania, Kpł 23,27; po hebrajsku Jom Kipur – Żydzi obchodzą go do dziś), arcykapłan wchodził do Miejsca Najświętszego. Tego dnia oczyszczał cały przybytek i zamykał sprawę grzechów minionego roku: „aby was oczyścić z wszelkich waszych grzechów i będziecie oczyszczeni przed PANEM”. Ten „uroczysty szabat” lud spędzał bez pracy i w poście – tak rozumiano słowa „upokorzycie się” (por. Iz 58,3). Jedno i drugie mówiło: nie polegam na sobie, lecz na Bogu. Był to zarazem dzień sądu. Okazywało się, kto naprawdę należy do Bożego ludu (Kpł 23,29). Dla ufających Bogu nie był to jednak dzień strachu, lecz ulgi. Nic już nie oddzielało ich od Niego. Obie części są obrazem służby Jezusa. Od wniebowstąpienia wstawia się za nami (Hbr 7,25) – jak w służbie codziennej. A przed Jego powrotem przychodzi czas sądu, który odpowiada Dniowi Pojednania – o nim mówi następny tekst (studia 23 i 25).",
           "questions": [
             {
-              "id": "q16",
-              "text": "Czy sąd musi budzić lęk, jeśli twoim Sędzią jest zarazem twój Obrońca?"
+              "id": "q23",
+              "text": "Dlaczego dzień, w którym Bóg obiecuje: „będziecie oczyszczeni przed PANEM”, może być dla ufającego Mu człowieka dniem ulgi, a nie lęku?"
             }
           ]
         },
@@ -458,14 +481,18 @@
           "id": "u17",
           "passage": [
             {
+              "osis": "Dan.7.9-10",
+              "ref": "Dn 7,9-10"
+            },
+            {
               "osis": "Dan.7.13-14",
               "ref": "Dn 7,13-14"
             }
           ],
-          "comment": "„Syn Człowieczy” przychodzi przed Przedwiecznego i otrzymuje królestwo. W scenie sądu centralną postacią jest Jezus – Ten, który nas reprezentuje.",
+          "comment": "To, co Dzień Pojednania pokazywał co roku w obrazie, Daniel widzi w niebie: „Sąd zasiadł i otwarto księgi”. Sąd odbywa się na oczach „tysiąca tysięcy” – Bóg nie rozstrzyga za zamkniętymi drzwiami (studium 25). Wtedy ktoś „podobny do Syna Człowieczego” przybywa na obłokach – nie na ziemię, lecz do Przedwiecznego – i otrzymuje królestwo. Tytułem „Syn Człowieczy” Jezus nazywał samego siebie (Mk 14,62). W centrum sceny nie stoi oskarżyciel (o nim – studium 10), lecz Ten, który nas reprezentuje. A Przedwieczny nie jest przeciw nam. Na końcu „oddano sąd świętym Najwyższego” (w. 22) – sprawa zostaje rozstrzygnięta na ich korzyść. Więcej o tym sądzie – studia 24 i 25.",
           "questions": [
             {
-              "id": "q17",
+              "id": "q24",
               "text": "Kto stoi w centrum sceny sądu i co to oznacza dla kogoś, kto Mu zaufał?"
             }
           ]
@@ -480,11 +507,11 @@
               "ref": "Hbr 9,24"
             }
           ],
-          "comment": "Chrystus wszedł „przed oblicze Boga za nami”. W fazie sądu Jezus nie jest oskarżycielem – stoi tam jako nasz przedstawiciel.",
+          "comment": "Chrystus wszedł „do samego nieba, aby teraz wstawiać się za nami przed obliczem Boga”. Ziemski arcykapłan stawał przed Bogiem w przybytku, który był tylko „odbiciem tej prawdziwej” świątyni. Jezus staje przed samym Ojcem – „teraz”, w czasie, w którym żyjemy, i aż do końca, także wtedy, gdy zasiada sąd.",
           "questions": [
             {
-              "id": "q18",
-              "text": "Co znaczy, że Jezus stoi przed Bogiem „za nami”, właśnie w czasie sądu?"
+              "id": "q25",
+              "text": "Co znaczy dla ciebie, że Jezus właśnie „teraz” staje przed obliczem Boga w twojej sprawie – przed Ojcem, który sam cię kocha?"
             }
           ]
         },
@@ -493,8 +520,8 @@
           "level": "advanced",
           "id": "n9",
           "noteType": "worship",
-          "label": "Dzień Pojednania (Kpł 16)",
-          "content": "Raz w roku arcykapłan wchodził do miejsca najświętszego, by dokonać ostatecznego oczyszczenia przybytku „z nieczystości i przestępstw” ludu (Kpł 16). To dzień oczyszczenia i zarazem sądu: Bóg oceniał, kto naprawdę polega na Jego łasce. Dwie fazy ziemskiej służby – codzienna i ta z Dnia Pojednania – odpowiadają dwóm aspektom służby Chrystusa: nieustannemu wstawiennictwu oraz dziełu sądu/oczyszczenia (por. Hbr 9,23). Dla ufających Jezusowi to nie groźba, lecz ostateczne potwierdzenie, że ich grzechy zostały usunięte.",
+          "label": "dwie części służby: codzienna i Dzień Pojednania",
+          "content": "Codziennie składano ofiary. Grzesznik odchodził z przebaczeniem, a krew ofiary i posługa kapłana przenosiły jego grzech do przybytku (Kpł 4,6-7; 10,17). Raz w roku, w Dniu Pojednania (hebr. *jom hakkippurim*), arcykapłan oczyszczał sam przybytek – dokonywał przebłagania „nad Miejscem Najświętszym za nieczystość Izraelitów, za ich przestępstwa oraz za ich wszystkie grzechy” (Kpł 16,16). Tak Bóg ostatecznie usuwał grzech ze swojego mieszkania. Zło nie pochodzi od Niego i nie zostaje przy Nim (więcej – studium 25). Biblia widzi w tym obraz służby Chrystusa. Przy wniebowstąpieniu Jezus „jako poprzednik wszedł dla nas” (Hbr 6,20) „do samego nieba” (Hbr 9,24) i rozpoczął służbę w całej niebiańskiej świątyni – podobnie jak przy poświęceniu przybytku namaszczono go w całości, ze wszystkimi sprzętami (Lb 7,1). Odtąd wstawia się za nami i zbawia tych, którzy przez Niego przychodzą do Boga (Hbr 7,25) – to odpowiada służbie codziennej. Przed Jego powrotem nadchodzi czas sądu, o którym mówi Daniel (Dn 7,9-10), czas, gdy „świątynia odzyska swoje prawa” (Dn 8,14; studia 23 i 25) – to odpowiada Dniowi Pojednania. Dla ufających Jezusowi to nie groźba, lecz ostateczne potwierdzenie, że ich grzechy zostały usunięte – i że Bóg, przebaczając, był sprawiedliwy (Rz 3,26).",
           "original": [
             {
               "lang": "hbo",
@@ -505,7 +532,56 @@
           "questions": [
             {
               "id": "q26",
-              "text": "Skoro Dzień Pojednania kończył sprawę grzechu na korzyść ludu Bożego, dlaczego faza sądu może być dla ciebie dobrą nowiną?"
+              "text": "Dlaczego to ważne, że na końcu nie tylko my zostaniemy oczyszczeni, ale też wszyscy zobaczą, że Bóg był sprawiedliwy i dobry?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "heading": "Cel: Bóg z ludźmi",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u21",
+          "passage": [
+            {
+              "osis": "Rev.21.3",
+              "ref": "Ap 21,3"
+            },
+            {
+              "osis": "Rev.21.22",
+              "ref": "Ap 21,22"
+            }
+          ],
+          "comment": "Historia świątyni kończy się zaskakująco. Głos od tronu mówi: „Oto miejsce przebywania Boga z ludźmi, i będzie mieszkał z nimi”. A Jan dodaje: „świątyni w nim nie zobaczyłem, bo jego świątynią jest Pan, Bóg Wszechmogący i Baranek”. Przybytek, ofiary i kapłaństwo były drogą, nie celem. Celem od początku było to, o co Bóg prosił na pustyni: „abym zamieszkał wśród nich” (Wj 25,8). Gdy grzech zostanie usunięty, nic już nie stanie między Bogiem a człowiekiem.",
+          "questions": [
+            {
+              "id": "q27",
+              "text": "Jak cel całej historii – Bóg mieszkający z ludźmi – zmienia twoje dzisiejsze życie z Nim?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n10",
+          "noteType": "background",
+          "label": "namiot i sześcian – nowe Jeruzalem jako Miejsce Najświętsze",
+          "content": "Słowo, które BE oddaje w Ap 21,3 jako „miejsce przebywania”, to gr. *skene* – „namiot”. Tym samym wyrazem grecki przekład Starego Testamentu nazywa przybytek, a pokrewnym czasownikiem Jan opisuje Słowo, które „zamieszkało wśród nas” (J 1,14; studium 2). Miasto ma też kształt sześcianu: „Jego długość, szerokość i wysokość są równe” (Ap 21,16). Tak samo zbudowane było Miejsce Najświętsze w świątyni Salomona: „dwadzieścia łokci długości, dwadzieścia szerokości i dwadzieścia wysokości” (1 Krl 6,20). Tam, dokąd raz w roku wchodził jeden człowiek, zamieszka cały lud Boży: „będą oglądali Jego oblicze” (Ap 22,4).",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "σκηνή",
+              "translit": "skene"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q28",
+              "text": "Co mówi ci o Bogu to, że całe miasto zbawionych będzie jak Miejsce Najświętsze – miejsce, do którego dawniej mógł wejść tylko jeden człowiek?"
             }
           ]
         }
@@ -513,13 +589,14 @@
     }
   ],
   "application": {
-    "text": "Świątynia to Boży obraz całej drogi zbawienia. Ofiary wskazywały na Jezusa-Baranka, który umarł na moim miejscu. Dziś ten sam Jezus jest moim Arcykapłanem w niebie – nieustannie wstawia się za mną i daje mi pewny, otwarty dostęp do Boga. W sercu świątyni prawo (sprawiedliwość) spotyka się z łaską (przebaczenie), a łączy je jeden Pośrednik. Nawet sąd nie musi przerażać: mój Sędzia jest moim Obrońcą. Nie potrzebuję nikogo więcej między sobą a Bogiem – mam Jezusa, i to wystarcza.",
-    "challenge": "W tym tygodniu przy każdej modlitwie świadomie zwracaj się do Boga „przez Jezusa, mojego Arcykapłana”. Raz wprost wyznaj Mu konkretny grzech i przyjmij, że masz Rzecznika, nie oskarżyciela (1 J 2,1) – i zapisz, jak to zmienia twoje poczucie dostępu do Boga."
+    "text": "Świątynia opowiada jedną historię: Bóg chce mieszkać z ludźmi. Ofiary wskazywały na Jezusa – Baranka, którego dał sam Bóg i który umarł zamiast mnie. Dziś ten sam Jezus jest moim Arcykapłanem w niebie. Nosi moje imię na sercu, wstawia się za mną i otwiera mi drogę do Ojca, który sam mnie kocha. W sercu świątyni prawo i miłosierdzie są w jednym miejscu – tam, gdzie Bóg spotyka się z człowiekiem. Nawet sąd nie musi przerażać. Bóg rozstrzyga sprawę na korzyść tych, którzy Mu ufają. Nie potrzebuję nikogo więcej między sobą a Bogiem – mam Jezusa i to wystarcza.",
+    "challenge": "Przy każdej modlitwie świadomie zwracaj się do Boga „przez Jezusa, mojego Arcykapłana”. Wyznaj Mu wprost konkretny grzech i przyjmij, że masz „Orędownika przed Ojcem” (1 J 2,1), a nie oskarżyciela. Zapisz potem, co to zmienia w twojej modlitwie."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Założenia przyjęte przy braku danych: `category = basic_systematic`, `seriesId = zycie-w-przymierzu`, `order = 18` (Blok III wg briefu). Do sprawdzenia przez recenzenta: poprawność kodów OSIS (zwł. `Lev`, `1Pet`, `1John`, `Dan`, `Heb`, `1Tim`); brzmienie odniesień w przyjętym przekładzie PL. Formy oryginalne (advanced) do weryfikacji: `כַּפֹּרֶת` / *kappōret*, `ἱλαστήριον` / *hilastērion*, `εἷς μεσίτης` / *heis mesitēs*; potwierdzić zapis i transliterację u recenzenta. Add-on III/4-D1 („Jeden Pośrednik Maryja, święci, pośrednictwo\") umieszczony jako nota advanced n3; ton: krytyka nauczania/praktyki, nie ludzi (sola scriptura), zgodnie z briefem. Callback do studium „Godzina sądu\" (faza sądu) ujęty w Sekcji 5 (Dn 7) recenzent niech potwierdzi zgodność z numeracją/treścią tamtego studium. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Daty proroctw, sąd przed powrotem Jezusa i oczyszczenie świątyni z Dn 8,14 – w studiach 23–25. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

@@ -5,10 +5,10 @@
   "category": "basic_systematic",
   "seriesId": "zycie-w-przymierzu",
   "order": 16,
-  "summary": "Biblia rozróżnia prawo moralne (Dekalog – trwałe, bo wyraża charakter Boga) i prawo ceremonialne Mojżesza (zapowiadało Chrystusa i w Nim się wypełniło). Przestrzeganie przykazań to nie legalizm, lecz posłuszeństwo z miłości i w mocy Ducha – relacja przed regułami.",
+  "summary": "Po co Bóg daje przykazania? „Dla twojego dobra” – jak ojciec, który kocha i pokazuje drogę. Jezus nie przyszedł znieść Prawa, lecz je dopełnić. Biblia odróżnia dziesięć słów, wypisanych palcem Boga, od przepisów, które zapowiadały Chrystusa – ofiar, kapłaństwa i obrzędów – i w Nim się wypełniły. Przykazań nie zachowujemy po to, by zasłużyć na miłość. Posłuszeństwo jest owocem więzi z Jezusem i dziełem Ducha w nas. Poziom Więcej: trudne teksty Pawła (Ga 3, Kol 2, Ef 2). Poziom Ekspert: słowa greckie i hebrajskie oraz Rz 10,4.",
   "minutes": {
-    "base": 45,
-    "extended": 65
+    "base": 50,
+    "extended": 78
   },
   "tags": [
     "prawo",
@@ -16,11 +16,79 @@
     "prawo ceremonialne",
     "łaska",
     "posłuszeństwo",
+    "miłość",
     "Duch Święty"
   ],
   "sections": [
     {
       "id": "s1",
+      "heading": "Po co Bóg daje przykazania?",
+      "items": [
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u21",
+          "passage": [
+            {
+              "osis": "Deut.10.12-13",
+              "ref": "Pwt 10,12-13"
+            }
+          ],
+          "comment": "Mojżesz streszcza wszystko, czego Bóg chce od swojego ludu. Nie zaczyna od listy przepisów, lecz od Boga samego: lęk przed Nim (czyli głęboki szacunek), chodzenie Jego drogami, miłość i służba „całym swym sercem”. Przykazania pojawiają się na końcu tego zdania – i z wyjaśnieniem, po co są: „dla twojego dobra”. To odpowiedź na najstarsze podejrzenie – że Bóg czegoś zakazuje, bo czegoś nam żałuje (Rdz 3,4-5; studium 15). Bóg nie potrzebuje naszego posłuszeństwa, by być Bogiem. Daje przykazania, bo kocha i wie, co nas buduje, a co niszczy. Tak mówi ojciec, nie kontroler.",
+          "questions": [
+            {
+              "id": "q1",
+              "text": "Co zmienia w twoim podejściu do przykazań to, że Bóg daje je „dla twojego dobra”?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n5",
+          "noteType": "term",
+          "label": "„Prawo” to hebr. tora („pouczenie”)",
+          "content": "Najczęstsze słowo Starego Testamentu oznaczające „prawo” to hebr. *tora* – „pouczenie, wskazanie drogi”, a nie tylko suchy przepis. Bóg mówi o kamiennych tablicach: „Prawo i przykazanie, które napisałem, żeby ich pouczyć” (Wj 24,12) – „Prawo” i „pouczyć” pochodzą tu po hebrajsku z jednego rdzenia. Tak uczy rodzic, który pokazuje dziecku drogę. W Nowym Testamencie słowu *tora* odpowiada gr. *nomos*. Słowo jest pojemne, dlatego „Prawo” w Biblii znaczy różne rzeczy: czasem pięć ksiąg Mojżesza, czasem cały Stary Testament, czasem Dekalog, czasem zasadę. Za każdym razem trzeba więc zapytać, o jakie prawo chodzi w danym miejscu – to klucz do całej tej lekcji.",
+          "original": [
+            {
+              "lang": "hbo",
+              "text": "תּוֹרָה",
+              "translit": "tora"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q2",
+              "text": "Co zmienia się w twoim czytaniu Biblii, gdy słowo „prawo” słyszysz jako „pouczenie”, a nie „paragraf”?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u3",
+          "passage": [
+            {
+              "osis": "Rom.7.7",
+              "ref": "Rz 7,7"
+            },
+            {
+              "osis": "Rom.7.12",
+              "ref": "Rz 7,12"
+            }
+          ],
+          "comment": "Paweł pisze, że bez Prawa nie poznałby grzechu, i podaje przykład: „Nie będziesz pożądał”. To przykazanie sięga głębiej niż czyn – do pragnień serca. Prawo działa jak lustro (Jk 1,23-25). Pokazuje, że problem nie leży tylko w tym, co robię, ale też w sercu, które odwróciło się od Boga i szuka szczęścia gdzie indziej. Lustro nie umyje twarzy, ale też nie jest winne brudu: „Prawo jest święte i przykazanie jest święte i sprawiedliwe, i dobre”. Dlatego potrzebujemy nie zniesienia prawa, ale przemiany serca – a tę daje tylko Bóg.",
+          "questions": [
+            {
+              "id": "q3",
+              "text": "Co prawo pokazuje ci jak lustro – i dlaczego samo lustro nie może cię oczyścić?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
       "heading": "Czy chrześcijanin ma jeszcze przykazania?",
       "items": [
         {
@@ -33,10 +101,10 @@
               "ref": "Mt 5,17-18"
             }
           ],
-          "comment": "Jezus mówi wprost, że nie przyszedł unieważnić Prawa, lecz dopełnić. „Wypełnić” nie znaczy „skasować” – znaczy „nadać pełny sens”.",
+          "comment": "Jezus mówi wprost: „Nie przyszedłem unieważnić, ale dopełnić”. „Dopełnić” nie znaczy „skasować” – znaczy doprowadzić do pełni. Zaraz potem Jezus pokazuje, jak to robi. Sięga od czynu do serca. Nie wystarczy nikogo nie zabić – gniew i pogarda wobec brata też go ranią (Mt 5,21-22). Jezus nie zmniejsza wymagań prawa, lecz odsłania jego głębię: miłość, która nie krzywdzi drugiego nawet w myślach.",
           "questions": [
             {
-              "id": "q1",
+              "id": "q4",
               "text": "Co Jezus tu wyklucza, a co potwierdza w sprawie Prawa?"
             }
           ]
@@ -46,19 +114,19 @@
           "level": "advanced",
           "id": "n1",
           "noteType": "term",
-          "label": "„wypełnić” (plēroō)",
-          "content": "W Mt 5,17 Jezus używa *plēroō* – „napełnić, dopełnić, doprowadzić do pełni”. To nie to samo co „znieść” (gr. *katalyō*, którego Jezus wprost się wypiera). Czasownik wskazuje na nadanie Prawu pełnego sensu, nie na jego usunięcie.",
+          "label": "„dopełnić” (pleroo)",
+          "content": "W Mt 5,17 Jezus przeciwstawia dwa czasowniki. Gr. *katalyo* znaczy „rozwiązać, obalić, unieważnić” – tym samym słowem mówi się o zburzeniu świątyni (Mt 26,61). Ten czasownik Jezus wprost odrzuca. Gr. *pleroo* znaczy „napełnić, dopełnić, doprowadzić do pełni” – wskazuje na nadanie Prawu pełnego sensu, nie na jego usunięcie. W następnym zdaniu Jezus mówi o jocie – to grecki odpowiednik hebrajskiego jod, najmniejszej litery alfabetu – i o „kresce”, drobnym zakończeniu, które odróżnia jedną literę od drugiej. Nawet one nie przeminą, „dopóki niebo i ziemia będą istnieć”. Słowa „aż wszystko się wypełni” to po grecku inny czasownik niż „dopełnić” z w. 17: dosłownie „aż wszystko się stanie” – aż Bóg doprowadzi do końca wszystko, co zapowiedział.",
           "original": [
             {
               "lang": "grc",
               "text": "πληρῶσαι",
-              "translit": "plērōsai"
+              "translit": "plerosai"
             }
           ],
           "questions": [
             {
-              "id": "q21",
-              "text": "Jak rozróżnienie *plēroō* (dopełnić) i *katalyō* (znieść) porządkuje spór o trwałość prawa?"
+              "id": "q5",
+              "text": "Co mówi ci o zamiarze Jezusa to, że wybrał słowo „dopełnić”, a odrzucił „unieważnić”?"
             }
           ]
         },
@@ -72,58 +140,97 @@
               "ref": "Rz 3,31"
             }
           ],
-          "comment": "Paweł, apostoł łaski, pyta: czy wiara unieważnia Prawo? I odpowiada: przeciwnie – utwierdza je. Łaska nie znosi prawa, lecz przywraca mu właściwe miejsce.",
+          "comment": "Paweł, apostoł łaski, pyta: czy wiara unieważnia Prawo? I odpowiada: przeciwnie – „Prawo jeszcze utwierdzamy”. Łaska nie znosi prawa, lecz przywraca mu właściwe miejsce. Prawo nie jest drogą, by zasłużyć na Boże przyjęcie. Jest opisem życia tych, których Bóg już przyjął.",
           "questions": [
             {
-              "id": "q2",
-              "text": "Jak to możliwe, że wiara „utwierdza” prawo, zamiast je znosić?"
-            }
-          ]
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u3",
-          "passage": [
-            {
-              "osis": "Rom.7.12",
-              "ref": "Rz 7,12"
-            }
-          ],
-          "comment": "Prawo jest „święte i sprawiedliwe, i dobre”. Problemem nigdy nie było prawo, lecz nasze serce – dlatego potrzebujemy nie zniesienia prawa, ale przemiany serca.",
-          "questions": [
-            {
-              "id": "q3",
-              "text": "Jeśli prawo jest dobre, gdzie naprawdę leży problem grzechu?"
+              "id": "q6",
+              "text": "Jak to możliwe, że wiara nie znosi prawa, lecz je utwierdza?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n5",
+          "id": "n12",
           "noteType": "term",
-          "label": "„Prawo” to hebr. tora („pouczenie”)",
-          "content": "Najczęstsze starotestamentowe słowo na „prawo” to *tora* – „kierunek, pouczenie, wskazanie”, nie tylko suchy „przepis”. W Nowym Testamencie oddaje je gr. *nomos*. Dlatego „prawo” w Biblii bywa szerokim określeniem całej objawionej woli Boga, a nie jedynie listą zakazów – co tłumaczy, czemu Paweł mówi, że wiara prawo „utwierdza”, a nie znosi.",
+          "label": "„końcem Prawa jest Chrystus” (telos)",
+          "content": "Rz 10,4 bywa czytany jako dowód, że Chrystus zakończył epokę prawa. Greckie *telos* znaczy jednak nie tylko „koniec”, ale też „cel, kres, ku któremu coś zmierza”. BE sama oddaje to słowo jako „cel” w innych miejscach: „Celem tego nakazu jest miłość” (1 Tm 1,5), „cel waszej wiary – zbawienie dusz” (1 P 1,9). W Rz 10,4 *telos* stoi na początku zdania, w pozycji akcentowanej, a sam Paweł nazywa Prawo „świętym” (Rz 7,12). Chrystus jest więc celem, do którego prowadziło prawo, i kresem prawa jako drogi do usprawiedliwienia – „dla usprawiedliwienia każdego, kto wierzy”. Odczytanie „koniec epoki prawa” zaczęło przeważać dopiero po reformacji, zwłaszcza w XIX wieku; wcześniej często czytano tu „cel” i „dopełnienie”.",
           "original": [
             {
-              "lang": "hbo",
-              "text": "תּוֹרָה",
-              "translit": "tora"
+              "lang": "grc",
+              "text": "τέλος",
+              "translit": "telos"
             }
           ],
           "questions": [
             {
-              "id": "q22",
-              "text": "Jak zmienia się spór o „prawo”, gdy rozumiemy je jako „pouczenie”, a nie tylko „paragraf”?"
+              "id": "q7",
+              "text": "Co zmienia się w rozumieniu Rz 10,4, gdy *telos* czytamy jako „cel”, a nie tylko „koniec”?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "base",
+          "id": "u22",
+          "passage": [
+            {
+              "osis": "Rom.6.14-15",
+              "ref": "Rz 6,14-15"
+            }
+          ],
+          "comment": "Paweł pisze: „nie jesteście przecież pod panowaniem Prawa, lecz łaski”. Czy to znaczy, że przykazania już nas nie dotyczą? Sam od razu odpowiada: „Czy mielibyśmy grzeszyć (...)? To niemożliwe!” Żyć „pod panowaniem Prawa” to stać przed Bogiem tylko z własnym posłuszeństwem. Wtedy prawo może nas jedynie oskarżać. Pokazuje grzech, ale nie daje siły, by się zmienić. Pod panowaniem łaski żyje ten, kto należy do Jezusa. Przebaczenie i nowe życie pochodzą od Boga, dlatego grzech „nie będzie (...) panował”. Łaska nie unieważnia przykazań – uwalnia od potępienia i daje moc, by według nich żyć.",
+          "questions": [
+            {
+              "id": "q8",
+              "text": "Co znaczy dla ciebie, że nie jesteś „pod panowaniem Prawa, lecz łaski”?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u23",
+          "passage": [
+            {
+              "osis": "Gal.3.24-25",
+              "ref": "Ga 3,24-25"
+            }
+          ],
+          "comment": "Paweł sam stawia pytanie z tytułu tej lekcji: „Po co więc Prawo?” (Ga 3,19). Odpowiada obrazem: „Prawo stało się naszym wychowawcą ku Chrystusowi”. Pilnowało, ostrzegało i pokazywało, że sami nie damy rady – aż doprowadziło do Jezusa. „Odkąd jednak wiara nadeszła, już nie jesteśmy poddani wychowawcy”. Prawo nie jest już nadzorcą, który nas trzyma i oskarża. Wskazuje drogę, ale idziemy nią za Kimś, a nie za zbiorem reguł. Paweł zastrzega przy tym, że Prawo nie jest „przeciwko obietnicom Boga” (Ga 3,21).",
+          "questions": [
+            {
+              "id": "q9",
+              "text": "Co się zmienia, gdy prawo przestaje być nadzorcą, a ty idziesz za Jezusem?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "advanced",
+          "id": "n8",
+          "noteType": "term",
+          "label": "„wychowawca ku Chrystusowi” (paidagogos)",
+          "content": "W Ga 3,24 Paweł nazywa Prawo greckim słowem *paidagogos*. W świecie grecko-rzymskim nie był to nauczyciel, lecz niewolnik, któremu ojciec powierzał syna mniej więcej od szóstego czy siódmego roku życia aż do dorosłości. Odprowadzał go do szkoły, pilnował, chronił i karcił. Gdy syn dorastał, opiekun nie był mu już potrzebny – ale to, czego go nauczył, zostawało. Paweł ma tu na myśli Prawo w całości, z jego częścią obrzędową i moralną. Obrzędy, które zapowiadały Chrystusa, wypełniły się w Nim; przykazania moralne nie wygasły. Zmieniło się nasze położenie wobec prawa. Prawo już nas nie potępia, bo potępienie wziął na siebie Chrystus – „Żadne więc teraz potępienie nie zagraża tym, którzy są w Jezusie Chrystusie” (Rz 8,1).",
+          "original": [
+            {
+              "lang": "grc",
+              "text": "παιδαγωγός",
+              "translit": "paidagogos"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q10",
+              "text": "Czym różni się rola „wychowawcy”, który prowadzi do Chrystusa, od roli celu, którym jest sam Chrystus?"
             }
           ]
         }
       ]
     },
     {
-      "id": "s2",
-      "heading": "Dwa rodzaje prawa: moralne i ceremonialne",
+      "id": "s3",
+      "heading": "Dziesięć słów i księga Mojżesza",
       "items": [
         {
           "type": "passage",
@@ -135,11 +242,11 @@
               "ref": "Pwt 31,24-26"
             }
           ],
-          "comment": "Prawo spisane przez Mojżesza złożono OBOK arki. Dekalog natomiast Bóg napisał własnym palcem i umieszczono go WEWNĄTRZ arki – Biblia rozróżnia te dwa zbiory już w sposobie ich przechowywania.",
+          "comment": "Skoro z Prawa nie przemija ani jedna jota, dlaczego chrześcijanie nie składają ofiar? Odpowiedź zaczyna się od różnicy, którą widać już w Starym Testamencie. Mojżesz spisał „słowa tego Prawa w księdze” i kazał położyć ją „obok Arki Przymierza” – złoconej skrzyni, która stała w najświętszym miejscu przybytku, przenośnej świątyni Izraela. Tablice z dziesięcioma słowami spoczywały natomiast w samej arce: „W Arce nie było nic, oprócz dwóch kamiennych tablic” (1 Krl 8,9). Biblia nie używa nazw „prawo moralne” i „prawo obrzędowe”, ale sama wyróżnia Dekalog – napisany przez Boga i złożony w arce – spośród wszystkiego, co spisał Mojżesz. Księga także była słowem Boga i miała być „świadkiem”: przypominać ludowi przymierze, gdyby od Niego odszedł (Pwt 31,27-29). Znalazły się w niej prawa bardzo różne – także przepisy o ofiarach i kapłaństwie, o których za chwilę.",
           "questions": [
             {
-              "id": "q4",
-              "text": "Co może oznaczać różnica: prawo Mojżesza obok arki, a Dekalog w jej wnętrzu?"
+              "id": "q11",
+              "text": "Co może oznaczać różnica: księga Prawa obok arki, a dwie tablice w jej wnętrzu?"
             }
           ]
         },
@@ -148,8 +255,8 @@
           "level": "advanced",
           "id": "n2",
           "noteType": "background",
-          "label": "dwa zbiory praw i arka",
-          "content": "W Biblii Dekalog („dziesięć słów”) zostaje umieszczony wewnątrz arki (Wj 25,16; Pwt 10,5), a „księga Prawa” spisana przez Mojżesza – obok niej (Pwt 31,26). To rozróżnienie miejsca przechowywania bywa odczytywane jako wskazanie na różny status prawa moralnego i ceremonialnego."
+          "label": "„prawo Mojżesza” to nie jeden blok",
+          "content": "Poza dziesięcioma słowami Bóg dał Izraelowi wiele przepisów przez Mojżesza. Są wśród nich prawa, które zapowiadały Chrystusa – ofiary, kapłaństwo, doroczne święta – i te wypełniły się w Nim. Są prawa, które rozwijają Dekalog w codziennych sprawach, jak „będziesz miłował bliźniego jak siebie samego” (Kpł 19,18), cytowane potem przez Jezusa. Są też zasady starsze niż Izrael, jak rozróżnienie zwierząt czystych i nieczystych, które znał już Noe (Rdz 7,2; studium 19). Dlatego „prawo Mojżesza” nie jest jednym blokiem, który albo w całości trwa, albo w całości przeminął."
         },
         {
           "type": "passage",
@@ -161,11 +268,11 @@
               "ref": "Wj 31,18"
             }
           ],
-          "comment": "Dekalog spisany jest „palcem Bożym” na kamieniu. To podkreśla jego wyjątkowość i trwałość – pochodzi bezpośrednio od Boga.",
+          "comment": "Dekalog jest zapisany „palcem Bożym” na kamiennych tablicach. Tych słów Bóg nie przekazał przez pośrednika – sam je wypowiedział i sam zapisał. Kamień mówi o trwałości. Gdy lud złamał przymierze, a Mojżesz rozbił tablice, Bóg napisał na nowych „słowa, które były na pierwszych” (Pwt 10,2). Nie zmienił ani jednego – i nie odwrócił się od swojego ludu.",
           "questions": [
             {
-              "id": "q5",
-              "text": "Dlaczego materiał (kamień) i autor (sam Bóg) podkreślają trwałość Dekalogu?"
+              "id": "q12",
+              "text": "Co mówi ci to, że po złamaniu przymierza Bóg napisał na nowych tablicach te same słowa?"
             }
           ]
         },
@@ -175,8 +282,14 @@
           "id": "n6",
           "noteType": "term",
           "label": "„dziesięć słów” (Dekalog)",
-          "content": "„Dekalog” to po hebrajsku dosłownie „dziesięć słów” (por. Wj 34,28). To Boże dziesięć Słów było jedyną częścią Tory ogłoszoną wśród gromu i błyskawic z góry, a potem napisaną palcem samego Boga na dwóch kamiennych tablicach (Wj 31,18; Pwt 4,13; 10,4). Ta wyjątkowa okoliczność powstania wyróżnia prawo moralne spośród pozostałych przepisów Izraela."
-        },
+          "content": "Biblia nazywa Dekalog „dziesięcioma słowami” (Wj 34,28; Pwt 4,13; 10,4); nazwa „Dekalog” pochodzi z greki i znaczy to samo. Stary Testament nie mówi o „dziesięciu przykazaniach”, lecz właśnie o „dziesięciu słowach” – słowach, które Bóg skierował do swojego ludu. Mojżesz wspomina, że Bóg wypowiedział je „spośród ognia, chmury i ciemności donośnym głosem, niczego więcej nie dodając” (Pwt 5,22). Złożono je w arce, nad którą Bóg obiecał: „Tam będę się z tobą spotykał” (Wj 25,22). Biblia nazywa je „słowami przymierza” (Wj 34,28; zob. studium 15). Leżą w samym sercu miejsca, w którym Bóg spotyka się ze swoim ludem."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "heading": "Cień i rzeczywistość: co wypełniło się w Chrystusie",
+      "items": [
         {
           "type": "passage",
           "level": "base",
@@ -187,100 +300,14 @@
               "ref": "Hbr 10,1"
             }
           ],
-          "comment": "Prawo ofiar było „cieniem przyszłych dóbr”, a nie samą rzeczywistością. Cień znika, gdy pojawia się to, co rzucało cień – czyli Chrystus.",
+          "comment": "Prawo ofiar miało „cień przyszłych dóbr, a nie sam obraz rzeczy”. Ofiary trzeba było składać co roku, wciąż na nowo, bo nie mogły oczyścić sumienia. Cień jest prawdziwy, ale nie da się nim żyć – wskazuje na Tego, kto go rzuca. Gdy przyszedł Chrystus, cień spełnił swoje zadanie.",
           "questions": [
             {
-              "id": "q6",
+              "id": "q13",
               "text": "Czemu cień traci sens, gdy nadchodzi rzeczywistość, którą zapowiadał?"
             }
           ]
         },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u7",
-          "passage": [
-            {
-              "osis": "Col.2.14-17",
-              "ref": "Kol 2,14-17"
-            }
-          ],
-          "comment": "Paweł mówi o przepisach „z powodu jedzenia i picia, czy też świąt, nowiu lub szabatów”, które były cieniem – ciałem jest Chrystus. Mowa o ceremonialnym systemie ofiar i świąt, wypełnionym w Jezusie.",
-          "questions": [
-            {
-              "id": "q7",
-              "text": "Co znaczy, że przepisy ceremonialne były „cieniem”, a „ciałem” jest Chrystus?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n3",
-          "noteType": "term",
-          "label": "„cień” (skia) wobec „ciała” (sōma)",
-          "content": "Kol 2,17 przeciwstawia *skia* (cień) i *sōma* (ciało, rzeczywistość). Przepisy obrzędowe to cień rzucany z góry przez nadchodzącą rzeczywistość – Chrystusa. Gdy nadchodzi *sōma*, cień traci funkcję, bo spełnił swoje zadanie wskazywania.",
-          "original": [
-            {
-              "lang": "grc",
-              "text": "σκιὰ … τὸ δὲ σῶμα τοῦ Χριστοῦ",
-              "translit": "skia … to de sōma tou Christou"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n7",
-          "noteType": "textual",
-          "label": "„zatarł obciążający nas list” (cheirographon)",
-          "content": "Słowo, które Paweł oddaje jako skreślony i „przybity do krzyża” zapis przeciwko nam (Kol 2,14), to gr. *cheirographon* – „własnoręcznie spisany dokument dłużny, skrypt zobowiązania”. Występuje w Nowym Testamencie tylko tutaj. To, co Jezus obrazowo przybił do krzyża, to nasze potępienie i dług zaciągnięty przez grzech wraz z systemem obrzędowych „postanowień” (gr. *dogma*), a nie wieczne prawo moralne.",
-          "original": [
-            {
-              "lang": "grc",
-              "text": "χειρόγραφον",
-              "translit": "cheirographon"
-            }
-          ],
-          "questions": [
-            {
-              "id": "q23",
-              "text": "Co właściwie zostało „przybite do krzyża” według kontekstu Kol 2 – i czego to NIE dotyczy?"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "level": "advanced",
-          "id": "n4",
-          "noteType": "background",
-          "label": "„szabaty” w Kol 2,16",
-          "content": "W Kol 2,16 lista (święta, nów, „szabaty”) nawiązuje do kalendarza świąt obrzędowych Izraela (por. Kpł 23), w tym dorocznych dni świątecznych zwanych szabatami, związanych z systemem ofiarniczym. Tekst dotyczy tego ceremonialnego cyklu, którego rolę wypełnił Chrystus, a nie cotygodniowego przykazania Dekalogu – co jest tematem odrębnego studium."
-        },
-        {
-          "type": "passage",
-          "level": "extended",
-          "id": "u8",
-          "passage": [
-            {
-              "osis": "Eph.2.14-16",
-              "ref": "Ef 2,14-16"
-            }
-          ],
-          "comment": "Chrystus zniósł „Prawo przykazań w postanowieniach”, które dzieliło Żydów i pogan – system obrzędowy. Mur podziału pada, bo wypełniła się jego rola.",
-          "questions": [
-            {
-              "id": "q8",
-              "text": "Które prawo dzieliło ludzi na „swoich” i „obcych” i dlaczego mogło zniknąć?"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "s3",
-      "heading": "Co wypełniło się w Chrystusie",
-      "items": [
         {
           "type": "passage",
           "level": "base",
@@ -291,17 +318,17 @@
               "ref": "J 1,29"
             }
           ],
-          "comment": "Jan nazywa Jezusa „Barankiem Bożym”. Tysiące baranków składanych w ofierze wskazywały na ten jeden moment – gdy przychodzi prawdziwy Baranek, zapowiedź się dopełnia.",
+          "comment": "Jan nazywa Jezusa „Barankiem Bożym, który gładzi grzech świata”. Przez wieki baranki składane w ofierze wskazywały na Tego, który miał przyjść. Gdy przychodzi prawdziwy Baranek, zapowiedź się spełnia. Tak Jezus dopełnia także tę część Prawa (Mt 5,17). Ofiar nie odrzucił jak pomyłki – doprowadził je do celu. Nikt już nie musi przynosić ofiary za grzech, bo Bóg sam ją dał. O tym, co Jezus robi dla nas teraz – studium 18.",
           "questions": [
             {
-              "id": "q9",
-              "text": "Jeśli wszystkie ofiary wskazywały na Jezusa, co dzieje się z nimi, gdy On już przyszedł?"
+              "id": "q14",
+              "text": "Co znaczy dla ciebie, że nie musisz niczego przynosić Bogu, by ci przebaczył – bo to On sam dał Baranka?"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "base",
+          "level": "extended",
           "id": "u10",
           "passage": [
             {
@@ -309,11 +336,11 @@
               "ref": "Hbr 9,9-10"
             }
           ],
-          "comment": "Dary, ofiary i przepisy obrzędowe obowiązywały „do czasu naprawy”. Miały swój termin – wskazywały dalej, ku Chrystusowi.",
+          "comment": "Dary i ofiary przybytku nie mogły „udoskonalić w sumieniu” tego, kto je składał. Przepisy o nich, a także o pokarmach, napojach i obmyciach związanych ze służbą w przybytku, były „przepisami zewnętrznymi”. Obowiązywały „aż do czasu naprawy” – do przyjścia Chrystusa, na którego wskazywały.",
           "questions": [
             {
-              "id": "q10",
-              "text": "Co znaczy, że te przepisy obowiązywały „do czasu naprawy”?"
+              "id": "q15",
+              "text": "Ofiary nie mogły „udoskonalić w sumieniu”. Czym ludzie próbują dziś uciszyć sumienie – i dlaczego to nie wystarcza?"
             }
           ]
         },
@@ -327,40 +354,88 @@
               "ref": "Hbr 7,18-19"
             }
           ],
-          "comment": "Dawne zarządzenie zostaje uchylone z powodu jego słabości – niczego nie doprowadzało do doskonałości. Na jego miejsce wchodzi lepsza nadzieja: bezpośredni dostęp do Boga przez Jezusa.",
+          "comment": "Hbr 7 mówi o kapłaństwie. Jezus jest kapłanem „na wzór Melchizedeka” – króla i kapłana, któremu Abram oddał dziesięcinę (Rdz 14,18-20; studium 18) – nie z rodu Lewiego, a „zmiana kapłana z konieczności powoduje też zmianę Prawa” (Hbr 7,11-12). „Dawne przykazanie” to porządek kapłaństwa lewickiego. Zostało zniesione, bo niczego nie uczyniło doskonałym. W jego miejsce przychodzi „lepsza nadzieja, przez którą zbliżamy się do Boga” – Jezus sam otwiera nam drogę do Ojca.",
           "questions": [
             {
-              "id": "q11",
+              "id": "q16",
               "text": "Czego dawny system nie potrafił dać, a co daje Jezus?"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u7",
+          "passage": [
+            {
+              "osis": "Col.2.13-14",
+              "ref": "Kol 2,13-14"
+            },
+            {
+              "osis": "Col.2.16-17",
+              "ref": "Kol 2,16-17"
+            }
+          ],
+          "comment": "Paweł zaczyna od przebaczenia. Bóg ożywił nas razem z Chrystusem, „darując nam wszystkie grzechy”, i przekreślił „zapis dłużny, który świadczył przeciwko nam”, przybijając go do krzyża. Stąd wniosek: „Niech więc nikt was nie osądza”. W Kolosach pojawili się nauczyciele, którzy do Chrystusa chcieli coś dołożyć – własne zakazy, umartwienia, kult aniołów (Kol 2,18-23) – i na tej podstawie oceniali innych. Lista z w. 16 przypomina język, którym Stary Testament mówi o ofiarach w świątyni: „ofiarę pokarmową i płynną w święta, podczas nowiu, w szabaty” (Ez 45,17). Takie obrzędy były „cieniem rzeczy, które mają nastąpić”. Słowo oddane tu jako „rzeczywistość” znaczy dosłownie „ciało”. Cień rzuca Ktoś realny – Chrystus, a „w Nim macie pełnię” (Kol 2,10). Paweł nie znosi tu szabatu z dziesięciu słów (studium 17); mówi, że tego, co dał Chrystus, nie trzeba niczym uzupełniać. Jak czytać „szabaty” – w nocie niżej.",
+          "questions": [
+            {
+              "id": "q17",
+              "text": "Paweł pisze: „Niech więc nikt was nie osądza”. Jakimi miarami ludzie oceniają cudzą pobożność – i co według tego tekstu jest miarą?"
             }
           ]
         },
         {
           "type": "note",
           "level": "advanced",
-          "id": "n8",
+          "id": "n7",
           "noteType": "term",
-          "label": "„wychowawca do Chrystusa” (paidagogos)",
-          "content": "W Ga 3,24 prawo jest nazwane „wychowawcą” prowadzącym do Chrystusa – gr. *paidagogos*. W starożytności *paidagogos* nie był nauczycielem (gr. *didaskalos*), lecz niewolnikiem, który odprowadzał chłopca do szkoły, chronił go i pilnował. Chodzi tu o cały system obrzędowy, który miał doprowadzić do Chrystusa – gdy On przyszedł, ta rola się dopełniła.",
+          "label": "„zapis dłużny” (cheirographon)",
+          "content": "W Kol 2,14 Paweł używa gr. *cheirographon* – „dokument spisany własną ręką”, zwykle skrypt dłużny, w którym dłużnik potwierdzał swój dług. W Nowym Testamencie słowo pada tylko tutaj. Grecki tekst łączy ten zapis z „postanowieniami” (gr. *dogma*) – tym samym słowem, które występuje w Ef 2,15; BE w Kol 2,14 osobno go nie oddaje. Kilka zdań dalej Paweł używa czasownika z tej samej rodziny, gdy pyta, dlaczego Kolosanie poddają się „przyjętym zakazom” (Kol 2,20). Są dwa główne odczytania. Według pierwszego to zapis naszej winy – przyznanie się do długu, które świadczyło przeciwko nam, a Bóg je przekreślił, „darując nam wszystkie grzechy” (Kol 2,13). Według drugiego chodzi o przepisy obrzędowe, które zapowiadały Chrystusa i w Nim się wypełniły. W obu wypadkach do krzyża przybito nie Boże prawo moralne, lecz nasz dług albo cienie, które wskazywały na Zbawiciela.",
           "original": [
             {
               "lang": "grc",
-              "text": "παιδαγωγός",
-              "translit": "paidagogos"
+              "text": "χειρόγραφον",
+              "translit": "cheirographon"
             }
           ],
           "questions": [
             {
-              "id": "q24",
-              "text": "Czym różni się rola „przewodnika prowadzącego do Chrystusa” od roli „celu”, którym jest sam Chrystus?"
+              "id": "q18",
+              "text": "Co właściwie zostało przybite do krzyża według kontekstu Kol 2 – i czego to nie dotyczy?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "level": "extended",
+          "id": "n4",
+          "noteType": "background",
+          "label": "„szabaty” w Kol 2,16",
+          "content": "Kol 2,16-17 bywa czytany tak, jakby Paweł zaliczał do cieni także cotygodniowy szabat. Tekst tego nie wymaga. Lista – „jedzenie i picie”, „święta”, „nów”, „szabaty” – przypomina Boże polecenia o ofiarach z pokarmów i napojów, składanych w szabat, przy nowiu księżyca i w święta (Lb 28,9-10; 1 Krn 23,31; Ez 45,17). Można ją czytać na dwa sposoby. Według pierwszego Paweł ma na myśli także szabat tygodniowy, ale sprzeciwia się nie samym dniom, lecz temu, co zrobili z nich fałszywi nauczyciele w Kolosach. Połączyli je z kultem aniołów i „żywiołów świata” (Kol 2,8.18.20-22) i uczynili miarą, według której osądzali innych. Wtedy „cieniem” są nie same Boże dni, lecz świętowanie oderwane od Chrystusa. Kto obchodzi je na cześć mocy, które Chrystus już pokonał (Kol 2,15), trzyma się cienia, a traci rzeczywistość. Według drugiego Paweł mówi o ofiarach składanych w te dni albo o dorocznych dniach świątecznych, które Biblia także nazywa „uroczystym szabatem” (Kpł 23,24.32). Wskazywały na Chrystusa, dlatego są „cieniem”. Trudność tego odczytania polega na tym, że zestawienie świąt, nowiu i szabatów obejmuje w Starym Testamencie zwykle także szabat tygodniowy. W żadnym z tych odczytań Paweł nie znosi szabatu z Dekalogu. Szabat nie powstał zresztą jako zapowiedź ratunku z grzechu. Już w Edenie „pobłogosławił Bóg ten siódmy dzień i go uświęcił” (Rdz 2,3), a potem Bóg umieścił go wśród dziesięciu słów, które sam wypisał na kamieniu. O szabacie – studium 17."
+        },
+        {
+          "type": "passage",
+          "level": "extended",
+          "id": "u8",
+          "passage": [
+            {
+              "osis": "Eph.2.14-16",
+              "ref": "Ef 2,14-16"
+            }
+          ],
+          "comment": "Chrystus zburzył „dzielący ich mur wrogości” między Żydami a poganami – „Prawo przykazań w postanowieniach”. Chodzi przede wszystkim o przepisy obrzędowe, które oddzielały Izraela od innych narodów, jak obrzezanie i ofiary, oraz o ludzkie tradycje, które na nich narosły. Paweł mówi tu, że Chrystus uznał je „za bezużyteczne” – tym samym greckim słowem, którego używa w Rz 3,31, gdy pyta: „Czy więc odrzucamy Prawo z powodu wiary?”, i odpowiada: „Przeciwnie”. Przepisy, które dzieliły, straciły moc; Prawo, które opisuje Bożą wolę, wiara utwierdza. Mur padł. Przy krzyżu Żydzi i poganie stają się „jednym nowym człowiekiem”, pojednanym z Bogiem. O jedności, która dzięki temu powstaje – studium 13.",
+          "questions": [
+            {
+              "id": "q19",
+              "text": "Które prawo dzieliło ludzi na „swoich” i „obcych” i dlaczego mogło zniknąć?"
             }
           ]
         }
       ]
     },
     {
-      "id": "s4",
-      "heading": "Co obowiązuje chrześcijanina",
+      "id": "s5",
+      "heading": "Przykazania w życiu ucznia Jezusa",
       "items": [
         {
           "type": "passage",
@@ -368,15 +443,15 @@
           "id": "u12",
           "passage": [
             {
-              "osis": "Matt.19.17-19",
-              "ref": "Mt 19,17-19"
+              "osis": "Matt.19.16-22",
+              "ref": "Mt 19,16-22"
             }
           ],
-          "comment": "Pytany o drogę do życia, Jezus wskazuje konkretne przykazania Dekalogu. Po krzyżu nikt nie cytuje przepisów o ofiarach jako reguły życia – lecz przykazania moralne pozostają punktem odniesienia.",
+          "comment": "Młody człowiek pyta, co dobrego ma zrobić, by osiągnąć życie wieczne. Jezus najpierw przenosi jego uwagę z „co” na „Kto”: „Jeden jest Dobry”. Potem mówi: „przestrzegaj przykazań”, i wylicza przykazania Dekalogu o bliźnim, streszczone w zdaniu „będziesz miłował swego bliźniego, jak siebie samego”. Młodzieniec mówi, że tego wszystkiego przestrzegał: „Czego mi jeszcze brak?” Jezus nie dokłada mu kolejnego przepisu. Każe zostawić to, czego młodzieniec trzyma się najmocniej – „sprzedaj swój dobytek i rozdaj ubogim” – i zaprasza: „Potem przyjdź i chodź za Mną”. Brakowało mu Kogoś, nie czegoś. W Ewangelii Marka czytamy, że Jezus wcześniej „popatrzył na niego, umiłował go” (Mk 10,21) – to zaproszenie płynie z miłości. Przykazania prowadzą do Jezusa – i dopiero przy Nim okazuje się, do czego naprawdę przywiązane jest nasze serce. A gdy uczniowie pytają: „Kto więc może być zbawiony?”, Jezus odpowiada: „Dla ludzi jest to niemożliwe, dla Boga zaś wszystko jest możliwe” (Mt 19,25-26).",
           "questions": [
             {
-              "id": "q12",
-              "text": "Dlaczego Jezus, mówiąc o życiu, sięga właśnie po przykazania Dekalogu?"
+              "id": "q20",
+              "text": "Jezus każe młodzieńcowi rozdać majątek i mówi: „chodź za Mną”. Czego naprawdę mu brakowało?"
             }
           ]
         },
@@ -385,13 +460,13 @@
           "level": "advanced",
           "id": "n9",
           "noteType": "term",
-          "label": "„przykazania” (entolē), nie ofiary",
-          "content": "Na pytanie bogatego młodzieńca Jezus wylicza konkretnie: nie zabijaj, nie cudzołóż, nie kradnij, nie mów fałszywego świadectwa – czyli Dekalog. Użyte tu słowo to gr. *entolē* („przykazanie”), to samo, którego Jan używa o przykazaniach Bożych. Zauważmy, że młodzieniec zachowywał je legalistycznie, jako sam kodeks, brakowało mu zaś Prawodawcy: „Pójdź za Mną”.",
+          "label": "„przykazania” (entole) i to, czego zabrakło",
+          "content": "W Mt 19,17 pada gr. *entole* – „przykazanie”, to samo słowo, którego Jan używa w odniesieniu do przykazań Bożych (1 J 2,3-4; Ap 14,12). Chodzi o przykazania Boga, nie o ludzkie zwyczaje. Jezus wylicza przykazania o bliźnim i streszcza je słowami z Kpł 19,18. Nie wymienia przykazań o Bogu ani ostatniego: „Nie będziesz pożądał” – tego samego, w którym Paweł rozpoznał własny grzech (Rz 7,7). A właśnie tam leżał problem młodzieńca. Gdy usłyszał „chodź za Mną”, „odszedł przygnębiony, miał bowiem liczne posiadłości”. Majątek zajął w jego sercu miejsce, które należy do Boga. Jezus nie każe każdemu rozdać wszystkiego, co ma. Temu człowiekowi pokazuje to, co stało między nim a Bogiem.",
           "original": [
             {
               "lang": "grc",
               "text": "ἐντολή",
-              "translit": "entolē"
+              "translit": "entole"
             }
           ]
         },
@@ -405,10 +480,10 @@
               "ref": "Jk 2,10-12"
             }
           ],
-          "comment": "Jakub, pisząc po krzyżu, wciąż traktuje Dekalog (zabójstwo, cudzołóstwo) jako „prawo wolności”, według którego będziemy sądzeni. Prawo moralne nadal obowiązuje.",
+          "comment": "Jakub pisze do chrześcijan i nadal przywołuje Dekalog. Prawo jest dla niego jedną całością, bo za każdym przykazaniem stoi ten sam Bóg: „Ten przecież, który powiedział: Nie cudzołóż, powiedział także: Nie zabijaj”. Złamać jedno przykazanie to nie tylko naruszyć przepis, ale też zranić więź z Tym, który je dał. Jakub nazywa to prawo „prawem wolności”. Przykazania nie są kratami więzienia, lecz opisem wolnego życia – bez kłamstwa, zdrady i krzywdy. Według tego prawa będziemy sądzeni – a Jakub od razu dodaje: „Miłosierdzie odnosi triumf nad sądem” (Jk 2,13). Kto należy do Jezusa, nie staje przed sądem sam: „mamy Orędownika przed Ojcem” (1 J 2,1; studium 25).",
           "questions": [
             {
-              "id": "q13",
+              "id": "q21",
               "text": "Czemu Jakub nazywa prawo, które wciąż obowiązuje, „prawem wolności”, a nie niewoli?"
             }
           ]
@@ -418,8 +493,8 @@
           "level": "advanced",
           "id": "n10",
           "noteType": "background",
-          "label": "„królewskie prawo”, „prawo wolności”",
-          "content": "Jakub nazywa Dekalog „prawem królewskim” i „prawem wolności”, według którego dokona się sąd (Jk 2,8-12). Choć zbawienie jest z wiary w krzyż, sąd odnosi się do prawa. Warto zauważyć, że niewola nie pochodzi od prawa – bierze się z poddania się grzechowi; usprawiedliwienie zaś przychodzi z miłosierdzia, bo „miłosierdzie góruje nad sądem” (Jk 2,13)."
+          "label": "„królewskie Prawo” i „prawo wolności”",
+          "content": "Jakub nazywa „królewskim Prawem” przykazanie „Będziesz miłował swojego bliźniego jak siebie samego” (Jk 2,8; Kpł 19,18), a zaraz potem przywołuje dwa przykazania Dekalogu (w. 11). Dla niego to jedno prawo: Dekalog streszczony w miłości. Nazywa je też „doskonałym prawem wolności” i porównuje do lustra, w którym człowiek widzi siebie (Jk 1,23-25). Sąd według tego prawa jest prawdziwy (Jk 2,12), ale Jakub dodaje: „Miłosierdzie odnosi triumf nad sądem” (Jk 2,13). Kto sam doświadczył Bożego miłosierdzia, okazuje je innym – i tak wypełnia królewskie prawo."
         },
         {
           "type": "passage",
@@ -431,11 +506,11 @@
               "ref": "1 J 2,3-4"
             }
           ],
-          "comment": "Znakiem, że naprawdę znamy Boga, jest zachowywanie Jego przykazań. To nie zasługa, lecz dowód autentycznej relacji.",
+          "comment": "„Po tym poznajemy, że Go znamy, jeżeli zachowujemy Jego przykazania”. „Znać” oznacza u Jana osobistą, bliską więź, a nie wiedzę z książki. Przykazania nie są warunkiem, by poznać Boga, lecz znakiem, że Go znamy. Kto mówi „Znam Go”, a żyje tak, jakby Go nie znał, oszukuje siebie i innych. Kto Go naprawdę zna, zaczyna żyć tak jak On.",
           "questions": [
             {
-              "id": "q14",
-              "text": "Czym różni się „zachowywanie przykazań jako dowód relacji” od „zasługiwania przykazaniami”?"
+              "id": "q22",
+              "text": "Czym różni się zachowywanie przykazań, które wyrasta z poznania Boga, od prób zasłużenia nimi na Jego miłość?"
             }
           ]
         },
@@ -449,10 +524,10 @@
               "ref": "Ap 14,12"
             }
           ],
-          "comment": "U końca dziejów lud Boży opisany jest jako ci, którzy „zachowują przykazania Boga i wiarę Jezusa”. Przykazania i wiara nie są przeciwieństwami – idą razem.",
+          "comment": "U końca dziejów lud Boży opisany jest jako ci, „którzy zachowują przykazania Boga i wiarę Jezusa”. Przykazania i wiara nie są przeciwieństwami – idą razem. To opis ludzi, którzy wytrwale trzymają się Boga, a nie lista zasług. Szerzej o tym opisie – studium 26.",
           "questions": [
             {
-              "id": "q15",
+              "id": "q23",
               "text": "Jak rozumieć połączenie „przykazań Boga” i „wiary Jezusa” w jednym opisie?"
             }
           ]
@@ -460,8 +535,8 @@
       ]
     },
     {
-      "id": "s5",
-      "heading": "Posłuszeństwo z miłości, w mocy Ducha – nie legalizm",
+      "id": "s6",
+      "heading": "Posłuszeństwo z miłości, w mocy Ducha",
       "items": [
         {
           "type": "passage",
@@ -473,11 +548,11 @@
               "ref": "J 14,15"
             }
           ],
-          "comment": "„Jeśli Mnie miłujecie, będziecie zachowywać Moje przykazania”. Kolejność jest kluczowa: najpierw miłość, z niej wypływa posłuszeństwo – nie odwrotnie.",
+          "comment": "„Jeśli Mnie miłujecie, będziecie zachowywać Moje przykazania”. Kolejność jest kluczowa: najpierw miłość, z niej wypływa posłuszeństwo – nie odwrotnie. Jezus nie mówi, że pokocha nas dopiero wtedy, gdy zachowamy przykazania. Mówi to do uczniów, których sam pierwszy umiłował (J 13,1): „My miłujemy, bo On pierwszy nas umiłował” (1 J 4,19). Posłuszeństwo nie jest ceną więzi, lecz jej owocem – a zaraz potem Jezus obiecuje Ducha Prawdy, który „przebywa z wami i w was będzie” (J 14,16-17).",
           "questions": [
             {
-              "id": "q16",
-              "text": "Co się zmienia, gdy posłuszeństwo wypływa z miłości, a nie ją poprzedza?"
+              "id": "q24",
+              "text": "Co się zmienia, gdy posłuszeństwo wypływa z miłości, a nie poprzedza jej?"
             }
           ]
         },
@@ -491,17 +566,17 @@
               "ref": "Rz 8,3-4"
             }
           ],
-          "comment": "Czego prawo nie mogło dokonać przez naszą słabość, Bóg dokonuje przez Ducha – by „sprawiedliwy czyn Prawa został wypełniony w nas”. Posłuszeństwo to dzieło Ducha w nas, nie nasz samotny wysiłek.",
+          "comment": "Czego Prawo nie mogło dokonać, bo „było osłabione przez ciało”, tego „dokonał Bóg”, posyłając swojego Syna. „Ciało” nie oznacza tu naszego organizmu, lecz człowieka zdanego na siebie, żyjącego bez Boga. Paweł nie pisze, że mamy wypełnić prawo sami. Pisze, że „sprawiedliwy czyn Prawa” – to, czego Prawo słusznie wymaga – ma zostać „wypełniony w nas”. To Bóg działa, a my postępujemy „według Ducha”. Posłuszeństwo jest owocem Jego obecności w nas, a nie naszym samotnym wysiłkiem.",
           "questions": [
             {
-              "id": "q17",
-              "text": "Czyją mocą wypełnia się prawo w życiu wierzącego według tego tekstu?"
+              "id": "q25",
+              "text": "Sprawiedliwy czyn Prawa ma zostać „wypełniony w nas”, nie przez nas samych. Jak w twoim zwykłym dniu wygląda różnica między „staram się sam” a „pozwalam działać Duchowi”?"
             }
           ]
         },
         {
           "type": "passage",
-          "level": "base",
+          "level": "extended",
           "id": "u18",
           "passage": [
             {
@@ -509,11 +584,11 @@
               "ref": "Ef 2,8-10"
             }
           ],
-          "comment": "Zbawienie jest z łaski, nie z uczynków – a jednak jesteśmy stworzeni „do dobrych uczynków”. Uczynki nie są korzeniem zbawienia, lecz jego owocem.",
+          "comment": "Zbawienie jest „darem Boga”, „nie z powodu uczynków” – o tym szerzej studium 5. Tu zwróć uwagę na w. 10. Zostaliśmy stworzeni „do dobrych uczynków, które Bóg wcześniej przygotował, abyśmy w nich postępowali”. Nawet droga posłuszeństwa jest Jego darem. Bóg ją przygotował, zanim na nią weszliśmy. Przykazania opisują tę drogę – nie jako drabinę do nieba, lecz jako ścieżkę, którą idziemy z Nim.",
           "questions": [
             {
-              "id": "q18",
-              "text": "Gdzie w tym tekście jest miejsce na uczynki, skoro zbawienie jest darmo?"
+              "id": "q26",
+              "text": "Co zmienia myśl, że dobre uczynki Bóg „wcześniej przygotował”, abyśmy w nich postępowali?"
             }
           ]
         },
@@ -527,11 +602,11 @@
               "ref": "Ga 5,6"
             }
           ],
-          "comment": "Liczy się „wiara, która działa przez miłość”. To biblijne lekarstwo na legalizm: nie martwa reguła, lecz wiara wyrażająca się w miłości.",
+          "comment": "Obrzezanie było znakiem przynależności do Izraela; niektórzy chcieli z niego zrobić warunek zbawienia. Paweł odpowiada, że liczy się „wiara, która działa przez miłość”. To biblijne lekarstwo na legalizm, czyli próbę zasłużenia na Boże przyjęcie przestrzeganiem reguł: nie martwa reguła, lecz zaufanie, które wyraża się w miłości. Legalizm pyta: „Ile muszę?”. Miłość pyta: „Co sprawi Ci radość?”.",
           "questions": [
             {
-              "id": "q19",
-              "text": "Jak odróżnić „wiarę działającą przez miłość” od pustego spełniania reguł?"
+              "id": "q27",
+              "text": "Po czym w praktyce poznać „wiarę, która działa przez miłość”?"
             }
           ]
         },
@@ -545,10 +620,10 @@
               "ref": "Ez 36,26-27"
             }
           ],
-          "comment": "Bóg obiecuje nowe serce i swojego Ducha, który sprawi, że „będziecie postępowali według Moich nakazów”. Przemiana zaczyna się wewnątrz – od Boga, nie od zaciśniętych zębów.",
+          "comment": "Bóg obiecuje nowe serce i swojego Ducha – o tym studium 6. Tu zwróć uwagę na koniec zdania: „sprawię, że będziecie postępowali według Moich nakazów i strzegli Mojego prawa”. Nowe serce nie dostaje nowego prawa. Dostaje to samo, tylko już nie na kamieniu: „napiszę je na ich sercach” (Hbr 8,10; studium 15).",
           "questions": [
             {
-              "id": "q20",
+              "id": "q28",
               "text": "Co Bóg obiecuje zmienić najpierw – zachowanie czy serce? Dlaczego to ważne?"
             }
           ]
@@ -558,19 +633,19 @@
           "level": "advanced",
           "id": "n11",
           "noteType": "verb",
-          "label": "„czynić” (poieō) a „wypełniać” (plēroō) prawo",
-          "content": "Warto zwrócić uwagę, że Paweł celowo używa dwóch różnych czasowników. O przepisach obrzędowych mówi „czynić” (gr. *poieō*) – akcent pada na ludzki wysiłek. O prawie moralnym i „prawie Chrystusa” mówi „wypełniać” (gr. *plēroō*, np. Ga 5,14) – akcent pada na dzieło Ducha. Posłuszeństwo Dekalogowi staje się pełne nie przez zaciśnięte zęby, lecz jako owoc Ducha.",
+          "label": "„wypełnić” prawo (pleroo)",
+          "content": "Mówiąc o życiu wierzących, Paweł sięga po ten sam czasownik, którym Jezus opisał swój stosunek do Prawa (Mt 5,17): gr. *pleroo* – „wypełnić, dopełnić”. „Całe bowiem Prawo wypełnia się w tym jednym nakazie” (Ga 5,14; por. Rz 13,8 i studium 15). „Wypełnić” znaczy więcej niż „wykonać”. Nie chodzi o minimum przepisu, lecz o to, by stało się to, czego prawo naprawdę chce – miłość. Na to samo wskazuje strona bierna w Rz 8,4, który czytaliśmy wyżej. Prawo wypełnia się „w nas”, nie przez nas samych. To dzieło Ducha, którego „owocem (...) jest miłość” (Ga 5,22).",
           "original": [
             {
               "lang": "grc",
-              "text": "ποιέω",
-              "translit": "poieō"
+              "text": "πεπλήρωται",
+              "translit": "peplerotai"
             }
           ],
           "questions": [
             {
-              "id": "q25",
-              "text": "Dlaczego rozróżnienie „czynić” (mój wysiłek) i „wypełniać” (dzieło Ducha) jest lekarstwem na legalizm?"
+              "id": "q29",
+              "text": "Gdzie w twoim życiu przepis został wykonany, a to, o co w nim chodziło – miłość – nie?"
             }
           ]
         }
@@ -578,13 +653,14 @@
     }
   ],
   "application": {
-    "text": "Biblia nie zna konfliktu między łaską a prawem. Prawo ceremonialne – ofiary, święta, obrzędy – było cieniem, który wskazywał na Chrystusa i w Nim się wypełnił. Prawo moralne, Dekalog, trwa, bo opisuje niezmienny charakter Boga. Ale przestrzeganie przykazań nigdy nie jest sposobem na zasłużenie miłości. To owoc relacji: kochamy, więc jesteśmy posłuszni – i to nie własną siłą, lecz mocą Ducha, który daje nowe serce. Relacja zawsze idzie przed regułami.",
-    "challenge": "Zrób w tym tygodniu prosty test serca: wybierz jedno przykazanie i zapytaj, czy zachowujesz je z lęku/obowiązku, czy z miłości do Boga. Poproś Ducha Świętego, by zmienił twoją motywację z „muszę” na „chcę”."
+    "text": "Bóg daje przykazania „dla twojego dobra” – jak ojciec, który pokazuje dziecku drogę. Prawo jak lustro odsłania, że oddaliliśmy się od Boga, ale samo nie może nas oczyścić – robi to Jezus. Ofiary, kapłaństwo i obrzędy były cieniem, który wskazywał na Niego, i w Nim się wypełniły. Dziesięć słów, wypisanych palcem Boga, trwa, bo opisuje życie w więzi z Nim i z ludźmi. Nie zachowujemy ich, żeby Bóg nas pokochał, ale dlatego, że On pokochał nas pierwszy – i nie własną siłą, lecz mocą Ducha, który wpisuje prawo w serce.",
+    "challenge": "Wybierz jedno przykazanie i zapytaj siebie szczerze, czy zachowujesz je z lęku i obowiązku, czy z miłości do Boga. Powiedz Mu o tym w modlitwie i poproś Ducha Świętego, by zmienił twoje „muszę” w „chcę”."
   },
   "meta": {
-    "status": "draft",
-    "needsReview": true,
+    "status": "reviewed",
+    "needsReview": false,
     "generatedBy": "claude",
-    "notes": "status: draft needsReview: true generatedBy: claude notes: Założenia przyjęte przy braku danych: `category = basic_systematic`, `seriesId = zycie-w-przymierzu`, `order = 16` (Blok III wg briefu). Do sprawdzenia przez recenzenta: poprawność kodów OSIS (zwł. `Jas`, `1John`, `Rev`, `Ezek`, `Col`, `Eph`); brzmienie odniesień w przyjętym przekładzie PL. Formy oryginalne (advanced) do weryfikacji: `πληρῶσαι` / *plērōsai*, `σκιὰ / σῶμα` / *skia / sōma*; potwierdzić zapis i transliterację u recenzenta. Uwaga teologiczna: rozróżnienie prawa moralnego i ceremonialnego oraz interpretacja „szabatów\" w Kol 2,16 (jako świąt obrzędowych, nie cotygodniowego szabatu) zgodne z linią ADS; pełne omówienie szabatu w studium 17. Tekst wersetów celowo NIE jest wstawiony tylko odnośniki (osis + ref); treść dociągana z przekładu."
+    "notes": "Przegląd 25.11.2026: zgodność cytatów z BE, filtr SDA (ABC do każdego wersetu), baza smaczków, krytyka i korekta językowa. Transliteracja PL: hebrajski zapisem polskim, grecki łacińskim bez znaków diakrytycznych. Kol 2,16 – dwa odczytania zgodne z resztą Pisma; szabat w studium 17. Tekst wersetów celowo NIE jest wstawiony – tylko odnośniki (osis + ref).",
+    "reviewed": "2026-11-25"
   }
 }

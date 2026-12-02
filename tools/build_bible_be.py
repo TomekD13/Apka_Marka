@@ -28,11 +28,20 @@ SRC_CANDIDATES = (
 
 
 def find_src(src=None):
-    """Pierwszy istniejacy zrzut all_data.json (albo `src`, gdy podany jawnie)."""
-    for p in ((src,) if src else SRC_CANDIDATES):
+    """Zrodlo tekstu BE: `src`, gdy podany jawnie; inaczej mobi (wymaga pakietu `mobi`),
+    epub, a na koncu dawny zrzut z PDF (all_data.json – tylko awaryjnie)."""
+    if src:
+        cands = (src,)
+    else:
+        try:
+            import mobi  # noqa: F401
+            cands = EBOOK_CANDIDATES + SRC_CANDIDATES
+        except ImportError:
+            cands = EBOOK_CANDIDATES[1:] + SRC_CANDIDATES
+    for p in cands:
         if p and os.path.exists(p):
             return p
-    raise SystemExit('Nie znajduje zrzutu BE (all_data.json). Podaj --src SCIEZKA.')
+    raise SystemExit('Nie znajduje zrodla BE (mobi/epub/all_data.json). Podaj --src SCIEZKA.')
 
 TRANSLATION = 'BE'
 NAME = 'Biblia Ekumeniczna (2018)'
@@ -66,10 +75,11 @@ PLACEHOLDER_ANY = re.compile('[\ue000-\ue00f]')
 # Tekst pobiera sie z modulu .yes – nigdy nie wpisujemy Pisma z pamieci.
 BOOKS_DIR = r'C:\Users\MarekMicyk\AIprojekty\BibleApp\Books'
 # jak przy zrzucie BE: sciezka bezwzgledna jest z innej maszyny, wiec szukamy
-# modulow takze obok repo (BibleApp/Biblie)
+# modulow takze we wspolnym katalogu przekladow (BibleBooks/BibliePL, od 2026-12-01 jedyny)
+BIBLIEPL = os.path.join(os.path.dirname(os.path.dirname(ROOT)), 'BibleBooks', 'BibliePL')
 BOOKS_CANDIDATES = (
+    BIBLIEPL,
     BOOKS_DIR,
-    os.path.join(os.path.dirname(ROOT), 'Biblie'),
     os.path.join(os.path.dirname(ROOT), 'Books'),
 )
 YES_FILES = {'BW': 'Warszawska.yes', 'BT': 'Tysiaclecia.yes'}
@@ -89,9 +99,10 @@ FALLBACKS = {
                         'na tym stoi komentarz o wstrzemiezliwosci'),
     'Mark.1.15': ('BW', 'BE „Nadszedl czas" zaciera perfectum peplerotai („wypelnil sie czas"), '
                         'kluczowe dla argumentu o wyznaczonym czasie prorockim'),
+    # od 2026-11-26 tylko w. 14-15 z BW (trzeci element = wersety z innego przekladu);
+    # w. 16 z BE, jak w L8 i L10 („Wyznawajcie wiec sobie wzajemnie grzechy”)
     'Jas.5.14-16': ('BW', 'BE „zbawi chorego" zamiast „uzdrowi"; komentarz mowi o modlitwie '
-                          'o uzdrowienie, a BE ma tez „prezbiterow" zamiast „starszych"'),
-    'Jas.5.16': ('BW', 'jak wyzej – ten sam fragment cytowany osobno'),
+                          'o uzdrowienie, a BE ma tez „prezbiterow" zamiast „starszych"', (14, 15)),
     'Acts.8.36-39': ('BW', 'BE (za tekstem krytycznym) opuszcza w. 37 – wyznanie wiary eunucha; '
                            'na nim stoi komentarz o kolejnosci „najpierw wiara, potem chrzest". '
                            'BW ten werset zachowuje'),
@@ -168,8 +179,133 @@ def clean(text, titles=()):
     return PART_MARKER.sub('', t).strip()
 
 
+# --- Zrodlo z ebooka (mobi/epub) – od 2026-11-26 domyslne (decyzja Marka) ---------
+# Mobi (wyd. ebook 2019-04-14) = epub (2019-01-26) + poprawka Mt 21,1; oba bez artefaktow
+# zrzutu z PDF (39 urwanych wersetow, doklejone naglowki, numery stron). Kazdy werset ma
+# jawny znacznik <sup id="SKROT-r.w">. Opis pulapek: ../../BibleBooks/BibliePL/README.md.
+EBOOK_CANDIDATES = (
+    os.path.join(BIBLIEPL, 'Biblia-Ekumeniczna.mobi'),
+    os.path.join(BIBLIEPL,
+                 'Biblia-Ekumeniczna-Pismo-Swiete-Starego-i-Nowego-Testamentu-z-ksiegami-deuterokanonicznymi.epub'),
+)
+# prefiks id wersetu w ebooku -> skrot ksiegi (wartosci OSIS2BE); ksiegi deuterokanoniczne pomijamy.
+# „LJ” to i List Judy, i List Jeremiasza – rozstrzyga tytul ksiegi (<h2 id="start">).
+EBOOK2BE = {
+    'RDZ': 'Rdz', 'WJ': 'Wj', 'KPL': 'Kpł', 'LB': 'Lb', 'PWT': 'Pwt', 'JOZ': 'Joz', 'SDZ': 'Sdz',
+    'RT': 'Rt', 'PSM': '1 Sm', 'DSM': '2 Sm', 'PKRL': '1 Krl', 'DKRL': '2 Krl', 'PKRN': '1 Krn',
+    'DKRN': '2 Krn', 'EZD': 'Ezd', 'NE': 'Ne', 'EST': 'Est', 'HI': 'Hi', 'KPS': 'Ps', 'PRZ': 'Prz',
+    'KOH': 'Koh', 'PNP': 'Pnp', 'IZ': 'Iz', 'JR': 'Jr', 'LM': 'Lm', 'EZ': 'Ez', 'DN': 'Dn', 'OZ': 'Oz',
+    'JL': 'Jl', 'AM': 'Am', 'AB': 'Ab', 'JON': 'Jon', 'MI': 'Mi', 'NA': 'Na', 'HA': 'Ha', 'SO': 'So',
+    'AG': 'Ag', 'ZA': 'Za', 'ML': 'Ml', 'MT': 'Mt', 'MK': 'Mk', 'LK': 'Łk', 'J': 'J', 'DZ': 'Dz',
+    'RZ': 'Rz', 'PKOR': '1 Kor', 'DKOR': '2 Kor', 'GA': 'Ga', 'EF': 'Ef', 'FLP': 'Flp', 'KOL': 'Kol',
+    'PTES': '1 Tes', 'DTES': '2 Tes', 'PTM': '1 Tm', 'DTM': '2 Tm', 'TT': 'Tt', 'FLM': 'Flm',
+    'HBR': 'Hbr', 'JK': 'Jk', 'PP': '1 P', 'DP': '2 P', 'PJ': '1 J', 'DJ': '2 J', 'TJ': '3 J',
+    'LJ': 'Jud', 'APO': 'Ap',
+}
+VERSE_SUP = re.compile(r'<sup id="([A-Z0-9]+)-(\d+)\.(\d+)">[^<]*</sup>')
+ACROSTIC_HTML = re.compile(r'\[\s*(?:<[^>]+>\s*)*(?:Alef|Bet|Gimel|Dalet|He|Waw|Zajin|Chet|Tet|Jod|Kaf|Lamed|'
+                           r'Mem|Nun|Samek|Ajin|Pe|Sade|Kof|Resz|Szin|Taw)\s*(?:</[^>]+>\s*)*\]')
+
+
+def _ebook_pages(path):
+    """Strony XHTML ebooka w kolejnosci czytania. Mobi rozpakowuje pakiet `mobi`
+    (KF8 -> epub w katalogu tymczasowym)."""
+    import zipfile, shutil
+    tmp = None
+    if path.lower().endswith('.mobi'):
+        import mobi                                     # pip install mobi
+        tmp, path = mobi.extract(path)
+    try:
+        z = zipfile.ZipFile(path)
+        opf = [n for n in z.namelist() if n.endswith('.opf')][0]
+        o = z.read(opf).decode('utf-8')
+        man = {}
+        for it in re.findall(r'<item\b[^>]*>', o):
+            i, h = re.search(r'\bid="([^"]+)"', it), re.search(r'href="([^"]+)"', it)
+            if i and h:
+                man[i.group(1)] = h.group(1)
+        base = opf.rsplit('/', 1)[0] + '/' if '/' in opf else ''
+        return [z.read(base + man[i]).decode('utf-8')
+                for i in re.findall(r'<itemref[^>]*idref="([^"]+)"', o) if i in man]
+    finally:
+        if tmp:
+            shutil.rmtree(tmp, ignore_errors=True)
+
+
+def _ebook_text(fragment):
+    """HTML fragmentu wersetu -> czysty tekst."""
+    import html
+    t = re.sub(r'<a\b[^>]*>\s*<sup>\[\d+\]</sup>\s*</a>', '', fragment)      # odsylacz do przypisu
+    t = re.sub(r'<sup>[a-z]{1,2}</sup>', '', t)                               # literowy odsylacz
+    t = re.sub(r'<br\s*/?>', ' ', t)
+    # kapitaliki: imie Boze zapisane stylem (PAN, PANIE) – rozwijac po html.unescape
+    t = re.sub(r'<span style="text-transform:\s*uppercase;?">(.*?)</span>',
+               lambda m: html.unescape(re.sub(r'<[^>]+>', '', m.group(1))).upper(), t, flags=re.S)
+    t = html.unescape(re.sub(r'<[^>]+>', '', t))
+    t = t.replace('­', '').replace(' ', ' ')
+    t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'\s+([,.;:!?])', r'\1', t)
+    # usterki samego wydania ebooka (te same co w zrzucie z PDF): „w Panu,abyście”,
+    # „wolnością.Trwajcie”, „niegrzeszyli” (1 J 2,1)
+    t = SPACE_AFTER_PUNCT.sub(r'\1 ', t)
+    for bad, good in TYPOS.items():
+        t = t.replace(bad, good)
+    return t
+
+
+def load_be_ebook(path):
+    """mobi/epub -> {skrot: {rozdzial(int): {werset(int): tekst}}}.
+    Tekst wersetu = od znacznika <sup id> do nastepnego, przez kolejne akapity prose/poetry.
+    Srodtytuly (headital, headcaps…), odsylacze paralelne (wersital) i naglowki rozdzialow
+    NIE koncza wersetu – sa po prostu pomijane."""
+    out, cur, buf = {}, None, []
+
+    def flush():
+        if cur and buf:
+            ab, c, v = cur
+            t = _ebook_text(' '.join(buf))
+            if t:
+                out.setdefault(ab, {}).setdefault(c, {})[v] = t
+
+    for page in _ebook_pages(path):
+        if not VERSE_SUP.search(page):
+            continue
+        h2 = re.search(r'<h2 id="start"[^>]*>(.*?)</h2>', page, re.S)
+        tytul = re.sub(r'<[^>]+>', '', h2.group(1)).upper() if h2 else ''
+        page = ACROSTIC_HTML.sub(' ', page)
+        for m in re.finditer(r'<(p|h1|h2)\b([^>]*)>(.*?)</\1>', page, re.S):
+            tag, attr, inner = m.groups()
+            cls = (re.search(r'class="([^"]*)"', attr) or [None, ''])[1]
+            if tag != 'p':                      # tytul ksiegi albo wstepu – koniec biezacego wersetu
+                flush(); cur, buf = None, []
+                continue
+            if cls not in ('prose', 'poetry'):
+                continue
+            pos = 0
+            for s in VERSE_SUP.finditer(inner):
+                buf.append(inner[pos:s.start()])
+                flush()
+                pre, c, v = s.group(1), int(s.group(2)), int(s.group(3))
+                ab = EBOOK2BE.get(pre)
+                if pre == 'LJ' and 'JUDY' not in tytul:
+                    ab = None                   # List Jeremiasza (deuterokanoniczny)
+                cur, buf = ((ab, c, v) if ab else None), []
+                pos = s.end()
+            buf.append(inner[pos:])
+        flush(); cur, buf = None, []
+    return out
+
+
+def load_any(src):
+    return load_be_ebook(src) if src.lower().endswith(('.mobi', '.epub')) else load_be(src)
+
+
 def load_be(src):
-    """all_data.json -> {skrot: {rozdzial(int): {werset(int): tekst}}}"""
+    """all_data.json (albo mobi/epub) -> {skrot: {rozdzial(int): {werset(int): tekst}}}.
+    Inne narzedzia (build_prayer_texts, fix_refs_be, zainstaluj_lekcje) wolaja
+    load_be(find_src()) – find_src zwraca dzis mobi, wiec rozpoznajemy format tutaj."""
+    if src.lower().endswith(('.mobi', '.epub')):
+        return load_be_ebook(src)
     data = json.load(open(src, encoding='utf-8'))
     out = {}
     for b in data:
@@ -243,8 +379,51 @@ def psalm_offset(chapters, ps_num):
     return off
 
 
+# Pozostale roznice numeracji KJV (osis) -> tekst hebrajski (BE), standardowe tabele wersyfikacji.
+# (ksiega, rozdz. KJV, od, do, rozdz. BE, przesuniecie wersetu). Kazdy wpis sprawdza `--verify`
+# (podobienstwo do UBG w numeracji KJV); wpis, ktorego BE nie potwierdza, nie zostaje uzyty.
+MT_SHIFTS = [
+    ('Gen', 31, 55, 55, 32, -54), ('Gen', 32, 1, 32, 32, 1),
+    ('Exod', 8, 1, 4, 7, 25), ('Exod', 8, 5, 32, 8, -4), ('Exod', 22, 1, 1, 21, 36), ('Exod', 22, 2, 31, 22, -1),
+    ('Lev', 6, 1, 7, 5, 19), ('Lev', 6, 8, 30, 6, -7),
+    ('Num', 16, 36, 50, 17, -35), ('Num', 17, 1, 13, 17, 15), ('Num', 29, 40, 40, 30, -39), ('Num', 30, 1, 16, 30, 1),
+    ('Deut', 12, 32, 32, 13, -31), ('Deut', 13, 1, 18, 13, 1), ('Deut', 22, 30, 30, 23, -29), ('Deut', 23, 1, 25, 23, 1),
+    ('Deut', 29, 1, 1, 28, 68), ('Deut', 29, 2, 29, 29, -1),
+    ('1Sam', 21, 1, 15, 21, 1), ('1Sam', 23, 29, 29, 24, -28), ('1Sam', 24, 1, 22, 24, 1),
+    ('2Sam', 18, 33, 33, 19, -32), ('2Sam', 19, 1, 43, 19, 1),
+    ('1Kgs', 4, 21, 34, 5, -20), ('1Kgs', 5, 1, 18, 5, 14), ('1Kgs', 22, 44, 53, 22, 1),
+    ('2Kgs', 11, 21, 21, 12, -20), ('2Kgs', 12, 1, 21, 12, 1),
+    ('1Chr', 6, 1, 15, 5, 26), ('1Chr', 6, 16, 81, 6, -15),
+    ('2Chr', 2, 1, 1, 1, 17), ('2Chr', 2, 2, 18, 2, -1), ('2Chr', 14, 1, 1, 13, 22), ('2Chr', 14, 2, 15, 14, -1),
+    ('Neh', 4, 1, 6, 3, 32), ('Neh', 4, 7, 23, 4, -6), ('Neh', 9, 38, 38, 10, -37), ('Neh', 10, 1, 39, 10, 1),
+    ('Job', 41, 1, 8, 40, 24), ('Job', 41, 9, 34, 41, -8),
+    ('Eccl', 5, 1, 1, 4, 16), ('Eccl', 5, 2, 20, 5, -1),
+    ('Song', 6, 13, 13, 7, -12), ('Song', 7, 1, 13, 7, 1),
+    ('Jer', 9, 1, 1, 8, 22), ('Jer', 9, 2, 26, 9, -1),
+    ('Ezek', 20, 45, 49, 21, -44), ('Ezek', 21, 1, 32, 21, 5),
+    ('Dan', 4, 1, 3, 3, 30), ('Dan', 4, 4, 37, 4, -3), ('Dan', 5, 31, 31, 6, -30), ('Dan', 6, 1, 28, 6, 1),
+    ('Hos', 1, 10, 11, 2, -9), ('Hos', 2, 1, 23, 2, 2), ('Hos', 11, 12, 12, 12, -11), ('Hos', 12, 1, 14, 12, 1),
+    ('Hos', 13, 16, 16, 14, -15), ('Hos', 14, 1, 9, 14, 1),
+    ('Jonah', 1, 17, 17, 2, -16), ('Jonah', 2, 1, 10, 2, 1),
+    ('Mic', 5, 1, 1, 4, 13), ('Mic', 5, 2, 15, 5, -1),
+    ('Nah', 1, 15, 15, 2, -14), ('Nah', 2, 1, 13, 2, 1),
+    ('Zech', 1, 18, 21, 2, -17), ('Zech', 2, 1, 13, 2, 4),
+]
+MT_DISABLED = set()   # (ksiega, rozdz. KJV) – wpisy, ktorych BE nie potwierdzilo (wypelnia verify_mt)
+
+
+def mt_shift(book, ch, v):
+    for b, c, a, z, mc, d in MT_SHIFTS:
+        if b == book and c == ch and a <= v <= z and (b, c) not in MT_DISABLED:
+            return mc, v + d
+    return None
+
+
 def map_ref(book, ch, v, chapters):
     """(ksiega OSIS, rozdzial, werset) -> (rozdzial BE, werset BE)."""
+    s = mt_shift(book, ch, v)
+    if s:
+        return s
     if book == 'Ps':
         return ch, v + psalm_offset(chapters, ch)
     if book == 'Joel':
@@ -278,14 +457,50 @@ def resolve(osis, be):
         bch, bv = map_ref(book, ch, v, chapters)
         t = (chapters.get(bch) or {}).get(bv, '')
         if t:
-            parts.append((v, t))
+            parts.append((bv, t))
         else:
             missing.append('%s.%d.%d' % (book, ch, v))
     if not parts:
         return None, missing
     if len(parts) == 1 and v0 == v1:
         return parts[0][1], missing
-    return ' '.join('(%d) %s' % (v, t) for v, t in parts), missing
+    # numery w okienku w numeracji BE – tak jak polskie `ref` w studiach (fix_refs_be.py);
+    # do 2026-11-26 byly w numeracji OSIS i np. przy „Ps 8,4-7” okienko zaczynalo sie od „(3)”
+    return ' '.join('(%d) %s' % (bv, t) for bv, t in parts), missing
+
+
+def ubg_chapter(book, ch):
+    """Rozdzial UBG (numeracja KJV) z pelnego przekladu w repo: [werset, …] albo []."""
+    p = os.path.join(CONTENT, 'pl', 'bible', 'UBG', book + '.json')
+    try:
+        rows = json.load(open(p, encoding='utf-8')).get('chapters', [])[ch - 1]
+    except Exception:
+        return []
+    return [re.sub(r'<[^>]+>', ' ', v) for v in rows]
+
+
+def verify_mt(be):
+    """Kazdy rozdzial z MT_SHIFTS: czy tekst BE pod przesunietym numerem jest blizszy UBG
+    niz pod numerem bez przesuniecia. Jesli nie – wpis wylaczony (MT_DISABLED) i zgloszony."""
+    for book, ch in sorted({(b, c) for b, c, *_ in MT_SHIFTS}):
+        chapters = be.get(OSIS2BE.get(book, ''), {})
+        ref = ubg_chapter(book, ch)
+        if not chapters or not ref:
+            continue
+        z = bez = n = 0
+        for v in range(1, len(ref) + 1):
+            s = mt_shift(book, ch, v)
+            if not s:
+                continue
+            a = (chapters.get(s[0]) or {}).get(s[1], '')
+            b = (chapters.get(ch) or {}).get(v, '')
+            if a:
+                z += similarity(a, ref[v - 1]); n += 1
+            if b:
+                bez += similarity(b, ref[v - 1])
+        if n and z < bez:
+            MT_DISABLED.add((book, ch))
+            print('  UWAGA: BE nie potwierdza przesuniecia %s %d – bez zmiany numeracji' % (book, ch))
 
 
 def collect_osis(lang):
@@ -343,7 +558,10 @@ def main():
         if a == '--compare' and i + 1 < len(sys.argv):
             compare = sys.argv[i + 1]
 
-    be = load_be(find_src(src))
+    src = find_src(src)
+    print('Zrodlo BE: %s' % src)
+    be = load_any(src)
+    verify_mt(be)
     osis_list = collect_osis(lang)
     verses, missing = {}, []
     for osis in osis_list:
@@ -354,7 +572,7 @@ def main():
 
     # podmiana pojedynczych miejsc na inny przeklad (oznaczona skrotem)
     used_fb = []
-    for osis, (short, _why) in FALLBACKS.items():
+    for osis, (short, _why, *tylko) in FALLBACKS.items():
         if osis not in verses:
             continue
         try:
@@ -370,9 +588,25 @@ def main():
             continue
         book, ch, vs = osis.split('.')
         v0, v1 = (int(x) for x in (vs.split('-') if '-' in vs else (vs, vs)))
-        bch, bv0 = map_ref(book, int(ch), v0, be.get(OSIS2BE.get(book, ''), {}))
-        _, bv1 = map_ref(book, int(ch), v1, be.get(OSIS2BE.get(book, ''), {}))
-        txt = bible.passage(book, bch, bv0, bv1)
+        # moduly .yes (BW, BT) maja numeracje zgodna z osis – bez map_ref (to mapa na BE)
+        if tylko:
+            # czesc wersetow z innego przekladu, reszta z BE: „(14) … (15) … (BW) (16) …”
+            w0, w1 = tylko[0][0], tylko[0][-1]
+            obcy = bible.passage(book, int(ch), w0, w1)
+            reszta = [resolve('%s.%s.%d' % (book, ch, v), be)[0] for v in range(v0, v1 + 1) if not w0 <= v <= w1]
+            if obcy and all(reszta):
+                if w0 == w1:
+                    obcy = '(%d) %s' % (w0, obcy)
+                numery = [v for v in range(v0, v1 + 1) if not w0 <= v <= w1]
+                po = ' '.join('(%d) %s' % (v, t) for v, t in zip(numery, reszta) if v > w1)
+                przed = ' '.join('(%d) %s' % (v, t) for v, t in zip(numery, reszta) if v < w0)
+                txt = ' '.join(x for x in (przed, '%s (%s)' % (obcy, short), po) if x)
+                verses[osis] = txt
+                used_fb.append('%s -> %s (w. %d-%d)' % (osis, short, w0, w1))
+            else:
+                print('  UWAGA: nie zlozylem %s – zostaje BE' % osis)
+            continue
+        txt = bible.passage(book, int(ch), v0, v1)
         if txt:
             verses[osis] = '%s (%s)' % (txt, short)
             used_fb.append('%s -> %s' % (osis, short))
