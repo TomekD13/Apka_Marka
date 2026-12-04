@@ -1,7 +1,8 @@
 import { loadBibleBook, loadBibleIndex, loadTranslations } from './lib/bible'
 import type { MusicFile } from './lib/prayerMusic'
+import { BETA_ONLY } from './lib/beta'
 import type { AudiobooksFile } from './lib/audiobook'
-import type { Bible, EduIndex, EduItem, Flashcards, GroupItem, GroupsIndex, IndexFile, LangsFile, Occasions, Pray40Day, Pray40Index, PrayerTexts, ReadingPlansFile, SabbathExtra, SongCollection, SongsFile, Study, Ui } from './types'
+import type { Bible, EduIndex, EduItem, Flashcards, GroupItem, GroupsIndex, IndexFile, LangsFile, Occasions, Pray40Day, Pray40Index, PrayerTexts, Quiz, QuizIndex, ReadingPlansFile, SabbathExtra, SongCollection, SongsFile, Study, Ui } from './types'
 
 const BASE = import.meta.env.BASE_URL // np. '/'
 const cache = new Map<string, unknown>()
@@ -37,6 +38,9 @@ export const loadLangs = () => getJSON<LangsFile>('langs.json')
 export const loadIndex = (lang: string) => getJSON<IndexFile>(`${lang}/index.json`)
 export const loadUi = (lang: string) => getJSON<Ui>(`${lang}/ui.json`)
 export const loadStudy = (lang: string, id: string) => getJSON<Study>(`${lang}/studies/${id}.json`)
+/** quizy pod studiami (2026-12-05, na razie tylko w wersji testowej) */
+export const loadQuizIndex = (lang: string) => getJSON<QuizIndex>(`${lang}/quizzes/index.json`)
+export const loadQuiz = (lang: string, id: string) => getJSON<Quiz>(`${lang}/quizzes/${id}.json`)
 export const loadBible = (lang: string, translation: string, fresh = false) =>
   getJSON<Bible>(`${lang}/bibles/${translation}.json`, fresh)
 export const loadFlashcards = (lang: string) => getJSON<Flashcards>(`${lang}/flashcards.json`)
@@ -76,11 +80,13 @@ export async function downloadModule(lang: string, onProgress?: (done: number, t
   const translation = meta?.defaultTranslation || 'DEMO'
 
   // spisy trzeba mieć najpierw - to one mówią, ile jest do pobrania
-  const [pray, edu, groups, bibles] = await Promise.all([
+  const [pray, edu, groups, bibles, quizzes] = await Promise.all([
     loadPray40(lang).catch(() => null),
     loadEdu(lang).catch(() => null),
     loadGroups(lang).catch(() => null),
-    loadTranslations(lang).catch(() => null)
+    loadTranslations(lang).catch(() => null),
+    // quizy widac na razie tylko w wersji testowej - tylko tam ma sens je pobierac
+    BETA_ONLY ? loadQuizIndex(lang).catch(() => null) : Promise.resolve(null)
   ])
   const reader = bibles?.translations ?? []
 
@@ -95,6 +101,7 @@ export async function downloadModule(lang: string, onProgress?: (done: number, t
     ...(pray?.days ?? []).map((d) => loadPray40Day(lang, d.day)),
     ...(edu?.items ?? []).map((i) => loadEduItem(lang, i.nr)),
     ...(groups?.serie ?? []).flatMap((s) => s.items.map((i) => loadGroupItem(lang, i.id))),
+    ...(quizzes?.ids ?? []).map((id) => loadQuiz(lang, id)),
     // wersety do studiów w pozostałych przekładach, nie tylko domyślnym
     ...reader.filter((r) => r.code !== translation).map((r) => loadBible(lang, r.code))
   ].map((p) => p.catch(() => undefined))

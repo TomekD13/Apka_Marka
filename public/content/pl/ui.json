@@ -779,5 +779,23 @@
   "hope": {
     "intro": "Czytania, modlitwa i materiały, które pomagają dzielić się nadzieją.",
     "pray40Tile": "Codzienna droga przez historie nadziei. Wybierz dzień z pełnej listy."
+  },
+  "quiz": {
+    "title": "Quiz dla chętnych",
+    "intro": "Sprawdź, co zostało Ci z tej lekcji. Siedem pytań, przy każdym cztery odpowiedzi. Wybierz poziom.",
+    "levelsHint": "Prosty – z głównego toku lekcji. Zaawansowany – także z poziomów Więcej i Ekspert.",
+    "basic": "Prosty",
+    "advanced": "Zaawansowany",
+    "question": "Pytanie",
+    "correct": "Dobrze!",
+    "wrong": "Nie tym razem.",
+    "next": "Dalej",
+    "result": "Zobacz wynik",
+    "score": "Twój wynik",
+    "msgAll": "Wszystko dobrze. Ta lekcja została z Tobą.",
+    "msgMost": "Dobry wynik. Do pytań, które sprawiły kłopot, warto wrócić w lekcji.",
+    "msgFew": "To nie egzamin. Wróć spokojnie do lekcji i spróbuj jeszcze raz.",
+    "again": "Jeszcze raz",
+    "switchTo": "Poziom"
   }
 }

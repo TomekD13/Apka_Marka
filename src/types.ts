@@ -42,6 +42,24 @@ export interface Study {
   meta?: Record<string, unknown>
 }
 
+/** quiz pod studium (dla chetnych): dwa poziomy po 7 pytan, cztery odpowiedzi */
+export type QuizLevel = 'basic' | 'advanced'
+export interface QuizQuestion {
+  q: string
+  options: string[]
+  /** indeks poprawnej odpowiedzi w `options` (aplikacja i tak tasuje kolejnosc) */
+  answer: number
+  explain: string
+  ref?: string
+}
+export interface Quiz {
+  id: string
+  basic: QuizQuestion[]
+  advanced: QuizQuestion[]
+}
+/** spis studiow, ktore maja quiz - zeby nie pytac serwera o kazde studium */
+export interface QuizIndex { ids: string[] }
+
 export interface StudyEntry {
   id: string
   title: string

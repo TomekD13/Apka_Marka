@@ -9,7 +9,8 @@ import { PassageView } from '../components/PassageView'
 import { NoteView } from '../components/NoteView'
 import { ContactForm } from '../components/ContactForm'
 import { ShareDialog } from '../components/ShareDialog'
-import { BETA } from '../lib/beta'
+import { BETA, BETA_ONLY } from '../lib/beta'
+import { StudyQuiz } from '../components/StudyQuiz'
 import { MaterialActions, ReadTop } from '../components/MaterialActions'
 import type { Bible, Level, Study } from '../types'
 
@@ -109,6 +110,8 @@ export function Reader() {
           </div>
         )}
       </section>
+
+      {BETA_ONLY && <StudyQuiz studyId={study.id} />}
 
       {BETA && <MaterialActions kind="study" id={study.id} title={study.title} />}
 
