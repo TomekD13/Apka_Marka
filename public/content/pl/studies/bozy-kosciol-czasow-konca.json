@@ -7,7 +7,7 @@
   "order": 26,
   "summary": "Apokalipsa nie tylko opisuje moce wrogie Bogu – pokazuje też Jego wierny lud czasów końca: „pozostałych”, którzy idą za Barankiem, zachowują przykazania Boga i wiarę Jezusa oraz mają świadectwo Jezusa, czyli dar proroctwa. Niosą światu ostatnie poselstwo: Dobrą Nowinę, ostrzeżenie przed Babilonem i Boże wezwanie „Wyjdź z niej, mój ludu”. To powołanie, a nie powód do wyższości.",
   "minutes": {
-    "base": 45,
+    "base": 40,
     "extended": 65
   },
   "tags": [
@@ -73,7 +73,7 @@
         },
         {
           "type": "passage",
-          "level": "base",
+          "level": "extended",
           "id": "u17",
           "passage": [
             {
@@ -273,7 +273,7 @@
         },
         {
           "type": "passage",
-          "level": "base",
+          "level": "extended",
           "id": "u7",
           "passage": [
             {
@@ -317,7 +317,7 @@
         },
         {
           "type": "passage",
-          "level": "extended",
+          "level": "base",
           "id": "u9",
           "passage": [
             {
