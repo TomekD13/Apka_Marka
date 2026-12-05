@@ -1,0 +1,889 @@
+{
+ "tytul": "Michał powstaje",
+ "id": "DP-12",
+ "seria": "Proroctwa Daniela",
+ "opis": "Kto staje przy ludziach Boga w najcięższym czasie i co znaczy mieć imię zapisane w księdze.",
+ "tryb": "ksiegi-ciagly",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 10,12-14.20-21; 12,1; 12,2; 12,3-4; 12,1",
+  "p2": "Dn 11,45; Dn 8,11.25; Dn 9,25; Dn 7,9-10.21-22; Dn 11,33-35; Hbr 9,24; Hbr 8,1-2",
+  "p3": "Mt 24,15 oraz odnośniki bez cytatu: Jud 9; 1Tes 4,16; Iz 53,11"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 18,
+  "p2": 27,
+  "p3": 31
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "Michał",
+  "Chrystus",
+  "czas ucisku",
+  "zmartwychwstanie",
+  "księga żywota",
+  "szkoła historyczna"
+ ],
+ "wersja": 1,
+ "zdanie": "W najcięższym czasie lud Boży nie zostaje sam: powstaje Michał, jego orędownik, i wybawiony jest każdy, kto jest wpisany do księgi.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "To spotkanie czyta Dn 12,1-4, czyli zakończenie ostatniego wielkiego widzenia księgi. Po długim ciągu królów, którzy powstają i upadają, powstaje ktoś, kto już nie upada. To Michał, wielki książę, który stoi przy swoim ludzie. Szkoła historyczna widzi w nim samego Chrystusa jako obrońcę swojego ludu. Wersety mówią też o czasie ucisku, o imionach zapisanych w księdze, o zmartwychwstaniu i o księdze zapieczętowanej do czasu końca. Grupa ma wyjść z pewnością, że w najtrudniejszym czasie lud Boży nie zostaje sam.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”. Ten sam rozdział czyta duszpastersko, bez dat, materiał „Daniel 12. Idź i odpocznij”, a Michała w rozdziale 10 materiał „Daniel 10-11. Wojna za kulisami”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Michał. Gdy padnie zdanie, że Michał to Chrystus, ktoś usłyszy „Jezus jest aniołem”. Ten wykład mówi coś innego. Krótka odpowiedź stoi niżej i w Czerwonych flagach, a pełne wyjaśnienie na poziomie 2.",
+      "Czas ucisku. Ktoś zechce wskazać go w dzisiejszych wiadomościach, a ktoś inny się przestraszy. Tekst nie opisuje, jak ten czas będzie wyglądał. Mówi, kto wtedy stoi przy ludzie Boga.",
+      "Żałoba. Przy wersecie 2 ktoś może myśleć o konkretnej osobie, która umarła. Czytajcie wolno i nie rozstrzygajcie za Boga, kto obudzi się do czego.",
+      "Inne odczytanie. Ktoś może znać obraz, w którym wierzący zostają zabrani z ziemi przed siedmioletnim uciskiem. Mowa o nim na poziomie 3, z szacunkiem."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Rok 1798 jako początek czasu końca wynika z rachunku okresu z Dn 7,25. Sam werset 4 roku nie podaje, więc ta data stoi albo upada razem z tamtym rachunkiem. Tak to powiedz, jeśli ktoś zapyta.",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "jeśli ktoś zapyta, czy to znaczy, że Jezus jest aniołem, odpowiedz krótko, że nie. W tym wykładzie Michał to imię Chrystusa jako Wodza aniołów i obrońcy swojego ludu, a nie imię istoty stworzonej. Nie rozwijaj tego dziś.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** nie dopasowuj ucisku do bieżących wydarzeń i nie układaj kolejności wydarzeń końca. Nie licz okresów z dalszej części rozdziału, bo to osobny temat. Nie kończ spotkania na ucisku. Kończy się ono na Tym, który staje przy swoim ludzie.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Przypomnij sobie chwilę, w której ktoś stanął po twojej stronie, gdy sam już nie dawałeś rady. Powiedz jednym zdaniem, co wtedy zrobił.",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "Nikt oprócz Michała",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Trzeci rok Cyrusa. Po trzech tygodniach postu i żałoby Daniel jest nad Tygrysem, gdy staje przed nim posłaniec z nieba.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 10,12-14.20-21",
+       "przeklad": "BW",
+       "akapity": [
+        "Wtedy rzekł do mnie: Nie bój się, Danielu, gdyż od pierwszego dnia, gdy postanowiłeś zrozumieć i ukorzyć się przed swoim Bogiem, słowa twoje zostały wysłuchane, a ja przyszedłem z powodu twoich słów! Lecz książę anielski królestwa perskiego sprzeciwiał mi się przez dwadzieścia jeden dni, lecz oto Michał, jeden z pierwszych książąt anielskich, przyszedł mi na pomoc, dlatego ja zostawiłem go tam przy księciu anielskim królestwa perskiego, i przyszedłem, aby ci objawić, co ma przyjść na twój lud w dniach ostatecznych, bo widzenie znów dotyczy dni przyszłych. [...]",
+        "Wtedy on rzekł: Czy wiesz, dlaczego przyszedłem do ciebie? Lecz teraz muszę wrócić, aby walczyć z księciem anielskim perskim, a gdy wyruszę do boju, oto zjawi się książę anielski grecki. Doprawdy! Oznajmię ci, co jest napisane w księdze prawdy. I nie ma ani jednego, kto by mężnie stał po mojej stronie przeciwko nim, oprócz Michała, waszego księcia anielskiego."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Wypiszcie z tych wersetów wszystko, co posłaniec mówi o Michale.** Jakie tytuły nosi Michał, co robi i po czyjej stronie staje?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Po drugiej stronie stoją książę królestwa perskiego i książę grecki. O Michale posłaniec mówi „waszego księcia”. **Co znaczy dla wygnańców, że w tym sporze ktoś stoi właśnie po ich stronie?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Modlitwa Daniela została wysłuchana pierwszego dnia, a niewidzialny spór wciąż trwa. **Jak żyć z tym, że Bóg już odpowiedział, a walka jeszcze się nie skończyła?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Rozdziały 10-12 to jedno widzenie, ostatnie w księdze. Rozdział 10 je otwiera, rozdział 11 prowadzi przez długi ciąg królów północy i południa, a wersety 12,1-4 je zamykają. Podział na rozdziały dodano do Biblii wiele wieków później. Dlatego słowa „w owym czasie” z 12,1 wiążą się wprost z ostatnim wersetem rozdziału 11, który mówi o końcu ostatniego króla tego widzenia.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 11,45",
+       "przeklad": "BW",
+       "akapity": [
+        "I rozbije wspaniałe swoje namioty między morzem i prześliczną świętą górą. Wtedy dojdzie do swojego kresu i nikt mu nie pomoże."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** Widzenie przychodzi w trzecim roku Cyrusa (Dn 10,1). Pierwsi wygnańcy wrócili już do Jerozolimy, ale odbudowa szła ciężko. Daniel jest starym człowiekiem i został w Babilonii. Słucha o przyszłości ludu, której sam nie zobaczy.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel słyszy o tym, co spotka jego lud „w dniach ostatecznych”, choć sam tych dni nie dożyje. **Po co komuś, kto zostaje na wygnaniu, wiedza o tym, kto stanie przy jego ludzie na samym końcu?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Ten sam tytuł",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "W Księdze Daniela słowo „książę” pada przy kilku postaciach z nieba. Trzy miejsca z wcześniejszych widzeń:",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,11",
+       "przeklad": "BW",
+       "akapity": [
+        "Wmówił w siebie potęgę, jaką ma książę wojsk, tak że odjęta mu została stała codzienna ofiara i zostało zbezczeszczone miejsce jego świątyni."
+       ]
+      },
+      {
+       "odnosnik": "Dn 8,25",
+       "przeklad": "BW",
+       "akapity": [
+        "Działając podstępnie dzięki mądrości, będzie miał powodzenie; będzie pyszny w sercu i wielu zniszczy niespodzianie. Lecz gdy powstanie przeciwko księciu książąt, zostanie zmiażdżony bez udziału ludzkiej ręki."
+       ]
+      },
+      {
+       "odnosnik": "Dn 9,25",
+       "przeklad": "BW",
+       "akapity": [
+        "Przeto wiedz i zrozum: Odkąd objawiło się słowo o ponownej odbudowie Jeruzalemu aż do Pomazańca-Księcia jest siedem tygodni, w ciągu sześćdziesięciu dwu tygodni znowu będzie odbudowane z rynkiem i rowami miejskimi; a będą to ciężkie czasy."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Kogo te wersety nazywają księciem?** Kto w nich podnosi się przeciwko księciu i czym to się kończy?",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Michał jest „jednym z pierwszych książąt”, „waszym księciem”, a w rozdziale 12 „wielkim księciem”. **Co łączy te tytuły z księciem wojsk, księciem książąt i Pomazańcem-Księciem? Co je różni?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "Czas ucisku i księga",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Ostatni król z rozdziału 11 „dojdzie do swojego kresu”. Zaraz potem widzenie mówi dalej.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 12,1",
+       "przeklad": "BW",
+       "akapity": [
+        "W owym czasie powstanie Michał, wielki książę, który jest orędownikiem synów twojego ludu, a nastanie czas takiego ucisku, jakiego nigdy nie było, odkąd istnieją narody, aż do owego czasu. W owym to czasie wybawiony będzie twój lud, każdy, kto jest wpisany do księgi żywota."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Co według tego wersetu dzieje się „w owym czasie”?** Wypiszcie po kolei, kto działa i co kogo spotyka.",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Werset dwa razy mówi „w owym czasie”: raz o ucisku, raz o wybawieniu. **Co mówi wam to, że ucisk i wybawienie należą do tego samego czasu?** Jak to zmienia czekanie na koniec?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "O ucisku werset mówi tylko tyle, że takiego jeszcze nie było. Dużo więcej mówi o tym, kto wtedy działa i kto zostaje ocalony. **Dlaczego tekst rozkłada akcenty właśnie tak?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Szkoła historyczna czyta ten werset jako zakończenie całego widzenia, tuż przed powtórnym przyjściem Chrystusa. Księga pojawiła się już w rozdziale 7. Przy sądzie w niebie „otworzono księgi” (Dn 7,10), a sąd przyznał prawo świętym (Dn 7,22). Po hebrajsku wybawiony jest każdy, kto „zostanie znaleziony zapisany w księdze”. Słowo „żywota” dopowiada BW. Sąd szuka imion po to, żeby ludzi ocalić.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Otworzono księgi",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,9-10",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy patrzałem, postawiono trony i usiadł Sędziwy. Jego szata była biała jak śnieg, a włosy na głowie czyste jak wełna. Jego tron jak płomienie ogniste, a jego koła jak ogień płonący. Ognista rzeka wypływała i wychodziła sprzed niego. Tysiąc tysięcy służyło mu, a dziesięć tysięcy razy dziesięć tysięcy stało przed nim; zasiadł sąd i otworzono księgi."
+       ]
+      },
+      {
+       "odnosnik": "Dn 7,21-22",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy patrzyłem, wtedy ów róg prowadził wojnę ze Świętymi i przemógł ich, aż przyszedł Sędziwy i odbył się sąd i prawo zostało przyznane Świętym Najwyższego, i nadszedł czas, że Święci otrzymali królestwo."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Kto zasiada do sądu, kto przy nim stoi i co zostaje otwarte?** Jak ta scena brzmi obok obietnicy, że wybawiony będzie każdy wpisany do księgi?",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Święci najpierw przegrywają z rogiem, a potem sąd przyznaje im prawo. **Co zmienia w lęku przed sądem to, że w tej księdze sąd staje po stronie skrzywdzonych?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 2
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "Obudzą się",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 12,2",
+       "przeklad": "BW",
+       "akapity": [
+        "A wielu z tych, którzy śpią w prochu ziemi, obudzą się, jedni do żywota wiecznego, a drudzy na hańbę i wieczne potępienie."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Werset 1 mówi o wybawieniu ludzi, którzy żyją w czasie ucisku. **Kogo dołącza do nich werset 2? Co to znaczy dla wiernych, którzy tego czasu nie dożyją?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "W wersecie 1 powstaje Michał, a w wersecie 2 budzą się śpiący. **Co łączy jedno z drugim?** Co to zestawienie mówi o tym, kto ma władzę nad prochem ziemi?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Prześladowcy z rozdziału 11 i ich ofiary leżą w tym samym prochu. **Co ten werset mówi o sprawiedliwości, której wielu nie doczekało za życia?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: kiedy przychodzi ten ucisk",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Wersety 1-3 czyta się na trzy sposoby.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła preterystyczna widzi tu prześladowanie za Antiocha IV w II wieku przed Chr. Ucisk to jego wojna z wiernymi, a obudzenie z wersetu 2 to nadzieja dla męczenników tamtych lat. Mocną stroną tego odczytania jest powaga, z jaką traktuje cierpienie pierwszych czytelników. Szkoła historyczna odpowiada, że po Antiochu nie nastąpiło ani zmartwychwstanie, ani wybawienie wszystkich wpisanych do księgi. Jezus mówił zaś o proroctwie Daniela jako o czymś, co uczniowie dopiero zobaczą:",
+     "poziom": 3
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Mt 24,15",
+       "przeklad": "BW",
+       "akapity": [
+        "Gdy więc ujrzycie na miejscu świętym ohydę spustoszenia, którą przepowiedział prorok Daniel – kto czyta, niech uważa-"
+       ]
+      }
+     ],
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna umieszcza ten ucisk w ostatnich siedmiu latach przed końcem świata. Wielu jej zwolenników uczy, że wierzący zostaną zabrani z ziemi, zanim ucisk się zacznie. Mocną stroną tego odczytania jest żywe oczekiwanie na powrót Jezusa. Szkoła historyczna odpowiada, że ten rozdział nie mówi ani o siedmiu latach, ani o zabraniu przed uciskiem. Lud zostaje wybawiony „w owym to czasie”, a Michał stoi przy nim przez cały ten czas.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna czyta te wersety jako koniec ciągu, który biegnie bez przerwy od Persji przez Grecję i Rzym aż do końca dziejów. Ucisk przychodzi tuż przed powtórnym przyjściem Chrystusa, a z tym przyjściem łączy się zmartwychwstanie z wersetu 2. Tekst nie mówi, jak ten czas będzie wyglądał, i materiał też tego nie robi.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Wszystkie trzy odczytania zgadzają się w jednym. Ucisk ma swój koniec, a ostatnie słowo należy do Boga, który budzi umarłych.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Które zdanie z wersetów 1-3 każde z tych odczytań musi wyjaśnić, żeby się utrzymać?** Co daje wam to, że wszystkie zgadzają się co do końca ucisku?",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie musisz wygrać tej rozmowy. Wystarczy pokazać, na którym zdaniu tekstu opiera się każde odczytanie.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "Gwiazdy i zapieczętowana księga",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 12,3-4",
+       "przeklad": "BW",
+       "akapity": [
+        "Lecz roztropni jaśnieć będą jak jasność na sklepieniu niebieskim, a ci, którzy wielu wiodą do sprawiedliwości, jak gwiazdy na wieki wieczne. Ale ty, Danielu, zamknij te słowa i zapieczętuj księgę aż do czasu ostatecznego! Wielu będzie to badać i wzrośnie poznanie."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "W wersetach 2-4 słowo „wielu” pada trzy razy. **Kim są ci „wielu” za każdym razem i co się z nimi dzieje?** Co łączy te trzy zdania?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Roztropni mają jaśnieć „jak gwiazdy na wieki wieczne”. **Co ten obraz mówi o ludziach, którzy wiodą innych do sprawiedliwości, i o tym, co ich czeka?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Księga ma być zapieczętowana „aż do czasu ostatecznego”, a potem „wielu będzie to badać”. **Jaką odpowiedzialność ma ktoś, przed kim ta księga jest już otwarta?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Roztropni to po hebrajsku ci, którzy rozumieją, a być może także uczą rozumieć innych. Tym samym słowem rozdział 11 nazywa wiernych, którzy giną za wiarę (Dn 11,33.35). Czas końca, do którego księga jest zamknięta, zaczyna się w 1798 roku, gdy generał Berthier wkracza do Rzymu. Kończy się wtedy okres prześladowania z Dn 7,25. W XIX wieku ludzie w wielu krajach naraz zaczęli badać Daniela i poznanie rzeczywiście wzrosło.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Roztropni w ciemnym czasie",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 11,33-35",
+       "przeklad": "BW",
+       "akapity": [
+        "A roztropni wśród ludu doprowadzą wielu do właściwego poznania; lecz przez pewien czas padać będą od miecza i ognia, od uprowadzenia i rabunku. A gdy będą padać, doznają małej pomocy; i wielu przyłączy się do nich obłudnie. Nawet niektórzy spośród roztropnych upadną, aby wśród nich nastąpiło wypławienie, oczyszczenie i wybielenie aż do czasu ostatecznego, gdyż to jeszcze potrwa pewien czas."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co roztropni robią dla innych, zanim sami upadną?** Jak to ich zajęcie wraca w zdaniu o tych, którzy „wielu wiodą do sprawiedliwości”?",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Roztropni dostają tylko „małą pomoc”, a niektórzy z nich upadają. **Co pomaga trwać w wierze komuś, kto widzi niewiele owoców swojej pracy?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: ci, którzy usprawiedliwiają wielu",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "„Roztropni” to hebrajskie `maskilim`. Słowo pochodzi od czasownika „mieć wgląd, rozumieć”, a jego forma może też znaczyć „ci, którzy dają wgląd innym”, czyli ci, którzy uczą. BW oddaje je tak samo w 11,33.35 i w 12,3, więc związek obu rozdziałów widać w polskim tekście.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Druga połowa wersetu 3 brzmi po hebrajsku `macdike ha-rabbim`, dosłownie „ci, którzy usprawiedliwiają wielu”. Te same dwa słowa stoją w czwartej pieśni o Słudze Pana (Iz 53,11), gdzie Sługa sam usprawiedliwia wielu i dźwiga ich winy. Roztropni robią więc w małej skali to, co Sługa robi w pełni. Nikogo nie usprawiedliwiają własną mocą. Prowadzą wielu do Tego, który usprawiedliwia.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co zmienia w rozumieniu wersetu 3 to, że ludzie, którzy „wiodą wielu do sprawiedliwości”, powtarzają w małej skali dzieło Sługi Pana?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 5,
+   "tytul": "Wielki książę powstaje",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Jeszcze raz pierwszy werset rozdziału, tym razem z myślą o Michale.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 12,1",
+       "przeklad": "BW",
+       "akapity": [
+        "W owym czasie powstanie Michał, wielki książę, który jest orędownikiem synów twojego ludu, a nastanie czas takiego ucisku, jakiego nigdy nie było, odkąd istnieją narody, aż do owego czasu. W owym to czasie wybawiony będzie twój lud, każdy, kto jest wpisany do księgi żywota."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Zbierzcie wszystko, co rozdziały 10 i 12 mówią o Michale: kim jest dla ludu Daniela, co robił wcześniej i co robi teraz. **Jaki obraz z tego powstaje?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "BW nazywa Michała „orędownikiem synów twojego ludu”. Orędownik to ktoś, kto staje za kimś i mówi w jego obronie. **Gdzie jeszcze w Biblii spotykacie kogoś, kto staje za ludem Bożym przed Bogiem i walczy o niego, a gdy on powstaje, budzą się umarli?** Co z tego wynika dla czytania tego wersetu?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Michał powstaje w chwili, gdy po ludzku wszystko wydaje się przegrane. **Co znaczy dla ciebie, że obrońca ludu Bożego powstaje właśnie wtedy, gdy robi się najtrudniej?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Imię Michał znaczy „Któż jak Bóg?”. Michał to imię Chrystusa jako Wodza aniołów i obrońcy swojego ludu. Daniel nazywa księciem także Tego, przeciw komu powstaje róg, i Pomazańca (Dn 8,11.25; 9,25). W rozdziale 10 Michał walczy o lud, a w rozdziale 12 powstaje jak król, który obejmuje władzę. Przez czas ucisku lud Boży nie idzie sam. Stoi przy nim Ten, który za niego umarł.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Kim jest Michał",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Michał pojawia się u Daniela trzy razy (Dn 10,13.21; 12,1) i za każdym razem stoi po stronie ludu Bożego. Wykład tego materiału widzi w nim samego Chrystusa i opiera się na trzech obserwacjach. Imię „Któż jak Bóg?” rzuca wyzwanie każdej władzy, która chce się zrównać z Bogiem, a w Danielu robi to róg. Tytuł „książę” Daniel daje także Księciu wojsk, Księciu książąt i Pomazańcowi-Księciu. Wreszcie Michał powstaje, a zaraz potem budzą się umarli. Budzić umarłych może tylko Bóg.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Ważne jest też to, czego ten wykład nie mówi. Nie mówi, że Jezus jest aniołem ani istotą stworzoną. Tytuły „książę” i „wódz” mówią o tym, co On robi: dowodzi zastępami nieba, broni swojego ludu i wstawia się za nim. Kim On jest, mówi całe Pismo. Jest Synem Bożym, równym Ojcu. List do Hebrajczyków opisuje to samo zadanie innymi słowami.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Hbr 9,24",
+       "przeklad": "BW",
+       "akapity": [
+        "Albowiem Chrystus nie wszedł do świątyni zbudowanej rękami, która jest odbiciem prawdziwej, ale do samego nieba, aby się wstawiać teraz za nami przed obliczem Boga;"
+       ]
+      },
+      {
+       "odnosnik": "Hbr 8,1-2",
+       "przeklad": "BW",
+       "akapity": [
+        "Główną zaś rzeczą w tym, co mówimy, jest to, że mamy takiego arcykapłana, który usiadł po prawicy tronu Majestatu w niebie, jako sługa świątyni i prawdziwego przybytku, który zbudował Pan, a nie człowiek."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co według tych wersetów robi Chrystus teraz i gdzie?** Jak to brzmi obok słów Daniela o „orędowniku synów twojego ludu”?",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co daje człowiekowi, który boi się sądu, to, że Ten, kto stoi przed obliczem Boga, stoi tam „za nami”?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: stoi i powstaje",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Werset 1 używa dwa razy tego samego czasownika `amad`, czyli „stać, stanąć, powstać”. BW oddaje go raz jako „powstanie”, a raz jako „orędownik”. Dosłownie Michał to ten, „który stoi nad synami twojego ludu”, czyli ich strzeże. W rozdziale 11 ten sam czasownik opisuje królów, którzy obejmują władzę (Dn 11,2-4). Michał stał więc przy swoim ludzie, a w czasie końca powstaje jak król, który obejmuje panowanie.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "W rozdziale 10 BW dopowiada słowo „anielski”. Hebrajski ma samo `sar`, czyli „książę, wódz”, to samo słowo, które stoi przy Księciu wojsk i Księciu książąt w rozdziale 8. W Nowym Testamencie Michał nosi tytuł archanioła (Jud 9), a głos archanioła towarzyszy zmartwychwstaniu (1 Tes 4,16). Greckie słowo znaczy dosłownie „pierwszy wśród aniołów” albo „wódz aniołów”. Wielu chrześcijan widzi w Michale najwyższego z aniołów i ma za sobą tytuł „jeden z pierwszych książąt”. Ten wykład czyta słowo „archanioł” jako tytuł dowódcy. Tytuł mówi o tym, kto dowodzi. Nie mówi, że dowódca jest stworzeniem.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q27",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co dodaje do obrazu Michała to, że ten sam czasownik mówi o tym, że stoi przy swoim ludzie, i o tym, że powstaje?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q28",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co zwykle robisz, gdy słyszysz o trudnych czasach, które mają przyjść: szukasz szczegółów, odsuwasz temat, czujesz lęk?** Co z tej reakcji zmienia werset 1?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q29",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Roztropni wiodą wielu do sprawiedliwości, często w ciemnym czasie. **Komu w twoim otoczeniu mogłoby pomóc to, co dziś usłyszałeś o Tym, który stoi przy swoim ludzie?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q30",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: **czego najbardziej się boisz, gdy myślisz o przyszłości?** Co mówi ci w tej sprawie zdanie „wybawiony będzie twój lud, każdy, kto jest wpisany do księgi”?",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q31",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel słyszy o ucisku, jakiego nigdy nie było, i nie dostaje obietnicy, że lud Boży go ominie. **Dlaczego Bóg nie oszczędza swojemu ludowi tego czasu, skoro ma przy nim takiego Obrońcę? Co w tym wersecie jest pewne, nawet jeśli to pytanie zostaje otwarte?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu. Werset nie obiecuje drogi obok ucisku. Obiecuje, że w ucisku Michał stoi przy swoim ludzie i że każdy zapisany w księdze będzie wybawiony.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "W najcięższym czasie lud Boży nie zostaje sam: powstaje Michał, jego orędownik, i wybawiony jest każdy, kto jest wpisany do księgi.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 12,1.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Pomyśl o lęku, który budzi w tobie przyszłość. Postaw obok niego jedno zdanie: **w owym czasie powstanie Michał.** Zobacz, co to zdanie znaczy dla twojego lęku.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Zapytaj siebie, **czy wierzysz, że twoje imię jest zapisane w księdze, czy raczej czekasz, aż sobie na to zasłużysz.**",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** pomyśl o kimś, komu mógłbyś pomóc poznać Boga bliżej. Nie rób planu. Powiedz Bogu jego imię i zostań przy tym chwilę.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**„To już jest ten ucisk. Zobaczcie, co się dzieje na świecie”, albo ktoś łączy tekst z konkretnym państwem, wojną czy politykiem.** Zatrzymaj to spokojnie. Każde pokolenie czytelników Daniela miało powody, żeby tak myśleć. Werset 1 nie podaje znaków do odhaczania w wiadomościach. Mówi, kto wtedy stoi przy ludzie Boga. Wróć do pytania, co znaczy, że wybawiony jest każdy wpisany do księgi.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zaczyna liczyć, kiedy zacznie się ucisk albo kiedy będzie koniec.** Powiedz wprost, że proroctwa czasowe Daniela kończą się w 1844 roku i żadne nie podaje daty przed nami. Ten materiał nie układa też kalendarza wydarzeń końca. Wróć do wersetu 4. Daniel dostał polecenie, żeby zapieczętować księgę. Daty końca nie dostał.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Michał to Jezus? To znaczy, że Jezus jest aniołem?”** Odpowiedz krótko, że nie. W tym wykładzie Michał to imię Chrystusa jako Wodza aniołów i obrońcy swojego ludu, nie imię istoty stworzonej. Chrystus jest Synem Bożym, równym Ojcu, i ten wykład nic w tym nie zmienia. Jeśli grupa pracuje na poziomie 2, pokaż blok „Kim jest Michał”. Jeśli ktoś zna to utożsamienie z nauczania, które odbiera Chrystusowi boskość, nie wchodź w spór o wspólnoty. Powiedz tylko, że tu chodzi o tytuł i zadanie, nie o naturę, i zaproponuj rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają zdania z pogardą o ludziach innej wiary albo innego odczytania, także jako żart.** Zatrzymaj to. Można się nie zgadzać z odczytaniem i szanować człowieka, który je przyjmuje. Ktoś przy stole może wierzyć, że wierzący zostaną zabrani z ziemi przed uciskiem. Podziękuj mu za szczerość i zapytaj, na którym zdaniu z wersetów 1-3 to opiera.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś boi się ucisku albo sądu: „ja tego nie przetrwam”, „a jeśli mnie nie ma w księdze”.** Wróć do wersetu 1. Wybawienie zależy od tego, kto stoi przy człowieku i czyje imię jest w księdze. Siła samego człowieka nic tu nie rozstrzyga. Sąd z rozdziału 7 przyznaje prawo świętym. Jeśli lęk jest głęboki i stary, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Przy wersecie 2 ktoś mówi o bliskim, który umarł: „to on obudzi się na hańbę?”.** Nie odpowiadaj za Boga i nie dawaj fałszywej pewności w żadną stronę. Tekst nie podaje nazwisk, a księgę prowadzi Ktoś, kto zna serce lepiej niż rodzina. Daj ciszę i podziękuj za szczerość. Po spotkaniu zostań z tą osobą.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zna temat lepiej i zaczyna wykład o wydarzeniach końca.** Podziękuj i poproś, żeby pomógł grupie znaleźć to w tekście: „Na którym wersecie to widzisz?”. Jeśli dalej mówi, zaproponuj mu rozmowę po spotkaniu. To spotkanie czyta cztery wersety i nie musi streszczać całej nauki o końcu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Z bloku 1 zadaj tylko pierwsze pytanie, a z bloku 4 tylko pierwsze. Nie skracaj bloku 5, bo w nim stoi Ten, który broni swojego ludu.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "„To już jest ten ucisk. Zobaczcie, co się dzieje na świecie”, albo ktoś łączy tekst z konkretnym państwem, wojną czy politykiem.",
+     "odpowiedz": "Zatrzymaj to spokojnie. Każde pokolenie czytelników Daniela miało powody, żeby tak myśleć. Werset 1 nie podaje znaków do odhaczania w wiadomościach. Mówi, kto wtedy stoi przy ludzie Boga. Wróć do pytania, co znaczy, że wybawiony jest każdy wpisany do księgi."
+    },
+    {
+     "sytuacja": "Ktoś zaczyna liczyć, kiedy zacznie się ucisk albo kiedy będzie koniec.",
+     "odpowiedz": "Powiedz wprost, że proroctwa czasowe Daniela kończą się w 1844 roku i żadne nie podaje daty przed nami. Ten materiał nie układa też kalendarza wydarzeń końca. Wróć do wersetu 4. Daniel dostał polecenie, żeby zapieczętować księgę. Daty końca nie dostał."
+    },
+    {
+     "sytuacja": "„Michał to Jezus? To znaczy, że Jezus jest aniołem?”",
+     "odpowiedz": "Odpowiedz krótko, że nie. W tym wykładzie Michał to imię Chrystusa jako Wodza aniołów i obrońcy swojego ludu, nie imię istoty stworzonej. Chrystus jest Synem Bożym, równym Ojcu, i ten wykład nic w tym nie zmienia. Jeśli grupa pracuje na poziomie 2, pokaż blok „Kim jest Michał”. Jeśli ktoś zna to utożsamienie z nauczania, które odbiera Chrystusowi boskość, nie wchodź w spór o wspólnoty. Powiedz tylko, że tu chodzi o tytuł i zadanie, nie o naturę, i zaproponuj rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "Padają zdania z pogardą o ludziach innej wiary albo innego odczytania, także jako żart.",
+     "odpowiedz": "Zatrzymaj to. Można się nie zgadzać z odczytaniem i szanować człowieka, który je przyjmuje. Ktoś przy stole może wierzyć, że wierzący zostaną zabrani z ziemi przed uciskiem. Podziękuj mu za szczerość i zapytaj, na którym zdaniu z wersetów 1-3 to opiera."
+    },
+    {
+     "sytuacja": "Ktoś boi się ucisku albo sądu: „ja tego nie przetrwam”, „a jeśli mnie nie ma w księdze”.",
+     "odpowiedz": "Wróć do wersetu 1. Wybawienie zależy od tego, kto stoi przy człowieku i czyje imię jest w księdze. Siła samego człowieka nic tu nie rozstrzyga. Sąd z rozdziału 7 przyznaje prawo świętym. Jeśli lęk jest głęboki i stary, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu."
+    },
+    {
+     "sytuacja": "Przy wersecie 2 ktoś mówi o bliskim, który umarł: „to on obudzi się na hańbę?”.",
+     "odpowiedz": "Nie odpowiadaj za Boga i nie dawaj fałszywej pewności w żadną stronę. Tekst nie podaje nazwisk, a księgę prowadzi Ktoś, kto zna serce lepiej niż rodzina. Daj ciszę i podziękuj za szczerość. Po spotkaniu zostań z tą osobą."
+    },
+    {
+     "sytuacja": "Ktoś zna temat lepiej i zaczyna wykład o wydarzeniach końca.",
+     "odpowiedz": "Podziękuj i poproś, żeby pomógł grupie znaleźć to w tekście: „Na którym wersecie to widzisz?”. Jeśli dalej mówi, zaproponuj mu rozmowę po spotkaniu. To spotkanie czyta cztery wersety i nie musi streszczać całej nauki o końcu."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Z bloku 1 zadaj tylko pierwsze pytanie, a z bloku 4 tylko pierwsze. Nie skracaj bloku 5, bo w nim stoi Ten, który broni swojego ludu."
+    }
+   ]
+  }
+ ]
+}

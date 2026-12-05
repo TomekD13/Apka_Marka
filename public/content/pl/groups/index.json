@@ -2790,6 +2790,368 @@
      ]
     }
    ]
+  },
+  {
+   "prefiks": "DP",
+   "tytul": "Proroctwa Daniela",
+   "opis": "Trzynaście spotkań o proroctwach Daniela w wykładzie historycznym: od posągu do sądu w niebie, z Chrystusem w środku.",
+   "tryb": "ksiegi-hybrydowy",
+   "items": [
+    {
+     "id": "DP-01",
+     "tytul": "Jak czytać proroctwa Daniela",
+     "opis": "Skąd wiadomo, jak czytać widzenia Daniela, i dlaczego klucz do nich podaje sama księga.",
+     "teksty": "Dn 2,27-30; 7,15-17; 8,15-17.20-21; 9,1-2.21-23; 12,4.8-10; 2,44; 7,13-14; 8,25; 9,26; 12,1",
+     "zdanie": "Klucz do widzeń Daniela leży w samej Biblii, a każde z nich kończy się przy Chrystusie.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 25,
+      "p3": 29
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "wykład proroctw",
+      "dzień za rok",
+      "szkoła historyczna",
+      "Chrystus",
+      "Pismo"
+     ]
+    },
+    {
+     "id": "DP-02",
+     "tytul": "Posąg: mapa dziejów",
+     "opis": "Sen o posągu jako mapa dziejów od Babilonu do królestwa, które Bóg ustanowi przy powrocie Chrystusa.",
+     "teksty": "Dn 2,31-35; 2,36-39; 8,20-21; 2,40; 2,41-43; 2,44-45",
+     "zdanie": "Imperia przyszły i odeszły tak, jak zapowiedział Bóg, a ostatnie słowo należy do królestwa, które Chrystus ustanowi przy swoim powrocie i które na wieki nie będzie zniszczone.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 25,
+      "p3": 30
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "królestwa",
+      "historia",
+      "królestwo Boże",
+      "powtórne przyjście",
+      "szkoła historyczna"
+     ]
+    },
+    {
+     "id": "DP-03",
+     "tytul": "Cztery bestie i dziesięć rogów",
+     "opis": "Cztery zwierzęta, posąg z metali i dziesięć rogów: jedna mapa dziejów, która kończy się królestwem Bożym.",
+     "teksty": "Dn 7,1-6; 7,7-8; 2,40-45; 7,15-18; 7,19-24; 7,13-14",
+     "zdanie": "Królestwa wychodzą z morza i rozpadają się jedno po drugim, a królestwo, które Bóg dał Synowi Człowieczemu, jest niezniszczalne.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 23,
+      "p3": 26
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "cztery królestwa",
+      "dziesięć rogów",
+      "historia",
+      "Rzym",
+      "królestwo Boże",
+      "Syn Człowieczy"
+     ]
+    },
+    {
+     "id": "DP-04",
+     "tytul": "Mały róg",
+     "opis": "Rysopis małego rogu cecha po cesze, 1260 lat w historii i królestwo, które przychodzi po nim.",
+     "teksty": "Dn 7,7-8; 7,19-22; 7,23-25; 4,28-31; 7,11-14; 7,26-27",
+     "zdanie": "Róg mówił zuchwale i długo, ale jego czas był policzony co do „pół czasu”, a królestwo należy do Syna Człowieczego i do tych, którzy są Jego.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 23,
+      "p3": 27
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "mały róg",
+      "1260 lat",
+      "historia",
+      "władza",
+      "wolność sumienia",
+      "Syn Człowieczy"
+     ]
+    },
+    {
+     "id": "DP-05",
+     "tytul": "Sąd, który się zaczął",
+     "opis": "Sala sądowa w niebie, Syn Człowieczy przed tronem i wyrok, który zapada na korzyść ludzi Boga.",
+     "teksty": "Dn 7,9-10; 7,11-12; 7,21-22; 7,25-27; 2,44; 7,13-14",
+     "zdanie": "Sąd w niebie już zasiadł, przed Sędziwym stoi Syn Człowieczy, a prawo zostaje przyznane Świętym.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 23,
+      "p3": 26
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "sąd",
+      "Syn Człowieczy",
+      "Sędziwy",
+      "królestwo Boże",
+      "pewność",
+      "szkoła historyczna"
+     ]
+    },
+    {
+     "id": "DP-06",
+     "tytul": "Baran, kozioł i róg, który sięgnął nieba",
+     "opis": "Baran, kozioł i róg, który rośnie wszerz i w górę, aż staje przeciw Księciu książąt.",
+     "teksty": "Dn 8,1-4.20; 8,5-8.21-22; 8,9-12; 8,23-24; 8,11.25",
+     "zdanie": "Baran i kozioł rosły wszerz, róg sięgnął nawet nieba, ale ostatnie słowo należy do Księcia książąt, a róg zostanie zmiażdżony bez udziału ludzkiej ręki.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 23,
+      "p3": 27
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "baran",
+      "kozioł",
+      "mały róg",
+      "Medo-Persja",
+      "Grecja",
+      "Rzym",
+      "świątynia",
+      "Książę książąt"
+     ]
+    },
+    {
+     "id": "DP-07",
+     "tytul": "Aż do 2300 wieczorów i poranków",
+     "opis": "Pytanie „jak długo?”, odpowiedź, której Daniel nie zrozumiał, i świątynia, która wróci do swojego prawa.",
+     "teksty": "Dn 8,13-14; 8,15-19; 8,26-27; 9,17-19",
+     "zdanie": "Bóg odmierzył czas zła, a świątynia wróci do swojego prawa, bo służy w niej Chrystus, który wstawia się za nami.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 15,
+      "p2": 22,
+      "p3": 26
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "świątynia",
+      "Dzień Pojednania",
+      "2300 lat",
+      "dzień za rok",
+      "Chrystus",
+      "szkoła historyczna"
+     ]
+    },
+    {
+     "id": "DP-08",
+     "tytul": "Siedemdziesiąt tygodni",
+     "opis": "Proroctwo, które odmierzyło czas do Mesjasza co do roku, i Pomazaniec, który umiera za innych.",
+     "teksty": "Dn 8,26-27; 9,20-23; 9,24; 9,25; 9,26; 9,27",
+     "zdanie": "Siedemdziesiąt tygodni prowadzi do jednej Osoby: Pomazaniec przyszedł dokładnie na czas, oddał życie, żeby zmazać winę, i umocnił przymierze z wieloma.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 29,
+      "p3": 35
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "Mesjasz",
+      "chronologia",
+      "krzyż",
+      "przymierze",
+      "szkoła historyczna"
+     ]
+    },
+    {
+     "id": "DP-09",
+     "tytul": "Rok 1844: świątynia i sąd",
+     "opis": "Jak koniec 2300 lat, sąd w niebie i namaszczenie świątyni schodzą się w jednej Osobie.",
+     "teksty": "Dn 8,9-14; 8,17.19.26; 9,22-24; 7,9-10; 12,1; 7,13-14",
+     "zdanie": "W 1844 roku świątynia wraca do swojego prawa, w niebie zasiada sąd, a przed Sędziwym staje Syn Człowieczy po stronie swoich.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 22,
+      "p3": 26
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "1844",
+      "świątynia",
+      "sąd",
+      "Syn Człowieczy",
+      "arcykapłan",
+      "pewność zbawienia",
+      "szkoła historyczna"
+     ]
+    },
+    {
+     "id": "DP-10",
+     "tytul": "Historia napisana z góry",
+     "opis": "Królowie, wojny i małżeństwa zapowiedziane z góry, a w środku tej historii książę przymierza.",
+     "teksty": "Dn 10,1; 10,12-14.20-21; 11,1-4; 11,5-13; 11,14-19; 11,20-22; 9,25-26",
+     "zdanie": "Bóg zapisał tę historię w księdze prawdy, zanim się wydarzyła, a w jej środku, między królami i wojskami, stoi książę przymierza.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 19,
+      "p2": 23,
+      "p3": 27
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "historia",
+      "Persja",
+      "Grecja",
+      "Rzym",
+      "książę przymierza",
+      "Mesjasz",
+      "szkoła historyczna"
+     ]
+    },
+    {
+     "id": "DP-11",
+     "tytul": "Król północy",
+     "opis": "Władza, która zawiera przymierza podstępem i wywyższa się ponad Boga, a jednak dochodzi do swojego kresu.",
+     "teksty": "Dn 11,23-28; 11,29-31; 8,11; 11,32-35; 11,36-39; 11,40-45; 11,22",
+     "zdanie": "Król, który wywyższał się ponad wszelkie bóstwo, dojdzie do swojego kresu i nikt mu nie pomoże, a Chrystus, zmiażdżony książę przymierza, wciąż służy swojemu ludowi przed Bogiem.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 26,
+      "p3": 32
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "król północy",
+      "przymierze",
+      "codzienna ofiara",
+      "obrzydliwość spustoszenia",
+      "czas końca",
+      "książę przymierza",
+      "szkoła historyczna"
+     ]
+    },
+    {
+     "id": "DP-12",
+     "tytul": "Michał powstaje",
+     "opis": "Kto staje przy ludziach Boga w najcięższym czasie i co znaczy mieć imię zapisane w księdze.",
+     "teksty": "Dn 10,12-14.20-21; 12,1; 12,2; 12,3-4; 12,1",
+     "zdanie": "W najcięższym czasie lud Boży nie zostaje sam: powstaje Michał, jego orędownik, i wybawiony jest każdy, kto jest wpisany do księgi.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 27,
+      "p3": 31
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "Michał",
+      "Chrystus",
+      "czas ucisku",
+      "zmartwychwstanie",
+      "księga żywota",
+      "szkoła historyczna"
+     ]
+    },
+    {
+     "id": "DP-13",
+     "tytul": "Jak długo jeszcze?",
+     "opis": "Trzy liczby z ostatniej strony Daniela, księga otwarta w czasie końca i obietnica dla tych, którzy czekają.",
+     "teksty": "Dn 10,4-6; 12,5-7; 12,8-10; 12,11-12; 12,13",
+     "zdanie": "Czas ucisku był policzony, a Chrystus mówi każdemu, kto na Niego czeka, to samo co Danielowi: idź swoją drogą, spoczniesz i powstaniesz.",
+     "dlugosc": {
+      "p1": 60,
+      "p2": 85,
+      "p3": 100
+     },
+     "liczbaPytan": {
+      "p1": 18,
+      "p2": 22,
+      "p3": 26
+     },
+     "tagi": [
+      "Daniel",
+      "proroctwo",
+      "1260 lat",
+      "1290 i 1335 dni",
+      "czas końca",
+      "czekanie",
+      "wytrwałość",
+      "nadzieja",
+      "Chrystus"
+     ]
+    }
+   ]
   }
  ]
 }

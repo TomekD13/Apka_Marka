@@ -1,0 +1,813 @@
+{
+ "tytul": "Historia napisana z góry",
+ "id": "DP-10",
+ "seria": "Proroctwa Daniela",
+ "opis": "Królowie, wojny i małżeństwa zapowiedziane z góry, a w środku tej historii książę przymierza.",
+ "tryb": "ksiegi-ciagly",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 10,1; 10,12-14.20-21; 11,1-4; 11,5-13; 11,14-19; 11,20-22; 9,25-26",
+  "p2": "Dn 8,21-22; Łk 3,1",
+  "p3": "Mt 24,15"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 19,
+  "p2": 23,
+  "p3": 27
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "historia",
+  "Persja",
+  "Grecja",
+  "Rzym",
+  "książę przymierza",
+  "Mesjasz",
+  "szkoła historyczna"
+ ],
+ "wersja": 1,
+ "zdanie": "Bóg zapisał tę historię w księdze prawdy, zanim się wydarzyła, a w jej środku, między królami i wojskami, stoi książę przymierza.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "To spotkanie czyta Dn 11,1-22 tak, jak czyta je szkoła historyczna, znana już reformatorom XVI wieku. Rozdział 10 daje tylko ramę: posłańca z nieba, walkę za kulisami i „księgę prawdy”, w której historia jest zapisana, zanim się wydarzy. Rozdział 11 idzie bez obrazów przez Persję, Aleksandra i wojny królów północy i południa, aż Rzym staje w ziemi Izraela. W środku tej historii zostaje zmiażdżony „książę przymierza”. Środkiem spotkania nie są królowie. Środkiem jest dokładność, z jaką Bóg zapowiedział tę historię, i Książę, do którego ona prowadzi. Z tym grupa ma wyjść: Bogu, który zna historię z góry, można zaufać także we własnej.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”. Rozdziały 10 i 11 czyta duszpastersko, bez dat, materiał „Daniel 10-11. Wojna za kulisami”. Dalszą część rozdziału 11 wykłada materiał „Król północy”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Warto wiedzieć, co tu jest sporne. Wykładowcy tej szkoły zgadzają się co do Persji i Grecji w wersetach 2-4, a prawie wszyscy także co do Chrystusa w wersecie 22. Różnią się tym, w którym wersecie na scenę wchodzi Rzym. Ten materiał idzie za odczytaniem klasycznym, a dwa pozostałe opisuje na poziomie 2. Szczegóły wersetów 17-19 mają kilka odczytań, a o rok śmierci Jezusa historycy się spierają.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Imiona Ptolemeuszy, Seleucydów i Antiochów łatwo zamieniają spotkanie w lekcję historii. Notki podają je po to, żeby było widać dokładność proroctwa. Nikt nie musi ich zapamiętywać.",
+      "Ktoś zna odczytanie, w którym cały rozdział opisuje Antiocha IV i został spisany po fakcie. To poważny i szeroko znany pogląd. Mowa o nim na poziomie 3, z szacunkiem.",
+      "Rozdział 11 kusi, żeby wskazywać dzisiejsze państwa i przywódców. Wersety tego spotkania kończą się w I wieku.",
+      "Zdanie o Bogu, który zna historię z góry, ktoś może usłyszeć jako fatalizm albo jako wyrok na siebie.",
+      "Ktoś zna wykres królów północy i południa i zechce go rozrysować, zanim grupa przeczyta tekst."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** nie podawaj imion królów, zanim grupa nie przeczyta tekstu i nie odpowie na pytania. Nie wychodź poza werset 22. Nie kończ na królach, kończ na Księciu.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Przypomnij sobie kogoś, komu ufasz na tyle, że gdy mówi ci, co się stanie, nie sprawdzasz tego. Nie musisz mówić, kto to jest. Powiedz jednym zdaniem, skąd wzięło się to zaufanie.",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "Księga prawdy",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 10,1",
+       "przeklad": "BW",
+       "akapity": [
+        "Trzeciego roku Cyrusa, króla perskiego, objawiło się słowo Danielowi, zwanemu Baltazarem. To słowo jest prawdziwe, a treścią jego wielki ucisk. I zważał na słowo, a w widzeniu dane mu było zrozumienie."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "lacznik",
+     "tekst": "Daniel pości i modli się przez trzy tygodnie. Potem nad rzeką Tygrys widzi posłańca z nieba.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 10,12-14",
+       "przeklad": "BW",
+       "akapity": [
+        "Wtedy rzekł do mnie: Nie bój się, Danielu, gdyż od pierwszego dnia, gdy postanowiłeś zrozumieć i ukorzyć się przed swoim Bogiem, słowa twoje zostały wysłuchane, a ja przyszedłem z powodu twoich słów! Lecz książę anielski królestwa perskiego sprzeciwiał mi się przez dwadzieścia jeden dni, lecz oto Michał, jeden z pierwszych książąt anielskich, przyszedł mi na pomoc, dlatego ja zostawiłem go tam przy księciu anielskim królestwa perskiego, i przyszedłem, aby ci objawić, co ma przyjść na twój lud w dniach ostatecznych, bo widzenie znów dotyczy dni przyszłych."
+       ]
+      },
+      {
+       "odnosnik": "Dn 10,20-21",
+       "przeklad": "BW",
+       "akapity": [
+        "Wtedy on rzekł: Czy wiesz, dlaczego przyszedłem do ciebie? Lecz teraz muszę wrócić, aby walczyć z księciem anielskim perskim, a gdy wyruszę do boju, oto zjawi się książę anielski grecki. Doprawdy! Oznajmię ci, co jest napisane w księdze prawdy. I nie ma ani jednego, kto by mężnie stał po mojej stronie przeciwko nim, oprócz Michała, waszego księcia anielskiego."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Wypiszcie z tych wersetów wszystko, co narrator i posłaniec mówią o samym widzeniu.** Jakie ono jest, czego dotyczy i kogo?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Posłaniec ma oznajmić to, „co jest napisane w księdze prawdy”. **Co znaczy dla ludzi pod obcą władzą, że ich przyszłość jest zapisana, zanim się wydarzy? Co to mówi o tym, kto naprawdę panuje nad historią?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Za kulisami trwa walka z księciem Persji, a potem z księciem Grecji. Przy posłańcu nie staje nikt „oprócz Michała, waszego księcia anielskiego”. **Co to zdanie mówi Danielowi o tym, kto broni jego ludu, gdy na ziemi zmieniają się imperia?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Rozdziały 10-12 to jedno, ostatnie widzenie Daniela. Rozdział 10 jest jego ramą, rozdział 11 treścią, a rozdział 12 zakończeniem. Rozdziały 2, 7 i 8 pokazały następstwo królestw w obrazach metali, zwierząt i rogów. Tutaj obrazów prawie nie ma. Ta sama historia idzie dosłownie, król po królu, i jest to najdokładniejsze proroctwo całej księgi. Persję i Grecję tekst nazywa po imieniu, tak samo jak w rozdziale 8.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** W 539 roku przed Chr. Cyrus zajął Babilon, a wkrótce potem pozwolił wygnańcom wrócić do Judei. Trzeci rok Cyrusa to czas, gdy obietnica powrotu już się spełniła, ale jej owoc jest kruchy. Sąsiedzi utrudniają odbudowę świątyni, a Daniel, bardzo stary człowiek, został w Babilonie. Widzenie przychodzi do niego jako odpowiedź na trzy tygodnie postu i modlitwy.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel martwi się o najbliższe lata swojego ludu, a dostaje zapowiedź sięgającą kilkuset lat naprzód. **Po co człowiekowi w takiej chwili tak długa perspektywa? Co mogła mu dać, czego nie dałaby wiadomość na jutro?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: książęta",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Hebrajskie `sar` znaczy „książę, dowódca”. Tym słowem rozdział 10 nazywa niewidzialnych przeciwników posłańca, księcia Persji i księcia Grecji. Tym samym słowem nazywa Michała, „jednego z pierwszych książąt” i „waszego księcia”. BW dopisuje wszędzie słowo „anielski”, którego w hebrajskim nie ma. Ten sam wyraz Daniel stosuje w rozdziale 8 do Księcia wojsk i do Księcia książąt (Dn 8,11.25).",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Imię Michał znaczy „któż jak Bóg?”. Wykład, za którym idzie ten materiał, nie widzi w nim jednego z aniołów. Widzi Chrystusa jako Wodza aniołów i obrońcę swojego ludu, tego samego, który w Dn 12,1 „powstanie” przy swoim ludzie w czasie ucisku. Przeciw książętom Persji i Grecji stoi więc Ten, który jest po stronie ludu Daniela.",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "jeśli ktoś zapyta, czy to znaczy, że Jezus jest aniołem, odpowiedz krótko, że nie. W tym wykładzie Michał to imię Chrystusa jako Wodza aniołów i obrońcy swojego ludu, a nie imię istoty stworzonej. Nie rozwijaj tego dziś.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel słyszy, że w niewidzialnej walce o losy Persji i Grecji po stronie jego ludu stoi ktoś, kto nosi imię „któż jak Bóg?”. **Co to imię wnosi do obrazu historii, w której ziemscy królowie wydają się decydować o wszystkim?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "Cztery strony świata",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 11,1-4",
+       "przeklad": "BW",
+       "akapity": [
+        "W pierwszym roku Dariusza Meda powstałem, aby mu dodać siły i ochronić go. Lecz teraz oznajmię ci prawdę: Oto jeszcze trzej królowie powstaną w Persji, lecz czwarty zdobędzie większe bogactwa niż wszyscy. A gdy się wzmocni dzięki swoim bogactwom, poruszy wszystkich przeciwko państwu greckiemu. I powstanie bohaterski król, i będzie miał wielką władzę, i będzie czynił, co zechce. A gdy powstanie, rozpadnie się jego królestwo i będzie rozdzielone między cztery strony świata; lecz nie między jego potomków, i nie będzie miało takiej mocy, z jaką on władał, gdyż jego królestwo będzie rozbite i przypadnie innym z pominięciem tamtych."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Policzcie królów perskich z wersetu 2 i wypiszcie, co tekst mówi o czwartym.** Po czym ludzie żyjący w tamtych czasach mogliby go rozpoznać?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Wypiszcie z wersetu 4 wszystko, co ma się stać z królestwem bohaterskiego króla.** Które z tych szczegółów najtrudniej byłoby przewidzieć?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Większość tych królów przyjdzie długo po Danielu. **Po co Bóg podaje mu tak drobne szczegóły, jak liczba władców i los potomków?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Po Cyrusie panowali Kambyzes, uzurpator Gaumata, zwany fałszywym Smerdisem, i Dariusz I. Czwarty, Kserkses, to król znany z Księgi Estery. Zgromadził ogromne bogactwa i ruszył na Grecję z armią złożoną z kilkudziesięciu ludów. Bohaterski król to Aleksander Wielki, który w 331 roku przed Chr. pokonał Persów pod Arbelą. Zmarł młodo, a jego syna zabito jeszcze w dzieciństwie. Państwo podzielili w końcu czterej generałowie. Tak czyta te wersety szkoła historyczna, znana już reformatorom XVI wieku, i w tym miejscu zgadza się z nią prawie każdy wykładowca.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Ten sam król w rozdziale 8",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,21-22",
+       "przeklad": "BW",
+       "akapity": [
+        "A kozioł, to król grecki, a wielki róg, który jest między jego oczami, to król pierwszy. A to, że został złamany, a cztery inne wyrosły zamiast niego, znaczy: Z jego narodu powstaną cztery królestwa, ale nie z taką mocą, jaką on miał."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Zestawcie te dwa wersety z Dn 11,3-4. **Co rozdział 11 dodaje do obrazu złamanego rogu i czterech nowych?** Które szczegóły pojawiają się dopiero tutaj?",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 2
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "Król południa i król północy",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 11,5-13",
+       "przeklad": "BW",
+       "akapity": [
+        "A król południa będzie potężny, lecz jeden z jego książąt będzie mocniejszy od niego i obejmie władzę; a jego władztwo będzie potężne. Po upływie lat sprzymierzą się; i córka króla południa wyruszy do króla północy, aby doprowadzić do ugody, lecz sprawa pozostanie bez skutku i nie utrzyma się ani on, ani jego potomek, będzie wydana wraz z tym, który ją sprowadzi, z dzieckiem swoim i małżonkiem swoim. W owych czasach na jego miejsce wyrośnie latorośl z jego korzeni; wyruszy on przeciwko wojsku i wtargnie do twierdzy króla północy, dokona na nim swojego dzieła i zwycięży. Nawet ich bogów wraz z ich lanymi posągami i ich kosztownymi naczyniami ze srebra i złota uprowadzi jako łup do Egiptu; i przez wiele lat nie będzie prowadził wojny z królem północy, lecz ten wtargnie do królestwa króla południa i powróci do swojej ziemi.",
+        "Jego syn przygotuje się do wojny i zbierze mnóstwo potężnych wojsk, i uderzy, zaleje jak powódź i w ponownej wyprawie posunie się aż do jego twierdzy. Wtedy król południa będzie rozdrażniony, wyruszy i będzie walczył z nim, to jest z królem północy; ten wystawi wprawdzie liczne wojsko, ale wojsko to wpadnie w jego ręce. Wojsko będzie zniszczone, a jego serce będzie wyniosłe; a choć pokona wiele tysięcy, jednak nie okaże się mocnym. A król północy znowu wystawi jeszcze liczniejsze wojska niż pierwej i po upływie wielu lat wyruszy z wielkim wojskiem i z potężnym taborem."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Tekst nie podaje imion królów. Podaje kierunki: południe i północ. Posłaniec powiedział, że przyszedł objawić, „co ma przyjść na twój lud”. **Z czyjego miejsca na mapie patrzy więc ten opis? Co to mówi o tym, kto jest w tej historii najważniejszy?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Prześledźcie losy córki króla południa z wersetu 6 i to, co dzieje się po niej w wersetach 7-8.** Co miało dać to małżeństwo i co z niego zostało?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Wersety 10-13 idą falami: wojsko, powódź, bitwa, wyniosłe serce i jeszcze większe wojsko. **Jak wygląda ludzka potęga, gdy czyta się jej dzieje w takim tempie?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Werset 8 sam nazywa Egipt. Po Aleksandrze rządzili nim Ptolemeusze, królowie południa. Królami północy byli Seleucydzi w Syrii. Seleukos służył najpierw jako jeden z dowódców Ptolemeusza, a potem władał większym państwem niż on. Berenika, córka Ptolemeusza II, poślubiła Antiocha II, żeby przypieczętować pokój. Odsunięta pierwsza żona króla doprowadziła do śmierci Bereniki i jej dziecka. Brat Bereniki, Ptolemeusz III, najechał Syrię i przywiózł do Egiptu posągi bogów. Wersety 10-13 opisują wojny Antiocha III Wielkiego z Egiptem.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "W prześlicznej ziemi",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 11,14-19",
+       "przeklad": "BW",
+       "akapity": [
+        "W owych czasach wielu powstanie przeciwko królowi południa; i powstaną gwałtownicy spośród twojego ludu, by wypełnić widzenie, lecz potkną się. Potem wyruszy król północy i usypie wał, i zdobędzie miasto obronne; a siły z południa nie ostoją się ani jego doborowe oddziały nie będą mogły stawić oporu. Lecz ten, który wyprawi się przeciwko niemu, będzie robił, co będzie chciał; i nikt nie stawi oporu. I stanie w prześlicznej ziemi, i dokona zniszczenia.",
+        "Potem będzie dążył do opanowania całego jego królestwa; zawrze z nim ugodę i da mu córkę za żonę, aby zniszczyć królestwo, lecz to się nie stanie i to mu się nie uda. Potem zwróci uwagę na wyspy i wiele ich zdobędzie; lecz pewien dowódca położy kres jego zniewadze, ponadto odpłaci mu za tę zniewagę. Potem zwróci uwagę na twierdze swojej ziemi, lecz potknie się i upadnie, i zniknie na zawsze."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "W wersecie 15 król północy pokonuje południe. Zaraz potem pojawia się ten, „który wyprawi się przeciwko niemu”. **Co tekst mówi o jego sile? Gdzie ostatecznie staje?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "O bohaterskim królu z wersetu 3 powiedziano, że „będzie czynił, co zechce”. Werset 16 mówi prawie to samo o nowym najeźdźcy. **Co to podobieństwo podpowiada o tym, jak wielka jest ta władza?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Werset 14 mówi o gwałtownikach, którzy powstaną, „by wypełnić widzenie, lecz potkną się”. **Co się dzieje, gdy ludzie biorą spełnianie proroctw we własne ręce?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "W wersetach 14-16 na scenę wchodzi Rzym. Gdy Seleucydzi i Ptolemeusze walczyli ze sobą, Rzym zaczął wtrącać się w sprawy obu królestw. W 168 roku przed Chr. pokonał Macedonię pod Pydną i odtąd dyktował warunki królom greckim. Rzymski wódz Pompejusz zajął Jerozolimę i wszedł do najświętszego miejsca świątyni, a Judea znalazła się pod władzą Rzymu. Wersety 17-19 opisują w tym odczytaniu Juliusza Cezara. Sięgnął po Egipt, związał się z Kleopatrą, prowadził wojny na wybrzeżach morza i zginął zamordowany w Rzymie.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie wchodzi Rzym",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Wykładowcy, którzy czytają rozdział tak jak ten materiał, zgadzają się co do Persji i Grecji w wersetach 2-4, a prawie wszyscy także co do Chrystusa w wersecie 22. Różnią się tym, gdzie wchodzi Rzym. Odczytanie klasyczne widzi Rzymian już w wersecie 14, a w wersecie 16 Rzym staje w prześlicznej ziemi. Drugie odczytanie czyta wersety 5-15 tak samo, ale Rzym wprowadza dopiero w wersecie 16. Trzecie od wersetu 5 widzi dzieje chrześcijańskiego Rzymu i jego sojuszu z państwem, a werset 22 czyta jako cierpienie ludu Bożego opisane słowami męki Chrystusa.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co zostaje wspólne we wszystkich trzech odczytaniach, a co jest w nich sporne?** Jak trzymać się pewnych punktów proroctwa, gdy szczegóły dzielą wykładowców?",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: gwałtownicy",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Wyrażenie z wersetu 14, które BW oddaje jako „gwałtownicy spośród twojego ludu”, brzmi po hebrajsku dosłownie „synowie gwałtowników twojego ludu”. Gramatyka pozwala na dwa odczytania. Pierwsze, które wybiera BW, mówi o ludziach z ludu Daniela, którzy chwytają za broń. Drugie mówi o tych, którzy zadają gwałt twojemu ludowi. Tak czyta ten werset wykład klasyczny i widzi tu Rzymian. W tym odczytaniu to oni „wypełnili widzenie”. Rzymski namiestnik wydał wyrok na Pomazańca, a rzymskie wojsko zburzyło potem miasto i świątynię, jak zapowiada Dn 9,26.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeden szczegół gramatyki decyduje, czy gwałtownicy wychodzą z ludu Bożego, czy na niego napadają. **Które odczytanie lepiej pasuje do reszty wersetu i do tego, co dzieje się w wersecie 16?** Co zyskujemy, gdy znamy oba?",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 5,
+   "tytul": "Książę przymierza",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 11,20-22",
+       "przeklad": "BW",
+       "akapity": [
+        "I powstanie na jego miejsce taki, który wyśle poborcę podatków poprzez prześliczne królestwo, lecz ten po kilku dniach zostanie zdruzgotany, ale nie wskutek gniewu lub wojny. A po nim powstanie wyrzutek, któremu nie powierzą godności królewskiej, lecz przyjdzie niespodziewanie i podstępnie zdobędzie władzę. Wojska będą przed nim doszczętnie zniesione jakby powodzią i rozbite, nawet książę przymierza będzie zmiażdżony."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "lacznik",
+     "tekst": "Dwa rozdziały wcześniej Gabriel mówił Danielowi o Pomazańcu-Księciu:",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 9,25-26",
+       "przeklad": "BW",
+       "akapity": [
+        "Przeto wiedz i zrozum: Odkąd objawiło się słowo o ponownej odbudowie Jeruzalemu aż do Pomazańca-Księcia jest siedem tygodni, w ciągu sześćdziesięciu dwu tygodni znowu będzie odbudowane z rynkiem i rowami miejskimi; a będą to ciężkie czasy. A po sześćdziesięciu dwóch tygodniach Pomazaniec będzie zabity i nie będzie go; lud księcia, który wkroczy, zniszczy miasto i świątynię, potem nadejdzie jego koniec w powodzi i aż do końca będzie wojna i postanowione spustoszenie."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Wypiszcie, co tekst mówi o władcy z wersetu 20 i o jego następcy z wersetu 21.** Jak każdy z nich dochodzi do władzy? Jak odchodzi pierwszy z nich?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "W wersecie 22 obok wojsk zmiecionych „jakby powodzią” pada „książę przymierza”. **Połóżcie ten werset obok Dn 9,25-26. Jakie słowa i obrazy się powtarzają?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Przez dwadzieścia wersetów przechodzą królowie, wojska i małżeństwa. **Co zmienia w czytaniu całego fragmentu to, że na jego szczycie stoi zmiażdżony książę przymierza?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Wokół tego księcia wszyscy walczą, zdobywają i podbijają, a on jest nazwany od przymierza. **Co to słowo mówi o tym, jak On sprawuje władzę?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Werset 20 to cesarz August. Prowadził spisy i pobór podatków w całym państwie, a zmarł w łóżku, nie w gniewie ani w bitwie. Po nim władzę objął Tyberiusz, pasierb, którego August adoptował. Nie urodził się następcą tronu, a władzę przejął spokojnie. Za jego panowania, z wyroku namiestnika Piłata, ukrzyżowano Jezusa wiosną 31 roku po Chr. Słowo „książę” to tu hebrajskie `nagid`. Tym samym słowem Daniel nazywa w 9,25 Pomazańca-Księcia. Rzym wszedł więc do proroctwa, zanim padł wyrok na Pomazańca.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Rok | Wydarzenie | Tekst | |---|---|---| | 539 przed Chr. | Cyrus zajmuje Babilon | Dn 10,1 | | 331 przed Chr. | Aleksander pokonuje Persów pod Arbelą | Dn 11,3 | | 168 przed Chr. | Rzym pokonuje Macedonię pod Pydną | Dn 11,14-16 | | 31 po Chr. | śmierć Jezusa w połowie tygodnia, za panowania Tyberiusza | Dn 11,22; 9,26-27 |",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Za panowania Tyberiusza",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Łukasz datuje wystąpienie Jana Chrzciciela, a z nim początek działalności Jezusa, rokiem panowania cesarza.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Łk 3,1",
+       "przeklad": "BW",
+       "akapity": [
+        "W piętnastym roku panowania cesarza Tyberiusza, gdy namiestnikiem Judei był Poncjusz Piłat, tetrarchą galilejskim Herod, tetrarchą iturejskim i trachonickim Filip, brat jego, a tetrarchą abileńskim Lizaniasz,"
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Łukasz datuje wystąpienie Jana imieniem cesarza, którego Daniel opisał z góry jako „wyrzutka” bez godności królewskiej. **Co mówi wam to, że historia Jezusa stoi w samym środku historii świata, którą Bóg zapowiedział z góry?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: proroctwo czy opis po fakcie?",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Rozdział 11 jest tak dokładny, że już w III wieku filozof Porfiriusz, przeciwnik chrześcijan, uznał go za historię spisaną po fakcie. Wielu badaczy myśli tak do dziś. Według nich księgę ukończono w II wieku przed Chr., za Antiocha IV, króla Syrii, który prześladował Żydów i zbezcześcił świątynię. To do niego miałby prowadzić cały rozdział. Mocną stroną tego poglądu jest rzeczywista zgodność wielu szczegółów z wojnami Seleucydów i Ptolemeuszy oraz z tym, co Antioch zrobił w Judei.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna odpowiada trzema spostrzeżeniami. Książę przymierza z wersetu 22 nosi tytuł `nagid`, którym Daniel w 9,25 nazywa Pomazańca-Księcia. Widzenie sięga „dni ostatecznych” (Dn 10,14) i kończy się zmartwychwstaniem umarłych (Dn 12,2), więc nie zamyka się na żadnym królu z II wieku. Wreszcie dawni czytelnicy widzieli w Danielu więcej niż Antiocha. Żydowski historyk Józef Flawiusz w I wieku pisał, że Daniel zapowiedział także panowanie Rzymian. Jezus, prawie dwieście lat po Antiochu, mówił o zapowiedzi Daniela jako o czymś, co dopiero nadejdzie:",
+     "poziom": 3
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Mt 24,15",
+       "przeklad": "BW",
+       "akapity": [
+        "Gdy więc ujrzycie na miejscu świętym ohydę spustoszenia, którą przepowiedział prorok Daniel – kto czyta, niech uważa -"
+       ]
+      }
+     ],
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Zwoje znad Morza Martwego pokazują też, że w II wieku przed Chr. Księgę Daniela znano już i czytano jako księgę proroczą.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna czyta większą część rozdziału jako dzieje Antiocha, ale od wersetu 36 widzi przerwę wielu wieków i jednego władcę tuż przed końcem świata. Jej mocną stroną jest powaga, z jaką traktuje „czas ostateczny”. Szkoła historyczna odpowiada, że tekst nie zapowiada żadnej przerwy, a historia od Persji do księcia przymierza biegnie w nim bez luk.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Kto czyta ten rozdział jako proroctwo, widzi w nim Boga, który zna historię, zanim się wydarzy.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Które z tych spostrzeżeń najmocniej przemawia do was, a gdzie widzicie największą trudność?** Co zmienia w czytaniu rozdziału to, czy uznamy go za proroctwo, czy za opis po fakcie?",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie musisz wygrać tej rozmowy. Wystarczy pokazać, że werset 22 łączy rozdział 11 z Pomazańcem z rozdziału 9, a ten przyszedł długo po Antiochu.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Proroctwo trafiło w liczbę królów, w nieudane małżeństwo i w los cesarzy. **Co ta dokładność mówi ci o Bogu? Jak wpływa na twoje zaufanie do tego, co On obiecuje na przyszłość?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "W środku tej historii stoi książę przymierza, który zostaje zmiażdżony. **Co to mówi o tym, jak Bóg prowadzi historię, także twoją?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: **która część twojego życia wygląda dziś jak wojna królów północy i południa, w której nie widać ręki Boga?** Co zmienia myśl, że Bóg zna tę historię z góry?",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q27",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Bóg zna z góry wojny, zdrady i śmierć Bereniki z dzieckiem, a nie zatrzymuje ich. **Co znaczy ufać Bogu, który wie wszystko wcześniej, a jednak pozwala historii iść jej drogą?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu. W środku historii, którą Bóg zna z góry, stoi książę przymierza, który sam zostaje zmiażdżony. Bóg nie patrzy na tę historię z daleka.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Bóg zapisał tę historię w księdze prawdy, zanim się wydarzyła, a w jej środku, między królami i wojskami, stoi książę przymierza.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 10,21a, „Oznajmię ci, co jest napisane w księdze prawdy”.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Pomyśl o sprawie, w której nie widzisz, dokąd zmierza twoja historia. Powiedz Bogu wprost, czego się boisz. Potem postaw obok tego jedno zdanie: **On zna tę historię z góry.** Zobacz, co ono znaczy dla twojego lęku.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Zapytaj siebie, **czemu ufasz bardziej: temu, co dzieje się na twoich oczach, czy słowu Tego, który zapisał historię w księdze prawdy.**",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** Daniel dostał to widzenie, bo „postanowił zrozumieć i ukorzyć się” przed swoim Bogiem. Przyznaj przed Bogiem, czy chcesz rozumieć proroctwa po to, żeby Mu ufać, czy po to, żeby mieć kontrolę. Zostań przy tym pytaniu.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś łączy rozdział 11 z dzisiejszą polityką, z Bliskim Wschodem albo z konkretnym państwem.** Zatrzymaj to spokojnie. Wersety czytane na tym spotkaniu kończą się w I wieku, na księciu przymierza, i nie opisują dzisiejszych wydarzeń. Wróć do wersetu 22 i zapytaj, kto stoi w środku tej historii.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zaczyna wyliczać przyszłe daty albo zapowiada, co zrobi jutro król północy.** Powiedz wprost, że proroctwa czasowe Daniela kończą się w 1844 roku i żadne nie podaje daty przed nami. Materiał nie liczy przyszłości i grupa też tego nie robi.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają zdania z pogardą wobec ludzi innej wiary albo innego odczytania, także jako żart.** Zatrzymaj to. Można się nie zgadzać z odczytaniem i szanować człowieka, który je przyjmuje. Jeśli przy stole jest ktoś, kto czyta rozdział jako historię Antiocha, podziękuj mu za szczerość i zapytaj, jak czyta werset 22.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Skoro Bóg wszystko zapisał z góry, to moje życie też jest przesądzone, a może i mój wyrok.”** Wróć do rozdziału 10. Daniel „postanowił zrozumieć i ukorzyć się” i od pierwszego dnia został wysłuchany. Bóg wie z góry, ale nikogo nie zmusza. Historia, którą zna, prowadzi do księcia przymierza. Nie prowadzi do wyroku na człowieka. Jeśli lęk jest głęboki i stary, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zna temat lepiej i chce wygłosić wykład z wykresem królów północy i południa.** Podziękuj i poproś, żeby najpierw grupa przeczytała tekst i odpowiedziała na pytania. Imiona i tabela są w notkach i przyjdą w swoim czasie. Jeśli ta osoba chce mówić dłużej, zaproponuj jej rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Tak dokładne proroctwo musiało powstać po fakcie.”** Nie reaguj obronnie. Przyznaj, że taki pogląd istnieje od starożytności i że mówi o nim poziom 3. Pokaż jedno: książę przymierza z wersetu 22 nosi tytuł Pomazańca z rozdziału 9, a ten przyszedł długo po każdej proponowanej dacie spisania księgi.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Rozmowa grzęźnie w imionach Ptolemeuszy, Seleucydów i Antiochów.** Powiedz, że imiona pomagają zobaczyć dokładność proroctwa i nikt nie musi ich zapamiętywać. Wróć do pytania, czego ta historia uczy o Bogu, i przejdź do bloku 5.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Z bloków 3 i 4 zadaj tylko pierwsze pytanie. Nie skracaj bloku 5, bo w nim stoi książę przymierza. Tabelę z bloku 5 możesz przeczytać na głos po rozmowie o tekście.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "Ktoś łączy rozdział 11 z dzisiejszą polityką, z Bliskim Wschodem albo z konkretnym państwem.",
+     "odpowiedz": "Zatrzymaj to spokojnie. Wersety czytane na tym spotkaniu kończą się w I wieku, na księciu przymierza, i nie opisują dzisiejszych wydarzeń. Wróć do wersetu 22 i zapytaj, kto stoi w środku tej historii."
+    },
+    {
+     "sytuacja": "Ktoś zaczyna wyliczać przyszłe daty albo zapowiada, co zrobi jutro król północy.",
+     "odpowiedz": "Powiedz wprost, że proroctwa czasowe Daniela kończą się w 1844 roku i żadne nie podaje daty przed nami. Materiał nie liczy przyszłości i grupa też tego nie robi."
+    },
+    {
+     "sytuacja": "Padają zdania z pogardą wobec ludzi innej wiary albo innego odczytania, także jako żart.",
+     "odpowiedz": "Zatrzymaj to. Można się nie zgadzać z odczytaniem i szanować człowieka, który je przyjmuje. Jeśli przy stole jest ktoś, kto czyta rozdział jako historię Antiocha, podziękuj mu za szczerość i zapytaj, jak czyta werset 22."
+    },
+    {
+     "sytuacja": "„Skoro Bóg wszystko zapisał z góry, to moje życie też jest przesądzone, a może i mój wyrok.”",
+     "odpowiedz": "Wróć do rozdziału 10. Daniel „postanowił zrozumieć i ukorzyć się” i od pierwszego dnia został wysłuchany. Bóg wie z góry, ale nikogo nie zmusza. Historia, którą zna, prowadzi do księcia przymierza. Nie prowadzi do wyroku na człowieka. Jeśli lęk jest głęboki i stary, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu."
+    },
+    {
+     "sytuacja": "Ktoś zna temat lepiej i chce wygłosić wykład z wykresem królów północy i południa.",
+     "odpowiedz": "Podziękuj i poproś, żeby najpierw grupa przeczytała tekst i odpowiedziała na pytania. Imiona i tabela są w notkach i przyjdą w swoim czasie. Jeśli ta osoba chce mówić dłużej, zaproponuj jej rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "„Tak dokładne proroctwo musiało powstać po fakcie.”",
+     "odpowiedz": "Nie reaguj obronnie. Przyznaj, że taki pogląd istnieje od starożytności i że mówi o nim poziom 3. Pokaż jedno: książę przymierza z wersetu 22 nosi tytuł Pomazańca z rozdziału 9, a ten przyszedł długo po każdej proponowanej dacie spisania księgi."
+    },
+    {
+     "sytuacja": "Rozmowa grzęźnie w imionach Ptolemeuszy, Seleucydów i Antiochów.",
+     "odpowiedz": "Powiedz, że imiona pomagają zobaczyć dokładność proroctwa i nikt nie musi ich zapamiętywać. Wróć do pytania, czego ta historia uczy o Bogu, i przejdź do bloku 5."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Z bloków 3 i 4 zadaj tylko pierwsze pytanie. Nie skracaj bloku 5, bo w nim stoi książę przymierza. Tabelę z bloku 5 możesz przeczytać na głos po rozmowie o tekście."
+    }
+   ]
+  }
+ ]
+}

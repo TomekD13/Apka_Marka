@@ -52,6 +52,7 @@ SERIE = [
     ("PK", "Sekret pierwotnego kościoła", "Siedem spotkań o tym, co pierwsi chrześcijanie mieli wspólnego i dlaczego sąsiedzi to czuli."),
     ("PJ", "Przypowieści Jezusa", "Każda przypowieść to zamknięte spotkanie. Można zacząć w dowolnym miejscu."),
     ("D", "Księga Daniela", "Dwanaście spotkań rozdział po rozdziale: wierność na obczyźnie i Bóg, który prowadzi historię."),
+    ("DP", "Proroctwa Daniela", "Trzynaście spotkań o proroctwach Daniela w wykładzie historycznym: od posągu do sądu w niebie, z Chrystusem w środku."),
 ]
 
 WYMAGANE = ["Zanim zaczniecie", "Otwarcie", "Zastosowanie", "Jedno zdanie", "Do zrobienia",

@@ -1,0 +1,796 @@
+{
+ "tytul": "Mały róg",
+ "id": "DP-04",
+ "seria": "Proroctwa Daniela",
+ "opis": "Rysopis małego rogu cecha po cesze, 1260 lat w historii i królestwo, które przychodzi po nim.",
+ "tryb": "ksiegi-ciagly",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 7,7-8; 7,19-22; 7,23-25; 4,28-31; 7,11-14; 7,26-27",
+  "p2": "Dn 2,20-21; Wj 20,8-11; Lb 14,34; Ez 4,6",
+  "p3": "Dn 6,6.9"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 18,
+  "p2": 23,
+  "p3": 27
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "mały róg",
+  "1260 lat",
+  "historia",
+  "władza",
+  "wolność sumienia",
+  "Syn Człowieczy"
+ ],
+ "wersja": 1,
+ "zdanie": "Róg mówił zuchwale i długo, ale jego czas był policzony co do „pół czasu”, a królestwo należy do Syna Człowieczego i do tych, którzy są Jego.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Daniel ogląda wiele zwierząt i rogów, ale o nic nie pyta tak uparcie jak o jeden mały róg. To spotkanie robi to samo co on. Najpierw grupa sama składa z tekstu rysopis rogu, cecha po cesze. Dopiero potem notki podają odczytanie szkoły historycznej: Rzym papieski jako władzę religijno-polityczną i 1260 lat od 538 do 1798 roku. Na końcu tekst prowadzi do Syna Człowieczego, któremu Bóg oddaje królestwo. Z tym grupa ma wyjść. Tabela dat jest tylko drogą do tego.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "To spotkanie jest najtrudniejsze w serii pod względem tonu. Proroctwo ocenia system, który łączył władzę religijną z przymusem państwa. Nie ocenia wiary ani zbawienia ludzi, którzy dziś do tej wspólnoty należą. Ten sam tekst ostrzega każdą wspólnotę wierzących, także naszą.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Przy stole mogą siedzieć osoby, dla których papież jest ważną postacią wiary, albo ich bliscy. Każde zdanie o historii mogą usłyszeć jako zdanie o swojej rodzinie.",
+      "Bieżące wydarzenia. Ktoś zechce przyłożyć róg do dzisiejszego papieża, państwa albo polityki.",
+      "Daty. Ktoś zechce liczyć dalej, w przyszłość.",
+      "Słowa o czasach i prawie łatwo zamienić w spór o szabat, który przygniecie gościa.",
+      "Ktoś zna temat z wykładów i zechce poprowadzić spotkanie zamiast ciebie."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** nie podawaj utożsamienia, zanim grupa nie zbierze rysopisu. Nie mów o ludziach, mów o systemie. Nie kończ na datach.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Jednym zdaniem: po czym poznajesz, że ktoś, kto ma nad tobą władzę, zaczyna jej nadużywać?",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "Inny, mały róg",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,7-8",
+       "przeklad": "BW",
+       "akapity": [
+        "Potem spojrzałem i w widzeniu nocnym pojawiło się czwarte zwierzę, straszne i groźne, i nadzwyczaj silne; miało ono potężne żelazne zęby: pożerało i miażdżyło, a co pozostało, deptało swoimi nogami, było ono inne aniżeli wszystkie poprzednie zwierzęta, a miało dziesięć rogów. Gdy uważnie przypatrywałem się rogom, zaczął wyrastać między nimi inny, mały róg, i trzy spośród poprzednich rogów zostały wyrwane. Na tym rogu były oczy jakby oczy ludzkie i usta, które mówiły zuchwałe słowa."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Skąd wyrasta mały róg, kiedy się pojawia i co dzieje się wtedy z innymi rogami?** Odpowiadajcie tylko z wersetu 8.",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Róg jest na początku „mały”. **Co ten szczegół mówi o tym, jak taka władza zaczyna? Dlaczego łatwo ją przeoczyć?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Wcześniejsze zwierzęta były „podobne do lwa”, „do niedźwiedzia” i „do pantery”, a czwarte jest „inne”. **Czym może się różnić królestwo, któremu Daniel nie umie znaleźć odpowiednika w świecie zwierząt?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Rozdział 7 opowiada drugi raz historię snu z rozdziału 2. Trzy królestwa nazywa sama księga: Babilon (Dn 2,38), Medów i Persów (Dn 5,28), Grecję (Dn 8,20-21). Czwarte, inne niż wszystkie, to Rzym, który przyszedł po Grecji. Dziesięć rogów to królestwa powstałe z jego rozpadu. Mały róg wyrasta dopiero po nich i pośród nich, czyli na ziemi dawnego cesarstwa.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** W 476 roku wódz germańskich najemników Odoaker zdjął z tronu ostatniego cesarza Zachodu. Na ziemiach Rzymu powstały królestwa Franków, Wizygotów, Wandalów, Ostrogotów i innych ludów. Władcy trzech ludów, Herulów, Wandalów i Ostrogotów, byli arianami, czyli wyznawali naukę, że Syn Boży został stworzony. Stali też na drodze rosnącej władzy biskupa Rzymu. W ciągu kilkudziesięciu lat żaden z nich już na tej drodze nie stał.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Gdyby jedyną wskazówką był werset 8, **czego szukalibyście w historii po rozpadzie Rzymu? Co odpada od razu, jeszcze zanim padnie jakiekolwiek imię?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "Daniel pyta o róg",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,19-22",
+       "przeklad": "BW",
+       "akapity": [
+        "Wtedy zapragnąłem dowiedzieć się prawdy o czwartym zwierzęciu, które było inne niż wszystkie inne, straszne nad miarę, z żelaznymi zębami i miedzianymi pazurami, pożerało i miażdżyło, a to co pozostało, deptało nogami, i o dziesięciu rogach na jego głowie, i o innym rogu, który wyszedł i przed którym trzy z nich wypadły, o rogu, który miał oczy i usta, które mówiły zuchwale, i który wyglądał na większy niż inne. A gdy patrzyłem, wtedy ów róg prowadził wojnę ze Świętymi i przemógł ich, aż przyszedł Sędziwy i odbył się sąd i prawo zostało przyznane Świętym Najwyższego, i nadszedł czas, że Święci otrzymali królestwo."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Daniel wraca do tego, co już widział, i dorzuca szczegóły. **Co nowego wiemy o rogu w porównaniu z wersetem 8?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Róg prowadzi wojnę ze Świętymi, czyli z ludźmi wiary. **Co to mówi o tym, w jakiej dziedzinie życia ta władza szuka panowania?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Daniel zna już zakończenie, a mimo to pyta właśnie o róg. **Dlaczego Bóg pokazuje swoim ludziom ich porażki, zanim się wydarzą?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "Rysopis od anioła",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,23-25",
+       "przeklad": "BW",
+       "akapity": [
+        "I tak rzekł: Czwarte zwierzę oznacza czwarte królestwo na ziemi, które jest inne niż wszystkie królestwa; ono pochłonie całą ziemię, podepcze i zmiażdży ją. A dziesięć rogów znaczy, że z tego królestwa powstanie dziesięciu królów, a po nich powstanie inny; ten będzie inny niż poprzedni i obali trzech królów. I będzie mówił zuchwałe słowa przeciwko Najwyższemu, będzie męczył Świętych Najwyższego, będzie zamyślał odmienić czasy i zakon; i będą wydani w jego moc aż do czasu i dwóch czasów i pół czasu."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Złóżcie wspólnie rysopis rogu z wersetów 8, 20-21 i 24-25.** Skąd wyrasta, kiedy, czym się różni, co mówi, co robi i jak długo. Które cechy uderzają was najbardziej?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Które z tych cech mówią, kiedy i gdzie ta władza ma się pojawić? Co z nich wynika dla każdej próby wskazania jej w historii?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Róg „będzie zamyślał odmienić czasy i zakon”. **Czego chce dotknąć władza, która oprócz ziemi i podatków sięga po czas i po prawo?**",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "grupa powinna sama dojść do tych cech. Róg wyrasta z czwartego zwierzęcia, po dziesięciu rogach i pośród nich. Obala trzy rogi i jest inny niż one. Ma oczy i usta, które mówią zuchwale. Walczy ze Świętymi, mówi przeciw Najwyższemu, zamierza zmienić czasy i prawo. Działa przez czas, dwa czasy i pół czasu.",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Szkoła historyczna, którą znali już reformatorzy XVI wieku, widzi w tym rysopisie Rzym papieski, czyli władzę religijno-polityczną, która od VI do XVIII wieku łączyła urząd kościelny z przymusem państwa. Wyrosła na ziemi Rzymu, po jego rozpadzie. Była inna niż królestwa wokół, bo była zarazem Kościołem i państwem. Rościła sobie prawo do władzy nad sumieniami i nad królami. Przez wieki ludzi innego zdania sądziła i karała rękami państwa. To ocena systemu, nie wiary ani zbawienia ludzi, którzy dziś do tej wspólnoty należą. Ten sam tekst ostrzega każdą wspólnotę, także naszą.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Czasy i prawo",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,20-21",
+       "przeklad": "BW",
+       "akapity": [
+        "I zaczął Daniel mówić tymi słowy: Niech będzie błogosławione imię Boga od wieków na wieki, albowiem do niego należą mądrość i moc. On zmienia czasy i pory, On utrąca królów i ustanawia królów, udziela mądrości mądrym, a rozumnym rozumu."
+       ]
+      },
+      {
+       "odnosnik": "Wj 20,8-11",
+       "przeklad": "BW",
+       "akapity": [
+        "Pamiętaj o dniu szabatu, aby go święcić. Sześć dni będziesz pracował i wykonywał wszelką swoją pracę, ale siódmego dnia jest szabat Pana, Boga twego: Nie będziesz wykonywał żadnej pracy ani ty, ani twój syn, ani twoja córka, ani twój sługa, ani twoja służebnica, ani twoje bydło, ani obcy przybysz, który mieszka w twoich bramach. Gdyż w sześciu dniach uczynił Pan niebo i ziemię, morze i wszystko, co w nich jest, a siódmego dnia odpoczął. Dlatego Pan pobłogosławił dzień szabatu i poświęcił go."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "W rozdziale 2 to Bóg „zmienia czasy i pory”. **Co znaczy, że róg z rozdziału 7 zamierza zrobić to, co Daniel przypisuje Bogu?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "W czwartym przykazaniu czas i prawo spotykają się w jednym zdaniu. **Które słowa tego przykazania mówią o czasie? Czym samo przykazanie uzasadnia siódmy dzień?**",
+     "poziom": 2
+    },
+    {
+     "typ": "notka",
+     "tekst": "Słowa o czasach i prawie wskazują na czwarte przykazanie, jedyne w Dekalogu, które dotyczy czasu. Zmiana przyszła stopniowo. W 321 roku cesarz Konstantyn nakazał prawem państwa odpoczynek w „czcigodny dzień słońca”, z wyjątkiem prac rolnych. Około 364 roku kanon 29 synodu w Laodycei zakazał chrześcijanom odpoczywać w sobotę i kazał czcić dzień Pański. Katechizm wydany w XVI wieku z polecenia soboru trydenckiego mówi wprost, że władza kościelna postanowiła przenieść święcenie szabatu na dzień Pański. Wielu ludzi świętuje niedzielę z miłości do Chrystusa. Tekst mówi o władzy, która przypisała sobie prawo poprawiania Bożych przykazań.",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: zamyślał, czasy, zakon",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Trzy słowa z wersetu 25 warto zobaczyć w aramejskim. `Sebar` znaczy zamierzać albo usiłować. Tekst mówi o zamiarze rogu i nie mówi, że Boże prawo naprawdę się zmieniło. Słowo `zimnin`, czasy, stoi także w Dn 2,21, razem z tym samym czasownikiem „zmieniać”. Tam czasy zmienia Bóg.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Najciekawsze jest trzecie słowo, `dat`, czyli prawo. BW oddaje je w 7,25 jako „zakon”, a w rozdziale 6 dwa razy inaczej. Polski czytelnik łatwo przez to traci połączenie, które aramejski czytelnik słyszał od razu.",
+     "poziom": 3
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 6,6",
+       "przeklad": "BW",
+       "akapity": [
+        "Wtedy rzekli owi mężowie: Nie znajdziemy u tego Daniela żadnego pozoru do skargi, chyba że znajdziemy przeciwko niemu coś na punkcie jego religii."
+       ]
+      },
+      {
+       "odnosnik": "Dn 6,9",
+       "przeklad": "BW",
+       "akapity": [
+        "Teraz więc królu, wydaj to zarządzenie i każ sporządzić pismo, które według niewzruszonego prawa Medów i Persów nie może być cofnięte."
+       ]
+      }
+     ],
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "„Religia” Daniela i „prawo” Medów i Persów to w oryginale to samo słowo co „zakon” w 7,25. W rozdziale 6 ludzkiego prawa nie da się cofnąć, a Daniel woli lwy niż złamanie prawa swojego Boga.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co zestawienie rozdziału 6 z wersetem 7,25 mówi o tym, czyje prawo ludzie uważają za nienaruszalne, a czyje próbują zmieniać?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: trzy szkoły i rysopis",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Tekst podaje rysopis, a uczciwe odczytanie musi pasować do całości, nie do jednej cechy. Szkoły wykładu są trzy.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła preterystyczna odnosi proroctwo do czasów, które dla autora były już historią. Widzi w rogu Antiocha IV, syryjskiego króla z II wieku przed Chr., który zbezcześcił świątynię w Jerozolimie. Mocną stroną tego odczytania jest to, że Antioch naprawdę prześladował wiernych i uderzył w świątynię. Żeby czwartym królestwem była Grecja, musi rozdzielić Medów i Persów na dwa królestwa. Szkoła historyczna odpowiada, że księga traktuje ich jako jedno (Dn 5,28; 8,20). Antioch był jednym z królów greckich. Nie wyrósł po dziesięciu rogach ani pośród nich. Po jego śmierci nie przyszło też królestwo świętych.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna widzi w rogu jednego człowieka z ostatnich lat przed powrotem Chrystusa. Jej mocną stroną jest powaga, z jaką traktuje koniec, do którego wizja zmierza. Zachowuje kolejność królestw, ale między rozpadem Rzymu a rogiem wstawia przerwę na kilkanaście wieków. Szkoła historyczna odpowiada, że wizja biegnie bez luki: zwierzę, dziesięć rogów, mały róg, sąd. Trzy i pół roku nie pasuje też do potęgi, która rośnie od małej do większej niż inne.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna czyta wizję jako ciągłą historię od Babilonu do końca świata. Tak czytało ją wielu wykładowców jeszcze przed reformacją, a potem reformatorzy XVI wieku. Widzi w rogu władzę, która połączyła urząd religijny z przymusem państwa, a jej czas liczy w latach.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Wszystkie trzy szkoły zgadzają się w rzeczy najważniejszej. Róg jest władzą wrogą Bogu i Jego ludowi, jego czas jest odmierzony, a koniec przynosi sąd i królestwo Syna Człowieczego. Różnią się tym, gdzie róg stoi w historii.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Dlaczego dla każdej szkoły tak ważne jest to, w którym miejscu ciągu królestw róg się pojawia? Co się dzieje z odczytaniem, które pasuje do jednej cechy, a pomija resztę?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie musisz wygrywać sporu. Wystarczy pokazać, że szkoła historyczna trzyma się kolejności, którą podaje sam Daniel.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "Czas odmierzony z góry",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Nebukadnesar śni o wielkim drzewie, które zostaje ścięte, a Daniel wykłada mu ten sen. Rok później król przechadza się po pałacu i chełpi Babilonem, który zbudował swoją mocą.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 4,28-31",
+       "przeklad": "BW",
+       "akapity": [
+        "Gdy słowo to było jeszcze na ustach króla, zagrzmiał głos z nieba: Oznajmia ci się, królu Nebukadnesarze, że władza królewska zostaje ci odjęta. Będziesz wypędzony spośród ludzi, będziesz mieszkał ze zwierzętami polnymi, trawą jak bydło będą cię karmić i siedem wieków przejdzie nad tobą, aż poznasz, że Najwyższy ma władzę nad królestwem ludzkim i że je daje temu, komu chce. W tej chwili spełniło się słowo na Nebukadnesarze: Wypędzony został spośród ludzi i jadał trawę jak bydło, a rosa niebieska zraszała jego ciało, a jego włosy urosły jak u orłów pierze, a jego paznokcie jak u ptaków pazury. A po upływie dni ja, Nebukadnesar, podniosłem oczy ku niebu; a gdy znowu rozum mi powrócił, wtedy błogosławiłem Najwyższego, a Żyjącego wiecznie chwaliłem i wysławiałem, gdyż jego władza jest władzą wieczną, a jego królestwo z pokolenia w pokolenie."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Kto ustala, jak długo trwa upokorzenie króla? Czym ten czas ma się skończyć?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Król, który był jak zwierzę, podnosi oczy ku niebu i mówi o władzy wiecznej. Róg ma ludzkie oczy, a mówi przeciw Najwyższemu. **Co was uderza w tym zestawieniu?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Okres rogu w 7,25 jest podany co do połowy czasu. **Co daje prześladowanym wiadomość, że ich ucisk ma u Boga początek i koniec?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "„Siedem wieków” to w oryginale siedem „czasów”, to samo słowo co w 7,25. Siedem czasów króla to siedem lat, więc i tam „czas” oznacza rok. Trzy i pół czasu, liczone po 360 dni, to 1260 dni. W wizji, gdzie zwierzę oznacza królestwo, dzień oznacza rok (Lb 14,34; Ez 4,6). Rachunek daje więc 1260 zwykłych lat, od 538 do 1798 roku.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Rok | Wydarzenie | Tekst | |---|---|---| | 476 | Odoaker usuwa ostatniego cesarza Zachodu | Dn 7,24 | | 493 | upada królestwo Odoakra i Herulów w Italii, pierwszy wyrwany róg | Dn 7,8 | | 534 | upadek Wandalów | Dn 7,8 | | 538 | Ostrogoci odstępują od oblężenia Rzymu, list Justyniana z 533 roku może wejść w życie | Dn 7,8.25 | | 1798 | generał Berthier wkracza do Rzymu i bierze do niewoli papieża Piusa VI | Dn 7,25 |",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Dzień za rok",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Lb 14,34",
+       "przeklad": "BW",
+       "akapity": [
+        "Według liczby dni, w ciągu których badaliście tę ziemię, a było ich czterdzieści, dzień licząc za rok, będziecie ponosić karę za wasze winy przez czterdzieści lat i doznacie mojej niechęci."
+       ]
+      },
+      {
+       "odnosnik": "Ez 4,6",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy je skończysz, położysz się jeszcze raz, ale na prawym boku, i przez czterdzieści dni będziesz nosił winę domu judzkiego; wyznaczam ci po jednym dniu za każdy rok."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "W obu tekstach Bóg sam łączy dzień z rokiem. **Co te miejsca mają wspólnego z wizją, w której zwierzę oznacza królestwo, a róg króla?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Cztery królestwa trwały razem ponad tysiąc lat. **Jak wyglądałaby ta wizja, gdyby róg, który przerasta inne rogi, panował tylko trzy i pół zwykłego roku?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: czas, który jest rokiem",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Aramejskie `iddan` znaczy czas, okres wyznaczony. BW oddaje je w rozdziale 4 jako „wieki”, a w 7,25 jako „czas”, więc polski czytelnik nie widzi, że to jedno słowo. W rozdziale 4 chodzi o siedem lat szaleństwa króla. Że trzy i pół czasu to 1260 dni, widać w Ap 12,6.14, gdzie ten sam okres jest podany raz w czasach, a raz w dniach.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Liczenie tych czasów w latach nie jest pomysłem nowożytnym. Już w II wieku chrześcijański pisarz zapisał rozmowę z żydowskimi rozmówcami, którzy rozumieli „czas” z 7,25 jako długi okres. Sami liczyli go po sto lat.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co zmienia się w czytaniu wersetu 7,25, gdy wiemy, że siedem „czasów” z rozdziału 4 to siedem lat?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 5,
+   "tytul": "Królestwo dla Syna Człowieczego",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,11-14",
+       "przeklad": "BW",
+       "akapity": [
+        "Potem, na dźwięk zuchwałych słów, które wypowiadał róg, spojrzałem i widziałem, jak zwierzę zostało zabite, jego ciało zniszczone i wrzucone do ognia na spalenie. Również pozostałym zwierzętom odebrano ich władzę, a długość ich życia była ograniczona do pewnego okresu i czasu. I widziałem w widzeniach nocnych: Oto na obłokach niebieskich przyszedł ktoś, podobny do Syna Człowieczego; doszedł do Sędziwego i stawiono go przed nim. I dano mu władzę i chwałę, i królestwo, aby mu służyły wszystkie ludy, narody i języki, Jego władza – władzą wieczną, niezmienną, jego królestwo – niezniszczalne."
+       ]
+      },
+      {
+       "odnosnik": "Dn 7,26-27",
+       "przeklad": "BW",
+       "akapity": [
+        "Potem odbędzie się sąd i pozbawią go władzy, aby ją ostatecznie zniszczyć i obalić. Królestwo, władza i moc nad wszystkimi królestwami pod całym niebem będą przekazane ludowi Świętych Najwyższego. Jego królestwo jest królestwem wiecznym, a wszystkie moce jemu będą służyć i jemu będą poddane."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Róg sięgał po czasy, po prawo i po Świętych. **Zestawcie to z tym, co Syn Człowieczy dostaje w wersecie 14. Co róg chciał wziąć, a co On otrzymuje?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Sąd odbiera rogowi władzę, a królestwo przechodzi na lud Świętych. **Co ta kolejność mówi o tym, jak kończy się historia, którą dziś czytaliśmy?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Jezus najczęściej nazywał siebie Synem Człowieczym. **Co dla was znaczy, że ostatnie słowo tej wizji nie należy do rogu ani do żadnej wspólnoty, tylko do Niego?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Róg zaczyna od czegoś małego, a kończy na wojnie z ludźmi, którzy myślą inaczej. **Jak w twoim życiu dobra sprawa zamienia się czasem w chęć, żeby inni musieli myśleć jak ty?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Ten tekst ostrzega każdą wspólnotę wierzących, także naszą. **Po czym poznalibyśmy, że w naszym zborze racja zaczyna być ważniejsza niż sumienie drugiego człowieka?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: **gdzie dziś potrzebujesz pewności, że czas zła jest policzony, a królestwo należy do Syna Człowieczego?** Nie musisz mówić, o co chodzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q27",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Bóg odmierzył czas rogu co do „pół czasu”, a mimo to przez wieki pozwalał mu męczyć Świętych. **Jak ufać Bogu, który zna długość ucisku i nie skraca go swoim ludziom?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu: sąd w wersecie 22 zapada na korzyść Świętych.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Róg mówił zuchwale i długo, ale jego czas był policzony co do „pół czasu”, a królestwo należy do Syna Człowieczego i do tych, którzy są Jego.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 7,27.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Przez najbliższe dni zauważ chwilę, w której twoja pewność w sprawach wiary zamienia się w chęć, żeby ktoś musiał się z tobą zgodzić. Nie oceniaj się od razu. Nazwij to przed Bogiem.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Pomyśl o kimś, kto wierzy inaczej niż ty i kogo znasz osobiście. Przypomnij sobie, co w jego wierze jest szczere i dobre. Zostań przy tym chwilę dłużej niż przy różnicach.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** róg zamierzał zmieniać Boże prawo. Zapytaj siebie, które Boże słowo ty sam po cichu poprawiłeś, bo było niewygodne. Zostań z tym pytaniem, nawet jeśli odpowiedź boli.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**„To przecież obecny papież” albo nazwa dzisiejszego państwa, polityka czy organizacji.** Przerwij spokojnie i od razu. Proroctwo czasowe tego rozdziału kończy się w 1798 roku, a materiał nie mówi o bieżących wydarzeniach ani o żyjących ludziach. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do bloku 5.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zaczyna liczyć dalej: „Skoro 1260 lat się skończyło, to kiedy...”.** Zatrzymaj to. Proroctwa czasowe Daniela kończą się na 1844 roku i nie podają żadnej przyszłej daty. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna. Nowe wyliczenia przez wieki przynosiły ludziom tylko zawód.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „My na szczęście jesteśmy po dobrej stronie”.** Zatrzymaj to natychmiast, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz wprost: „To proroctwo ocenia system, który łączył wiarę z przymusem państwa. Nikomu nie daje prawa do pogardy”. Potem wróć do pytania o naszą wspólnotę. Pokusa rogu to pokusa każdej wspólnoty, która ma rację i chciałaby mieć jeszcze władzę. Ten tekst czyta się najpierw jako ostrzeżenie dla siebie.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, dla kogo papież jest ważną postacią wiary, pyta wprost: „Czyli według was papież to antychryst?”, albo wychodzi z poczuciem, że zaatakowano jego rodzinę.** Nie wykręcaj się i nie atakuj. Możesz powiedzieć, że czytasz ten tekst tak jak wielu chrześcijan od czasów reformacji. Widzisz w nim ocenę systemu, który przez wieki łączył władzę kościelną z przymusem państwa. To ocena historii, nie wiary twojego rozmówcy ani jego bliskich, a ten sam tekst ostrzega twoją wspólnotę tak samo jak każdą inną. Możesz dodać, że słowa „antychryst” w Księdze Daniela nie ma i ten materiał go nie używa. Podziękuj za pytanie. Po spotkaniu podejdź, zapytaj, co ta osoba poczuła, i słuchaj dłużej, niż mówisz. Jeśli trzeba, przeproś za ton, nawet jeśli nie za treść.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład albo spiera się o szczegóły: „rok 538 jest naciągnięty”, „trzecim rogiem byli Wizygoci, nie Herulowie”.** Podziękuj i poproś o jedno zdanie. Nie broń każdego szczegółu. Wykładowcy szkoły historycznej różnią się co do pierwszego z trzech ludów: jedni wymieniają Herulów, inni Wizygotów. Zgadzają się co do Wandalów i Ostrogotów oraz co do tego, że w 538 roku Ostrogoci musieli odstąpić od Rzymu, choć ich królestwo upadło ostatecznie kilkanaście lat później. Rok 538 jest punktem zwrotnym długiego procesu, nie jedynym wydarzeniem. Potem wróć do pytania o tekst i zaproponuj tej osobie rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Słowa o czasach i prawie zamieniają się w spór o szabat i niedzielę, a ktoś czuje się przyparty do muru.** Zatrzymaj spór. Powiedz, że poziom 2 pokazuje tę sprawę historycznie i że nikt przy stole nie musi się dziś deklarować. Szabat jest darem, nie miarą, którą ocenia się ludzi.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś opowiada o krzywdzie, której doznał od ludzi któregoś Kościoła.** Nie rób z tej historii argumentu w sporze. Wysłuchaj i podziękuj za zaufanie. Jeśli krzywda jest świeża albo poważna, zostań z tą osobą po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś boi się sądu: „Skoro sąd zasiada, to ja też nie mam szans”.** Wróć do wersetu 22. Sąd w tej wizji odbiera władzę rogowi i przyznaje prawo Świętym. Dla tych, którzy należą do Syna Człowieczego, to dobra wiadomość. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Z bloku 2 zadaj tylko pierwsze pytanie. W bloku 4 przeczytajcie tekst i zadaj tylko pierwsze pytanie, potem notka i tabela. Nie skracaj bloku 3, bo w nim grupa składa rysopis, ani bloku 5, bo w nim jest Chrystus.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "„To przecież obecny papież” albo nazwa dzisiejszego państwa, polityka czy organizacji.",
+     "odpowiedz": "Przerwij spokojnie i od razu. Proroctwo czasowe tego rozdziału kończy się w 1798 roku, a materiał nie mówi o bieżących wydarzeniach ani o żyjących ludziach. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do bloku 5."
+    },
+    {
+     "sytuacja": "Ktoś zaczyna liczyć dalej: „Skoro 1260 lat się skończyło, to kiedy...”.",
+     "odpowiedz": "Zatrzymaj to. Proroctwa czasowe Daniela kończą się na 1844 roku i nie podają żadnej przyszłej daty. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna. Nowe wyliczenia przez wieki przynosiły ludziom tylko zawód."
+    },
+    {
+     "sytuacja": "Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „My na szczęście jesteśmy po dobrej stronie”.",
+     "odpowiedz": "Zatrzymaj to natychmiast, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz wprost: „To proroctwo ocenia system, który łączył wiarę z przymusem państwa. Nikomu nie daje prawa do pogardy”. Potem wróć do pytania o naszą wspólnotę. Pokusa rogu to pokusa każdej wspólnoty, która ma rację i chciałaby mieć jeszcze władzę. Ten tekst czyta się najpierw jako ostrzeżenie dla siebie."
+    },
+    {
+     "sytuacja": "Ktoś, dla kogo papież jest ważną postacią wiary, pyta wprost: „Czyli według was papież to antychryst?”, albo wychodzi z poczuciem, że zaatakowano jego rodzinę.",
+     "odpowiedz": "Nie wykręcaj się i nie atakuj. Możesz powiedzieć, że czytasz ten tekst tak jak wielu chrześcijan od czasów reformacji. Widzisz w nim ocenę systemu, który przez wieki łączył władzę kościelną z przymusem państwa. To ocena historii, nie wiary twojego rozmówcy ani jego bliskich, a ten sam tekst ostrzega twoją wspólnotę tak samo jak każdą inną. Możesz dodać, że słowa „antychryst” w Księdze Daniela nie ma i ten materiał go nie używa. Podziękuj za pytanie. Po spotkaniu podejdź, zapytaj, co ta osoba poczuła, i słuchaj dłużej, niż mówisz. Jeśli trzeba, przeproś za ton, nawet jeśli nie za treść."
+    },
+    {
+     "sytuacja": "Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład albo spiera się o szczegóły: „rok 538 jest naciągnięty”, „trzecim rogiem byli Wizygoci, nie Herulowie”.",
+     "odpowiedz": "Podziękuj i poproś o jedno zdanie. Nie broń każdego szczegółu. Wykładowcy szkoły historycznej różnią się co do pierwszego z trzech ludów: jedni wymieniają Herulów, inni Wizygotów. Zgadzają się co do Wandalów i Ostrogotów oraz co do tego, że w 538 roku Ostrogoci musieli odstąpić od Rzymu, choć ich królestwo upadło ostatecznie kilkanaście lat później. Rok 538 jest punktem zwrotnym długiego procesu, nie jedynym wydarzeniem. Potem wróć do pytania o tekst i zaproponuj tej osobie rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "Słowa o czasach i prawie zamieniają się w spór o szabat i niedzielę, a ktoś czuje się przyparty do muru.",
+     "odpowiedz": "Zatrzymaj spór. Powiedz, że poziom 2 pokazuje tę sprawę historycznie i że nikt przy stole nie musi się dziś deklarować. Szabat jest darem, nie miarą, którą ocenia się ludzi."
+    },
+    {
+     "sytuacja": "Ktoś opowiada o krzywdzie, której doznał od ludzi któregoś Kościoła.",
+     "odpowiedz": "Nie rób z tej historii argumentu w sporze. Wysłuchaj i podziękuj za zaufanie. Jeśli krzywda jest świeża albo poważna, zostań z tą osobą po spotkaniu."
+    },
+    {
+     "sytuacja": "Ktoś boi się sądu: „Skoro sąd zasiada, to ja też nie mam szans”.",
+     "odpowiedz": "Wróć do wersetu 22. Sąd w tej wizji odbiera władzę rogowi i przyznaje prawo Świętym. Dla tych, którzy należą do Syna Człowieczego, to dobra wiadomość. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Z bloku 2 zadaj tylko pierwsze pytanie. W bloku 4 przeczytajcie tekst i zadaj tylko pierwsze pytanie, potem notka i tabela. Nie skracaj bloku 3, bo w nim grupa składa rysopis, ani bloku 5, bo w nim jest Chrystus."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,734 @@
+{
+ "tytul": "Aż do 2300 wieczorów i poranków",
+ "id": "DP-07",
+ "seria": "Proroctwa Daniela",
+ "opis": "Pytanie „jak długo?”, odpowiedź, której Daniel nie zrozumiał, i świątynia, która wróci do swojego prawa.",
+ "tryb": "ksiegi-ciagly",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 8,13-14; 8,15-19; 8,26-27; 9,17-19",
+  "p2": "Kpł 16,2.16.30; Lb 14,34; Ez 4,6; Hbr 8,1-2; Hbr 9,23-24",
+  "p3": "Rdz 1,5; Mt 24,15 (same odnośniki)"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 15,
+  "p2": 22,
+  "p3": 26
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "świątynia",
+  "Dzień Pojednania",
+  "2300 lat",
+  "dzień za rok",
+  "Chrystus",
+  "szkoła historyczna"
+ ],
+ "wersja": 1,
+ "zdanie": "Bóg odmierzył czas zła, a świątynia wróci do swojego prawa, bo służy w niej Chrystus, który wstawia się za nami.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "W środku rozdziału 8 jeden święty pyta drugiego: „jak długo?”. Odpowiedź brzmi: aż do dwóch tysięcy trzystu wieczorów i poranków, potem świątynia wróci do swojego prawa. To spotkanie czyta tę odpowiedź tak jak szkoła historyczna, znana już reformatorom XVI wieku. Okres liczy w latach, świątynię widzi w niebie, a jej oczyszczenie czyta w świetle Dnia Pojednania. Rozdział podaje długość okresu, ale nie jego początek, a Daniel mdleje i przyznaje, że nie rozumie. Środkiem spotkania nie jest rachunek. Jest nim Książę, do którego należy ta świątynia, i pewność, że sprawę grzechu prowadzi Ktoś, kto stoi po naszej stronie.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Sporne są tu dwie rzeczy i warto to przyznać przy stole. Pierwsza to pytanie, czy dzień w tym widzeniu oznacza rok. Druga to punkt startu, bo początek okresu podaje dopiero rozdział 9.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Bieżąca polityka. Ktoś zechce mówić o dzisiejszej Jerozolimie, o odbudowie świątyni albo o Bliskim Wschodzie. Materiał tego nie robi.",
+      "Lęk. Słowa o oczyszczeniu świątyni u wielu budzą strach przed sądem. Ten tekst kończy się obietnicą, którą Bóg daje swojemu ludowi.",
+      "Ktoś zna cały wykres 2300 lat i zechce go narysować. Ten rozdział nie podaje początku okresu i spotkanie się tego trzyma.",
+      "Ktoś zna odczytanie, w którym chodzi o Antiocha IV albo o przyszłą świątynię w Jerozolimie. To poważne i znane odczytania. Mowa o nich na poziomie 3, z szacunkiem.",
+      "Ktoś wyjdzie z poczuciem, że nic nie zrozumiał. Daniel wyszedł z tym samym."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** nie zaczynaj od tabeli ani od roku 1844. Nie wyliczaj początku okresu, bo ten rozdział go nie podaje. Nie opowiadaj historii roku 1844 i nie rozwijaj nauki o sądzie. Nie kończ na liczbach, kończ na Chrystusie.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Przypomnij sobie, jak jako dziecko pytałeś w długiej podróży: „daleko jeszcze?”. Powiedz jednym zdaniem, co wtedy pomagało ci czekać, konkretna odpowiedź czy ktoś, komu ufałeś.",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "„Jak długo?”",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "W trzecim roku króla Belsazara Daniel widzi barana, kozła i mały róg. Róg rośnie aż do wojska niebieskiego, wynosi się przeciw księciu wojsk i bezcześci miejsce jego świątyni. Potem Daniel słyszy rozmowę dwóch świętych.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,13-14",
+       "przeklad": "BW",
+       "akapity": [
+        "I usłyszałem jednego świętego mówiącego, a inny święty rzekł do tego właśnie świętego, który mówił: Jak długo zachowuje ważność widzenie dotyczące stałej codziennej ofiary, przestępstwa pustoszenia i bezczeszczenia świątyni i deptania prześlicznej ziemi? A ten odpowiedział mu: Aż do dwóch tysięcy trzystu wieczorów i poranków, potem świątynia znowu wróci do swojego prawa."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Wypiszcie z pytania w wersecie 13 wszystko, czego dotyczy widzenie.** Co z tej listy należy do Boga, a co jest dziełem przeciwnika?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Odpowiedź w wersecie 14 nic nie mówi o rogu. Mówi o świątyni. **Dlaczego ostatnie słowo należy właśnie do niej? Co znaczy, że coś „wróci do swojego prawa”?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Odpowiedź zawiera liczbę, której Daniel jeszcze nie umie odczytać. **Co daje człowiekowi obietnica, której terminu on sam nie zna?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Od rozdziału 8 Księga Daniela przechodzi z aramejskiego z powrotem na hebrajski. Widzenie biegnie tym samym torem co rozdziały 2 i 7, ale mówi językiem świątyni. Gabriel sam nazywa zwierzęta. Baran to królowie Medii i Persji, a kozioł to król grecki (Dn 8,20-21). Po nich wyrasta mały róg, który sięga po to, co należy do księcia wojsk. Widzenie nie kończy się jednak na rogu. Kończy się na świątyni, która wraca do swojego prawa.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** Daniel ma to widzenie w Babilonie, za króla Belsazara. Kilka lat później, w 539 roku przed Chr., Cyrus zajmuje Babilon. Świątynia w Jerozolimie leży wtedy w gruzach od kilkudziesięciu lat.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel mieszka w Babilonie, a widzenie zaczyna się od barana, czyli od królów Medii i Persji. **Co znaczy, że Babilon w tym widzeniu w ogóle się nie pojawia? Co z tego wynika dla pytania, od kiedy liczyć dwa tysiące trzysta wieczorów i poranków?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Dzień, w którym oczyszczano świątynię",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Raz w roku, w Dniu Pojednania, arcykapłan wchodził za zasłonę do miejsca najświętszego. Tego dnia oczyszczano samą świątynię.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Kpł 16,2.16.30",
+       "przeklad": "BW",
+       "akapity": [
+        "I rzekł Pan do Mojżesza: Powiedz Aaronowi, bratu swemu, żeby nie wchodził o każdym czasie do miejsca świętego poza zasłonę przed wieko, które jest na Skrzyni, aby nie umarł, gdyż ukażę się nad wiekiem w obłoku. [...] Tak dokona przebłagania za świątynię z powodu nieczystości synów izraelskich i ich przestępstw spowodowanych wszystkimi ich grzechami. Tak samo też uczyni z Namiotem Zgromadzenia, który jest u nich wśród ich nieczystości. [...] W tym dniu bowiem zostanie dokonane przebłaganie za was, aby was oczyścić. Od wszystkich waszych grzechów będziecie oczyszczeni przed Panem."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Za zasłonę nie wolno było wchodzić „o każdym czasie”, a w tym jednym dniu arcykapłan wchodził tam w imieniu całego ludu. **Co ten obraz mówi wam o tym, jak człowiek może stanąć przed świętym Bogiem?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Według wersetu 16 świątynia potrzebuje oczyszczenia z powodu grzechów ludu, nie z powodu własnej winy. **Co z tego wynika o grzechach, które ludzie przez cały rok przynosili do Boga? Dla kogo ten dzień kończy się słowami „będziecie oczyszczeni”?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: „wróci do swojego prawa”",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "BW kończy werset 14 słowami „świątynia znowu wróci do swojego prawa”. Hebrajskie `nicdak` występuje w tej formie tylko tutaj. Jego rdzeń, `cadak`, znaczy „być sprawiedliwym, mieć rację”. W sądzie mówi się tak o niewinnym, któremu przywraca się dobre imię. W języku świątyni to samo słowo sąsiaduje z czystością. Najstarszy przekład grecki oddał je jako „zostanie oczyszczona”, tym samym czasownikiem, którym opisał oczyszczenie świątyni w Kpł 16. Za greckim poszła łacińska Wulgata i część dawniejszych przekładów, a BW wybrała sens prawny. Oba znaczenia się nie wykluczają.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Swoją historię ma też słowo „świątynia”. To hebrajskie `kodesz`, którym Kpł 16 kilka razy nazywa miejsce najświętsze, czyli izbę za zasłoną. Werset 14 mówi więc językiem Dnia Pojednania.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "W jednym słowie spotykają się sala sądowa i świątynia. Niewinny odzyskuje dobre imię, a świątynia zostaje oczyszczona. **Co te dwa obrazy mają wspólnego? Kto w każdym z nich odchodzi z ulgą?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "„Widzenie dotyczy czasu ostatecznego”",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,15-19",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy ja, Daniel, miałem to widzenie i starałem się je zrozumieć, wtedy stanął przede mną ktoś, kto wyglądał jak mężczyzna. I słyszałem głos ludzki nad rzeką Ulaj, który tak wołał: Gabrielu, wyjaśnij mu to widzenie. I przyszedł na miejsce, gdzie stałem, a gdy przyszedł, zląkłem się i padłem na twarz. Wtedy rzekł do mnie: Zważ, synu człowieczy, że widzenie dotyczy czasu ostatecznego. A gdy on mówił ze mną, padłem nieprzytomny twarzą na ziemię; lecz on dotknął się mnie i postawił mnie na nogi, i rzekł: Oto ja objawię ci, co się będzie dziać pod koniec czasu gniewu, bo widzenie dotyczy końca czasu."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Co Gabriel w wersetach 17 i 19 dwa razy mówi o widzeniu?** Jak daleko według niego sięga to, co zobaczył Daniel?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Widzenie zaczyna się od barana, o którym Gabriel powie: „Baran z dwoma rogami, którego widziałeś, oznacza królów Medii i Persji”. Sięga zaś „końca czasu”. **Ile historii musi pomieścić odpowiedź „aż do dwóch tysięcy trzystu wieczorów i poranków”? Co z tego wynika dla sposobu, w jaki czytać tę liczbę?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Ktoś nad rzeką Ulaj mówi do Gabriela: „wyjaśnij mu to widzenie”. **Kto może wydawać polecenia aniołowi? Co mówi wam to, że w niebie komuś zależy, żeby Daniel zrozumiał?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Widzenie zaczyna się od Medów i Persów, a sięga czasu ostatecznego. Dwa tysiące trzysta zwykłych dni to nieco ponad sześć lat, za mało na taką historię. Szkoła historyczna, którą znali już reformatorzy XVI wieku, czyta tę liczbę tak jak resztę widzenia. Zwierzę oznacza królestwo, a dzień oznacza rok (Lb 14,34; Ez 4,6). Okres obejmuje więc 2300 lat. Rozdział 8 nie mówi, skąd je liczyć. Punkt startu podaje dopiero rozdział 9, a liczony od niego okres kończy się w 1844 roku.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Rok | Wydarzenie | Tekst | |---|---|---| | 539 przed Chr. | Cyrus zajmuje Babilon, rządzą Medowie i Persowie | Dn 8,20 | | 331 przed Chr. | Aleksander pokonuje Persów pod Arbelą | Dn 8,7.21 | | 1844 | koniec 2300 wieczorów i poranków | Dn 8,14 |",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Dzień za rok",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Biblia zna miarę, w której dzień oznacza rok. W obu miejscach, gdzie Bóg jej używa, chodzi o noszenie winy.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Lb 14,34",
+       "przeklad": "BW",
+       "akapity": [
+        "Według liczby dni, w ciągu których badaliście tę ziemię, a było ich czterdzieści, dzień licząc za rok, będziecie ponosić karę za wasze winy przez czterdzieści lat i doznacie mojej niechęci."
+       ]
+      },
+      {
+       "odnosnik": "Ez 4,6",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy je skończysz, położysz się jeszcze raz, ale na prawym boku, i przez czterdzieści dni będziesz nosił winę domu judzkiego; wyznaczam ci po jednym dniu za każdy rok."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "W obu tekstach dzień za rok łączy się z winą, którą ktoś nosi przez wyznaczony czas. **Co to ma wspólnego z widzeniem, które kończy się oczyszczeniem świątyni?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Bóg wyznacza czas winy co do roku i co do dnia. **Co znaczy dla kogoś, kto nosi winę, że jej czas jest policzony i ma koniec?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 2
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "Prawda, której Daniel nie rozumiał",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Gabriel objaśnia Danielowi barana, kozła i króla, który powstanie po nich. Na koniec wraca do wieczorów i poranków.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,26-27",
+       "przeklad": "BW",
+       "akapity": [
+        "A widzenie o wieczorach i porankach, jak powiedziano, jest prawdą; ale ty zapieczętuj to widzenie, bo spełni się po wielu dniach. Wtedy ja, Daniel, zemdlałem i chorowałem przez kilka dni; potem wstałem i sprawowałem służbę u króla, byłem jednak zaniepokojony widzeniem i nie rozumiałem go."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Co Gabriel mówi w wersecie 26 o widzeniu, a co każe z nim zrobić?** Jak do siebie pasują te dwa zdania: „jest prawdą” i „zapieczętuj”?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Gabriel objaśnił zwierzęta i króla, a o wieczorach i porankach powiedział tylko, że to prawda. **Czego w tym widzeniu Daniel mógł nie rozumieć? Dlaczego właśnie to mogło go zwalić z nóg?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Widzenie „spełni się po wielu dniach”. **Co te słowa mówią o próbach, żeby całe widzenie zamknąć w kilku latach jednego prześladowania?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: o jaką świątynię chodzi",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Odczytania są trzy. Każde musi powiedzieć, ile trwa okres i o jaką świątynię chodzi.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła preterystyczna odnosi widzenie do II wieku przed Chr. Rogiem jest dla niej Antioch IV, syryjski król, który zbezcześcił świątynię w Jerozolimie i wstrzymał w niej codzienne ofiary. Liczbę 2300 czyta jako tyle ofiar porannych i wieczornych, czyli 1150 dni, albo jako 2300 zwykłych dni. Mocną stroną tego odczytania jest to, że Antioch naprawdę uderzył w świątynię i w wiernych. Szkoła historyczna odpowiada, że wieczór i poranek to w opisie stworzenia cała doba (Rdz 1,5), więc 1150 dni nie wchodzi w grę. Według Pierwszej Księgi Machabejskiej świątynia była zbezczeszczona nieco ponad trzy lata, więc żadna z tych liczb nie pasuje. Gabriel mówi poza tym o czasie ostatecznym, a Jezus mówi o ohydzie spustoszenia jako o czymś, co uczniowie dopiero zobaczą (Mt 24,15).",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna widzi w rogu przede wszystkim przyszłego władcę z ostatnich lat przed powrotem Chrystusa, często jako drugie wypełnienie po Antiochu. Wielu jej zwolenników czeka na trzecią świątynię w Jerozolimie, którą ten władca zbezcześci, a liczbę czyta dosłownie. Jej mocną stroną jest powaga, z jaką traktuje słowa o czasie ostatecznym. Szkoła historyczna odpowiada, że widzenie biegnie bez przerwy od Persji do końca i nigdzie nie zapowiada odbudowy świątyni. Sam Daniel słyszy w rozdziale 9, że świątynia w Jerozolimie zostanie po przyjściu Pomazańca zburzona (Dn 9,26).",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna liczy 2300 lat. Świątynię widzi tam, gdzie po krzyżu służy Chrystus, czyli w niebie, a jej oczyszczenie czyta w świetle Dnia Pojednania. Wszystkie trzy szkoły zgadzają się w jednym. Bóg wyznaczył złu kres i nie zostawi swojej świątyni zdeptanej.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Gabriel dwa razy mówi o „czasie ostatecznym”. **Jak każde z trzech odczytań radzi sobie z tymi słowami? Które wyjaśnienie wydaje się wam najuczciwsze wobec tekstu?**",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Szkoła historyczna szuka świątyni tam, gdzie po krzyżu służy Chrystus. **Co zmienia się w czytaniu wersetu 14, gdy pytanie „jaka świątynia?” zamienia się w pytanie „czyja świątynia?”**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie musisz wygrać tej rozmowy. Wystarczy pokazać, że według samego Gabriela widzenie sięga czasu ostatecznego. Jeśli ktoś czyta inaczej, zapytaj, jak rozumie te słowa.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "„Ze względu na siebie samego, o Panie”",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Około dziesięciu lat później Babilon już upadł, a świątynia w Jerozolimie wciąż leży w gruzach. Daniel czyta u Jeremiasza o siedemdziesięciu latach spustoszenia i modli się za swój lud.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 9,17-19",
+       "przeklad": "BW",
+       "akapity": [
+        "Lecz teraz wysłuchaj, o Boże nasz, modlitwy twojego sługi i jego błagania i rozjaśnij swoje oblicze nad twoją spustoszoną świątynią, ze względu na siebie samego, o Panie! Nakłoń, Boże mój, swojego ucha i usłysz! Otwórz oczy i spójrz na nasze spustoszenia i na miasto, które jest nazwane twoim imieniem! Gdyż nie dla naszej sprawiedliwości zanosimy nasze błaganie przed twoje oblicze, lecz dla obfitego twojego miłosierdzia. O Panie, usłysz, o Panie, odpuść! O Panie, dostrzeż i uczyń! Nie zwlekaj przez wzgląd na siebie, mój Boże, bo twoim imieniem nazwane jest to miasto i twój lud!"
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Daniel nie opiera prośby na tym, co zrobił lud. **Na czym ją opiera? Co z tego wynika dla obietnicy, że świątynia „wróci do swojego prawa”?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Na tę modlitwę Gabriel odpowie zapowiedzią czasu „aż do Pomazańca-Księcia” (Dn 9,25). **Co mówi o Bogu to, że na prośbę o świątynię odpowiada zapowiedzią Osoby?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Kilka lat wcześniej Daniel zemdlał nad widzeniem, którego nie rozumiał. Teraz modli się o „spustoszoną świątynię”. **Co Daniel zrobił z tym, czego nie rozumiał? Co mówi o tym ta modlitwa?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Świątynia z wersetu 14 ma właściciela. To miejsce świątyni „księcia wojsk” (Dn 8,11), którego Daniel nazywa też „księciem książąt” (Dn 8,25). Tym Księciem jest Chrystus. W rozdziale 9 Gabriel wraca, żeby dać Danielowi zrozumienie widzenia, i zapowiada Pomazańca, który odda życie. Świątynię w Jerozolimie zapowiada jako znowu zburzoną (Dn 9,26). Świątynia, która wraca do swojego prawa, jest więc świątynią Chrystusa w niebie, gdzie On sam służy jako arcykapłan.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Arcykapłan w prawdziwej świątyni",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Hbr 8,1-2",
+       "przeklad": "BW",
+       "akapity": [
+        "Główną zaś rzeczą w tym, co mówimy, jest to, że mamy takiego arcykapłana, który usiadł po prawicy tronu Majestatu w niebie, jako sługa świątyni i prawdziwego przybytku, który zbudował Pan, a nie człowiek."
+       ]
+      },
+      {
+       "odnosnik": "Hbr 9,23-24",
+       "przeklad": "BW",
+       "akapity": [
+        "Jest więc rzeczą konieczną, aby odbicia rzeczy niebieskich były oczyszczane tymi sposobami, same zaś rzeczy niebieskie lepszymi ofiarami aniżeli te. Albowiem Chrystus nie wszedł do świątyni zbudowanej rękami, która jest odbiciem prawdziwej, ale do samego nieba, aby się wstawiać teraz za nami przed obliczem Boga;"
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Gdzie według tych wersetów służy dziś nasz arcykapłan i co ma zostać oczyszczone „lepszymi ofiarami”?** Jak to się łączy z obietnicą z Dn 8,14?",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Chrystus wszedł do nieba, „aby się wstawiać teraz za nami przed obliczem Boga”. **Co te słowa znaczą dla lęku przed dniem, w którym świątynia zostaje oczyszczona?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel nie rozumiał, a mimo to wrócił do pracy, a potem przyszedł z tym do Boga w modlitwie. **Co zwykle robisz z tym, czego w Bogu nie rozumiesz? Odkładasz to, spierasz się, a może przychodzisz z tym do Niego?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "W świątyni, która wraca do swojego prawa, służy Chrystus, który wstawia się za nami. **Co to zmienia w twoim myśleniu o Bożej sprawiedliwości?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: **która sprawa w twoim życiu czeka, aż „wróci do swojego prawa”?** Co mówi ci w niej Książę, do którego należy ta świątynia?",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Bóg podał Danielowi długość okresu od razu, a to, skąd go liczyć, dopiero po latach. **Dlaczego Bóg czasem daje część odpowiedzi i każe czekać na resztę? Co to znaczy dla wiary?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu. Daniel nie dostał całej odpowiedzi od razu, ale dostał ją wtedy, gdy się modlił.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Bóg odmierzył czas zła, a świątynia wróci do swojego prawa, bo służy w niej Chrystus, który wstawia się za nami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 8,14.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Pomyśl o pytaniu do Boga, na które nie masz odpowiedzi. Powiedz Mu je wprost, tak jak Daniel, i oprzyj prośbę na Jego miłosierdziu, nie na sobie.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Zapytaj siebie, co budzi w tobie myśl o Bożym sądzie, lęk czy ulgę. Postaw obok niej jedno zdanie: **w niebie służy Ktoś, kto wstawia się za mną.** Zobacz, co to zdanie znaczy dla twojego lęku.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** przyznaj przed Bogiem, w której sprawie masz Mu za złe, że każe ci tak długo czekać. Nie broń się. Zostań przy tym pytaniu.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś łączy świątynię z dzisiejszą Jerozolimą, z planami odbudowy świątyni albo z polityką Bliskiego Wschodu.** Zatrzymaj to spokojnie. Okres 2300 lat zakończył się w 1844 roku, a materiał nie opisuje dzisiejszych wydarzeń. Wróć do wersetu 14 i zapytaj, czyja to świątynia.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś liczy dalej od 1844 roku albo szuka daty końca świata.** Powiedz wprost, że proroctwa czasowe Daniela kończą się w 1844 roku i żadne nie podaje daty przed nami. Materiał nie liczy przyszłości i grupa też tego nie robi.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają słowa z pogardą wobec ludzi innej wiary albo innego odczytania, także jako żart.** Zatrzymaj to. Można się nie zgadzać z odczytaniem i szanować człowieka, który je przyjmuje. Jeśli ktoś przy stole czyta ten tekst o Antiochu albo o przyszłej świątyni, podziękuj mu za szczerość i zapytaj, jak rozumie słowa „widzenie dotyczy czasu ostatecznego”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś boi się sądu: „Skoro świątynia jest oczyszczana, to i moje grzechy są sprawdzane, a ja nie wiem, czy przejdę”.** Wróć do Kpł 16,30 i Dn 9,18. Dzień Pojednania kończył się słowami „będziecie oczyszczeni”, a Daniel opiera się na Bożym miłosierdziu. Ten, kto prowadzi sprawę w niebie, wstawia się za nami. Nie rozwijaj dziś nauki o sądzie. Jeśli lęk jest głęboki, zostań z tą osobą po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zna temat lepiej i chce narysować cały wykres 2300 lat.** Podziękuj i poproś, żeby najpierw grupa przeczytała tekst i odpowiedziała na pytania. Ten rozdział nie podaje początku okresu, a spotkanie trzyma się tego, co w nim stoi. Rachunek początku wykłada materiał „Siedemdziesiąt tygodni”. Jeśli ta osoba chce mówić dłużej, zaproponuj rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Skąd wiadomo, że dzień to rok i że chodzi o świątynię w niebie? To naciąganie.”** Nie reaguj obronnie. Przyznaj, że to sporne i że istnieją inne odczytania. Pokaż dwa zdania z tekstu. Widzenie sięga czasu ostatecznego (Dn 8,17), a świątynia należy do księcia wojsk (Dn 8,11). Resztę zostaw na poziom 3 albo na rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś pyta o historię roku 1844, o ludzi, którzy wtedy czekali na powrót Jezusa, i o ich rozczarowanie.** Odpowiedz krótko, że rok 1844 to w tym wykładzie koniec okresu z wersetu 14. Daty powrotu Chrystusa nikt nie zna. Tę historię opowiada materiał „Rok 1844: świątynia i sąd”. Nie rozwijaj jej dziś.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Z bloku 2 zadaj tylko pierwsze pytanie. Nie skracaj bloku 1, bo w nim stoi obietnica, ani bloku 4, bo prowadzi do Chrystusa.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "Ktoś łączy świątynię z dzisiejszą Jerozolimą, z planami odbudowy świątyni albo z polityką Bliskiego Wschodu.",
+     "odpowiedz": "Zatrzymaj to spokojnie. Okres 2300 lat zakończył się w 1844 roku, a materiał nie opisuje dzisiejszych wydarzeń. Wróć do wersetu 14 i zapytaj, czyja to świątynia."
+    },
+    {
+     "sytuacja": "Ktoś liczy dalej od 1844 roku albo szuka daty końca świata.",
+     "odpowiedz": "Powiedz wprost, że proroctwa czasowe Daniela kończą się w 1844 roku i żadne nie podaje daty przed nami. Materiał nie liczy przyszłości i grupa też tego nie robi."
+    },
+    {
+     "sytuacja": "Padają słowa z pogardą wobec ludzi innej wiary albo innego odczytania, także jako żart.",
+     "odpowiedz": "Zatrzymaj to. Można się nie zgadzać z odczytaniem i szanować człowieka, który je przyjmuje. Jeśli ktoś przy stole czyta ten tekst o Antiochu albo o przyszłej świątyni, podziękuj mu za szczerość i zapytaj, jak rozumie słowa „widzenie dotyczy czasu ostatecznego”."
+    },
+    {
+     "sytuacja": "Ktoś boi się sądu: „Skoro świątynia jest oczyszczana, to i moje grzechy są sprawdzane, a ja nie wiem, czy przejdę”.",
+     "odpowiedz": "Wróć do Kpł 16,30 i Dn 9,18. Dzień Pojednania kończył się słowami „będziecie oczyszczeni”, a Daniel opiera się na Bożym miłosierdziu. Ten, kto prowadzi sprawę w niebie, wstawia się za nami. Nie rozwijaj dziś nauki o sądzie. Jeśli lęk jest głęboki, zostań z tą osobą po spotkaniu."
+    },
+    {
+     "sytuacja": "Ktoś zna temat lepiej i chce narysować cały wykres 2300 lat.",
+     "odpowiedz": "Podziękuj i poproś, żeby najpierw grupa przeczytała tekst i odpowiedziała na pytania. Ten rozdział nie podaje początku okresu, a spotkanie trzyma się tego, co w nim stoi. Rachunek początku wykłada materiał „Siedemdziesiąt tygodni”. Jeśli ta osoba chce mówić dłużej, zaproponuj rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "„Skąd wiadomo, że dzień to rok i że chodzi o świątynię w niebie? To naciąganie.”",
+     "odpowiedz": "Nie reaguj obronnie. Przyznaj, że to sporne i że istnieją inne odczytania. Pokaż dwa zdania z tekstu. Widzenie sięga czasu ostatecznego (Dn 8,17), a świątynia należy do księcia wojsk (Dn 8,11). Resztę zostaw na poziom 3 albo na rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "Ktoś pyta o historię roku 1844, o ludzi, którzy wtedy czekali na powrót Jezusa, i o ich rozczarowanie.",
+     "odpowiedz": "Odpowiedz krótko, że rok 1844 to w tym wykładzie koniec okresu z wersetu 14. Daty powrotu Chrystusa nikt nie zna. Tę historię opowiada materiał „Rok 1844: świątynia i sąd”. Nie rozwijaj jej dziś."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Z bloku 2 zadaj tylko pierwsze pytanie. Nie skracaj bloku 1, bo w nim stoi obietnica, ani bloku 4, bo prowadzi do Chrystusa."
+    }
+   ]
+  }
+ ]
+}

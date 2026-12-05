@@ -1,0 +1,749 @@
+{
+ "tytul": "Cztery bestie i dziesięć rogów",
+ "id": "DP-03",
+ "seria": "Proroctwa Daniela",
+ "opis": "Cztery zwierzęta, posąg z metali i dziesięć rogów: jedna mapa dziejów, która kończy się królestwem Bożym.",
+ "tryb": "ksiegi-ciagly",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 7,1-6; 7,7-8; 2,40-45; 7,15-18; 7,19-24; 7,13-14",
+  "p2": "Dn 2,38; 5,28; 8,20-21; 8,8.22",
+  "p3": "Dn 2,43"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 18,
+  "p2": 23,
+  "p3": 26
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "cztery królestwa",
+  "dziesięć rogów",
+  "historia",
+  "Rzym",
+  "królestwo Boże",
+  "Syn Człowieczy"
+ ],
+ "wersja": 1,
+ "zdanie": "Królestwa wychodzą z morza i rozpadają się jedno po drugim, a królestwo, które Bóg dał Synowi Człowieczemu, jest niezniszczalne.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Daniel widzi w rozdziale 7 drugi raz to, co Nebukadnesar zobaczył w posągu z rozdziału 2: cztery królestwa, podział ostatniego z nich i królestwo, które przychodzi od Boga. To spotkanie składa obie wizje w jedną mapę dziejów. Grupa najpierw czyta zwierzęta i rogi z samego tekstu. Dopiero potem notki podają wykład szkoły historycznej: Babilon, Medo-Persja, Grecja i Rzym, a dziesięć rogów to królestwa, które powstały na ziemiach zachodniego Rzymu w czasie jego rozpadu. Mapa kończy się królestwem, które dostaje Syn Człowieczy. Z tym grupa ma wyjść. Lista ludów jest tylko drogą do tego.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Mały róg pojawia się tu tylko jako władza, przed którą upadły trzy rogi. Jego rysopis i czas rozwija materiał „Mały róg”. Uczciwie trzeba też powiedzieć, że wykładowcy podają różne listy dziesięciu królestw, a rok 538 jest punktem zwrotnym długiego procesu, nie jego jedynym wydarzeniem. Zgadzają się co do rzeczy najważniejszej: po Rzymie przyszło wiele królestw, które nie dały się na trwałe złączyć, i żadne z nich nie stało się piątym imperium.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Przy stole mogą siedzieć osoby, dla których papież jest ważną postacią wiary, albo ich bliscy. Zdanie o biskupie Rzymu w notce do bloku 4 mogą usłyszeć jako zdanie o swojej rodzinie.",
+      "Bieżące wydarzenia. Dziesięć rogów kusi, żeby przyłożyć je do dzisiejszego związku państw albo do wiadomości z ostatniego tygodnia.",
+      "Daty. Ktoś zechce liczyć dalej, aż do kamienia.",
+      "Ktoś zna temat z wykładów i zechce przejść od dziesięciu rogów do małego rogu i jego 1260 lat.",
+      "Zwierzęta i ludy łatwo zamienić w lekcję historii, na której nikt nie rozmawia o Bogu."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** nie podawaj imion królestw, zanim grupa nie przeczyta tekstu i nie odpowie na pytania. Nie rozwijaj rysopisu małego rogu. Kończ na Synu Człowieczym.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Jednym zdaniem: o jakim wydarzeniu ze swojego życia opowiadasz dziś inaczej niż wtedy, gdy się działo?",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "Cztery wiatry i Wielkie Morze",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,1-6",
+       "przeklad": "BW",
+       "akapity": [
+        "W pierwszym roku Belsazara, króla babilońskiego, miał Daniel sen, a to co widział, leżąc na swoim łóżku, zaniepokoiło go. Potem spisał sen, a oto jego treść: Ja, Daniel, miałem w nocy widzenie: Oto cztery wiatry niebieskie wzburzyły Wielkie Morze, i cztery wielkie zwierzęta wychodziły z morza, każde inne. Pierwsze było podobne do lwa i miało orle skrzydła. Gdy potem spojrzałem, wyrwano jego skrzydła; wtedy podniosło się z ziemi i stanęło na dwóch nogach jak człowiek i dano mu ludzkie serce. Potem pojawiło się inne, drugie zwierzę, podobne do niedźwiedzia; było ono podniesione tylko jedną stroną, a miało w paszczy między zębami trzy żebra, i powiedziano mu: Wstań, jedz dużo mięsa! Potem spojrzałem, a oto pojawiło się inne, podobne do pantery; miało ono na grzbiecie cztery ptasie skrzydła, i cztery głowy miało to zwierzę, i dano mu władzę."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Zwierzęta nie pojawiają się naraz. Daniel mówi „potem”, „potem pojawiło się”, „potem spojrzałem”. **Co te słowa mówią o porządku, w jakim przychodzą zwierzęta? Co z tego wynika dla czytania całej wizji?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Każde zwierzę ma coś niezwykłego. Lew ma orle skrzydła, niedźwiedź jest podniesiony jedną stroną, pantera ma cztery skrzydła i cztery głowy. **Co te szczegóły dodają do obrazu każdego zwierzęcia? Jaką siłę albo słabość mogą oznaczać?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Lwu wyrwano skrzydła i dano mu „ludzkie serce”. **Co mówi obraz drapieżnika, który traci skrzydła i staje na dwóch nogach jak człowiek?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Werset 17 mówi wprost, że zwierzęta to królowie, a werset 23 nazywa czwarte z nich królestwem. Szkoła historyczna, którą znali już reformatorzy XVI wieku, nazywa je tak, jak nazywa je sama księga. Lew to Babilon, którego królowi Daniel powiedział: „ty jesteś głową ze złota” (Dn 2,38). Lwy zdobiły mury babilońskiej drogi procesyjnej. Niedźwiedź podniesiony jedną stroną to Medowie i Persowie, wśród których przeważyli Persowie (Dn 5,28; 8,20). Pantera z czterema głowami to Grecja Aleksandra, podzielona po jego śmierci na cztery królestwa (Dn 8,21-22).",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Ten sen Daniel ma w pierwszym roku Belsazara, kilkanaście lat przed upadkiem Babilonu. Około pół wieku wcześniej wykładał Nebukadnesarowi sen o posągu z czterech metali. Rozdział 7 opowiada tę samą historię drugi raz, tym razem jako ciąg zwierząt, i dokłada to, czego w posągu nie było: rogi, sąd w niebie i Syna Człowieczego. Rozdziały 8 i 10-12 rozwiną część tej mapy jeszcze dokładniej. Każde z tych widzeń biegnie od czasów Daniela do królestwa Bożego.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** Z czterech królestw tej wizji Daniel znał z własnego życia tylko jedno, a drugie miał zobaczyć za kilkanaście lat. Grecja była wtedy zbiorem osobnych miast-państw. Zjednoczyli ją dopiero władcy Macedonii. Rzym był niewielkim miastem w Italii, rządzonym przez królów z sąsiedniego ludu Etrusków. Nic na mapie świata Daniela nie zapowiadało, że któreś z tych miejsc zawładnie całym Wschodem.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel opisuje dwa imperia, których na mapie jego czasów jeszcze nie było. **Co to mówi o tym, skąd pochodzi ta wizja? Jak wpływa to na zaufanie do reszty jej szczegółów?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Imiona z samej księgi",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,38",
+       "przeklad": "BW",
+       "akapity": [
+        "w którego ręce na całej zamieszkanej ziemi dał ludzi, polne zwierzęta i ptactwo niebieskie, którego uczynił władcą tego wszystkiego, ty jesteś głową ze złota,"
+       ]
+      },
+      {
+       "odnosnik": "Dn 5,28",
+       "przeklad": "BW",
+       "akapity": [
+        "Peres – twoje królestwo będzie podzielone i oddane Medom i Persom."
+       ]
+      },
+      {
+       "odnosnik": "Dn 8,20-21",
+       "przeklad": "BW",
+       "akapity": [
+        "Baran z dwoma rogami, którego widziałeś, oznacza królów Medii i Persji. A kozioł, to król grecki, a wielki róg, który jest między jego oczami, to król pierwszy."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Księga sama nazywa trzy królestwa. **Zestawcie te trzy miejsca z wersetami 7,4-6. Które zwierzę odpowiada któremu królestwu i po czym to poznajecie?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Żadne z tych miejsc nie nazywa czwartego królestwa. **Jak w takiej sytuacji uczciwie szukać jego imienia? Czego trzymać się w tekście, a czego unikać?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "Inne niż wszystkie",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Około pół wieku wcześniej Daniel wykładał Nebukadnesarowi sen o posągu ze złota, srebra, miedzi i żelaza, który na końcu rozbija kamień. Obok czwartego zwierzęcia stoi tu zakończenie tamtego wykładu.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,7-8",
+       "przeklad": "BW",
+       "akapity": [
+        "Potem spojrzałem i w widzeniu nocnym pojawiło się czwarte zwierzę, straszne i groźne, i nadzwyczaj silne; miało ono potężne żelazne zęby: pożerało i miażdżyło, a co pozostało, deptało swoimi nogami, było ono inne aniżeli wszystkie poprzednie zwierzęta, a miało dziesięć rogów. Gdy uważnie przypatrywałem się rogom, zaczął wyrastać między nimi inny, mały róg, i trzy spośród poprzednich rogów zostały wyrwane. Na tym rogu były oczy jakby oczy ludzkie i usta, które mówiły zuchwałe słowa."
+       ]
+      },
+      {
+       "odnosnik": "Dn 2,40-45",
+       "przeklad": "BW",
+       "akapity": [
+        "Czwarte królestwo będzie mocne jak żelazo, bo żelazo wszystko kruszy i łamie; i jak żelazo, które kruszy, tak i ono wszystko skruszy i zdruzgocze. A że widziałeś nogi i palce po części z gliny, a po części z żelaza, znaczy, że królestwo będzie rozdzielone, lecz będzie miało coś z trwałości żelaza, jak widziałeś żelazo zmieszane z ziemią gliniastą. A to, że palce u nóg były po części z żelaza, a po części z gliny, znaczy, że królestwo będzie po części mocne, a po części kruche. A że widziałeś żelazo zmieszane z gliniastą ziemią, znaczy: zmieszają się z sobą, lecz jeden nie będzie się trzymał drugiego, tak jak żelazo nie może się zmieszać z gliną. Za dni tych królów Bóg niebios stworzy królestwo, które na wieki nie będzie zniszczone, a królestwo to nie przejdzie na inny lud; zniszczy i usunie wszystkie owe królestwa, lecz samo ostoi się na wieki, jak to widziałeś, że od góry oderwał się kamień bez udziału rąk, rozbił żelazo i miedź, glinę, srebro, złoto. Wielki Bóg objawił królowi, co potem się stanie. Sen jest prawdziwy, a wykład jego pewny."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Położcie czwarte zwierzę obok czwartego królestwa z posągu. Które słowa i obrazy powtarzają się w obu tekstach?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Posąg kończy się palcami z żelaza i gliny, a zwierzę dziesięcioma rogami. **Co według wersetów 2,41-43 dzieje się z czwartym królestwem? Co tekst mówi o tym, czy jego części znów się złączą?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "„Za dni tych królów Bóg niebios stworzy królestwo”. **O których królów chodzi, jeśli czytać ten werset zaraz po słowach o żelazie i glinie? Co to mówi o tym, kiedy uderza kamień?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Żelazo z posągu i czwarte zwierzę z żelaznymi zębami to to samo królestwo. Po Grecji światem Daniela zawładnął Rzym, a ojcowie Kościoła już pod koniec II wieku powszechnie widzieli w nim czwarte królestwo. Palce z żelaza i gliny oraz dziesięć rogów to następny etap tej samej historii. Rzym rozpada się na wiele państw, które według wersetu 43 nie będą się trzymać jedno drugiego. Po Rzymie nie powstało już piąte imperium, choć wielu władców próbowało je zbudować.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: nie będą się trzymać",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "W wersecie 43 BW mówi krótko: „zmieszają się z sobą”. Aramejski tekst mówi dosłownie, że zmieszają się `bizra anasza`, czyli przez ludzkie nasienie, przez potomstwo i pokrewieństwo. Wielu wykładowców widzi tu małżeństwa między rodami panującymi. Przez wieki próbowano nimi związać państwa, które powstały z Rzymu, ale żadne z tych pokrewieństw nie złożyło dawnego imperium na nowo.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Drugie słowo, `dabaq`, znaczy trzymać się, przylgnąć. Ten sam rdzeń stoi po hebrajsku w Rdz 2,24, w zdaniu o mężczyźnie i jego żonie. Nawet więzy krwi nie dały tej spoistości, której tekst odmówił żelazu i glinie.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co mówi o ludzkich planach sklejenia świata to, że tekst zapowiada podział aż do chwili, gdy kamień rozbije żelazo i glinę?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 2
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "Wiarygodne wyjaśnienie",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Wizja toczy się dalej. Daniel widzi trony i Sędziwego, który zasiada do sądu, a potem kogoś podobnego do Syna Człowieczego, który przychodzi na obłokach niebieskich.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,15-18",
+       "przeklad": "BW",
+       "akapity": [
+        "Ja, Daniel, byłem zaniepokojony w duchu z tego powodu, a to co widziałem, przestraszyło mnie. Przystąpiłem do jednego z tych, którzy tam stali, i prosiłem go o wiarygodne wyjaśnienie tego wszystkiego. I odpowiedział, i dał mi wykład wydarzeń. Owe wielkie cztery zwierzęta, to czterej królowie, którzy powstaną na ziemi. Lecz potem Święci Najwyższego otrzymają królestwo i posiądą królestwo na wieki, na wieki wieczne."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Daniel podchodzi do jednego z obecnych i prosi o wyjaśnienie. **Co według wersetu 17 oznaczają zwierzęta? Co zmienia to, że klucz do obrazu podaje ktoś z nieba?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Daniel widział zwierzęta wychodzące z morza (Dn 7,3), a anioł mówi o królach, którzy „powstaną na ziemi” (Dn 7,17). **Co ta różnica między obrazem a wykładem podpowiada o tym, jak czytać symbole tej księgi?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "**Kto według wersetu 18 jest ostatnim właścicielem królestwa? Co to znaczyło dla ludzi, którzy za czasów każdego z czterech zwierząt byli bez władzy?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "Dziesięciu królów z jednego królestwa",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,19-24",
+       "przeklad": "BW",
+       "akapity": [
+        "Wtedy zapragnąłem dowiedzieć się prawdy o czwartym zwierzęciu, które było inne niż wszystkie inne, straszne nad miarę, z żelaznymi zębami i miedzianymi pazurami, pożerało i miażdżyło, a to co pozostało, deptało nogami, i o dziesięciu rogach na jego głowie, i o innym rogu, który wyszedł i przed którym trzy z nich wypadły, o rogu, który miał oczy i usta, które mówiły zuchwale, i który wyglądał na większy niż inne. A gdy patrzyłem, wtedy ów róg prowadził wojnę ze Świętymi i przemógł ich, aż przyszedł Sędziwy i odbył się sąd i prawo zostało przyznane Świętym Najwyższego, i nadszedł czas, że Święci otrzymali królestwo. I tak rzekł: Czwarte zwierzę oznacza czwarte królestwo na ziemi, które jest inne niż wszystkie królestwa; ono pochłonie całą ziemię, podepcze i zmiażdży ją. A dziesięć rogów znaczy, że z tego królestwa powstanie dziesięciu królów, a po nich powstanie inny; ten będzie inny niż poprzedni i obali trzech królów."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Co werset 24 mówi o tym, skąd bierze się dziesięciu królów? Co z tego wynika o tym, gdzie i kiedy szukać ich w historii?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Trzy rogi „wypadły” przed innym rogiem, a anioł mówi, że ten „obali trzech królów”. **Co te słowa mówią o losie trzech królestw? Czyim kosztem rośnie nowa władza?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "W środku pytania o rogi Daniel widzi wojnę ze Świętymi, a zaraz potem sąd, który przyznaje im prawo. **Co zmienia to, że Daniel widzi podział imperium razem z tym, jak wszystko się kończy?**",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "grupa nie musi dziś składać rysopisu rogu. Wystarczy, że zobaczy, skąd wyrastają rogi i co się dzieje z trzema z nich.",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "W 476 roku Odoaker, wódz germańskich najemników, usunął ostatniego cesarza Zachodu, a większość ziem zachodniego Rzymu należała już wtedy do ludów germańskich. Władcy trzech z nich, Herulów, Wandalów i Ostrogotów, byli arianami, czyli wyznawali naukę, że Syn Boży został stworzony. Stali na drodze rosnącej władzy biskupa Rzymu, którego cesarz Justynian w liście z 533 roku uznał za głowę wszystkich kościołów. W ciągu kilkudziesięciu lat żaden z nich już na tej drodze nie stał. Tekst ocenia tu system władzy, nie wiarę ani zbawienie ludzi, i ostrzega każdą wspólnotę, także naszą.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Rok | Wydarzenie | Tekst | |---|---|---| | 605 przed Chr. | Nebukadnesar pierwszy raz zdobywa Jerozolimę, Daniel trafia do Babilonu | Dn 7,4 | | 539 przed Chr. | Cyrus zajmuje Babilon | Dn 7,5 | | 331 przed Chr. | Aleksander pokonuje Persów pod Arbelą | Dn 7,6 | | 168 przed Chr. | Rzym pokonuje Macedonię pod Pydną | Dn 7,7 | | 476 | Odoaker usuwa ostatniego cesarza Zachodu | Dn 7,24 | | 493 | upada królestwo Odoakra i Herulów w Italii, pierwszy wyrwany róg | Dn 7,8.24 | | 534 | upadek Wandalów | Dn 7,8.24 | | 538 | Ostrogoci odstępują od oblężenia Rzymu, list Justyniana z 533 roku może wejść w życie | Dn 7,8.24 |",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Kiedy łamie się wielki róg",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,8",
+       "przeklad": "BW",
+       "akapity": [
+        "A kozioł wyrósł bardzo; a gdy najbardziej spotężniał, złamał się wielki róg i na jego miejscu wyrosły cztery inne rogi na cztery strony nieba."
+       ]
+      },
+      {
+       "odnosnik": "Dn 8,22",
+       "przeklad": "BW",
+       "akapity": [
+        "A to, że został złamany, a cztery inne wyrosły zamiast niego, znaczy: Z jego narodu powstaną cztery królestwa, ale nie z taką mocą, jaką on miał."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co dzieje się z królestwem kozła, gdy łamie się wielki róg? Skąd biorą się cztery nowe rogi i czym są według wersetu 22?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co ten wzór podpowiada o dziesięciu rogach, które wyrastają z czwartego zwierzęcia? Czym różnią się od nowego imperium, które przychodzi z zewnątrz?**",
+     "poziom": 2
+    },
+    {
+     "typ": "notka",
+     "tekst": "W granice Rzymu weszło ponad dwadzieścia ludów, dlatego wykładowcy podają różne listy dziesięciu królestw. Lista typowa wymienia Ostrogotów, Wizygotów, Franków, Wandalów, Swewów, Alemanów, Anglosasów, Herulów, Longobardów i Burgundów. Inni czytają dziesiątkę jako liczbę okrągłą, która oznacza wiele państw w miejsce jednego imperium. Jedni i drudzy zgadzają się z tym, co mówi tekst. Czwarte królestwo dzieli się od środka i żadne piąte nie przychodzi po nim.",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: dziesięć rogów w trzech szkołach",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła preterystyczna odnosi wizję do czasów, które dla autora były już historią. Czwartym królestwem jest dla niej Grecja, a rogi to greccy królowie, po których przyszedł Antioch IV, syryjski władca z II wieku przed Chr. Jej mocną stroną jest to, że czyta rogi jako królów, tak jak werset 24. Szkoła historyczna odpowiada, że wtedy Medów i Persów trzeba liczyć osobno, choć księga traktuje ich jako jedno królestwo (Dn 5,28; 8,20). Po Antiochu nie przyszło też królestwo Świętych.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna widzi w dziesięciu rogach królestwa albo władców ostatnich lat przed powrotem Chrystusa. Jej mocną stroną jest powaga, z jaką traktuje koniec, do którego zmierza wizja. Między żelaznymi nogami a palcami posągu musi jednak wstawić przerwę na wiele wieków. Szkoła historyczna odpowiada, że obie wizje biegną bez luki. Żelazo przechodzi w żelazo z gliną, a zwierzę w swoje rogi.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna czyta rogi jako królestwa, które powstały na ziemiach zachodniego Rzymu w czasie jego rozpadu. Trzy wyrwane rogi to królestwo Odoakra i Herulów w Italii, Wandalowie i Ostrogoci. Część wykładowców tej szkoły zamiast Herulów wymienia Wizygotów, pobitych przez Franków na początku VI wieku.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Wszystkie trzy szkoły zgadzają się w rzeczy najważniejszej. Czwarte królestwo nie trwa wiecznie, a ostatnie słowo należy do królestwa, które Bóg daje Świętym. Różnią się tym, gdzie w historii stoją rogi.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Które cechy tekstu każda szkoła musi wyjaśnić, żeby jej odczytanie rogów się utrzymało? Co w samym Danielu najmocniej przemawia za tym, że historia biegnie od żelaza do kamienia bez przerwy?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie musisz wygrywać sporu. Wystarczy pokazać, że szkoła historyczna trzyma się kolejności, którą podaje sam Daniel.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 5,
+   "tytul": "Królestwo niezniszczalne",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Zanim Daniel zapytał o rogi, w środku wizji zobaczył to:",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,13-14",
+       "przeklad": "BW",
+       "akapity": [
+        "I widziałem w widzeniach nocnych: Oto na obłokach niebieskich przyszedł ktoś, podobny do Syna Człowieczego; doszedł do Sędziwego i stawiono go przed nim. I dano mu władzę i chwałę, i królestwo, aby mu służyły wszystkie ludy, narody i języki, Jego władza – władzą wieczną, niezmienną, jego królestwo – niezniszczalne."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Czwarte królestwo miało „pochłonąć całą ziemię” (Dn 7,23), a potem rozpadło się na rogi. **Co werset 14 mówi o zasięgu i trwałości władzy, którą dostaje ten, kto przychodzi na obłokach? Czym różni się ona od żelaza, które nie trzymało się gliny?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "W rozdziale 2 kamień odrywa się „bez udziału rąk” i rozbija cały posąg. W rozdziale 7 królestwo dostaje ktoś „podobny do Syna Człowieczego”. **Co oba obrazy razem mówią o tym, skąd przychodzi ostatnie królestwo i kto je zakłada?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Każde zwierzę coś zdobywało i każde coś traciło. **Czego według wersetu 14 nie da się odebrać Synowi Człowieczemu? Co to znaczy dla ludzi, którzy należą do Niego?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Za cesarza Augusta rzymski poeta Wergiliusz włożył w usta Jowisza obietnicę dla Rzymian, władzę bez granic i bez końca. Daniel kilka wieków wcześniej zapisał coś innego. Żelazne królestwo rozpadnie się na części, które się nie złączą, a władza „wieczna, niezmienna” przypadnie komuś, kto przychodzi na obłokach niebieskich. Tytułem „Syn Człowieczy” Jezus najczęściej nazywał samego siebie. Królestwo, którego nie da się zniszczyć, ma ludzką twarz i imię.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Każde zwierzę miało władzę i każde ją straciło. **Na czym opierasz poczucie bezpieczeństwa, kiedy świat wokół się zmienia? Co z tego jest z żelaza, a co z gliny?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Trzy rogi zostały wyrwane, żeby zrobić miejsce innej władzy. **Po czym poznalibyśmy, że w naszym zborze ktoś albo coś rośnie kosztem innych, zamiast im służyć?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: **co w twoim życiu przypomina dziś wzburzone morze? Co zmienia myśl, że królestwo należy do Syna Człowieczego, a nie do tego, co z morza wychodzi?** Nie musisz mówić, o co chodzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel dostał mapę dziejów na ponad dwa tysiące lat, a każdy jego czytelnik przeżył tylko mały kawałek jednego zwierzęcia. **Po co Bóg pokazuje ludziom tak długą historię, skoro żaden z nich nie zobaczy jej w całości?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu: anioł streszcza całą mapę jednym zdaniem o Świętych, którzy otrzymają królestwo (Dn 7,18).",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Królestwa wychodzą z morza i rozpadają się jedno po drugim, a królestwo, które Bóg dał Synowi Człowieczemu, jest niezniszczalne.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 7,14.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Przez najbliższe dni, gdy usłyszysz wiadomości o możnych tego świata, przypomnij sobie słowa anioła: „Lecz potem Święci Najwyższego otrzymają królestwo”. Zauważ, co to zdanie znaczy dla twojego lęku albo twojego podziwu dla siły.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Pomyśl o czymś w swoim życiu, co próbujesz skleić własną siłą, jak żelazo z gliną. Powiedz o tym Bogu wprost, bez obiecywania poprawy.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** zapytaj siebie, czy w twojej wierze jest coś, co rośnie kosztem innych ludzi. Zostań z tym pytaniem przed Bogiem, nawet jeśli odpowiedź jest niewygodna.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**„Te dziesięć rogów to przecież…” i pada nazwa dzisiejszego związku państw, polityka albo bieżącej wojny.** Przerwij spokojnie i od razu. Rogi to królestwa, które powstały na ziemiach zachodniego Rzymu w czasie jego rozpadu, a materiał nie mówi o bieżących wydarzeniach. Dopasowywanie tej wizji do gazet raz po raz zawodziło. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do bloku 5.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zaczyna liczyć: „Skoro rogi już były, to kiedy spadnie kamień?”.** Zatrzymaj to. Proroctwa czasowe Daniela kończą się na 1844 roku i nie podają żadnej przyszłej daty. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna. Tekst mówi, że królestwo przyjdzie „za dni tych królów”, a nie którego roku.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „My na szczęście jesteśmy po dobrej stronie”.** Zatrzymaj to natychmiast, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz wprost: „To proroctwo ocenia system władzy, nie ludzi. Nikomu nie daje prawa do pogardy”. Władza, która rośnie kosztem innych, to pokusa każdej wspólnoty, także naszej. Wróć do pytania o nasz zbór.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, dla kogo papież jest ważną postacią wiary, słyszy zdanie o biskupie Rzymu i pyta: „Czyli to o nas?”, albo milknie.** Nie wykręcaj się i nie atakuj. Powiedz, że notka opisuje wydarzenia z V i VI wieku i system, w którym władza kościelna szła w parze z mieczem państwa. To ocena tamtego systemu, nie wiary twojego rozmówcy ani jego bliskich, a ten sam tekst ostrzega twoją wspólnotę tak samo jak każdą inną. Podziękuj za pytanie. Po spotkaniu podejdź, zapytaj, co ta osoba poczuła, i słuchaj dłużej, niż mówisz.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład o małym rogu i 1260 latach albo spiera się o szczegóły: „to nie byli Herulowie, tylko Wizygoci”, „dziesięć królestw to inna lista”.** Podziękuj i poproś o jedno zdanie. Nie broń każdego szczegółu. Wykładowcy szkoły historycznej podają różne listy dziesięciu królestw, a co do pierwszego z trzech wyrwanych rogów jedni wymieniają Herulów, inni Wizygotów. Zgadzają się co do Wandalów i Ostrogotów oraz co do tego, że po Rzymie przyszło wiele królestw, a nie piąte imperium. Zaproponuj tej osobie rozmowę po spotkaniu i wróć do tekstu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś boi się sądu: „Skoro Sędziwy zasiada do sądu, to ja też nie mam szans”.** Wróć do wersetu 22. Sąd w tej wizji przyznaje prawo Świętym Najwyższego i oddaje im królestwo. Dla tych, którzy należą do Syna Człowieczego, to dobra wiadomość. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Z bloków 1 i 3 zadaj tylko pierwsze pytanie. Nie skracaj bloku 4, bo w nim grupa widzi rogi i ich los, ani bloku 5, bo w nim jest Chrystus.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "„Te dziesięć rogów to przecież…” i pada nazwa dzisiejszego związku państw, polityka albo bieżącej wojny.",
+     "odpowiedz": "Przerwij spokojnie i od razu. Rogi to królestwa, które powstały na ziemiach zachodniego Rzymu w czasie jego rozpadu, a materiał nie mówi o bieżących wydarzeniach. Dopasowywanie tej wizji do gazet raz po raz zawodziło. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do bloku 5."
+    },
+    {
+     "sytuacja": "Ktoś zaczyna liczyć: „Skoro rogi już były, to kiedy spadnie kamień?”.",
+     "odpowiedz": "Zatrzymaj to. Proroctwa czasowe Daniela kończą się na 1844 roku i nie podają żadnej przyszłej daty. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna. Tekst mówi, że królestwo przyjdzie „za dni tych królów”, a nie którego roku."
+    },
+    {
+     "sytuacja": "Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „My na szczęście jesteśmy po dobrej stronie”.",
+     "odpowiedz": "Zatrzymaj to natychmiast, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz wprost: „To proroctwo ocenia system władzy, nie ludzi. Nikomu nie daje prawa do pogardy”. Władza, która rośnie kosztem innych, to pokusa każdej wspólnoty, także naszej. Wróć do pytania o nasz zbór."
+    },
+    {
+     "sytuacja": "Ktoś, dla kogo papież jest ważną postacią wiary, słyszy zdanie o biskupie Rzymu i pyta: „Czyli to o nas?”, albo milknie.",
+     "odpowiedz": "Nie wykręcaj się i nie atakuj. Powiedz, że notka opisuje wydarzenia z V i VI wieku i system, w którym władza kościelna szła w parze z mieczem państwa. To ocena tamtego systemu, nie wiary twojego rozmówcy ani jego bliskich, a ten sam tekst ostrzega twoją wspólnotę tak samo jak każdą inną. Podziękuj za pytanie. Po spotkaniu podejdź, zapytaj, co ta osoba poczuła, i słuchaj dłużej, niż mówisz."
+    },
+    {
+     "sytuacja": "Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład o małym rogu i 1260 latach albo spiera się o szczegóły: „to nie byli Herulowie, tylko Wizygoci”, „dziesięć królestw to inna lista”.",
+     "odpowiedz": "Podziękuj i poproś o jedno zdanie. Nie broń każdego szczegółu. Wykładowcy szkoły historycznej podają różne listy dziesięciu królestw, a co do pierwszego z trzech wyrwanych rogów jedni wymieniają Herulów, inni Wizygotów. Zgadzają się co do Wandalów i Ostrogotów oraz co do tego, że po Rzymie przyszło wiele królestw, a nie piąte imperium. Zaproponuj tej osobie rozmowę po spotkaniu i wróć do tekstu."
+    },
+    {
+     "sytuacja": "Ktoś boi się sądu: „Skoro Sędziwy zasiada do sądu, to ja też nie mam szans”.",
+     "odpowiedz": "Wróć do wersetu 22. Sąd w tej wizji przyznaje prawo Świętym Najwyższego i oddaje im królestwo. Dla tych, którzy należą do Syna Człowieczego, to dobra wiadomość. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Z bloków 1 i 3 zadaj tylko pierwsze pytanie. Nie skracaj bloku 4, bo w nim grupa widzi rogi i ich los, ani bloku 5, bo w nim jest Chrystus."
+    }
+   ]
+  }
+ ]
+}

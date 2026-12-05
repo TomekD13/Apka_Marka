@@ -1,0 +1,789 @@
+{
+ "tytul": "Baran, kozioł i róg, który sięgnął nieba",
+ "id": "DP-06",
+ "seria": "Proroctwa Daniela",
+ "opis": "Baran, kozioł i róg, który rośnie wszerz i w górę, aż staje przeciw Księciu książąt.",
+ "tryb": "ksiegi-ciagly",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 8,1-4.20; 8,5-8.21-22; 8,9-12; 8,23-24; 8,11.25",
+  "p2": "Dn 7,8.24-25; Hbr 8,1-2",
+  "p3": "Mt 24,15"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 18,
+  "p2": 23,
+  "p3": 27
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "baran",
+  "kozioł",
+  "mały róg",
+  "Medo-Persja",
+  "Grecja",
+  "Rzym",
+  "świątynia",
+  "Książę książąt"
+ ],
+ "wersja": 1,
+ "zdanie": "Baran i kozioł rosły wszerz, róg sięgnął nawet nieba, ale ostatnie słowo należy do Księcia książąt, a róg zostanie zmiażdżony bez udziału ludzkiej ręki.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Rozdział 8 opowiada tę samą historię co rozdziały 2 i 7, ale tym razem anioł sam nazywa dwa królestwa, Medię i Persję oraz Grecję. Grupa idzie za tekstem krok po kroku i sama widzi, jak róg rośnie: najpierw wszerz, po mapie, potem w górę, aż do księcia wojsk. Dopiero potem notki podają odczytanie szkoły historycznej, czyli Rzym w dwóch fazach, cesarskiej i papieskiej. W środku spotkania stoi Książę książąt, przeciw któremu róg powstaje i który pozostaje Księciem, gdy róg zostaje zmiażdżony bez udziału ludzkiej ręki. Z tym grupa ma wyjść.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Proroctwo ocenia system, który łączył władzę religijną z przymusem państwa. Nie ocenia wiary ani zbawienia ludzi, którzy do tej wspólnoty należeli albo należą dziś. Ten sam tekst ostrzega każdą wspólnotę wierzących, także naszą.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Warto wiedzieć, co tu jest sporne. Rzym wchodził na scenę stopniowo, więc bitwa pod Pydną to tylko jeden z jego kroków. Wykładowcy szkoły historycznej nie byli też zgodni, czy „codzienna ofiara” oznacza służbę Chrystusa, czy pogaństwo. Ten materiał idzie za pierwszym odczytaniem.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Przy stole mogą siedzieć osoby, dla których papież jest ważną postacią wiary, albo ich bliscy. Każde zdanie o „pośrednikach” mogą usłyszeć jako zdanie o swojej modlitwie i swojej rodzinie.",
+      "Bieżące wydarzenia. Ktoś zechce przyłożyć róg do dzisiejszej polityki, państwa albo kościelnej instytucji.",
+      "Wersety 13-14 i 2300 wieczorów i poranków. Ktoś zechce liczyć. Te wersety zostają dziś poza rozmową.",
+      "Słowa o dostępie do Boga łatwo zamienić w ocenę cudzej praktyki religijnej, która zrani gościa.",
+      "Ktoś zna temat z wykładów i zechce poprowadzić spotkanie zamiast ciebie."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** nie podawaj utożsamienia rogu przed blokiem 4. Nie mów o ludziach, mów o systemie. Nie kończ na rogu.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Przypomnij sobie sytuację, w której ktoś stanął między tobą a osobą albo sprawą, do której chciałeś dotrzeć wprost. Jednym zdaniem: jak się wtedy czułeś?",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "Baran znad rzeki Ulaj",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,1-4",
+       "przeklad": "BW",
+       "akapity": [
+        "W trzecim roku króla Belsazara ukazało się mnie, Danielowi, widzenie, po tamtym, które mi się ukazało poprzednio. A w widzeniu, gdy patrzyłem, zdawało mi się, że jestem w twierdzy Suzie w krainie Elam; w widzeniu znalazłem się nad rzeką Ulaj. A gdy podniosłem oczy, widziałem, a oto baran stanął na brzegu rzeki; miał dwa rogi. Oba rogi były długie, lecz jeden był dłuższy od drugiego, a ten dłuższy wyrósł później. Widziałem, jak baran bódł na zachód i na północ, i na południe, a żadne zwierzę nie mogło mu się oprzeć i nikt nie mógł wyratować z jego mocy; robił co chciał, i był coraz silniejszy."
+       ]
+      },
+      {
+       "odnosnik": "Dn 8,20",
+       "przeklad": "BW",
+       "akapity": [
+        "Baran z dwoma rogami, którego widziałeś, oznacza królów Medii i Persji."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Baran ma dwa rogi, a dłuższy z nich wyrósł później. **Co ten szczegół mówi o królestwie „Medii i Persji” z wersetu 20? Jak mogły się w nim ułożyć siły obu ludów?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Baran bodzie „na zachód i na północ, i na południe”. **Co te kierunki mówią o tym, skąd wyszło to królestwo i dokąd się rozrastało? Po co tekst w ogóle podaje strony świata?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Daniel mieszka w Babilonie, a Babilonu w tym widzeniu w ogóle nie ma. **Co mówi o Bogu to, że pokazuje Danielowi następne królestwo, zanim obecne upadnie?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Rozdziały 2, 7 i 8 opowiadają tę samą historię, za każdym razem dokładniej. Rozdział 8 pomija Babilon, bo jego czas się kończy, i zaczyna od Medów i Persów. Sięga aż do „czasu ostatecznego” (Dn 8,17). Do wcześniejszych odsłon dokłada szczegóły o władzy, która przychodzi po Grecji: jak rośnie, po co sięga i kto jest jej prawdziwym przeciwnikiem.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** Od tego rozdziału księga wraca z aramejskiego do hebrajskiego. Zamiast dzikich bestii pojawiają się baran i kozioł, zwierzęta czyste, znane z ofiar w świątyni. Baran pasował do Persji także dlatego, że widać go na perskich pieczęciach. Suza była dawną stolicą Elamu, a później jedną z siedzib królów perskich. Daniel widzi więc siebie w sercu królestwa, które dopiero miało przyjść.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Widzenie przychodzi w czasach Belsazara, a zaczyna od królestwa, które dopiero miało nadejść. **Co mówi o celu tego widzenia miejsce w historii, od którego się zaczyna, i czas, do którego sięga?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "Kozioł z zachodu",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,5-8",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy nad tym się zastanawiałem, oto nadszedł kozioł z zachodu po powierzchni całej ziemi, nie dotykając ziemi, a ten kozioł miał między oczami jeden róg. A gdy przyszedł do barana mającego dwa rogi, którego widziałem na brzegu rzeki, uderzył na niego z całej siły. I widziałem, jak natarł na barana, a rozjuszywszy się nań, uderzył na barana, złamał oba jego rogi; a baran nie miał siły, by mu sprostać; i rzuciwszy go o ziemię, zdeptał go, a nie było nikogo, kto by wyrwał barana z mocy kozła. A kozioł wyrósł bardzo; a gdy najbardziej spotężniał, złamał się wielki róg i na jego miejscu wyrosły cztery inne rogi na cztery strony nieba."
+       ]
+      },
+      {
+       "odnosnik": "Dn 8,21-22",
+       "przeklad": "BW",
+       "akapity": [
+        "A kozioł, to król grecki, a wielki róg, który jest między jego oczami, to król pierwszy. A to, że został złamany, a cztery inne wyrosły zamiast niego, znaczy: Z jego narodu powstaną cztery królestwa, ale nie z taką mocą, jaką on miał."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Kozioł przychodzi „z zachodu”, „nie dotykając ziemi”, i łamie oba rogi barana. **Co te szczegóły mówią o królestwie, które werset 21 nazywa greckim? Czym jego zwycięstwo różni się od tego, jak rósł baran?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Wielki róg łamie się, a na jego miejscu wyrastają cztery „na cztery strony nieba”. **Co werset 22 mówi o tych czterech królestwach w porównaniu z pierwszym królem? Co z tego wynika dla historii, która przyjdzie po nich?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Gabriel nazywa barana i kozła, ale imion czterech królestw już nie podaje. **Co tekst zostawia tu czytelnikowi do sprawdzenia w historii? Jak robić to uczciwie, bez zgadywania?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Sam tekst nazywa oba zwierzęta. Baran to Medowie i Persowie, kozioł to Grecja. Od tych stałych punktów wychodzi szkoła historyczna, którą znali już reformatorzy XVI wieku. Dłuższy róg, który wyrósł później, to Persowie, którzy przerośli Medów. Wielki róg kozła to Aleksander Macedoński. W kilka lat rozbił państwo perskie i zmarł u szczytu potęgi, mając trzydzieści dwa lata. Jego imperium podzielili między siebie jego wodzowie. Cztery królestwa greckie trwały dalej, ale żadne nie miało już takiej siły.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "Wszerz i w górę",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,9-12",
+       "przeklad": "BW",
+       "akapity": [
+        "A z jednego z nich wyrósł inny mały róg, który bardzo wyrósł ku południowi i ku wschodowi, i ku prześlicznej ziemi. Wielkością swoją sięgał aż do wojska niebieskiego i strącił na ziemię niektórych z wojska i z gwiazd, i podeptał ich. Wmówił w siebie potęgę, jaką ma książę wojsk, tak że odjęta mu została stała codzienna ofiara i zostało zbezczeszczone miejsce jego świątyni. Na codziennej ofierze dopuszczono się przestępstwa; prawda została powalona na ziemię, a cokolwiek czynił, to mu się udawało."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Porównajcie werset 9 z wersetami 10-11. W jakim kierunku róg rośnie najpierw, a w jakim potem?** Co zmienia się w tym, po co sięga?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Róg rośnie „ku południowi i ku wschodowi, i ku prześlicznej ziemi”, czyli ku ziemi Izraela. **Co ten kierunek mówi o tym, skąd róg przychodzi? Zestawcie to z tym, skąd przyszli baran i kozioł.**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Róg „strącił na ziemię niektórych z wojska i z gwiazd”, a Gabriel mówi potem o „ludzie świętych”. **Co może łączyć te dwa obrazy? Co by to mówiło o tym, jak Bóg patrzy na swój lud?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "„Stała codzienna ofiara” to w hebrajskim jedno słowo, `tamid`, czyli „to, co stałe”. Słowo „ofiara” dopisali tłumacze. W Prawie Mojżesza `tamid` opisuje służbę, która w świątyni nie ustawała: lampę płonącą bez przerwy, chleb zawsze leżący na stole, ogień na ołtarzu, całopalenie rano i wieczorem. Przez tę służbę Izraelita każdego dnia miał dostęp do Boga. Róg sięga więc po całą służbę księcia wojsk, przez którą ludzie przychodzą do Boga.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: z jednego z nich",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "BW zaczyna werset 9 dosłownie: „z jednego z nich”. Z jednego z czego? Hebrajskie „nich” ma rodzaj męski. „Rogi” są w hebrajskim rodzaju żeńskiego, a „strony nieba” z końca wersetu 8, dosłownie „wiatry niebios”, mogą mieć oba rodzaje. Gramatycznie bliżej więc do stron świata niż do rogów. Trzeba uczciwie dodać, że liczebnik „jeden” stoi w rodzaju żeńskim, więc sama gramatyka sprawy nie rozstrzyga.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Drugi ślad daje czasownik. BW ma „wyrósł”, tak samo jak w wersetach 3 i 8. Tam hebrajski mówi o wyrastaniu rogów, a tu używa słowa `jaca`, czyli „wyszedł”. Ten czasownik opisuje ruch z jakiegoś miejsca. Róg nadchodzi więc z jednej ze stron świata. W rozdziale 7 królestwa też wychodzą z morza, które poruszają „cztery wiatry niebios” (Dn 7,2).",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co zmienia się w obrazie, jeśli róg wychodzi z jednej ze stron świata? Jak to się ma do kolejności królestw w rozdziałach 2 i 7?**",
+     "poziom": 3
+    },
+    {
+     "typ": "lacznik",
+     "tekst": "Daniel słyszy jeszcze rozmowę dwóch świętych o tym, jak długo potrwa to, co widział. Potem staje przy nim anioł Gabriel, objaśnia barana, kozła i cztery rogi, a na końcu mówi o jeszcze jednym królu.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "Król zuchwały i podstępny",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,23-24",
+       "przeklad": "BW",
+       "akapity": [
+        "Lecz pod koniec ich królowania, gdy zbrodniarze dopełnią swej miary, powstanie król zuchwały i podstępny. Siła jego będzie potężna i spowoduje okropne nieszczęścia; i szczęśliwie mu się powiedzie w działaniu, i zniszczy możnych i lud świętych."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Gabriel zaczyna od czasu: „pod koniec ich królowania”. **Czyje to królowanie i co ten moment mówi o tym, kiedy ta władza wchodzi na scenę?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Baran „był coraz silniejszy”, kozioł „wyrósł bardzo”, a róg „bardzo wyrósł” i sięgnął nieba. **Które cechy z wersetów 23-24 pokazują, jak wielka ma być ta władza? Co stałoby się z tym obrazem, gdyby chodziło o jednego króla i kilka lat?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Ten król jest „zuchwały i podstępny”, a „szczęśliwie mu się powiedzie w działaniu”. **Czym dla ludzi wiary różni się władza, która łączy siłę z przebiegłością, od otwartej przemocy?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Po Grecji przyszedł Rzym, który rósł stopniowo, gdy królestwa greckie słabły. Róg pokazuje go w dwóch fazach. W poziomej Rzym cesarski zajął południe, wschód i ziemię Izraela, a jego namiestnik skazał na śmierć Jezusa, Księcia książąt. W pionowej róg sięga po to, co należy do nieba. To Rzym papieski, czyli władza religijno-polityczna, która od VI do XVIII wieku łączyła urząd kościelny z przymusem państwa. Oceniany jest system, nie ludzie. Tekst nie wydaje wyroku o niczyjej wierze ani zbawieniu, a ostrzega każdą wspólnotę, także naszą.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Rok | Wydarzenie | Tekst | |---|---|---| | 539 przed Chr. | Cyrus zajmuje Babilon | Dn 8,4.20 | | 331 przed Chr. | Aleksander pokonuje Persów pod Arbelą | Dn 8,7.21 | | 168 przed Chr. | Rzym pokonuje Macedonię pod Pydną | Dn 8,9.23 | | 31 po Chr. | śmierć Jezusa w połowie tygodnia, z wyroku rzymskiego namiestnika | Dn 8,25; 9,26-27 | | 538 po Chr. | Ostrogoci odstępują od oblężenia Rzymu, list Justyniana z 533 roku może wejść w życie | Dn 8,11-12 | | 1798 po Chr. | generał Berthier wkracza do Rzymu i bierze do niewoli papieża Piusa VI | Dn 7,25 |",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Ten sam róg w rozdziale 7",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,8",
+       "przeklad": "BW",
+       "akapity": [
+        "Gdy uważnie przypatrywałem się rogom, zaczął wyrastać między nimi inny, mały róg, i trzy spośród poprzednich rogów zostały wyrwane. Na tym rogu były oczy jakby oczy ludzkie i usta, które mówiły zuchwałe słowa."
+       ]
+      },
+      {
+       "odnosnik": "Dn 7,24-25",
+       "przeklad": "BW",
+       "akapity": [
+        "A dziesięć rogów znaczy, że z tego królestwa powstanie dziesięciu królów, a po nich powstanie inny; ten będzie inny niż poprzedni i obali trzech królów. I będzie mówił zuchwałe słowa przeciwko Najwyższemu, będzie męczył Świętych Najwyższego, będzie zamyślał odmienić czasy i zakon; i będą wydani w jego moc aż do czasu i dwóch czasów i pół czasu."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Zestawcie róg z rozdziału 7 z rogiem z rozdziału 8. Które cechy powtarzają się w obu opisach?** Jak zaczyna, jak rośnie i przeciw komu występuje.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Rozdział 7 pokazuje osobno zwierzę i róg, a rozdział 8 tylko róg, który rośnie wszerz i w górę. **Co zyskuje czytelnik, gdy położy oba obrazy obok siebie?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: kim jest róg z rozdziału 8",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Tekst nazywa barana i kozła, a rogu nie nazywa. Szkoły wykładu są trzy.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła preterystyczna widzi w rogu Antiocha IV, syryjskiego króla z II wieku przed Chr. Jej mocną stroną jest to, że Antioch naprawdę przerwał ofiary w Jerozolimie, zbezcześcił świątynię i prześladował wiernych. Szkoła historyczna odpowiada, że róg przerasta barana i kozła, a Antioch był jednym z wielu królów jednego z czterech królestw greckich. W roku bitwy pod Pydną rzymski poseł bez wojska kazał mu wycofać się z Egiptu, i Antioch posłuchał. Gabriel mówi też, że widzenie dotyczy czasu ostatecznego (Dn 8,17). Jezus, prawie dwieście lat po śmierci Antiocha, mówi o zapowiedzi Daniela jako o czymś, co dopiero nadejdzie:",
+     "poziom": 3
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Mt 24,15",
+       "przeklad": "BW",
+       "akapity": [
+        "Gdy więc ujrzycie na miejscu świętym ohydę spustoszenia, którą przepowiedział prorok Daniel – kto czyta, niech uważa -"
+       ]
+      }
+     ],
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna widzi w rogu jednego władcę z ostatnich lat przed powrotem Chrystusa. Jej mocną stroną jest powaga, z jaką traktuje „czas ostateczny”. Szkoła historyczna odpowiada, że róg przychodzi „pod koniec ich królowania”, czyli gdy królestwa greckie jeszcze istnieją. Między Grecją a rogiem tekst nie zostawia wieków przerwy.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna, którą przyjmowali reformatorzy XVI wieku, czyta rozdział 8 równolegle z rozdziałami 2 i 7, gdzie po Grecji przychodzi Rzym. Ma też swoje trudne miejsca. Gramatyka wersetu 9 nie jest jednoznaczna, a jej wykładowcy różnili się co do tego, czym jest „codzienna ofiara”.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Wszystkie trzy szkoły zgadzają się, że róg jest władzą wrogą Bogu i Jego ludowi i że zostanie zmiażdżony bez udziału ludzkiej ręki. Różnią się tym, gdzie stoi w historii.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Która cecha rogu z rozdziału 8 najbardziej przeszkadza każdemu z tych odczytań? Co z tego wynika dla czytania całego widzenia?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie musisz rozstrzygać sporu. Wystarczy pokazać, że szkoła historyczna trzyma się kolejności, którą podaje sam Daniel: Persja, Grecja, a potem władza większa od obu.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 5,
+   "tytul": "Przeciw Księciu książąt",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,11",
+       "przeklad": "BW",
+       "akapity": [
+        "Wmówił w siebie potęgę, jaką ma książę wojsk, tak że odjęta mu została stała codzienna ofiara i zostało zbezczeszczone miejsce jego świątyni."
+       ]
+      },
+      {
+       "odnosnik": "Dn 8,25",
+       "przeklad": "BW",
+       "akapity": [
+        "Działając podstępnie dzięki mądrości, będzie miał powodzenie; będzie pyszny w sercu i wielu zniszczy niespodzianie. Lecz gdy powstanie przeciwko księciu książąt, zostanie zmiażdżony bez udziału ludzkiej ręki."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Róg wywyższa się aż do „księcia wojsk”, a król „powstanie przeciwko księciu książąt”. **Co te dwa tytuły mówią o tym, kogo ta władza naprawdę ma za przeciwnika?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Róg odebrał księciu wojsk Jego „stałą codzienną ofiarę”. **Co w wersecie 25 pokazuje, że mimo to Książę nie przestał być Księciem?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Baran, kozioł i róg zdobywają wszystko siłą i wzrostem, a Książę w tym rozdziale nie walczy ani razu. **Co mówi wam o Jezusie to, że Jego zwycięstwo nie wygląda jak zwycięstwo żadnej z tych potęg?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Arcykapłan w prawdziwej świątyni",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Hbr 8,1-2",
+       "przeklad": "BW",
+       "akapity": [
+        "Główną zaś rzeczą w tym, co mówimy, jest to, że mamy takiego arcykapłana, który usiadł po prawicy tronu Majestatu w niebie, jako sługa świątyni i prawdziwego przybytku, który zbudował Pan, a nie człowiek."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Róg sięgał po stałą służbę księcia wojsk. **Co zmienia w czytaniu Dn 8,11 wiadomość, że prawdziwa świątynia jest w niebie, a służy w niej arcykapłan, który siedzi po prawicy Boga?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co znaczy dla ciebie na co dzień, że między tobą a Bogiem stoi arcykapłan, którego żadna ziemska władza nie może zastąpić ani usunąć?**",
+     "poziom": 2
+    },
+    {
+     "typ": "notka",
+     "tekst": "Świątynia w Jerozolimie była obrazem świątyni w niebie. Po wniebowstąpieniu Jezus pełni tam służbę arcykapłana i wstawia się za ludźmi. To jest stała służba Księcia i z ziemi nikt nie może jej przerwać. Można ją jednak ludziom zasłonić. W Rzymie papieskim przebaczenie i dostęp do Boga uzależniono od pośrednictwa hierarchii, a uwaga wielu przesuwała się z Arcykapłana w niebie na pośredników na ziemi. Tak róg odbierał Księciu Jego służbę w oczach ludzi, choć w niebie nie mógł jej dotknąć.",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: stać się wielkim",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Przez cały rozdział przewija się jeden hebrajski czasownik, `gadal`, czyli „stać się wielkim” albo „uczynić się wielkim”. BW oddaje go za każdym razem inaczej, więc polski czytelnik łatwo to przeoczy. Baran w wersecie 4 „był coraz silniejszy”, a kozioł w wersecie 8 „wyrósł bardzo”. Róg w wersecie 9 „bardzo wyrósł” ku stronom świata, a w wersecie 10 „wielkością swoją sięgał” do wojska niebieskiego.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "W wersecie 11 BW ma „wmówił w siebie potęgę, jaką ma książę wojsk”. Hebrajski mówi krócej: „aż do księcia wojsk się wywyższył”. W wersecie 25 król „będzie pyszny w sercu”, dosłownie „w sercu swoim uczyni się wielkim”. Wzrost idzie od mapy, przez niebo, aż do serca. Książę w tym rozdziale nie rośnie ani razu. Jest wielki od początku.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co mówi o tej władzy to, że jej grzech tekst opisuje tym samym słowem co zwycięstwa barana i kozła, tylko skierowanym coraz wyżej?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Róg rośnie najpierw wszerz, potem w górę, aż stawia się na miejscu księcia wojsk. **Gdzie w twoim życiu dobra rzecz, na przykład praca, wpływ albo nawet służba, rośnie tak, że zaczyna zajmować miejsce Boga?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Ten tekst ostrzega każdą wspólnotę wierzących, także naszą. **Po czym poznalibyśmy, że w naszym zborze ktoś albo coś zaczyna stawać między człowiekiem a Bogiem, zamiast do Niego prowadzić?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: **co dziś zasłania ci dostęp do Boga, choć Książę książąt wciąż jest Księciem?** Nie musisz mówić, o co chodzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q27",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Przez wieki wielu ludzi szczerze szukało Boga w systemie, który według tego tekstu zasłaniał im służbę Księcia. **Jak Bóg prowadzi do siebie ludzi, którym ktoś zasłonił drogę?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu: róg sięga po służbę Księcia, ale Książę pozostaje Księciem (Dn 8,25).",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Baran i kozioł rosły wszerz, róg sięgnął nawet nieba, ale ostatnie słowo należy do Księcia książąt, a róg zostanie zmiażdżony bez udziału ludzkiej ręki.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 8,25.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Przez najbliższe dni zauważ, co zwykle staje między tobą a Bogiem: rzecz, człowiek, zwyczaj albo nawet twoja własna pobożność. Nie usuwaj tego od razu. Nazwij to przed Nim.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Pomyśl o kimś, kogo znasz osobiście i kto szuka Boga w innej tradycji niż twoja. Przypomnij sobie, co w jego wierze jest szczere. Zostań przy myśli, że Książę książąt zna drogę do tego człowieka lepiej niż ty.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** zapytaj siebie, czy jest w twojej wierze miejsce, w którym bardziej ufasz pośrednikowi, swojej wiedzy albo swojej poprawności niż samemu Chrystusowi. Zostań z tym pytaniem, nawet jeśli odpowiedź boli.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**„To przecież obecny papież” albo nazwa dzisiejszego państwa, polityka czy organizacji.** Przerwij spokojnie i od razu. Materiał mówi o Rzymie papieskim tylko w czasie przeszłym, do 1798 roku, i nie mówi nic o bieżących wydarzeniach ani o żyjących ludziach. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do bloku 5.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś pyta o 2300 wieczorów i poranków albo zaczyna liczyć w przyszłość.** Powiedz, że wersety 13-14 mają osobny materiał, „Aż do 2300 wieczorów i poranków”, a dziś zostajecie przy rogu i Księciu. Proroctwa czasowe Daniela kończą się na 1844 roku i nie podają żadnej daty przed nami. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „My na szczęście nie potrzebujemy pośredników”.** Zatrzymaj to od razu, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz: „Ten tekst ocenia system, który łączył wiarę z przymusem państwa. Nikomu nie daje prawa do pogardy”. Potem wróć do pytania o naszą wspólnotę. Pokusa, żeby stanąć między człowiekiem a Bogiem, grozi każdej wspólnocie.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, dla kogo papież jest ważną postacią wiary, pyta: „Czyli według was papież to antychryst?”, albo wychodzi z poczuciem, że zaatakowano jego rodzinę.** Nie wykręcaj się i nie atakuj. Możesz powiedzieć, że czytasz ten tekst tak jak wielu chrześcijan od czasów reformacji. Widzisz w nim ocenę systemu, który przez wieki łączył urząd kościelny z przymusem państwa. To ocena historii, nie wiary twojego rozmówcy ani jego bliskich. Możesz dodać, że słowa „antychryst” w Księdze Daniela nie ma i ten materiał go nie używa. Po spotkaniu podejdź, zapytaj, co ta osoba poczuła, i słuchaj dłużej, niż mówisz.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś pyta: „A co z moimi dziadkami, którzy całe życie modlili się w tym systemie?”.** Odpowiedz łagodnie, że tekst ocenia system, a serca ludzi zna tylko Bóg. Książę zna drogę do każdego, kto Go szczerze szuka. Nie rozwijaj tego przy wszystkich, jeśli pytanie jest bolesne.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład albo spiera się o szczegóły: „róg wyrasta z jednego z czterech rogów, więc to Antioch”, „codzienna ofiara to pogaństwo”.** Podziękuj i poproś o jedno zdanie. Nie broń każdego szczegółu. Gramatyka wersetu 9 nie jest jednoznaczna, a wykładowcy szkoły historycznej różnili się co do „codziennej ofiary”. Wszyscy zgadzają się, że po Grecji przyszedł Rzym, który przerósł obu poprzedników. Potem wróć do tekstu i zaproponuj tej osobie rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś się boi: prześladowań, „okropnych nieszczęść”, sądu albo końca świata.** Pokaż, jak kończy się rozdział. Róg zostaje „zmiażdżony bez udziału ludzkiej ręki”, a Książę pozostaje Księciem. Widzenie dano po to, żeby ludzie wiedzieli, kto ma ostatnie słowo, a nie po to, żeby ich straszyć. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Z bloku 2 zadaj tylko pierwsze pytanie. W bloku 4 przeczytajcie tekst i zadaj pierwsze pytanie, potem notka i tabela. Nie skracaj bloku 3, bo w nim grupa widzi, jak róg rośnie wszerz i w górę, ani bloku 5, bo w nim jest Chrystus.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "„To przecież obecny papież” albo nazwa dzisiejszego państwa, polityka czy organizacji.",
+     "odpowiedz": "Przerwij spokojnie i od razu. Materiał mówi o Rzymie papieskim tylko w czasie przeszłym, do 1798 roku, i nie mówi nic o bieżących wydarzeniach ani o żyjących ludziach. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do bloku 5."
+    },
+    {
+     "sytuacja": "Ktoś pyta o 2300 wieczorów i poranków albo zaczyna liczyć w przyszłość.",
+     "odpowiedz": "Powiedz, że wersety 13-14 mają osobny materiał, „Aż do 2300 wieczorów i poranków”, a dziś zostajecie przy rogu i Księciu. Proroctwa czasowe Daniela kończą się na 1844 roku i nie podają żadnej daty przed nami. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna."
+    },
+    {
+     "sytuacja": "Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „My na szczęście nie potrzebujemy pośredników”.",
+     "odpowiedz": "Zatrzymaj to od razu, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz: „Ten tekst ocenia system, który łączył wiarę z przymusem państwa. Nikomu nie daje prawa do pogardy”. Potem wróć do pytania o naszą wspólnotę. Pokusa, żeby stanąć między człowiekiem a Bogiem, grozi każdej wspólnocie."
+    },
+    {
+     "sytuacja": "Ktoś, dla kogo papież jest ważną postacią wiary, pyta: „Czyli według was papież to antychryst?”, albo wychodzi z poczuciem, że zaatakowano jego rodzinę.",
+     "odpowiedz": "Nie wykręcaj się i nie atakuj. Możesz powiedzieć, że czytasz ten tekst tak jak wielu chrześcijan od czasów reformacji. Widzisz w nim ocenę systemu, który przez wieki łączył urząd kościelny z przymusem państwa. To ocena historii, nie wiary twojego rozmówcy ani jego bliskich. Możesz dodać, że słowa „antychryst” w Księdze Daniela nie ma i ten materiał go nie używa. Po spotkaniu podejdź, zapytaj, co ta osoba poczuła, i słuchaj dłużej, niż mówisz."
+    },
+    {
+     "sytuacja": "Ktoś pyta: „A co z moimi dziadkami, którzy całe życie modlili się w tym systemie?”.",
+     "odpowiedz": "Odpowiedz łagodnie, że tekst ocenia system, a serca ludzi zna tylko Bóg. Książę zna drogę do każdego, kto Go szczerze szuka. Nie rozwijaj tego przy wszystkich, jeśli pytanie jest bolesne."
+    },
+    {
+     "sytuacja": "Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład albo spiera się o szczegóły: „róg wyrasta z jednego z czterech rogów, więc to Antioch”, „codzienna ofiara to pogaństwo”.",
+     "odpowiedz": "Podziękuj i poproś o jedno zdanie. Nie broń każdego szczegółu. Gramatyka wersetu 9 nie jest jednoznaczna, a wykładowcy szkoły historycznej różnili się co do „codziennej ofiary”. Wszyscy zgadzają się, że po Grecji przyszedł Rzym, który przerósł obu poprzedników. Potem wróć do tekstu i zaproponuj tej osobie rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "Ktoś się boi: prześladowań, „okropnych nieszczęść”, sądu albo końca świata.",
+     "odpowiedz": "Pokaż, jak kończy się rozdział. Róg zostaje „zmiażdżony bez udziału ludzkiej ręki”, a Książę pozostaje Księciem. Widzenie dano po to, żeby ludzie wiedzieli, kto ma ostatnie słowo, a nie po to, żeby ich straszyć. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Z bloku 2 zadaj tylko pierwsze pytanie. W bloku 4 przeczytajcie tekst i zadaj pierwsze pytanie, potem notka i tabela. Nie skracaj bloku 3, bo w nim grupa widzi, jak róg rośnie wszerz i w górę, ani bloku 5, bo w nim jest Chrystus."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,747 @@
+{
+ "tytul": "Sąd, który się zaczął",
+ "id": "DP-05",
+ "seria": "Proroctwa Daniela",
+ "opis": "Sala sądowa w niebie, Syn Człowieczy przed tronem i wyrok, który zapada na korzyść ludzi Boga.",
+ "tryb": "ksiegi-ciagly",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 7,9-10; 7,11-12; 7,21-22; 7,25-27; 2,44; 7,13-14",
+  "p2": "Dn 5,25-28; Hbr 8,1-2; 9,24.27-28",
+  "p3": "Dn 7,10.22.26"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 18,
+  "p2": 23,
+  "p3": 26
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "sąd",
+  "Syn Człowieczy",
+  "Sędziwy",
+  "królestwo Boże",
+  "pewność",
+  "szkoła historyczna"
+ ],
+ "wersja": 1,
+ "zdanie": "Sąd w niebie już zasiadł, przed Sędziwym stoi Syn Człowieczy, a prawo zostaje przyznane Świętym.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Daniel widzi zwierzęta i róg, który mówi zuchwale, ale środkiem wizji jest sala sądowa w niebie. To spotkanie pyta o ten sąd po kolei: kto zasiada, gdzie, nad kim, na czyją korzyść i w jakiej kolejności przychodzą róg, sąd i królestwo. Szkoła historyczna czyta tę scenę jako sąd, który odbywa się w niebie przed powrotem Chrystusa i już trwa. Jego wynik tekst podaje wprost, bo prawo zostaje przyznane Świętym. Grupa ma wyjść z pewnością, bez lęku, i z obrazem Syna Człowieczego, który stoi przed Sędziwym po stronie swoich.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "W części dla uczestników róg pozostaje rogiem. W wykładzie historycznym to papiestwo jako dawna władza religijno-polityczna, a jego rysopis omawia materiał „Mały róg”. Dziś grupa patrzy na sąd.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Rozdział 7 nie podaje roku, w którym sąd zasiada. Podaje kolejność. Rok 1844 wynika z rachunku rozdziałów 8 i 9. Ten rachunek, zwłaszcza połączenie obu rozdziałów i punkt wyjścia, budzi spory także wśród wykładowców, którzy liczą dzień za rok. Materiał tylko zapowiada ten rok. Jego wykład jest w materiałach „Aż do 2300 wieczorów i poranków”, „Siedemdziesiąt tygodni” i „Rok 1844: świątynia i sąd”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Słowo „sąd” wielu osobom kojarzy się tylko z wyrokiem na nich samych. Ktoś może nosić taki lęk od dzieciństwa.",
+      "Daty. Ktoś zechce wyliczać, kiedy sąd się skończy albo kiedy wróci Chrystus.",
+      "Ktoś zna wykład o roku 1844 i zechce go wygłosić. Ktoś inny uzna go za wymysł.",
+      "Przy stole mogą siedzieć osoby, dla których papież jest ważną postacią wiary. Pytanie, kim jest róg, może paść wprost. Spokojna odpowiedź jest w Czerwonych flagach.",
+      "Bieżące wydarzenia. Ktoś zechce wskazać, kto dziś mówi zuchwałe słowa."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** nie strasz sądem i nie pozwól, żeby ktoś nim straszył. Nie wykładaj roku 1844, tylko go zapowiedz. Nie kończ na tabeli dat, kończ na Synu Człowieczym.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Jednym zdaniem: kogo chciałbyś mieć obok siebie, gdyby twoja sprawa toczyła się w sądzie?",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "Postawiono trony",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,9-10",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy patrzałem, postawiono trony i usiadł Sędziwy. Jego szata była biała jak śnieg, a włosy na głowie czyste jak wełna. Jego tron jak płomienie ogniste, a jego koła jak ogień płonący. Ognista rzeka wypływała i wychodziła sprzed niego. Tysiąc tysięcy służyło mu, a dziesięć tysięcy razy dziesięć tysięcy stało przed nim; zasiadł sąd i otworzono księgi."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Dotąd Daniel patrzył na morze i na zwierzęta. **Gdzie jest teraz? Po czym w tych dwóch wersetach widać, że ta sala nie stoi na ziemi?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Trony zostają „postawione”, Sędziwy „usiadł”, a sąd „zasiadł”. **Jaką chwilę opisują te trzy czasowniki? Co się w niej zaczyna, czego wcześniej w wizji nie było?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Daniel opisuje Sędziwego kilkoma rysami: szata, włosy, tron, rzeka ognia. **Co te rysy mówią o tym, jakim jest sędzią? Czego można się spodziewać po takim sędzi?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Rozdział 7 opowiada drugi raz historię snu z rozdziału 2. Trzy królestwa nazywa sama księga: Babilon (Dn 2,38), Medów i Persów (Dn 5,28) oraz Grecję (Dn 8,20-21). Czwarte, inne niż wszystkie, to Rzym. Wizja ma trzy sceny, czyli zwierzęta wychodzące z morza, salę sądową z tronami i Syna Człowieczego przed Sędziwym. Potem anioł objaśnia ją Danielowi i jeszcze dwa razy wraca do sądu.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** Sędziwy znaczy dosłownie „posunięty w dniach”. To Bóg Ojciec jako sędzia, a siwe włosy i biała szata mówią o mądrości i o czystości. Jego tron z ognia ma koła, więc jest tronem, który się porusza. Tysiące, które Mu służą, to aniołowie. Stoją przy sądzie jako jego słudzy i świadkowie, więc sprawa toczy się jawnie.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Imię Daniel znaczy „Bóg jest moim sędzią”. **Jak mogła brzmieć ta scena dla człowieka, który nosił takie imię przez całe życie na wygnaniu?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "Róg jeszcze mówi",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,11-12",
+       "przeklad": "BW",
+       "akapity": [
+        "Potem, na dźwięk zuchwałych słów, które wypowiadał róg, spojrzałem i widziałem, jak zwierzę zostało zabite, jego ciało zniszczone i wrzucone do ognia na spalenie. Również pozostałym zwierzętom odebrano ich władzę, a długość ich życia była ograniczona do pewnego okresu i czasu."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Kto w tych wersetach stoi pod wyrokiem? Czym różni się los czwartego zwierzęcia od losu pozostałych?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Ułóżcie po kolei, co Daniel widzi od wersetu 9: trony, otwarte księgi, słowa rogu, koniec zwierzęcia. **Co dzieje się najpierw, a co na końcu? Co robi róg w chwili, gdy sąd już zasiada?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Sąd najpierw otwiera księgi, a dopiero potem zwierzę traci życie. **Dlaczego sprawiedliwy wyrok potrzebuje ksiąg? Co by stracił, gdyby zapadł od razu?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Policzone i zważone",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Na uczcie Belsazar pije z naczyń zabranych ze świątyni w Jerozolimie i wysławia swoich bogów. Na ścianie pojawia się napis, a Daniel go odczytuje.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 5,25-28",
+       "przeklad": "BW",
+       "akapity": [
+        "A oto napis, który został wypisany: mene, mene, tekel, uparsin. A taki jest wykład tego słowa: Mene: Bóg policzył dni twojego panowania i doprowadził je do końca. Tekel – jesteś zważony na wadze i znaleziony lekkim. Peres-twoje królestwo będzie podzielone i oddane Medom i Persom."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel objaśnia trzy słowa wyroku na Belsazara. **Co w nim przypomina sąd z rozdziału 7?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Król jest najpierw „zważony”, a dopiero potem jego królestwo zostaje podzielone. **Co ta kolejność mówi o tym, jak sądzi Bóg?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 2
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "Prawo przyznane Świętym",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,21-22",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy patrzyłem, wtedy ów róg prowadził wojnę ze Świętymi i przemógł ich, aż przyszedł Sędziwy i odbył się sąd i prawo zostało przyznane Świętym Najwyższego, i nadszedł czas, że Święci otrzymali królestwo."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "W wersecie 21 działa róg i wygrywa. **Kto działa w wersecie 22? Co się zmienia dla Świętych, choć sami nie wygrali żadnej bitwy?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Werset 22 ma trzy kroki: przychodzi Sędziwy, prawo zostaje przyznane Świętym, nadchodzi czas królestwa. **Co dostają Święci, zanim dostaną królestwo? Dlaczego ta kolejność ma znaczenie dla ludzi, którzy przegrywają?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Święci nie stoją w tej scenie przed tronem. O ich sprawie mówi się w niebie, a oni są jeszcze na ziemi. **Jak to jest, gdy twoja sprawa toczy się tam, gdzie ciebie nie ma? Kiedy budzi to lęk, a kiedy ulgę?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: sąd, który zostaje dany",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Aramejskie `dina` znaczy sąd, a także wyrok. W wersecie 10 i w wersecie 26 stoją te same dwa słowa, `dina` i czasownik „zasiąść”, dosłownie „sąd zasiadł” i „sąd zasiądzie”. BW oddaje je raz jako „zasiadł sąd”, a raz jako „odbędzie się sąd”, więc polski czytelnik łatwo traci połączenie. Anioł, który w wersecie 26 objaśnia wizję, wskazuje na tę samą scenę tronów, którą Daniel widział w wersetach 9-10.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "W wersecie 22 stoi inny zwrot, `dina jehib`, dosłownie „sąd został dany” Świętym. BW rozkłada ten jeden zwrot na dwa: „odbył się sąd i prawo zostało przyznane”. Chodzi o wyrok wydany dla nich, na ich korzyść. Ten sam sąd, który odbiera władzę rogowi, oddaje sprawiedliwość Świętym.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co zmienia się w czytaniu wersetu 22, gdy wiemy, że wyrok zostaje Świętym „dany”, czyli wydany dla nich?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "Najpierw sąd, potem królestwo",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,25-27",
+       "przeklad": "BW",
+       "akapity": [
+        "I będzie mówił zuchwałe słowa przeciwko Najwyższemu, będzie męczył Świętych Najwyższego, będzie zamyślał odmienić czasy i zakon; i będą wydani w jego moc aż do czasu i dwóch czasów i pół czasu. Potem odbędzie się sąd i pozbawią go władzy, aby ją ostatecznie zniszczyć i obalić. Królestwo, władza i moc nad wszystkimi królestwami pod całym niebem będą przekazane ludowi Świętych Najwyższego. Jego królestwo jest królestwem wiecznym, a wszystkie moce jemu będą służyć i jemu będą poddane."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "lacznik",
+     "tekst": "Wiele lat wcześniej Daniel objaśniał Nebukadnesarowi sen o posągu z czterech metali. Tak kończył ten wykład.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,44",
+       "przeklad": "BW",
+       "akapity": [
+        "Za dni tych królów Bóg niebios stworzy królestwo, które na wieki nie będzie zniszczone, a królestwo to nie przejdzie na inny lud; zniszczy i usunie wszystkie owe królestwa, lecz samo ostoi się na wieki,"
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Werset 26 zaczyna się od słowa „potem”. **Co musi się skończyć, zanim zasiądzie sąd?** Spójrzcie na koniec wersetu 25.",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Oba teksty kończą się królestwem, które trwa na wieki. **Co rozdział 7 stawia między ostatnią władzą ziemską a tym królestwem? Czego w rozdziale 2 jeszcze nie było?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "**Dlaczego Bóg najpierw zwołuje sąd, a dopiero potem przekazuje królestwo? Co zyskują na tym Święci i wszyscy, którzy na ten sąd patrzą?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Szkoła historyczna czyta wizję jako ciągłą historię od Babilonu do końca świata i bierze jej kolejność dosłownie: róg, sąd, królestwo. Trzy i pół czasu, liczone po 360 dni, to 1260 dni, a każdy dzień to zwykły rok. Czas rogu kończy się w 1798 roku. Po nim w niebie zasiada sąd, zanim Chrystus wróci na ziemię. Jego początek przypada na rok 1844, gdy kończy się 2300 wieczorów i poranków z Dn 8,14. Królestwo przychodzi na końcu, a tekst nie podaje jego daty.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Rok | Wydarzenie | Tekst | |---|---|---| | 1798 | generał Berthier wkracza do Rzymu, kończy się czas, dwa czasy i pół czasu | Dn 7,25 | | 1844 | koniec 2300 wieczorów i poranków, w niebie zasiada sąd | Dn 8,14; 7,9-10 | | bez daty | Święci otrzymują królestwo | Dn 7,22.27 |",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: kiedy zasiada sąd",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Tekst podaje kolejność. Róg działa przez czas, dwa czasy i pół czasu, potem zasiada sąd, a na końcu Święci otrzymują królestwo. Szkoły wykładu różnią się tym, gdzie ten sąd stoi w historii.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła preterystyczna widzi w rogu Antiocha IV, syryjskiego króla z II wieku przed Chr. Sąd jest dla niej Bożym wyrokiem na niego, który zapadł jeszcze w tamtym stuleciu. Jej mocną stroną jest to, że czyta wizję jako pociechę dla ludzi prześladowanych za wiarę, a tym właśnie była dla pierwszych czytelników. Szkoła historyczna odpowiada, że po śmierci Antiocha nie przyszło królestwo „pod całym niebem”, a niczyja władza nie stała się wtedy wieczna.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna przenosi róg i sąd na ostatnie lata przed końcem, a przyjście „na obłokach” czyta jako powrót Chrystusa na ziemię. Jej mocną stroną jest to, że w Nowym Testamencie obłoki rzeczywiście łączą się z powtórnym przyjściem. Szkoła historyczna odpowiada, że w tej scenie kierunek jest inny, bo Syn Człowieczy dochodzi do Sędziwego, który zasiada w niebie. Sąd zasiada też wtedy, gdy róg jeszcze mówi (Dn 7,11), więc zanim róg zostanie zniszczony.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna czyta kolejność wprost. Róg działa 1260 lat, do roku 1798. Potem w niebie zasiada sąd, który trwa, zanim Chrystus wróci. Jego początek, rok 1844, wynika z rachunku rozdziałów 8 i 9. Na końcu sądu Syn Człowieczy otrzymuje królestwo i wraca po swoich.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Wszystkie trzy szkoły zgadzają się w tym, co najważniejsze. Sąd należy do Boga, odbiera władzę temu, kto prześladował Jego lud, i zapada na korzyść Świętych. Różnią się tym, kiedy to się dzieje.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Syn Człowieczy „doszedł do Sędziwego”, a róg jeszcze mówi, gdy sąd zasiada. **Dlaczego dla odczytania tej wizji tak wiele zależy od tych dwóch szczegółów?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie musisz wygrywać sporu. Wystarczy pokazać, że szkoła historyczna trzyma się kolejności, którą podaje sam tekst.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 5,
+   "tytul": "Przed Sędziwym",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Daniel wraca do sali sądowej z wersetów 9-10 i patrzy, kto do niej wchodzi.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,13-14",
+       "przeklad": "BW",
+       "akapity": [
+        "I widziałem w widzeniach nocnych: Oto na obłokach niebieskich przyszedł ktoś, podobny do Syna Człowieczego; doszedł do Sędziwego i stawiono go przed nim. I dano mu władzę i chwałę, i królestwo, aby mu służyły wszystkie ludy, narody i języki, Jego władza – władzą wieczną, niezmienną, jego królestwo – niezniszczalne."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Dokąd idzie Syn Człowieczy w wersecie 13 i przed kim staje? Co by się zmieniło w tej scenie, gdyby szedł z obłokami na ziemię?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Zestawcie werset 14 z wersetem 27. **Komu zostaje dane królestwo w wersecie 14, a komu w wersecie 27? Co to mówi o tym, skąd Święci mają swoje królestwo?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Do sali, w której otwarto księgi, wchodzi ktoś „podobny do Syna Człowieczego”, czyli podobny do nas. **W jakiej roli może stać przed Sędziwym ktoś, kto jest jednym z nas?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Obłoki kojarzą się z powrotem Jezusa na ziemię, ale tutaj kierunek jest inny. Sędziwy zasiada w niebie, a Syn Człowieczy dochodzi do Niego i zostaje przed Niego przyprowadzony. To scena w niebiańskiej sali sądowej, nie powtórne przyjście. Jezus najczęściej mówił o sobie właśnie jako o Synu Człowieczym. Wizja pokazuje Go tam, gdzie zapada wyrok w sprawie Jego ludzi. Najpierw staje przed Ojcem i otrzymuje królestwo. Potem wraca po tych, którzy są Jego.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Przed obliczem Boga",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Hbr 8,1-2",
+       "przeklad": "BW",
+       "akapity": [
+        "Główną zaś rzeczą w tym, co mówimy, jest to, że mamy takiego arcykapłana, który usiadł po prawicy tronu Majestatu w niebie, jako sługa świątyni i prawdziwego przybytku, który zbudował Pan, a nie człowiek."
+       ]
+      },
+      {
+       "odnosnik": "Hbr 9,24",
+       "przeklad": "BW",
+       "akapity": [
+        "Albowiem Chrystus nie wszedł do świątyni zbudowanej rękami, która jest odbiciem prawdziwej, ale do samego nieba, aby się wstawiać teraz za nami przed obliczem Boga;"
+       ]
+      },
+      {
+       "odnosnik": "Hbr 9,27-28",
+       "przeklad": "BW",
+       "akapity": [
+        "A jak postanowione jest ludziom raz umrzeć, a potem sąd, tak i Chrystus, raz ofiarowany, aby zgładzić grzechy wielu, drugi raz ukaże się nie z powodu grzechu, lecz ku zbawieniu tym, którzy go oczekują."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel widzi Syna Człowieczego postawionego przed Sędziwym. List do Hebrajczyków mówi, że Chrystus wszedł do samego nieba, „aby się wstawiać teraz za nami przed obliczem Boga”. **Co to zdanie dopowiada do sceny z Daniela? Po co On tam stoi?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Chrystus „drugi raz ukaże się nie z powodu grzechu, lecz ku zbawieniu tym, którzy go oczekują”. **Z jakim nastawieniem pozwala to zdanie czekać na koniec sądu?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Święci przegrywają na ziemi, a ich sprawa jest rozstrzygana w niebie, zanim cokolwiek widać. **Gdzie żyjesz dziś w takim „zanim”? Co pomaga ci trzymać się wyroku, którego jeszcze nie widać?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Przed Sędziwym stoi ktoś, kto jest jednym z nas. **Co zmienia się w twojej modlitwie, kiedy pamiętasz, że Jezus wstawia się za tobą przed Bogiem?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: **gdzie najbardziej potrzebujesz dziś pewności, że w niebie ktoś prowadzi twoją sprawę i stoi po twojej stronie?** Nie musisz mówić, o co chodzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Wyrok zapada na korzyść Świętych, choć tekst nigdzie nie mówi, że byli bez winy. **Na czym może się opierać wyrok na korzyść ludzi, którzy sami nie są doskonali?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu: przed Sędziwym stoi ktoś „podobny do Syna Człowieczego”, a królestwo najpierw zostaje dane Jemu.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Sąd w niebie już zasiadł, przed Sędziwym stoi Syn Człowieczy, a prawo zostaje przyznane Świętym.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 7,22.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Przypomnij sobie kogoś, kto kiedyś stanął w twojej obronie, gdy ciebie przy tym nie było. Podziękuj za niego Bogu. Potem podziękuj za Tego, który staje za tobą przed Ojcem.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Pomyśl o tym, co w twoim życiu zna tylko Bóg: o dobru zrobionym po cichu i o winie, której nikomu nie wyznałeś. Powiedz Mu o jednym i o drugim, wiedząc, że Jego księgi są w rękach sędziego, który chce cię ocalić.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** oddaj Bogu sprawę, w której sam chciałeś być sędzią drugiego człowieka. Zostaw wyrok Temu, który zasiada na tronie.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**„Ten róg mówi dziś przez…” i pada nazwa państwa, polityka, organizacji albo żyjącego człowieka.** Przerwij spokojnie i od razu. Proroctwa czasowe Daniela kończą się na 1844 roku, a materiał nie mówi o bieżących wydarzeniach ani o żyjących ludziach. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do pytania, na czyją korzyść zapada wyrok.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś liczy dalej: „Skoro sąd trwa od 1844 roku, to kiedy się skończy?”** Zatrzymaj to. Tekst podaje kolejność. Daty końca sądu ani powrotu Chrystusa nie podaje. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna. Nowe wyliczenia przez wieki przynosiły ludziom tylko zawód.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „Ten sąd jest na nich, nas to nie dotyczy”.** Zatrzymaj to natychmiast, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz wprost: „Ten sąd nikomu nie daje prawa do pogardy. Księgi są otwarte dla wszystkich, także dla nas”. Potem wróć do Syna Człowieczego, który stoi przed Sędziwym po stronie swoich.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Kim jest ten róg?”, także z ust osoby, dla której papież jest ważną postacią wiary.** Odpowiedz krótko i spokojnie. W wykładzie historycznym róg to Rzym papieski, czyli władza religijno-polityczna, która od VI do XVIII wieku łączyła urząd kościelny z przymusem państwa. To ocena systemu w historii, nie wiary ani zbawienia ludzi, a ten sam tekst ostrzega każdą wspólnotę, także naszą. Powiedz, że tę sprawę omawia materiał „Mały róg”, i wróć do sądu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś boi się sądu: „Jeśli księgi są otwarte, to ja nie mam szans”.** Wróć do wersetów 13 i 22. Przed Sędziwym stoi ktoś podobny do nas, a wyrok zapada na korzyść Świętych. Sąd nie istnieje po to, żeby Bóg dowiedział się, kim jesteś. Dla tych, którzy należą do Syna Człowieczego, to dobra wiadomość. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Skoro Bóg wszystko wie, po co Mu księgi i sąd?”** To dobre pytanie. Tekst daje jedną wskazówkę, bo przed tronem stoją tysiące. Sąd jest jawny, żeby wszyscy mogli zobaczyć, że Boży wyrok jest sprawiedliwy, zarówno wtedy, gdy odbiera władzę rogowi, jak i wtedy, gdy przyznaje prawo Świętym. Wróć do bloku 3.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład o roku 1844 albo o księgach. Albo przeciwnie: „Sąd przed powrotem Chrystusa to wymysł”.** Podziękuj i poproś o jedno zdanie. Nie broń każdego szczegółu. Pokaż kolejność w samym tekście: sąd zasiada, gdy róg jeszcze mówi, a królestwo przychodzi po sądzie (Dn 7,11.26-27). Rok 1844 omawiają materiały wskazane w Zanim zaczniecie. Zaproponuj tej osobie rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Z bloku 2 zadaj tylko pierwsze pytanie. W bloku 4 przeczytajcie oba teksty i zadaj tylko pierwsze pytanie, potem notka i tabela. Nie skracaj bloku 3, bo w nim zapada wyrok na korzyść Świętych, ani bloku 5, bo w nim jest Chrystus.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "„Ten róg mówi dziś przez…” i pada nazwa państwa, polityka, organizacji albo żyjącego człowieka.",
+     "odpowiedz": "Przerwij spokojnie i od razu. Proroctwa czasowe Daniela kończą się na 1844 roku, a materiał nie mówi o bieżących wydarzeniach ani o żyjących ludziach. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do pytania, na czyją korzyść zapada wyrok."
+    },
+    {
+     "sytuacja": "Ktoś liczy dalej: „Skoro sąd trwa od 1844 roku, to kiedy się skończy?”",
+     "odpowiedz": "Zatrzymaj to. Tekst podaje kolejność. Daty końca sądu ani powrotu Chrystusa nie podaje. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna. Nowe wyliczenia przez wieki przynosiły ludziom tylko zawód."
+    },
+    {
+     "sytuacja": "Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „Ten sąd jest na nich, nas to nie dotyczy”.",
+     "odpowiedz": "Zatrzymaj to natychmiast, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz wprost: „Ten sąd nikomu nie daje prawa do pogardy. Księgi są otwarte dla wszystkich, także dla nas”. Potem wróć do Syna Człowieczego, który stoi przed Sędziwym po stronie swoich."
+    },
+    {
+     "sytuacja": "„Kim jest ten róg?”, także z ust osoby, dla której papież jest ważną postacią wiary.",
+     "odpowiedz": "Odpowiedz krótko i spokojnie. W wykładzie historycznym róg to Rzym papieski, czyli władza religijno-polityczna, która od VI do XVIII wieku łączyła urząd kościelny z przymusem państwa. To ocena systemu w historii, nie wiary ani zbawienia ludzi, a ten sam tekst ostrzega każdą wspólnotę, także naszą. Powiedz, że tę sprawę omawia materiał „Mały róg”, i wróć do sądu."
+    },
+    {
+     "sytuacja": "Ktoś boi się sądu: „Jeśli księgi są otwarte, to ja nie mam szans”.",
+     "odpowiedz": "Wróć do wersetów 13 i 22. Przed Sędziwym stoi ktoś podobny do nas, a wyrok zapada na korzyść Świętych. Sąd nie istnieje po to, żeby Bóg dowiedział się, kim jesteś. Dla tych, którzy należą do Syna Człowieczego, to dobra wiadomość. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu."
+    },
+    {
+     "sytuacja": "„Skoro Bóg wszystko wie, po co Mu księgi i sąd?”",
+     "odpowiedz": "To dobre pytanie. Tekst daje jedną wskazówkę, bo przed tronem stoją tysiące. Sąd jest jawny, żeby wszyscy mogli zobaczyć, że Boży wyrok jest sprawiedliwy, zarówno wtedy, gdy odbiera władzę rogowi, jak i wtedy, gdy przyznaje prawo Świętym. Wróć do bloku 3."
+    },
+    {
+     "sytuacja": "Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład o roku 1844 albo o księgach. Albo przeciwnie: „Sąd przed powrotem Chrystusa to wymysł”.",
+     "odpowiedz": "Podziękuj i poproś o jedno zdanie. Nie broń każdego szczegółu. Pokaż kolejność w samym tekście: sąd zasiada, gdy róg jeszcze mówi, a królestwo przychodzi po sądzie (Dn 7,11.26-27). Rok 1844 omawiają materiały wskazane w Zanim zaczniecie. Zaproponuj tej osobie rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Z bloku 2 zadaj tylko pierwsze pytanie. W bloku 4 przeczytajcie oba teksty i zadaj tylko pierwsze pytanie, potem notka i tabela. Nie skracaj bloku 3, bo w nim zapada wyrok na korzyść Świętych, ani bloku 5, bo w nim jest Chrystus."
+    }
+   ]
+  }
+ ]
+}

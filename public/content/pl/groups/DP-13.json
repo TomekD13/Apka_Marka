@@ -1,0 +1,762 @@
+{
+ "tytul": "Jak długo jeszcze?",
+ "id": "DP-13",
+ "seria": "Proroctwa Daniela",
+ "opis": "Trzy liczby z ostatniej strony Daniela, księga otwarta w czasie końca i obietnica dla tych, którzy czekają.",
+ "tryb": "ksiegi-ciagly",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 10,4-6; 12,5-7; 12,8-10; 12,11-12; 12,13",
+  "p2": "Kpł 16,4; Dn 11,31-35",
+  "p3": "bez osobnych cytatów, odnośniki: Ap 12,6.14; Iz 30,18"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 18,
+  "p2": 22,
+  "p3": 26
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "1260 lat",
+  "1290 i 1335 dni",
+  "czas końca",
+  "czekanie",
+  "wytrwałość",
+  "nadzieja",
+  "Chrystus"
+ ],
+ "wersja": 1,
+ "zdanie": "Czas ucisku był policzony, a Chrystus mówi każdemu, kto na Niego czeka, to samo co Danielowi: idź swoją drogą, spoczniesz i powstaniesz.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Nad Tygrysem pada pytanie, które wraca w całej Księdze Daniela: jak długo jeszcze? Odpowiedź ma trzy liczby i jedno polecenie. Pierwszą liczbę szkoła historyczna czyta tak jak w rozdziale 7, czyli jako 1260 lat od 538 do 1798 roku. Rok 1798 otwiera czas końca, w którym zapieczętowana księga miała się otworzyć. Dwie dłuższe liczby tekst podaje bez dat i tak zostają na poziomie 1. Najważniejsze stoi na końcu. Ten, który przysięga nad rzeką, mówi Danielowi, że spocznie i powstanie. Z tą pewnością grupa ma wyjść.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Warto wiedzieć, co tu jest sporne. Początek i koniec 1260 lat mają w historii wyraźne wydarzenia. Początek 1290 i 1335 lat wykładowcy szkoły historycznej wskazują mniej pewnie, a do tego różnie rozumieli, czym jest „stała ofiara codzienna”. Dlatego na poziomie 1 te dwa okresy zostają bez dat. Rachunek klasyczny, czyli lata 508, 1798 i 1843, stoi w Kontekście na poziomie 2, razem ze zdaniem, że ten punkt jest słabiej potwierdzony.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Przy stole mogą siedzieć osoby, dla których papież jest ważną postacią wiary. Każde zdanie o 1260 latach mogą usłyszeć jako zdanie o swojej rodzinie.",
+      "Liczby 1290 i 1335 przyciągają rachmistrzów. Ktoś zechce dodawać je do dzisiejszych dat.",
+      "Ktoś przyłoży „czas ostateczny” do wiadomości z ostatnich tygodni.",
+      "Słowo „spoczniesz” może dotknąć kogoś, kto niedawno pożegnał bliską osobę.",
+      "Ktoś zna wykład o 1290 i 1335 latach i zechce go wygłosić zamiast ciebie."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** na poziomie 1 nie dopowiadaj dat do liczb 1290 i 1335. Nie mów o ludziach, mów o systemie. Nie kończ na liczbach, kończ na wersecie 13.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Jednym zdaniem: na co czekałeś w życiu najdłużej i co pomogło ci nie zrezygnować?",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "Mąż w lnianej szacie",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Ostatnie widzenie Daniela, zapisane w rozdziałach 10-12, zaczyna się nad Tygrysem.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 10,4-6",
+       "przeklad": "BW",
+       "akapity": [
+        "A dwudziestego czwartego dnia pierwszego miesiąca byłem nad brzegiem Wielkiej Rzeki, to jest Tygrysu. A gdy podniosłem oczy i spojrzałem, oto był mąż, ubrany w szatę lnianą, a biodra miał przepasane pasem ze złota z Ufas. Ciało jego było podobne do topazu, oblicze jego jaśniało jak błyskawica, a oczy jego jak pochodnie płonące, ramiona i nogi jego błyszczały jak miedź wypolerowana, a dźwięk jego głosu był potężny jak wrzawa mnóstwa ludu."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Opiszcie postać nad rzeką, używając tylko słów tekstu. Które szczegóły pokazują, że to ktoś więcej niż człowiek?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Ten sam „mąż obleczony w szatę lnianą” stoi nad rzeką także na ostatniej stronie księgi i tam odpowiada na pytanie: „Kiedy przyjdzie koniec tych dziwnych rzeczy?”. **Co znaczy, że na pytanie o koniec dziejów odpowiada właśnie ktoś taki?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Daniel ogląda tę postać po trzech tygodniach żałoby i postu. **Czego potrzebuje człowiek, który długo czeka na Boże działanie? Co daje mu samo zobaczenie, kto stoi nad rzeką?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Rozdziały 10-12 to jedno widzenie, ostatnie w księdze. W rozdziale 10 Daniel widzi nad Tygrysem postać w lnianej szacie. W rozdziale 11 słyszy długą zapowiedź dziejów, od królów perskich aż do czasu końca. Początek rozdziału 12 obiecuje, że lud Boży zostanie wybawiony, a ci, którzy śpią w prochu, obudzą się. Potem księga zostaje zapieczętowana. Wersety 5-13 są epilogiem. Nad tą samą rzeką pada pytanie, jak długo to wszystko potrwa.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** Widzenie przyszło w trzecim roku Cyrusa (Dn 10,1). Dekret tego króla pozwolił już wygnańcom wracać do Jerozolimy, ale odbudowa szła ciężko. Daniel jest starym człowiekiem i od trzech tygodni pości w żałobie (Dn 10,2-3). Liczby z wersetów 7, 11 i 12 liczy się tak jak inne okresy proroctw Daniela, według zasady, że w proroczym obrazie dzień oznacza rok (Lb 14,34; Ez 4,6).",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel pości i modli się o swój lud, a odpowiedź obejmuje całe wieki. **Co to mówi o tym, jak Bóg odpowiada człowiekowi, który martwi się o przyszłość?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Szata na Dzień Pojednania",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Kpł 16,4",
+       "przeklad": "BW",
+       "akapity": [
+        "Ubierze świętą lnianą tunikę i na ciele swoim będzie miał lniane spodnie, opasze się lnianym pasem, nawinie sobie lniany zawój. Są to szaty święte; obmyje najpierw swoje ciało wodą, a potem je wdzieje."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "W takich szatach arcykapłan raz w roku, w Dniu Pojednania, wchodził przed Boga w miejscu najświętszym. **Co ten strój mówi o postaci, która w Księdze Daniela odpowiada na pytanie o koniec?**",
+     "poziom": 2
+    },
+    {
+     "typ": "notka",
+     "tekst": "Len był strojem kapłańskim. W Dniu Pojednania arcykapłan odkładał złote szaty i wchodził przed Boga w prostym lnie (Kpł 16,4.23). Tego dnia oczyszczano świątynię i lud. Postać z Dn 10,5-6 ma na sobie len kapłana, a zarazem jaśnieje jak błyskawica i ogień. Na pytanie „jak długo” odpowiada więc niebiański Arcykapłan, Chrystus, który służy swojemu ludowi w świątyni w niebie (Hbr 8,1-2).",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "Jak długo?",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 12,5-7",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy ja, Daniel, spojrzałem, oto dwaj inni aniołowie stali, jeden z tej strony rzeki, a drugi z tamtej strony rzeki. I rzekłem do męża obleczonego w szatę lnianą, który stał nad wodą rzeki: Kiedy przyjdzie koniec tych dziwnych rzeczy? Wtedy usłyszałem, jak mąż obleczony w szatę lnianą, który stał nad wodami rzeki, podniósł prawicę i lewicę ku niebu i przysięgał na tego, który żyje wiecznie: Będzie to trwało czas wyznaczony, dwa czasy i pół czasu, a gdy doszczętnie będzie zniszczona, wtedy się to wszystko spełni."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Mąż w lnianej szacie przysięga na Tego, „który żyje wiecznie”, a mówi o czasie, który ma swój koniec. **Co mówi zestawienie wiecznego Boga z odmierzonym czasem ucisku?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Mały róg z rozdziału 7 miał męczyć Świętych „aż do czasu i dwóch czasów i pół czasu”. **Co znaczy, że na pytanie o koniec niebo odpowiada tą samą miarą? O jakim okresie w dziejach ludu Bożego mówi więc werset 7?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Werset 7 kończy się słowami „a gdy doszczętnie będzie zniszczona”. W hebrajskim chodzi o moc świętego ludu. **Co mówi to, że koniec przychodzi wtedy, gdy lud Boży po ludzku nie ma już siły?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Szkoła historyczna, którą znali już reformatorzy XVI wieku, widzi w wersecie 7 ten sam okres co w Dn 7,25. Trzy i pół czasu, liczone po 360 dni, to 1260 dni, a każdy dzień to zwykły rok. Przez te lata Rzym papieski, czyli władza religijno-polityczna, która od VI do XVIII wieku łączyła urząd kościelny z przymusem państwa, łamał siłę ludzi wiernych Bożemu słowu. To ocena systemu, nie wiary ani zbawienia ludzi. Ten sam tekst ostrzega każdą wspólnotę, także naszą.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Rok | Wydarzenie | Tekst | |---|---|---| | 538 | Ostrogoci odstępują od oblężenia Rzymu, list Justyniana z 533 roku może wejść w życie | Dn 7,25; 12,7 | | 1798 | generał Berthier wkracza do Rzymu i bierze do niewoli papieża Piusa VI | Dn 7,25; 12,7 |",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: dwie ręce i jedna złamana",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "W wersecie 7 BW zostawia zdanie bez podmiotu: „a gdy doszczętnie będzie zniszczona”. Hebrajski mówi pełniej, że wszystko się spełni, gdy dobiegnie końca rozbijanie ręki świętego ludu. Słowo `jad`, ręka, oznacza w hebrajskim także siłę i władzę. Przekład ekumeniczny oddaje to jako „potęgę świętego ludu”.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "W tym samym wersecie mąż w lnianej szacie podnosi ku niebu obie ręce, prawicę i lewicę. Ręka ludu zostaje złamana, a ręce Tego, który przysięga, są podniesione do nieba.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Dwie drobne różnice dotyczą też wersetów 5 i 6. W hebrajskim stoi „dwaj inni”, bez słowa „aniołowie”, które dopowiada BW. Pytanie z wersetu 6 zadaje w hebrajskim jeden z nich, tak jak oddaje to przekład ekumeniczny. BW wkłada je w usta Daniela.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co mówi zestawienie dwóch rąk podniesionych do nieba z ręką ludu, która zostaje złamana? Czyja siła przetrwa ten czas?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 2
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "Zamknięte aż do czasu ostatecznego",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 12,8-10",
+       "przeklad": "BW",
+       "akapity": [
+        "Wprawdzie słyszałem to, lecz tego nie rozumiałem, i rzekłem: Panie mój! Jakiż jest koniec tych rzeczy? Wtedy rzekł: Idź, Danielu, bo słowa są zamknięte i zapieczętowane aż do czasu ostatecznego. Wielu będzie oczyszczonych, wybielonych i wypławionych, lecz bezbożni będą postępować bezbożnie. Żaden bezbożny nie będzie miał poznania, lecz roztropni będą mieli poznanie."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Daniel nie rozumie odpowiedzi i nie dostaje wyjaśnienia. Słyszy tylko, że słowa są zapieczętowane „aż do czasu ostatecznego”. **Zestawcie to z odpowiedzią z wersetu 7. Kiedy według tych wersetów zamknięte słowa mogą się otworzyć?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Werset 10 mówi, co w tym czasie będzie się działo z ludźmi. **Co dzieje się z jednymi, a co z drugimi? Czego ten werset nie obiecuje, choć poznania ma być więcej?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Zrozumienie przychodzi do „roztropnych” dopiero w czasie ostatecznym, wieki po Danielu. **Co to mówi o tym, w jakim tempie Bóg odsłania swoje plany? Dlaczego to może być dla nas dobre?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Zestawienie wersetów 7 i 9 wiąże koniec zapieczętowania z końcem trzech i pół czasu. Dlatego czas ostateczny zaczyna się w 1798 roku. Pod koniec XVIII wieku i w XIX wieku ludzie w wielu krajach naraz zaczęli na nowo badać Księgę Daniela. Słowa, których Daniel nie rozumiał, otworzyły się wtedy, gdy przyszedł ich czas.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "Błogosławiony, kto wytrwa",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 12,11-12",
+       "przeklad": "BW",
+       "akapity": [
+        "Od czasu zniesienia stałej ofiary codziennej i postawienia obrzydliwości spustoszenia upłynie tysiąc dwieście dziewięćdziesiąt dni. Błogosławiony ten, kto wytrwa i dożyje do tysiąca trzystu trzydziestu pięciu dni."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Werset 7 mówił o trzech i pół czasu, czyli o 1260 dniach. **Jakie dwie liczby dochodzą teraz? Co mówi to, że obie są dłuższe niż 1260?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Werset 11 podaje, od czego liczyć, a werset 12 kończy się błogosławieństwem. **Kogo to błogosławieństwo dotyczy? Co werset mówi o tym człowieku?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Błogosławiony jest ten, kto „wytrwa i dożyje”. **Co pomaga wytrwać, gdy na Boże działanie trzeba czekać dłużej, niż się człowiek spodziewał?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Te same słowa wcześniej",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 11,31-35",
+       "przeklad": "BW",
+       "akapity": [
+        "A wojska wysłane przez niego wystąpią i zbezczeszczą świątynię i twierdzę, zniosą stałą codzienną ofiarę i postawią obrzydliwość spustoszenia. A tych, którzy bezbożnie będą postępować wbrew przymierzu, zwiedzie pochlebstwami do odstępstwa, lecz lud tych, którzy znają swojego Boga, umocni się i będą działać. A roztropni wśród ludu doprowadzą wielu do właściwego poznania; lecz przez pewien czas padać będą od miecza i ognia, od uprowadzenia i rabunku. A gdy będą padać, doznają małej pomocy; i wielu przyłączy się do nich obłudnie. Nawet niektórzy spośród roztropnych upadną, aby wśród nich nastąpiło wypławienie, oczyszczenie i wybielenie aż do czasu ostatecznego, gdyż to jeszcze potrwa pewien czas."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Które słowa z Dn 12,10-11 pojawiają się już tutaj? Co to podobieństwo mówi o tym, gdzie w dziejach szukać początku 1290 dni?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Fragment kończy się słowami „aż do czasu ostatecznego, gdyż to jeszcze potrwa pewien czas”. **Co to zdanie mówi ludziom, którzy cierpią i nie widzą końca?**",
+     "poziom": 2
+    },
+    {
+     "typ": "notka",
+     "tekst": "Dn 11,31 i 12,11 opisują to samo wydarzenie prawie tymi samymi słowami. Zniesiona zostaje stała codzienna ofiara i postawiona obrzydliwość spustoszenia. Także trzy słowa oczyszczenia z 11,35 wracają w 12,10. Rozdział 12 nie otwiera więc nowej historii. Liczy czas tej samej walki, którą opisał rozdział 11, i podaje, ile potrwa.",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: rachunek klasyczny",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna liczy 1290 i 1335 lat od wspólnego początku. Okres 1290 lat jest o trzydzieści lat dłuższy niż 1260 lat, a kończy się razem z nimi w 1798 roku. Początek wypada więc w 508 roku. Złączenie władzy Franków z biskupem Rzymu było według tej szkoły ważnym krokiem do postawienia „obrzydliwości spustoszenia”, czyli systemu, który narzucał naukę siłą. Okres 1335 lat sięga stąd do 1843 roku. Ten punkt jest słabiej potwierdzony niż lata 538 i 1798. Historycy różnie datują chrzest Chlodwiga, a tekst nie mówi, od czego liczyć 1335 dni.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Rok | Wydarzenie | Tekst Pisma | |---|---|---| | 508 | Chlodwig, król Franków, po zwycięstwie nad Wizygotami jako pierwszy władca germański wiąże swoje królestwo z biskupem Rzymu | Dn 12,11 | | 1798 | generał Berthier wkracza do Rzymu i bierze do niewoli papieża Piusa VI | Dn 7,25; 12,11 | | 1843 | koniec 1335 lat w rachunku klasycznym, czas ruchu oczekiwania na powrót Chrystusa | Dn 12,12 |",
+     "poziom": 2
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "podaj ten rachunek, jeśli grupa o niego pyta, i powiedz uczciwie, że ten punkt jest mniej pewny niż 538 i 1798. Nie wracaj do niego w Zastosowaniu.",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: kto czeka",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "BW oddaje werset 12 słowami „Błogosławiony ten, kto wytrwa”. Hebrajski ma tu imiesłów `mechakke`, czyli „ten, kto czeka”. To czekanie z nadzieją, wytrwałe wypatrywanie. Ten sam czasownik i to samo słowo „błogosławiony”, `aszre`, łączy Iz 30,18, gdzie szczęśliwi są ci, którzy czekają na Pana. Werset Daniela nie chwali więc samej odporności. Chwali człowieka, który wie, na kogo czeka.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Czym różni się czekanie, o którym mówi ten werset, od samego przetrwania? Co zmienia się w czekaniu, gdy wiadomo, na kogo się czeka?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: 1290 i 1335",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Wersety 11 i 12 należą do najtrudniejszych w księdze. Prawie wszyscy wykładowcy wiążą je z trzema i pół czasu z wersetu 7, ale liczą je różnie.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła preterystyczna liczy dosłowne dni i wiąże je z prześladowaniem za Antiocha IV w II wieku przed Chr., gdy zbezczeszczono świątynię w Jerozolimie. Jej mocną stroną jest to, że Antioch naprawdę przerwał ofiary. Szkoła historyczna odpowiada, że widzenie sięga czasu ostatecznego (Dn 12,9), a po śmierci Antiocha koniec nie nadszedł.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna widzi w tych liczbach dni ostatnich lat przed powrotem Chrystusa, po trzech i pół roku panowania antychrysta. Jej mocną stroną jest powaga, z jaką traktuje koniec. Szkoła historyczna odpowiada, że miara z wersetu 7 jest tą samą miarą co w Dn 7,25. Róg z rozdziału 7 działa zaś przez wieki, nie przez kilka lat.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna liczy wszystkie trzy okresy w latach. Trzy i pół czasu, liczone po 360 dni, to 1260 dni, a każdy dzień to zwykły rok. To samo przeliczenie czasów na dni widać w Ap 12,6.14. Dłuższe okresy jej wykładowcy liczą zwykle od wspólnego początku w 508 roku, gdy król Franków jako pierwszy z władców germańskich związał swoje królestwo z biskupem Rzymu. Przy takim rachunku 1290 lat kończy się w 1798 roku, razem z 1260 latami. Okres 1335 lat sięga 1843 roku, czasu wielkiego oczekiwania na powrót Chrystusa. Ten początek jest jednak słabiej potwierdzony niż rok 538, a sami wykładowcy tej szkoły różnie rozumieją „stałą ofiarę codzienną”.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Wszystkie szkoły zgadzają się, że czas ucisku jest policzony, a błogosławieństwo należy do tego, kto czeka.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Dlaczego uczciwe przyznanie, że czegoś nie wiemy na pewno, może wzmacniać zaufanie do reszty wykładu? Co w wersetach 11-12 zostaje pewne przy każdym rachunku?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie rozstrzygaj sporu o początek 1290 i 1335 lat. Wystarczy pokazać, że wszystkie trzy okresy liczone w latach prowadzą do czasu ostatecznego.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 5,
+   "tytul": "Idź swoją drogą",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 12,13",
+       "przeklad": "BW",
+       "akapity": [
+        "Lecz ty idź swoją drogą, aż przyjdzie koniec; i spoczniesz, i powstaniesz do swojego losu u kresu dni."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Księga kończy się słowami „u kresu dni”. Wcześniej padły liczby 1260, 1290 i 1335. **Co jest dla Daniela pewne, choć nie dostał ani jednej daty?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Nad rzeką przysięgał Ten, „który żyje wiecznie”, a Daniel słyszy, że „powstanie”. **Na czym opiera się ta obietnica dla człowieka, który ma przed sobą już tylko śmierć?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Daniel ma „spocząć”, zanim przyjdzie koniec. **Co znaczy, że Bóg nie wymaga od niego, żeby dożył końca, tylko żeby szedł swoją drogą?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Mąż w lnianej szacie to Chrystus. Ma na sobie len arcykapłana, a jaśnieje jak błyskawica i ogień (Dn 10,5-6). To On przysięga, że czas ucisku ma koniec. Słowo „powstaniesz” to ten sam hebrajski czasownik, którym zaczyna się rozdział 12: „powstanie Michał”. Rozdział otwiera obrońca ludu Bożego, który powstaje, a zamyka obietnica, że powstanie także Daniel. Ostatnie słowo nie należy do liczb, tylko do Niego.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel chciał znać koniec, a usłyszał: „idź swoją drogą”. **W jakich sprawach czekanie na odpowiedź od Boga zatrzymuje cię w miejscu, zamiast pozwolić iść dalej?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Werset 12 błogosławi tych, którzy czekają wytrwale. **Po czym poznać, czy w naszym zborze czekamy na Chrystusa z nadzieją, czy z lękiem albo z przyzwyczajenia?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: **gdzie dziś potrzebujesz usłyszeć to, co usłyszał Daniel: idź swoją drogą, spoczniesz i powstaniesz?** Nie musisz mówić, o co chodzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Przez wieki wierzący czekali na koniec dłużej, niż się spodziewali, a niektórzy pomylili się co do tego, co ma nastąpić. **Czy błogosławieństwo z wersetu 12 należy także do nich? Co odróżnia wytrwałe czekanie od upierania się przy własnym rachunku?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu: werset 12 błogosławi tego, kto czeka, a nie tego, kto dobrze policzył.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Czas ucisku był policzony, a Chrystus mówi każdemu, kto na Niego czeka, to samo co Danielowi: idź swoją drogą, spoczniesz i powstaniesz.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 12,13.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "W tych dniach zauważ, na co czekasz niecierpliwie. Powiedz Bogu wprost, co w tym czekaniu jest najtrudniejsze, i zostań z Nim chwilę bez proszenia o termin.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Przypomnij sobie jedną Bożą obietnicę, która w twoim życiu już się spełniła. Niech ona umacnia twoje zaufanie do obietnic, które jeszcze się nie spełniły.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** zapytaj siebie, czy twoja wiara potrzebuje dat i pewnych rachunków, żeby się nie zachwiać. Jeśli tak, oddaj tę potrzebę Bogu i zostań przy Nim samym.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**„To się dzieje teraz, widać po wiadomościach” albo nazwa dzisiejszego papieża, państwa, polityka czy organizacji.** Przerwij spokojnie i od razu. Okresy proroczne tego rozdziału mają początek i koniec w przeszłości, a materiał nie mówi o bieżących wydarzeniach ani o żyjących ludziach. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do bloku 5.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zaczyna liczyć dalej: „Jeśli dodać 1335 do...” albo „skoro czas końca trwa od 1798 roku, to koniec świata będzie w...”.** Zatrzymaj to. Proroctwa czasowe Daniela kończą się na 1844 roku i nie podają żadnej przyszłej daty. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna. Werset 12 obiecuje błogosławieństwo temu, kto czeka, i nikomu nie obiecuje daty.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „My na szczęście rozumiemy, a inni błądzą”.** Zatrzymaj to natychmiast, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz wprost: „To proroctwo ocenia system, który łączył wiarę z przymusem państwa. Nikomu nie daje prawa do pogardy”. Werset 10 mówi o oczyszczeniu, nie o wyższości. Ten tekst czyta się najpierw jako ostrzeżenie dla siebie.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, dla kogo papież jest ważną postacią wiary, pyta wprost: „Czyli według was papież to antychryst?”, albo wychodzi z poczuciem, że zaatakowano jego rodzinę.** Nie wykręcaj się i nie atakuj. Możesz powiedzieć, że czytasz ten tekst tak jak wielu chrześcijan od czasów reformacji. Widzisz w nim ocenę systemu, który przez wieki łączył władzę kościelną z przymusem państwa. Wiary twojego rozmówcy i jego bliskich ten tekst nie ocenia. Słowa „antychryst” w Księdze Daniela nie ma i ten materiał go nie używa. Podziękuj za pytanie, a po spotkaniu podejdź i słuchaj dłużej, niż mówisz.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś boi się końca albo sądu: „Skoro to już czas końca, a ja nie jestem gotowy...”.** Wróć do wersetu 13. Człowiek, który usłyszał najwięcej o końcu, dostał od Boga trzy spokojne słowa: idź, spoczniesz, powstaniesz. Odpowiedź na pytanie „jak długo” dał Ten, który stoi po stronie ludu. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład albo mówi: „Przecież daty 1290 i 1335 lat są znane, czemu ich tu nie ma?”.** Podziękuj i poproś o jedno zdanie. Wykładowcy szkoły historycznej liczą te okresy od 508 roku, do 1798 i do 1843. Ten początek jest jednak słabiej potwierdzony niż rok 538, a oni sami różnie rozumieją „stałą ofiarę codzienną”. Dlatego materiał zostawia te liczby na poziomie 1 bez dat, a rachunek podaje w Kontekście na poziomie 2. Potem wróć do tekstu i zaproponuj tej osobie rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Czy to znaczy, że Jezus jest aniołem? W wersecie 5 stoi: dwaj inni aniołowie.”** Odpowiedz krótko, że nie. W hebrajskim tekście wersetu 5 stoi „dwaj inni”, a słowo „aniołowie” dopowiada BW. W tym wykładzie mąż w lnianej szacie to Chrystus, Syn Boży. Nie jest istotą stworzoną. Nie rozwijaj tego dziś.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Z bloku 1 zadaj tylko pierwsze pytanie. W bloku 3 przeczytajcie tekst i zadaj tylko pierwsze pytanie, potem notka. Nie skracaj bloku 2, bo w nim pada odpowiedź na pytanie „jak długo”, ani bloku 5, bo w nim jest Chrystus.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "„To się dzieje teraz, widać po wiadomościach” albo nazwa dzisiejszego papieża, państwa, polityka czy organizacji.",
+     "odpowiedz": "Przerwij spokojnie i od razu. Okresy proroczne tego rozdziału mają początek i koniec w przeszłości, a materiał nie mówi o bieżących wydarzeniach ani o żyjących ludziach. Powiedz: „Zostańmy przy tym, co stoi w tekście”, i wróć do bloku 5."
+    },
+    {
+     "sytuacja": "Ktoś zaczyna liczyć dalej: „Jeśli dodać 1335 do...” albo „skoro czas końca trwa od 1798 roku, to koniec świata będzie w...”.",
+     "odpowiedz": "Zatrzymaj to. Proroctwa czasowe Daniela kończą się na 1844 roku i nie podają żadnej przyszłej daty. Jezus powiedział wprost, że dnia Jego przyjścia nikt nie zna. Werset 12 obiecuje błogosławieństwo temu, kto czeka, i nikomu nie obiecuje daty."
+    },
+    {
+     "sytuacja": "Padają żarty albo pogardliwe słowa o ludziach innej wiary, albo ktoś mówi: „My na szczęście rozumiemy, a inni błądzą”.",
+     "odpowiedz": "Zatrzymaj to natychmiast, także wtedy, gdy przy stole nie ma nikogo z innej tradycji. Powiedz wprost: „To proroctwo ocenia system, który łączył wiarę z przymusem państwa. Nikomu nie daje prawa do pogardy”. Werset 10 mówi o oczyszczeniu, nie o wyższości. Ten tekst czyta się najpierw jako ostrzeżenie dla siebie."
+    },
+    {
+     "sytuacja": "Ktoś, dla kogo papież jest ważną postacią wiary, pyta wprost: „Czyli według was papież to antychryst?”, albo wychodzi z poczuciem, że zaatakowano jego rodzinę.",
+     "odpowiedz": "Nie wykręcaj się i nie atakuj. Możesz powiedzieć, że czytasz ten tekst tak jak wielu chrześcijan od czasów reformacji. Widzisz w nim ocenę systemu, który przez wieki łączył władzę kościelną z przymusem państwa. Wiary twojego rozmówcy i jego bliskich ten tekst nie ocenia. Słowa „antychryst” w Księdze Daniela nie ma i ten materiał go nie używa. Podziękuj za pytanie, a po spotkaniu podejdź i słuchaj dłużej, niż mówisz."
+    },
+    {
+     "sytuacja": "Ktoś boi się końca albo sądu: „Skoro to już czas końca, a ja nie jestem gotowy...”.",
+     "odpowiedz": "Wróć do wersetu 13. Człowiek, który usłyszał najwięcej o końcu, dostał od Boga trzy spokojne słowa: idź, spoczniesz, powstaniesz. Odpowiedź na pytanie „jak długo” dał Ten, który stoi po stronie ludu. Jeśli lęk jest stary i głęboki, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu."
+    },
+    {
+     "sytuacja": "Ktoś, kto zna temat z wykładów, chce wygłosić własny wykład albo mówi: „Przecież daty 1290 i 1335 lat są znane, czemu ich tu nie ma?”.",
+     "odpowiedz": "Podziękuj i poproś o jedno zdanie. Wykładowcy szkoły historycznej liczą te okresy od 508 roku, do 1798 i do 1843. Ten początek jest jednak słabiej potwierdzony niż rok 538, a oni sami różnie rozumieją „stałą ofiarę codzienną”. Dlatego materiał zostawia te liczby na poziomie 1 bez dat, a rachunek podaje w Kontekście na poziomie 2. Potem wróć do tekstu i zaproponuj tej osobie rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "„Czy to znaczy, że Jezus jest aniołem? W wersecie 5 stoi: dwaj inni aniołowie.”",
+     "odpowiedz": "Odpowiedz krótko, że nie. W hebrajskim tekście wersetu 5 stoi „dwaj inni”, a słowo „aniołowie” dopowiada BW. W tym wykładzie mąż w lnianej szacie to Chrystus, Syn Boży. Nie jest istotą stworzoną. Nie rozwijaj tego dziś."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Z bloku 1 zadaj tylko pierwsze pytanie. W bloku 3 przeczytajcie tekst i zadaj tylko pierwsze pytanie, potem notka. Nie skracaj bloku 2, bo w nim pada odpowiedź na pytanie „jak długo”, ani bloku 5, bo w nim jest Chrystus."
+    }
+   ]
+  }
+ ]
+}

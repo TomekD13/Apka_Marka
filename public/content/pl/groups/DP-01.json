@@ -1,0 +1,901 @@
+{
+ "tytul": "Jak czytać proroctwa Daniela",
+ "id": "DP-01",
+ "seria": "Proroctwa Daniela",
+ "opis": "Skąd wiadomo, jak czytać widzenia Daniela, i dlaczego klucz do nich podaje sama księga.",
+ "tryb": "ksiegi-hybrydowy",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 2,27-30; 7,15-17; 8,15-17.20-21; 9,1-2.21-23; 12,4.8-10; 2,44; 7,13-14; 8,25; 9,26; 12,1",
+  "p2": "Dn 7,23; 8,22; Lb 14,34; Ez 4,6; Dn 9,24; Dn 9,25 (Ekum.)",
+  "p3": "Mt 24,15"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 18,
+  "p2": 25,
+  "p3": 29
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "wykład proroctw",
+  "dzień za rok",
+  "szkoła historyczna",
+  "Chrystus",
+  "Pismo"
+ ],
+ "wersja": 1,
+ "zdanie": "Klucz do widzeń Daniela leży w samej Biblii, a każde z nich kończy się przy Chrystusie.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "To spotkanie nie wykłada teorii. Czyta pięć miejsc, w których sam Daniel pokazuje, jak rozumieć jego widzenia. Bóg je daje, anioł objaśnia symbole, a Daniel bada wcześniejsze proroctwo i się modli. Pełne zrozumienie przychodzi z czasem i do ludzi, którzy pozwalają się Bogu oczyścić. Seria trzyma się szkoły historycznej, czyli czyta Daniela tak, jak czytali go reformatorzy XVI wieku. Widzenia opisują w niej nieprzerwany ciąg dziejów od czasów proroka do powtórnego przyjścia Chrystusa, a w proroczym czasie dzień oznacza rok. Utożsamienia i daty materiał podaje wprost. Sporne bywa, od którego dekretu liczyć siedemdziesiąt tygodni i które wydarzenia wyznaczają granice 1260 lat. Grupa ma wyjść z przekonaniem, że klucz do Daniela leży w samej Biblii, a każde jego widzenie kończy się przy Chrystusie.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Bieżąca polityka. Ktoś zechce dopasować bestie albo rogi do dzisiejszych państw i przywódców. Materiał tego nie robi.",
+      "Liczenie przyszłości. Zasada dzień za rok bywa pokusą, żeby wyliczyć datę końca. Okresy proroczne Daniela mają początek i koniec w przeszłości.",
+      "Ludzie innej wiary. Przy stole mogą siedzieć osoby, dla których papież jest ważną postacią wiary, albo ktoś, kto zna z mediów zupełnie inne odczytanie Daniela. Wykład dotyczy systemów władzy, nie ludzi.",
+      "Lęk. Słowa „czas ostateczny” u wielu budzą strach, nie nadzieję.",
+      "Znawca. Ktoś zna temat dobrze i zechce wygłosić własny wykład zamiast rozmawiać nad tekstem."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Goście.** Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** nie podawaj znaczeń symboli, zanim grupa sama nie przeczyta, co mówi tekst. Nie rozwiązuj przy okazji wszystkich proroctw. Nie broń wykładu podniesionym głosem. Pokazuj werset.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Przypomnij sobie coś, co zrozumiałeś dopiero po czasie: zdanie rodzica, czyjąś decyzję, wydarzenie z własnego życia. Powiedz jednym zdaniem, co ci wtedy pomogło zrozumieć.",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "Skąd przychodzi proroctwo",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Król Nebukadnesar żąda, żeby mędrcy opowiedzieli mu jego sen i go wyjaśnili. Nikt nie potrafi. Daniel staje przed królem.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,27-30",
+       "przeklad": "BW",
+       "akapity": [
+        "Daniel odpowiedział królowi tymi słowy: Tajemnicy, o którą pyta król, nie mogą wyjawić królowi ani magowie, ani wróżbici, ani czarownicy, ani astrolodzy. Jest jednak Bóg na niebie, który objawia tajemnice i wyjawia królowi Nebukadnesarowi, co się stanie w przyszłych dniach. A twój sen i twoje widzenie, które ci przeszły przez głowę, są takie: Tobie, o królu, przyszły na twoim łożu myśli o tym, co kiedyś się stanie, a ten, który objawia tajemnice, powiedział ci, co się stanie. Nie dzięki mądrości, którą miałbym w większym stopniu niż wszyscy żyjący, jest mi objawiona ta tajemnica, lecz abym wyłożył królowi sen i abyś ty zrozumiał myśli swojego serca."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Wypiszcie z tych wersetów wszystko, co Daniel mówi o źródle snu. **Skąd sen pochodzi i jakiego czasu dotyczy?** Zwróćcie uwagę na słowa o przyszłych dniach.",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Daniel odsuwa na bok magów, wróżbitów, czarowników, astrologów i własną mądrość. **Kto albo co może dziś zająć ich miejsce, gdy ktoś bierze się do czytania proroctw?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Król leżał na łóżku i myślał o tym, „co kiedyś się stanie”. **Co mówi o Bogu to, że odpowiada na niepokój władcy, który Go nie zna?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Aramejski czasownik przetłumaczony jako „objawia” znaczy dosłownie „odsłania”. W tym rozdziale pada wiele razy i prawie zawsze łączy się ze słowem „tajemnica”. Proroctwo jest więc odsłonięciem. Nie jest zagadką dla najbystrzejszych. Sen obejmuje czas od Nebukadnesara aż do królestwa Bożego. Na tym stoi szkoła historyczna, którą przyjmowali reformatorzy XVI wieku. Według niej widzenia Daniela opisują nieprzerwany ciąg dziejów, od czasów proroka do powtórnego przyjścia Chrystusa.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Księga Daniela ma dwie połowy. Rozdziały 1-6 opowiadają o wiernych ludziach na dworze obcych królów, a rozdziały 7-12 zapisują widzenia samego Daniela. Rozdział 2 stoi w pierwszej połowie jak zapowiedź drugiej, bo już tam król śni o kolejnych królestwach. Teksty tego spotkania pochodzą z pięciu miejsc rozsianych po całej księdze. W każdym z nich Daniel coś widzi i zarazem dowiaduje się, jak to rozumieć.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** Daniel trafił do Babilonu jako młody człowiek w 605 roku przed Chr., gdy Nebukadnesar pierwszy raz zdobył Jerozolimę. Przeżył imperium babilońskie, widział jego upadek w 539 roku i służył jeszcze pod rządami Persów. Jego widzenia pochodzą z różnych lat, od panowania Belsazara po trzeci rok Cyrusa (Dn 7,1; 10,1).",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel na własne oczy oglądał upadek imperium, które wyglądało na wieczne. **Jak takie doświadczenie mogło wpłynąć na to, jak słuchał widzeń o kolejnych królestwach i o królestwie, które nie przeminie?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "Obraz i jego wykład",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Daniel widzi w nocy cztery zwierzęta wychodzące z morza, potem salę sądu w niebie. Jest przerażony.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,15-17",
+       "przeklad": "BW",
+       "akapity": [
+        "Ja, Daniel, byłem zaniepokojony w duchu z tego powodu, a to co widziałem, przestraszyło mnie. Przystąpiłem do jednego z tych, którzy tam stali, i prosiłem go o wiarygodne wyjaśnienie tego wszystkiego. I odpowiedział, i dał mi wykład wydarzeń. Owe wielkie cztery zwierzęta, to czterej królowie, którzy powstaną na ziemi."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "lacznik",
+     "tekst": "Dwa lata później Daniel ma kolejne widzenie. Baran z dwoma rogami walczy z kozłem, który ma jeden wielki róg między oczami.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,15-17.20-21",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy ja, Daniel, miałem to widzenie i starałem się je zrozumieć, wtedy stanął przede mną ktoś, kto wyglądał jak mężczyzna. I słyszałem głos ludzki nad rzeką Ulaj, który tak wołał: Gabrielu, wyjaśnij mu to widzenie. I przyszedł na miejsce, gdzie stałem, a gdy przyszedł, zląkłem się i padłem na twarz. Wtedy rzekł do mnie: Zważ, synu człowieczy, że widzenie dotyczy czasu ostatecznego. [...] Baran z dwoma rogami, którego widziałeś, oznacza królów Medii i Persji. A kozioł, to król grecki, a wielki róg, który jest między jego oczami, to król pierwszy."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "W obu scenach jest obraz i jest jego wykład. **Wypiszcie, co według wersetów 7,17 i 8,20-21 oznaczają zwierzęta i rogi.** Kto podaje te znaczenia i na czyją prośbę?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Anioł objaśnia zwierzęta i rogi, ale nie każdy szczegół wizji, na przykład trzy żebra, które niedźwiedź z wersetu 7,5 ma „w paszczy między zębami”. **Jak odróżnić to, co objaśnia sam tekst, od tego, co dopowiadamy sami? Co robić z miejscami, przy których tekst milczy?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Gabriel mówi, że widzenie „dotyczy czasu ostatecznego”. **Jak daleko w przyszłość sięga więc to, co zobaczył Daniel? Co to mówi o tym, gdzie szukać spełnienia jego widzeń?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Daniel nie wymyśla znaczeń. Pyta i dostaje odpowiedź. To pierwsza zasada tego wykładu. Biblia sama objaśnia swoje symbole. Najpierw bierzemy to, co nazywa tekst, czyli Babilon (Dn 2,38), Medów i Persów (Dn 5,28; 8,20) oraz Grecję (Dn 8,21). Dopiero od tych stałych punktów idziemy dalej. Czwartego królestwa Daniel nie nazywa. W dziejach po Grecji przyszedł Rzym. Tak czytali ten tekst już pierwsi chrześcijańscy wykładowcy.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Król czy królestwo",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,23",
+       "przeklad": "BW",
+       "akapity": [
+        "I tak rzekł: Czwarte zwierzę oznacza czwarte królestwo na ziemi, które jest inne niż wszystkie królestwa; ono pochłonie całą ziemię, podepcze i zmiażdży ją."
+       ]
+      },
+      {
+       "odnosnik": "Dn 8,22",
+       "przeklad": "BW",
+       "akapity": [
+        "A to, że został złamany, a cztery inne wyrosły zamiast niego, znaczy: Z jego narodu powstaną cztery królestwa, ale nie z taką mocą, jaką on miał."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Anioł raz mówi „czterej królowie”, a raz „czwarte królestwo”. Róg kozła to „król pierwszy”, a cztery rogi to „cztery królestwa”. **Co ta zamienność słów „król” i „królestwo” podpowiada o tym, czego szukać w historii, gdy w widzeniu pojawia się zwierzę albo róg?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Dlaczego to rozróżnienie ma znaczenie dla tego, jak mówimy o ludziach, którzy żyją pod jakąś władzą albo do niej należą?**",
+     "poziom": 2
+    },
+    {
+     "typ": "notka",
+     "tekst": "Zwierzęta i rogi oznaczają królestwa i systemy władzy. Ocena dotyczy systemu i tego, co robi. Nie jest wyrokiem o wierze ani o zbawieniu ludzi, którzy pod nim żyli albo żyją. Ten sam tekst ostrzega każdą wspólnotę wierzących, która chciałaby mieć rację i jeszcze władzę.",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 2
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "Prorok z księgą w ręku",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Babilon właśnie upadł. Daniel jest starym człowiekiem.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 9,1-2.21-23",
+       "przeklad": "BW",
+       "akapity": [
+        "W pierwszym roku Dariusza, syna Ahaszwerosza z rodu medyjskiego, który został królem państwa chaldejskiego, w pierwszym roku jego panowania ja, Daniel, zwróciłem uwagę w księgach na liczbę lat, które miały upłynąć według słowa Pana do proroka Jeremiasza, nad ruinami Jeruzalemu, to jest siedemdziesiąt lat. [...]",
+        "Gdy więc jeszcze mówiłem i modliłem się, oto nagle w czasie ofiary wieczornej przyleciał do mnie ów mąż Gabriel, którego przedtem oglądałem w widzeniu. Przybył i rzekł do mnie: Danielu, oto wyszedłem, aby ci dać jasne zrozumienie. Gdy zacząłeś zanosić błaganie, wyszło słowo, a ja przyszedłem, aby ci je oznajmić, bo jesteś bardzo miły; uważaj więc na słowo i zrozum widzenia!"
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "lacznik",
+     "tekst": "Między tymi wersetami Daniel długo się modli, wyznaje grzechy swojego ludu i prosi o odbudowę Jerozolimy.",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Na co dokładnie Daniel zwraca uwagę w księgach według wersetu 2?** Co mówi o nim to, że bierze liczbę lat z Jeremiasza na serio?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Gabriel przychodzi, „aby ci dać jasne zrozumienie”, a zaraz potem mówi: „uważaj więc na słowo i zrozum”. **Co w tej scenie robi Bóg, a co należy do Daniela?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Między lekturą a odpowiedzią jest modlitwa. **Co stałoby się z czytaniem proroctw, gdyby z tej sceny wyjąć modlitwę?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Jeremiasz zapowiedział siedemdziesiąt lat niewoli. Liczy się je od pierwszej deportacji w 605 roku przed Chr., którą Daniel sam przeżył. W pierwszym roku Dariusza, zaraz po upadku Babilonu w 539 roku, minęło już prawie siedemdziesiąt lat. Prorok, który rozmawiał z aniołami, siada więc nad księgą innego proroka i liczy. Zwykła zapowiedź podała zwykłe lata, więc Daniel liczy lata. Odpowiedź Gabriela przyniesie jednak liczbę w innej mierze, siedemdziesiąt tygodni (Dn 9,24).",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Dzień za rok",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Dwa miejsca, w których Bóg sam przelicza dni na lata. Jedno pochodzi z wędrówki przez pustynię, drugie z pokolenia Daniela.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Lb 14,34",
+       "przeklad": "BW",
+       "akapity": [
+        "Według liczby dni, w ciągu których badaliście tę ziemię, a było ich czterdzieści, dzień licząc za rok, będziecie ponosić karę za wasze winy przez czterdzieści lat i doznacie mojej niechęci."
+       ]
+      },
+      {
+       "odnosnik": "Ez 4,6",
+       "przeklad": "BW",
+       "akapity": [
+        "A gdy je skończysz, położysz się jeszcze raz, ale na prawym boku, i przez czterdzieści dni będziesz nosił winę domu judzkiego; wyznaczam ci po jednym dniu za każdy rok."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**W jakich okolicznościach Bóg używa tej miary w każdym z tych tekstów?** Co w nich jest dniem, a co rokiem?",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Ezechiel odgrywał swój znak przed wygnańcami w Babilonii, w tym samym pokoleniu co Daniel. **Co to zmienia, gdy czytamy u Daniela liczby podane w widzeniach pełnych symboli?**",
+     "poziom": 2
+    },
+    {
+     "typ": "notka",
+     "tekst": "W obu tekstach pada po hebrajsku ten sam zwrot, dosłownie „dzień za rok, dzień za rok”, więc Ezechiel świadomie nawiązuje do Księgi Liczb. Tę miarę stosuje się do okresów podanych w widzeniach symbolicznych. Gdy królestwa są zwierzętami, a królowie rogami, czas też jest podany w obrazie. Do zwykłych opowiadań tej miary się nie stosuje. Siedem czasów szaleństwa Nebukadnesara w rozdziale 4 to siedem lat jego życia.",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Sprawdzian: siedemdziesiąt tygodni",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Odpowiedź Gabriela pozwala sprawdzić tę miarę na liczbie, którą da się zestawić z historią. Werset 25 czytamy w przekładzie ekumenicznym. BW stawia w nim przecinek tak, że oba okresy trafiają do dwóch różnych zdań. Przekład ekumeniczny łączy siedem tygodni i sześćdziesiąt dwa tygodnie w jedną sumę.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 9,24",
+       "przeklad": "BW",
+       "akapity": [
+        "Siedemdziesiąt tygodni wyznaczono twojemu ludowi i twojemu miastu świętemu, aż dopełni się zbrodnia, przypieczętowany będzie grzech i zmazana wina, i przywrócona będzie wieczna sprawiedliwość, i potwierdzi się, widzenie i prorok i Najświętsze będzie namaszczone."
+       ]
+      },
+      {
+       "odnosnik": "Dn 9,25",
+       "przeklad": "Ekum",
+       "akapity": [
+        "Ty zaś zastanów się i zrozum: Od wydania rozkazu, dotyczącego powrotu i odbudowania Jerozolimy, aż do Pomazańca, Księcia, będzie siedem tygodni i sześćdziesiąt dwa tygodnie. Na nowo zostanie odbudowany dziedziniec i fosa, jednak będą to czasy ucisku."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Wypiszcie z wersetów 24 i 25, co ma się wydarzyć w ciągu siedemdziesięciu tygodni.** Ile czasu potrzeba na odbudowę miasta, przyjście Pomazańca i koniec grzechu?",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Siedemdziesiąt zwykłych tygodni to niecałe półtora roku. **Co dzieje się z tym proroctwem, gdy policzyć je jako tygodnie lat? Co z tego wynika dla innych liczb w tych samych widzeniach?**",
+     "poziom": 2
+    },
+    {
+     "typ": "notka",
+     "tekst": "Hebrajskie słowo „tydzień” oznacza w Biblii zwykły tydzień, siedem dni. Siedemdziesiąt tygodni to 490 dni, a dzień za rok daje 490 lat. W latach liczą ten okres prawie wszyscy wykładowcy, w każdej z trzech szkół, choć różnie ustalają początek. Rachunek wygląda tak: od dekretu króla Artakserksesa z 457 roku przed Chr. (Ezd 7) do roku 27 po Chr. mija sześćdziesiąt dziewięć tygodni, czyli 483 lata. W tym roku Jezus przyjął chrzest i zaczął swoją służbę.",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "Zamknięte aż do czasu",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Ostatnie widzenie księgi dobiega końca. Anioł mówi do Daniela.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 12,4.8-10",
+       "przeklad": "BW",
+       "akapity": [
+        "Ale ty, Danielu, zamknij te słowa i zapieczętuj księgę aż do czasu ostatecznego! Wielu będzie to badać i wzrośnie poznanie. [...]",
+        "Wprawdzie słyszałem to, lecz tego nie rozumiałem, i rzekłem: Panie mój! Jakiż jest koniec tych rzeczy? Wtedy rzekł: Idź, Danielu, bo słowa są zamknięte i zapieczętowane aż do czasu ostatecznego. Wielu będzie oczyszczonych, wybielonych i wypławionych, lecz bezbożni będą postępować bezbożnie. Żaden bezbożny nie będzie miał poznania, lecz roztropni będą mieli poznanie."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "lacznik",
+     "tekst": "W opuszczonych wersetach dwie postacie nad rzeką pytają, jak długo potrwają te zdumiewające rzeczy, i słyszą odpowiedź podaną w czasach.",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Wersety 4 i 9 mówią prawie to samo. **Co ma się stać z tymi słowami i do kiedy? Co według wersetu 4 nastąpi potem?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Werset 10 dzieli ludzi na dwie grupy. **Od czego według tego wersetu zależy, kto zrozumie? Czego oprócz wiedzy potrzeba do czytania proroctw?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Daniel pyta o koniec i słyszy: „Idź”. **Jak można żyć spokojnie z pytaniami o przyszłość, na które Bóg odpowiada dopiero z czasem?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Wyrażenie „czas ostateczny”, dosłownie „czas końca”, występuje w całej Biblii tylko u Daniela, pięć razy (Dn 8,17; 11,35.40; 12,4.9). Oznacza ostatni odcinek dziejów przed powtórnym przyjściem Chrystusa. Jego początek przypada na rok 1798, gdy generał Berthier wkroczył do Rzymu i skończył się okres 1260 lat z Dn 7,25. W XIX wieku zainteresowanie proroctwami Daniela rzeczywiście gwałtownie wzrosło. Odpieczętowanie nie oznacza jednak, że wszystko stało się łatwe. Rozumieją ci, którzy pozwalają Bogu się oczyścić.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: badać, czyli przemierzać",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "W wersecie 4 BW pisze: „Wielu będzie to badać”. Hebrajski tekst ma w tym miejscu obraz, `jeszotetu rabbim`, dosłownie „wielu będzie biegać tam i z powrotem”. Ten sam czasownik `szut` opisuje u Jeremiasza przeszukiwanie ulic Jerozolimy (Jr 5,1). U Amosa opisuje ludzi, którzy błąkają się od morza do morza, szukając słowa Pana, i go nie znajdują (Am 8,12).",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "BW oddaje więc sens zdania. Chodzi o szukanie, które przemierza tekst w tę i z powrotem, aż coś znajdzie. U Amosa ludzie szukali na próżno. U Daniela poznanie wzrośnie.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Czym różni się szukanie, które coś znajduje, od takiego, które tylko krąży w kółko? Co pomaga, żeby czytanie Daniela było tym pierwszym?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 5,
+   "tytul": "Pięć widzeń, jeden koniec",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Pięć krótkich fragmentów. Każdy pokazuje, dokąd zmierza jedno z wielkich widzeń księgi: z rozdziałów 2, 7, 8, 9 i 12.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,44",
+       "przeklad": "BW",
+       "akapity": [
+        "Za dni tych królów Bóg niebios stworzy królestwo, które na wieki nie będzie zniszczone, a królestwo to nie przejdzie na inny lud; zniszczy i usunie wszystkie owe królestwa, lecz samo ostoi się na wieki,"
+       ]
+      },
+      {
+       "odnosnik": "Dn 7,13-14",
+       "przeklad": "BW",
+       "akapity": [
+        "I widziałem w widzeniach nocnych: Oto na obłokach niebieskich przyszedł ktoś, podobny do Syna Człowieczego; doszedł do Sędziwego i stawiono go przed nim. I dano mu władzę i chwałę, i królestwo, aby mu służyły wszystkie ludy, narody i języki, Jego władza – władzą wieczną, niezmienną, jego królestwo – niezniszczalne."
+       ]
+      },
+      {
+       "odnosnik": "Dn 8,25",
+       "przeklad": "BW",
+       "akapity": [
+        "Działając podstępnie dzięki mądrości, będzie miał powodzenie; będzie pyszny w sercu i wielu zniszczy niespodzianie. Lecz gdy powstanie przeciwko księciu książąt, zostanie zmiażdżony bez udziału ludzkiej ręki."
+       ]
+      },
+      {
+       "odnosnik": "Dn 9,26",
+       "przeklad": "BW",
+       "akapity": [
+        "A po sześćdziesięciu dwóch tygodniach Pomazaniec będzie zabity i nie będzie go; [...]"
+       ]
+      },
+      {
+       "odnosnik": "Dn 12,1",
+       "przeklad": "BW",
+       "akapity": [
+        "W owym czasie powstanie Michał, wielki książę, który jest orędownikiem synów twojego ludu, a nastanie czas takiego ucisku, jakiego nigdy nie było, odkąd istnieją narody, aż do owego czasu. W owym to czasie wybawiony będzie twój lud, każdy, kto jest wpisany do księgi żywota."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Kto albo co stoi na końcu każdego z tych pięciu fragmentów?** Co się powtarza, a co każdy dokłada do poprzednich?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Imperia, rogi i liczby zajmują w tych rozdziałach dużo miejsca, ale żadne widzenie na nich się nie kończy. **Co to podpowiada o tym, po co czytać proroctwa i na kim skupić wzrok?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Pomazaniec w rozdziale 9 zostaje zabity, a w rozdziale 12 wielki książę powstaje i staje przy swoim ludzie. **Co słyszycie, gdy czytacie te dwa zdania jedno po drugim? Którą historię z Ewangelii przypominają?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Rozdziały 2, 7, 8 i 10-12 opowiadają tę samą historię coraz dokładniej. Każde widzenie zaczyna w czasach Daniela, przechodzi przez kolejne imperia bez przerwy i kończy się na Bogu. Tabela pokazuje, jak nakładają się trzy pierwsze. Kamień, Syn Człowieczy, Książę książąt, Pomazaniec i Michał wskazują na jedną Osobę, Jezusa Chrystusa. Dlatego proroctwa Daniela czyta się od końca. Imperia przemijają, a On zostaje.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Ogniwo | Dn 2 | Dn 7 | Dn 8 | Kto podaje imię | |---|---|---|---|---| | Babilon | złota głowa | lew | | Dn 2,38 | | Medo-Persja | srebro | niedźwiedź | baran | Dn 5,28; 8,20 | | Grecja | miedź | pantera | kozioł | Dn 8,21 | | Rzym | żelazo | czwarte zwierzę | róg, który rośnie ku południowi i wschodowi (8,9) | wykład historyczny | | państwa po rozpadzie Rzymu | żelazo z gliną | dziesięć rogów | | wykład historyczny | | władza religijna, która wśród nich wyrasta | | mały róg (7,8) | ten sam róg sięga wojska niebieskiego (8,10-12) | wykład historyczny | | sąd w niebie | | sąd zasiada (7,9-10) | świątynia wraca do swojego prawa (8,14) | wykład historyczny | | królestwo Boże | kamień | Syn Człowieczy | Książę książąt | Dn 2,44; 7,14; 8,25 |",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "jeśli ktoś zapyta, czy to znaczy, że Jezus jest aniołem, odpowiedz krótko, że nie. W tym wykładzie Michał to imię Chrystusa jako Wodza aniołów i obrońcy swojego ludu, a nie imię istoty stworzonej. Nie rozwijaj tego dziś.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: trzy sposoby czytania tej samej mapy",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Daniela czyta się dziś na trzy główne sposoby. Różnią się tym, gdzie umieszczają spełnienie widzeń.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła preterystyczna, od łacińskiego słowa „przeszły”, umieszcza je w przeszłości, zwykle w II wieku przed Chr. Mały róg to dla niej Antioch IV, król syryjski, który zbezcześcił świątynię w Jerozolimie. Ten pogląd sformułował już w III wieku filozof Porfiriusz, przeciwnik chrześcijan. Dziś wielu badaczy uważa, że księgę spisano właśnie za Antiocha. Mocną stroną tej szkoły jest powaga, z jaką traktuje pierwszych czytelników i ich cierpienie.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna, od słowa „przyszły”, przenosi większość widzeń na sam koniec dziejów. Mały róg to dla niej jeden człowiek, który dopiero przyjdzie. Ostatni z siedemdziesięciu tygodni odrywa od pozostałych i stawia tuż przed powtórnym przyjściem. Mocną stroną tej szkoły jest czujne oczekiwanie na powrót Jezusa.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła historyczna ma najdłuższą ciągłą tradycję. Jej zarys widać już u chrześcijańskich wykładowców II i III wieku, a reformatorzy XVI wieku przyjmowali ją powszechnie. Czyta widzenia jako ciągłą historię od Daniela do powtórnego przyjścia Chrystusa. Odrzuca preteryzm, bo sama księga traktuje Medów i Persów jako jedno królestwo (Dn 5,28; 8,20), a po Antiochu nie nastało królestwo Boże. Jezus mówił o „ohydzie spustoszenia” z Daniela jako o czymś, co dopiero nadejdzie, choć od śmierci Antiocha minęło prawie dwieście lat. Odrzuca też futuryzm, bo tekst nie zostawia między tygodniami żadnej przerwy, a widzenia z rozdziałów 2 i 7 idą od królestwa do królestwa bez luki.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Wierzący wykładowcy wszystkich trzech szkół zgadzają się w tym, co najważniejsze. Bóg prowadzi dzieje, imperia przemijają, a ostatnie słowo należy do Jego królestwa.",
+     "poziom": 3
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Mt 24,15",
+       "przeklad": "BW",
+       "akapity": [
+        "Gdy więc ujrzycie na miejscu świętym ohydę spustoszenia, którą przepowiedział prorok Daniel – kto czyta, niech uważa-"
+       ]
+      }
+     ],
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co każda z trzech szkół musi wyjaśnić, żeby jej odczytanie się utrzymało? Który argument z samego Daniela wydaje się wam najmocniejszy?**",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Wszystkie trzy szkoły czytają tę samą księgę, a w każdej są ludzie, którzy wierzą w Boga prowadzącego dzieje. **Jak rozmawiać o różnicach w wykładzie z kimś, kto czyta inaczej, żeby nie stracić ani przekonania, ani szacunku?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie musisz wygrywać sporu. Wystarczy pokazać, na którym wersecie opiera się każde odczytanie.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel podchodził do widzeń z pytaniem, z modlitwą i z gotowością, żeby słuchać. **Z czym ty zwykle podchodzisz do proroctw: z ciekawością, z lękiem, z rezerwą, z obojętnością? Skąd to się w tobie wzięło?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q27",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Werset 10 mówi o oczyszczeniu, nie tylko o wiedzy. **Co dziś najbardziej pomaga ci rozumieć Biblię, a co najbardziej w tym przeszkadza?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q28",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: każde widzenie Daniela kończy się przy Chrystusie. **Gdzie w twoim życiu najbardziej potrzebujesz dziś pewności, że ostatnie słowo nie należy do tego, co cię przytłacza?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q29",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Daniel, któremu Bóg objawiał tajemnice, mówi na ostatniej stronie: „nie rozumiałem”. My mamy wykład, który uważamy za prawdziwy i sprawdzony w historii. **Jak trzymać się go z przekonaniem i zarazem z pokorą człowieka, który wie, że nie rozumie wszystkiego? Gdzie przebiega granica między pewnością a zarozumiałością?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu. Daniel nie dostał odpowiedzi na wszystko, a mimo to usłyszał „idź”. Pewność dotyczy tego, kto stoi na końcu, a niekoniecznie każdego szczegółu po drodze.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Klucz do widzeń Daniela leży w samej Biblii, a każde z nich kończy się przy Chrystusie.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 2,28 albo Dn 12,10.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Przypomnij sobie, od kogo i w jakim tonie słyszałeś dotąd o proroctwach. Zapytaj siebie, co w tobie po tym zostało: spokój Daniela, który pyta i słucha, czy raczej lęk albo zmęczenie.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Wybierz jedno miejsce w Biblii, którego nie rozumiesz. Powiedz Bogu wprost, jak Daniel: „Słyszałem to, lecz tego nie rozumiem”. Zostaw to pytanie u Niego, zanim sięgniesz po czyjąś odpowiedź.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** zapytaj siebie, czy w proroctwach szukasz wiedzy o przyszłości, czy Tego, który stoi na końcu każdego widzenia. Nie odpowiadaj od razu.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś dopasowuje zwierzęta albo rogi do dzisiejszego państwa, przywódcy albo wojny.** Przerwij spokojnie i od razu. Powiedz, że ta seria nie łączy proroctw z bieżącą polityką, bo takie dopasowania raz po raz zawodziły. Wróć do wersetu 2,28. Tajemnice objawia Bóg, nie gazeta.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zaczyna liczyć: skoro dzień to rok, to policzmy, kiedy będzie koniec.** Podziękuj i powiedz jasno, że okresy proroczne Daniela mają początek i koniec w przeszłości. Najdłuższy kończy się w XIX wieku. Dnia powrotu Jezusa nikt nie zna i żaden rachunek go nie wyznaczy. Wróć do wersetu 12,9. Daniel też usłyszał tylko „idź”, bez żadnej daty.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają zdania z pogardą o ludziach innej wiary, także w formie żartu.** Zatrzymaj to od razu, nawet jeśli wszyscy przy stole myślą podobnie. Powiedz: „Proroctwo ocenia systemy władzy, nie wiarę ludzi. Nikomu nie daje prawa do pogardy”. To samo dotyczy osób, które czytają Daniela według innej szkoły. Wielu z nich szczerze kocha Boga i Biblię.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś, dla kogo papież jest ważną postacią wiary, pyta, czy ta seria będzie atakować jego Kościół.** Nie wykręcaj się i nie atakuj. Możesz powiedzieć, że czytasz w tym tekście ocenę systemu, który od VI do XVIII wieku łączył urząd kościelny z przymusem państwa. To ocena historii. Nie dotyczy ludzi ani ich zbawienia. Dodaj: „Ten sam tekst ostrzega także moją wspólnotę”. Podziękuj za pytanie i zaproponuj rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś boi się „czasu ostatecznego” albo sądu.** Wróć do wersetu 12,1. W najtrudniejszym czasie Michał staje przy swoim ludzie, a wybawiony jest każdy, kto jest wpisany do księgi. Jeśli lęk jest głęboki i stary, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zna temat lepiej i zaczyna wygłaszać wykład.** Podziękuj i poproś, żeby pomógł grupie znaleźć to w tekście: „Na którym wersecie to widzisz?”. Jeśli dalej mówi, zaproponuj mu rozmowę po spotkaniu. To spotkanie ma pokazać, jak czytać. Nie musi streszczać wszystkich proroctw.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Dzień za rok to naciąganie” albo „tę księgę napisano po fakcie”.** Nie spieraj się i nie reaguj obronnie. Na pierwszy zarzut pokaż Lb 14,34 i Ez 4,6, a potem Dn 9,24-25. Siedemdziesiąt zwykłych tygodni nie pomieści odbudowy miasta i przyjścia Pomazańca, dlatego prawie wszyscy wykładowcy liczą tu lata. Na drugi powiedz, że taki pogląd istnieje i że mowa o nim na poziomie 3. Nawet przy najpóźniejszym datowaniu księga powstała przed Jezusem, a On mówił o proroctwie Daniela jako o czymś, co dopiero się spełni (Mt 24,15).",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Blok 3 skróć do pierwszego pytania. Nie skracaj bloku 5, bo on prowadzi do Chrystusa.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "Ktoś dopasowuje zwierzęta albo rogi do dzisiejszego państwa, przywódcy albo wojny.",
+     "odpowiedz": "Przerwij spokojnie i od razu. Powiedz, że ta seria nie łączy proroctw z bieżącą polityką, bo takie dopasowania raz po raz zawodziły. Wróć do wersetu 2,28. Tajemnice objawia Bóg, nie gazeta."
+    },
+    {
+     "sytuacja": "Ktoś zaczyna liczyć: skoro dzień to rok, to policzmy, kiedy będzie koniec.",
+     "odpowiedz": "Podziękuj i powiedz jasno, że okresy proroczne Daniela mają początek i koniec w przeszłości. Najdłuższy kończy się w XIX wieku. Dnia powrotu Jezusa nikt nie zna i żaden rachunek go nie wyznaczy. Wróć do wersetu 12,9. Daniel też usłyszał tylko „idź”, bez żadnej daty."
+    },
+    {
+     "sytuacja": "Padają zdania z pogardą o ludziach innej wiary, także w formie żartu.",
+     "odpowiedz": "Zatrzymaj to od razu, nawet jeśli wszyscy przy stole myślą podobnie. Powiedz: „Proroctwo ocenia systemy władzy, nie wiarę ludzi. Nikomu nie daje prawa do pogardy”. To samo dotyczy osób, które czytają Daniela według innej szkoły. Wielu z nich szczerze kocha Boga i Biblię."
+    },
+    {
+     "sytuacja": "Ktoś, dla kogo papież jest ważną postacią wiary, pyta, czy ta seria będzie atakować jego Kościół.",
+     "odpowiedz": "Nie wykręcaj się i nie atakuj. Możesz powiedzieć, że czytasz w tym tekście ocenę systemu, który od VI do XVIII wieku łączył urząd kościelny z przymusem państwa. To ocena historii. Nie dotyczy ludzi ani ich zbawienia. Dodaj: „Ten sam tekst ostrzega także moją wspólnotę”. Podziękuj za pytanie i zaproponuj rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "Ktoś boi się „czasu ostatecznego” albo sądu.",
+     "odpowiedz": "Wróć do wersetu 12,1. W najtrudniejszym czasie Michał staje przy swoim ludzie, a wybawiony jest każdy, kto jest wpisany do księgi. Jeśli lęk jest głęboki i stary, nie rozbrajaj go przy wszystkich. Zostań z tą osobą po spotkaniu."
+    },
+    {
+     "sytuacja": "Ktoś zna temat lepiej i zaczyna wygłaszać wykład.",
+     "odpowiedz": "Podziękuj i poproś, żeby pomógł grupie znaleźć to w tekście: „Na którym wersecie to widzisz?”. Jeśli dalej mówi, zaproponuj mu rozmowę po spotkaniu. To spotkanie ma pokazać, jak czytać. Nie musi streszczać wszystkich proroctw."
+    },
+    {
+     "sytuacja": "„Dzień za rok to naciąganie” albo „tę księgę napisano po fakcie”.",
+     "odpowiedz": "Nie spieraj się i nie reaguj obronnie. Na pierwszy zarzut pokaż Lb 14,34 i Ez 4,6, a potem Dn 9,24-25. Siedemdziesiąt zwykłych tygodni nie pomieści odbudowy miasta i przyjścia Pomazańca, dlatego prawie wszyscy wykładowcy liczą tu lata. Na drugi powiedz, że taki pogląd istnieje i że mowa o nim na poziomie 3. Nawet przy najpóźniejszym datowaniu księga powstała przed Jezusem, a On mówił o proroctwie Daniela jako o czymś, co dopiero się spełni (Mt 24,15)."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Blok 3 skróć do pierwszego pytania. Nie skracaj bloku 5, bo on prowadzi do Chrystusa."
+    }
+   ]
+  }
+ ]
+}

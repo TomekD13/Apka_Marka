@@ -1,0 +1,892 @@
+{
+ "tytul": "Posąg: mapa dziejów",
+ "id": "DP-02",
+ "seria": "Proroctwa Daniela",
+ "opis": "Sen o posągu jako mapa dziejów od Babilonu do królestwa, które Bóg ustanowi przy powrocie Chrystusa.",
+ "tryb": "ksiegi-ciagly",
+ "poprzedni": null,
+ "nastepny": null,
+ "teksty": {
+  "p1": "Dn 2,31-35; 2,36-39; 8,20-21; 2,40; 2,41-43; 2,44-45",
+  "p2": "Dn 5,28.30; 6,1; 7,7.23; Łk 3,1; Dn 7,13-14.27",
+  "p3": "Dn 2,43 (Ekum.); Dn 8,25"
+ },
+ "przekladBazowy": "BW",
+ "dlugosc": {
+  "p1": 60,
+  "p2": 85,
+  "p3": 100
+ },
+ "liczbaPytan": {
+  "p1": 18,
+  "p2": 25,
+  "p3": 30
+ },
+ "tagi": [
+  "Daniel",
+  "proroctwo",
+  "królestwa",
+  "historia",
+  "królestwo Boże",
+  "powtórne przyjście",
+  "szkoła historyczna"
+ ],
+ "wersja": 1,
+ "zdanie": "Imperia przyszły i odeszły tak, jak zapowiedział Bóg, a ostatnie słowo należy do królestwa, które Chrystus ustanowi przy swoim powrocie i które na wieki nie będzie zniszczone.",
+ "bloki": [
+  {
+   "typ": "prowadzacy",
+   "poziom": 1,
+   "tytul": "Zanim zaczniecie",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "To spotkanie wykłada sen z Dn 2,31-45 tak, jak czyta go szkoła historyczna, znana już reformatorom XVI wieku. Posąg jest mapą dziejów od Babilonu do powtórnego przyjścia Chrystusa. Trzy pierwsze królestwa nazywa sama księga, a czwarte rozpoznaje się w historii. Daty stoją na poziomie 1, w notkach i w tabeli, ale środkiem spotkania nie jest lekcja historii. Środkiem jest kamień, czyli królestwo, które Bóg ustanowi przy powrocie Chrystusa i które nie przejdzie na inny lud. Z tą pewnością grupa ma wyjść.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Osobom, które pierwszy raz siedzą nad Księgą Daniela, lepiej służą materiały „Daniel 2. Sen o posągu”, „Daniel 7. Bestie i Syn Człowieczy” i „Daniel 8. Jak długo?”. Pierwszy z nich czyta ten sam sen duszpastersko, bez dat.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie są miny:**",
+     "poziom": 1
+    },
+    {
+     "typ": "lista",
+     "pozycje": [
+      "Bieżąca polityka. Stopy z żelaza i gliny kuszą, żeby dopasować je do dzisiejszych państw, sojuszy albo Unii Europejskiej. Materiał tego nie robi. Sen mówi tylko tyle, że rozbitych królestw nikt trwale nie sklei.",
+      "Daty. Przejścia między królestwami trwały latami, więc historycy wskazują różne lata. Materiał podaje rok rozstrzygającej bitwy albo zdobycia stolicy i przy każdej dacie nazywa wydarzenie.",
+      "Kamień. Przy stole może siedzieć ktoś, kto czyta kamień jako Kościół, który rośnie od czasów Jezusa. To poważne i szeroko znane odczytanie. Mowa o nim na poziomie 3, z szacunkiem.",
+      "Lęk. Ktoś usłyszy w rozbitym posągu tylko zapowiedź katastrofy. Dla tych, którzy czekają na Boga, ten sen jest dobrą wiadomością."
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Czego nie robić:** nie zaczynaj od tabeli. Nie dopasowuj palców do państw ani do liczb. Nie wyliczaj żadnych dat przed nami. Nie kończ spotkania na żelazie i glinie, bo sen kończy się na kamieniu.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "otwarcie",
+   "poziom": 1,
+   "tytul": "Otwarcie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Przypomnij sobie coś, co w dzieciństwie wydawało ci się wieczne, a dziś tego nie ma. Powiedz jednym zdaniem, co to było.",
+     "poziom": 1
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "odpowiedz pierwszy i krótko. Nie komentuj cudzych odpowiedzi.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 1,
+   "tytul": "„Oto olbrzymi posąg”",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Król Nebukadnesar żąda, żeby mędrcy opowiedzieli mu jego sen i go wyłożyli. Nikt tego nie potrafi. Bóg objawia sen Danielowi, a Daniel staje przed królem.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,31-35",
+       "przeklad": "BW",
+       "akapity": [
+        "Ty, królu, miałeś widzenie: Oto olbrzymi posąg stał przed tobą; wielki był ów posąg, potężny jego blask, a straszny jego wygląd. Głowa tego posągu była ze szczerego złota, jego pierś i jego ramiona ze srebra, jego brzuch i jego biodra z miedzi, jego golenie z żelaza, jego nogi po części z żelaza, po części z gliny. Patrzyłeś, a wtem bez udziału rąk oderwał się od góry kamień, uderzył ten posąg w nogi z żelaza i gliny, i skruszył je. Wtedy rozsypało się w kawałki żelazo, glina, miedź, srebro i złoto, i było to wszystko jak plewa na klepisku w lecie; i rozniósł to wiatr, tak że nie było po nich śladu. Kamień zaś, który uderzył w posąg, stał się wielką górą i wypełnił całą ziemię."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q1",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Posąg stoi jako jedna postać, od głowy po stopy. **Co mówi o biegu dziejów to, że Bóg pokazał je jako jedną całość, bez przerw między częściami?** Co by się zmieniło, gdyby między goleniami a stopami była luka?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q2",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**W które miejsce posągu uderza kamień i co dzieje się potem z każdym metalem?** Co z tego wynika o tym, kiedy kamień wchodzi do historii?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q3",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "W wersecie 35 rozsypują się naraz wszystkie metale, także złoto z głowy, choć kamień uderzył w nogi. **Co mówi ten obraz o tym, jak daleko sięga jedno uderzenie kamienia?**",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "kontekst",
+   "poziom": 2,
+   "tytul": "Kontekst: gdzie jesteśmy w księdze",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Gdzie jesteśmy.** Rozdział 2 należy do opowiadań o Danielu na dworze królów Babilonu i Persji. Sen króla jest pierwszym zarysem dziejów w tej księdze. Rozdziały 7, 8 i 10-12 opowiadają potem tę samą historię coraz dokładniej, przez zwierzęta, rogi i słowa anioła. Każde z tych widzeń zaczyna się w czasach Daniela i kończy przy królestwie Bożym. Od połowy wersetu 4 aż do końca rozdziału 7 księga jest spisana po aramejsku, w języku urzędowym imperium.",
+     "poziom": 2
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Tło.** Daniel trafił do Babilonu jako młody człowiek w 605 roku przed Chr., gdy Nebukadnesar pierwszy raz zdobył Jerozolimę. W Mezopotamii stawiano posągi bogów i królów, więc olbrzymia postać w śnie była dla króla obrazem zrozumiałym. Mówiła o władzy. Nebukadnesar jest wtedy najpotężniejszym człowiekiem świata, a Daniel jeńcem z podbitego kraju.",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q4",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co mogło znaczyć dla młodego jeńca z Judy, że Bóg właśnie jemu dał klucz do przyszłości imperium, które zabrało go z domu?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 1
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 2,
+   "tytul": "„Ty jesteś głową ze złota”",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,36-39",
+       "przeklad": "BW",
+       "akapity": [
+        "Taki jest sen, a teraz go wyłożymy królowi: Ty, o królu, jesteś królem królów, któremu Bóg niebios dał królestwo, moc i siłę, i chwałę, w którego ręce na całej zamieszkanej ziemi dał ludzi, polne zwierzęta i ptactwo niebieskie, którego uczynił władcą tego wszystkiego, ty jesteś głową ze złota, ale po tobie powstanie inne królestwo, słabsze niż twoje, a potem trzecie królestwo z miedzi, które opanuje całą ziemię."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "lacznik",
+     "tekst": "Wiele lat później, za panowania Belsazara, Daniel widzi w widzeniu barana z dwoma rogami i kozła z jednym wielkim rogiem. Anioł Gabriel objaśnia mu ten obraz.",
+     "poziom": 1
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,20-21",
+       "przeklad": "BW",
+       "akapity": [
+        "Baran z dwoma rogami, którego widziałeś, oznacza królów Medii i Persji. A kozioł, to król grecki, a wielki róg, który jest między jego oczami, to król pierwszy."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q5",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Połączcie wersety 38-39 z wyjaśnieniem Gabriela. Jakie imiona dostają złota głowa, srebro i miedź?** Co zyskuje wykład, gdy te imiona podaje sama księga?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q6",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Werset 39 mówi o następnych królestwach bardzo krótko: drugie jest „słabsze”, a trzecie „opanuje całą ziemię”. **Co według tekstu zmienia się z każdym kolejnym królestwem, a co zostaje takie samo?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q7",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Bóg dał Nebukadnesarowi władzę „na całej zamieszkanej ziemi”, a zarazem zapowiada mu, co przyjdzie po nim. **Co mówi o Bogu to, że daje władzę pogańskiemu królowi i z góry wie, komu ona przypadnie później?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Sama księga nazywa pierwsze trzy królestwa. Złota głowa to Babilon Nebukadnesara (Dn 2,38). Srebro to Medo-Persja, której król Cyrus zajął Babilon w 539 roku przed Chr. (Dn 5,28; 8,20). Miedź to Grecja Aleksandra, który w 331 roku przed Chr. pokonał Persów pod Arbelą (Dn 8,21). Od tych stałych punktów wychodzi szkoła historyczna, którą przyjmowali reformatorzy XVI wieku. Czyta ona posąg jako nieprzerwany ciąg królestw, od czasów Daniela do powtórnego przyjścia Chrystusa.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Tej samej nocy",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Wiele lat po śnie króla Babilonem rządzi Belsazar. Podczas uczty na ścianie pałacu pojawia się napis, a Daniel odczytuje jego ostatnie słowo.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 5,28",
+       "przeklad": "BW",
+       "akapity": [
+        "Peres – twoje królestwo będzie podzielone i oddane Medom i Persom."
+       ]
+      },
+      {
+       "odnosnik": "Dn 5,30",
+       "przeklad": "BW",
+       "akapity": [
+        "Tej samej nocy został zabity Belsazar, król chaldejski."
+       ]
+      },
+      {
+       "odnosnik": "Dn 6,1",
+       "przeklad": "BW",
+       "akapity": [
+        "A Dariusz Medyjczyk objął królestwo, mając sześćdziesiąt dwa lata."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q8",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Jak szybko według tych wersetów złoto ustępuje srebru?** Co to mówi o władzy, która jeszcze wieczorem wydawała się nie do ruszenia?",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q9",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Napis mówi o jednym królestwie, „oddanym Medom i Persom”. **Co to mówi o tym, jak księga liczy kolejne części posągu?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 2
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 3,
+   "tytul": "„Mocne jak żelazo”",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,40",
+       "przeklad": "BW",
+       "akapity": [
+        "Czwarte królestwo będzie mocne jak żelazo, bo żelazo wszystko kruszy i łamie; i jak żelazo, które kruszy, tak i ono wszystko skruszy i zdruzgocze."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q10",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Wypiszcie z wersetu 40 wszystkie słowa, które opisują czwarte królestwo.** Jaką władzę malują?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q11",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Czwarte królestwo przychodzi po królestwie z miedzi, a Daniel nie podaje jego imienia. **Czego trzeba szukać w historii, żeby je rozpoznać? Które cechy z wersetu 40 muszą się zgadzać?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q12",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Żelazo jest najtwardszym metalem posągu, a stoi niżej niż złoto. **Co ten obraz mówi o władzy, która wszystko kruszy?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Czwartego królestwa Daniel nie nazywa. Po Grecji przyszedł Rzym. W 168 roku przed Chr. pokonał Macedonię pod Pydną i odtąd rozstrzygał o losach świata greckiego. Jego legiony kruszyły jednego przeciwnika po drugim, a cesarstwo sięgnęło od Brytanii po Eufrat. Rzym trwał dłużej niż każde z wcześniejszych królestw. W czwartym królestwie widzieli go już chrześcijańscy wykładowcy II i III wieku.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "To samo żelazo w innym widzeniu",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Wiele lat po śnie króla Daniel widzi cztery zwierzęta wychodzące z morza. Czwarte jest inne niż wszystkie.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,7",
+       "przeklad": "BW",
+       "akapity": [
+        "Potem spojrzałem i w widzeniu nocnym pojawiło się czwarte zwierzę, straszne i groźne, i nadzwyczaj silne; miało ono potężne żelazne zęby: pożerało i miażdżyło, a co pozostało, deptało swoimi nogami, było ono inne aniżeli wszystkie poprzednie zwierzęta, a miało dziesięć rogów."
+       ]
+      },
+      {
+       "odnosnik": "Dn 7,23",
+       "przeklad": "BW",
+       "akapity": [
+        "I tak rzekł: Czwarte zwierzę oznacza czwarte królestwo na ziemi, które jest inne niż wszystkie królestwa; ono pochłonie całą ziemię, podepcze i zmiażdży ją."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q13",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co łączy czwarte zwierzę z żelaznymi goleniami posągu?** Co nowego dokłada to widzenie do snu króla?",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 3
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 4,
+   "tytul": "Żelazo zmieszane z gliną",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,41-43",
+       "przeklad": "BW",
+       "akapity": [
+        "A że widziałeś nogi i palce po części z gliny, a po części z żelaza, znaczy, że królestwo będzie rozdzielone, lecz będzie miało coś z trwałości żelaza, jak widziałeś żelazo zmieszane z ziemią gliniastą. A to, że palce u nóg były po części z żelaza, a po części z gliny, znaczy, że królestwo będzie po części mocne, a po części kruche. A że widziałeś żelazo zmieszane z gliniastą ziemią, znaczy: zmieszają się z sobą, lecz jeden nie będzie się trzymał drugiego, tak jak żelazo nie może się zmieszać z gliną."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q14",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Wypiszcie z wersetów 41-43 wszystko, co tekst mówi o tym królestwie.** Co ma ono z żelaza, a co z gliny?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q15",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "Złoto ustąpiło srebru, srebro miedzi, a miedź żelazu. **Jak tekst opisuje dalszy los żelaza? Czym ten los różni się od losu wcześniejszych metali?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q16",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Najtwardszy metal posągu kończy zmieszany z gliną. **Co ten obraz mówi o ludzkiej władzy, nawet tej najsilniejszej?**",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Zachodniego Rzymu nie zastąpiło żadne kolejne imperium. W 476 roku Odoaker usunął ostatniego cesarza Zachodu, a na ziemiach cesarstwa wyrosły osobne królestwa, z których narodziły się państwa Europy. Jedne były mocne, inne kruche. Wielu władców próbowało znowu je połączyć, podbojem albo małżeństwami między domami panującymi. Nikt nie zbudował z nich trwałej całości. Tabela zbiera całą mapę snu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "| Część posągu | Królestwo i lata | Wydarzenia graniczne | Tekst | |---|---|---|---| | złota głowa | Babilon, 605-539 przed Chr. | Nebukadnesar pierwszy raz zdobywa Jerozolimę, Cyrus zajmuje Babilon | Dn 2,38 | | srebro | Medo-Persja, 539-331 przed Chr. | Aleksander pokonuje Persów pod Arbelą | Dn 2,39; 5,28; 8,20 | | miedź | Grecja, 331-168 przed Chr. | Rzym pokonuje Macedonię pod Pydną | Dn 2,39; 8,21 | | żelazo | Rzym | od Pydny w 168 przed Chr. do 476 po Chr., gdy Odoaker usuwa ostatniego cesarza Zachodu | Dn 2,40 | | żelazo z gliną | królestwa na ziemiach Rzymu | od 476 po Chr., bez trwałego zjednoczenia | Dn 2,41-43 | | kamień | królestwo Boże | przy powtórnym przyjściu Chrystusa, bez daty | Dn 2,44-45 |",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: „zmieszają się z sobą”",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Werset 43 jest w aramejskim dłuższy, niż wygląda w BW. Dosłownie mówi, że żelazo i glina „zmieszają się nasieniem ludzkim”, po aramejsku `bizra anasza`, czyli przez potomstwo. Przekład ekumeniczny oddaje to wprost:",
+     "poziom": 3
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,43",
+       "przeklad": "Ekum",
+       "akapity": [
+        "A to, że widziałeś żelazo zmieszane z mulistą gliną, znaczy, że ludy spokrewnią się ze sobą, lecz nie wytworzą trwałych więzi, podobnie jak żelazo nie da się połączyć z gliną."
+       ]
+      }
+     ],
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Czasownik, który BW oddaje jako „trzymać się”, ma rdzeń `d-b-k`, czyli „przylgnąć”. Tym samym rdzeniem hebrajska Księga Rodzaju mówi o mężu, który łączy się z żoną (Rdz 2,24). Wielu wykładowców widzi tu małżeństwa między domami panującymi Europy. Królowie wydawali córki i siostry za innych władców, żeby scementować sojusze, a sojusze i tak rozpadały się w kolejnych wojnach. Sen nie zapowiada, że prób zjednoczenia zabraknie. Zapowiada, że żadna z nich nie zrobi z rozbitego żelaza jednej całości.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q17",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "BW mówi „zmieszają się z sobą”, a przekład ekumeniczny „spokrewnią się ze sobą”. **Co podkreśla każde z tych tłumaczeń? Dlaczego bliskość i pokrewieństwo nie wystarczają, żeby powstała jedność?**",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 4
+  },
+  {
+   "typ": "blok",
+   "poziom": 1,
+   "numer": 5,
+   "tytul": "Królestwo, które ostoi się na wieki",
+   "elementy": [
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 2,44-45",
+       "przeklad": "BW",
+       "akapity": [
+        "Za dni tych królów Bóg niebios stworzy królestwo, które na wieki nie będzie zniszczone, a królestwo to nie przejdzie na inny lud; zniszczy i usunie wszystkie owe królestwa, lecz samo ostoi się na wieki, jak to widziałeś, że od góry oderwał się kamień bez udziału rąk, rozbił żelazo i miedź, glinę, srebro, złoto. Wielki Bóg objawił królowi, co potem się stanie. Sen jest prawdziwy, a wykład jego pewny."
+       ]
+      }
+     ],
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q18",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "„Za dni tych królów”. **Do jakiego miejsca w posągu odsyłają te słowa, gdy czyta się je razem z wersetami 41-43? Co z tego wynika o tym, kiedy Bóg stworzy swoje królestwo?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q19",
+     "kluczowe": true,
+     "opcjonalne": false,
+     "tekst": "**Co według wersetów 44-45 dzieje się z poprzednimi królestwami, gdy przychodzi królestwo Boże?** Czym ten koniec różni się od chwil, w których jedno imperium przejmowało miejsce drugiego?",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q20",
+     "kluczowe": false,
+     "opcjonalne": true,
+     "tekst": "Daniel kończy słowami: „Sen jest prawdziwy, a wykład jego pewny”. **Na czym mogła się opierać ta pewność, skoro spełniała się dopiero złota głowa?** Na czym ty opierasz pewność, że historia skończy się dobrze?",
+     "poziom": 1
+    },
+    {
+     "typ": "notka",
+     "tekst": "Kamień przychodzi „za dni tych królów”, w czasach rozbitych królestw ze stóp posągu. Uderza raz, rozbija wszystkie metale naraz i zajmuje ich miejsce. Dlatego kamień oznacza królestwo, które Bóg ustanowi przy powtórnym przyjściu Chrystusa. Nie zbudują go ludzkie ręce. W rozdziale 7 Daniel widzi, że to królestwo otrzymuje ktoś „podobny do Syna Człowieczego” (Dn 7,13-14). Tym imieniem najczęściej nazywał siebie Jezus. Na końcu mapy dziejów stoi Osoba.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "W czasach żelaza",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "Łukasz datuje wystąpienie Jana Chrzciciela, a zaraz potem chrzest Jezusa, rokiem panowania cesarza rzymskiego.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Łk 3,1",
+       "przeklad": "BW",
+       "akapity": [
+        "W piętnastym roku panowania cesarza Tyberiusza, gdy namiestnikiem Judei był Poncjusz Piłat, tetrarchą galilejskim Herod, tetrarchą iturejskim i trachonickim Filip, brat jego, a tetrarchą abileńskim Lizaniasz,"
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q21",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**W której części posągu stoi według tego wersetu służba Jezusa?** Co to podpowiada o tym, które przyjście Jezusa opisuje kamień uderzający w stopy?",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "blok",
+   "poziom": 2,
+   "tytul": "Królestwo ma Króla",
+   "elementy": [
+    {
+     "typ": "lacznik",
+     "tekst": "W widzeniu z rozdziału 7, po czterech zwierzętach, Daniel widzi salę sądu w niebie.",
+     "poziom": 2
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 7,13-14",
+       "przeklad": "BW",
+       "akapity": [
+        "I widziałem w widzeniach nocnych: Oto na obłokach niebieskich przyszedł ktoś, podobny do Syna Człowieczego; doszedł do Sędziwego i stawiono go przed nim. I dano mu władzę i chwałę, i królestwo, aby mu służyły wszystkie ludy, narody i języki, Jego władza – władzą wieczną, niezmienną, jego królestwo – niezniszczalne."
+       ]
+      },
+      {
+       "odnosnik": "Dn 7,27",
+       "przeklad": "BW",
+       "akapity": [
+        "Królestwo, władza i moc nad wszystkimi królestwami pod całym niebem będą przekazane ludowi Świętych Najwyższego. Jego królestwo jest królestwem wiecznym, a wszystkie moce jemu będą służyć i jemu będą poddane."
+       ]
+      }
+     ],
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q22",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Kamień z rozdziału 2 jest królestwem. **Kto według tych wersetów otrzymuje to królestwo i z kim się nim dzieli?**",
+     "poziom": 2
+    },
+    {
+     "typ": "pytanie",
+     "id": "q23",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jego królestwo jest „niezniszczalne”, tak jak królestwo kamienia, które „na wieki nie będzie zniszczone”. **Co zmienia dla ciebie to, że królestwo na końcu dziejów ma Króla, który jest „podobny do Syna Człowieczego”?**",
+     "poziom": 2
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "slowo",
+   "poziom": 3,
+   "tytul": "Słowo: bez udziału rąk",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Aramejskie wyrażenie z wersetów 34 i 45, `di-la bidajin`, znaczy dosłownie „nie rękami”. Kamień odrywa się od góry bez niczyjej pomocy, a potem sam staje się górą. Daniel wraca do tego obrazu w rozdziale 8, już po hebrajsku. Tak opisuje koniec rogu, który powstaje przeciw Księciu książąt:",
+     "poziom": 3
+    },
+    {
+     "typ": "pismo",
+     "fragmenty": [
+      {
+       "odnosnik": "Dn 8,25",
+       "przeklad": "BW",
+       "akapity": [
+        "Działając podstępnie dzięki mądrości, będzie miał powodzenie; będzie pyszny w sercu i wielu zniszczy niespodzianie. Lecz gdy powstanie przeciwko księciu książąt, zostanie zmiażdżony bez udziału ludzkiej ręki."
+       ]
+      }
+     ],
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Ten sam motyw zamyka więc dwa widzenia. Ludzka władza rośnie ludzkimi rękami. Kończy ją Bóg.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q24",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Co łączy koniec posągu z końcem rogu z rozdziału 8?** Dlaczego tekst tak mocno podkreśla, że koniec ludzkiej władzy nie przyjdzie ludzką ręką?",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "napiecie",
+   "poziom": 3,
+   "tytul": "Napięcie: kiedy uderza kamień",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Sen o posągu czyta się na kilka sposobów. Najwięcej sporów budzą dwie sprawy: imiona królestw i chwila, w której uderza kamień.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła preterystyczna, a z nią wielu współczesnych badaczy, uważa, że księga powstała w II wieku przed Chr. Królestwa to dla nich Babilon, Media, Persja i Grecja, a kamień to królestwo Boże, którego wierni wyglądali za Antiocha IV. Mocną stroną tego odczytania jest powaga wobec cierpienia pierwszych czytelników. Szkoła historyczna odpowiada, że sama księga mówi o jednym królestwie Medów i Persów (Dn 5,28; 8,20), a po Grecji przyszedł Rzym.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Wielu chrześcijańskich wykładowców widzi w kamieniu pierwsze przyjście Jezusa. Królestwo Boże rośnie według nich stopniowo przez głoszenie ewangelii, aż wypełni ziemię. Mocną stroną tego odczytania jest to, że królestwo naprawdę zaczyna się przy Jezusie, a Jego przypowieść o ziarnku gorczycy mówi o wzroście (Mt 13,31-32). Szkoła historyczna odpowiada trzema spostrzeżeniami. Kamień uderza w stopy, czyli po podziale czwartego królestwa, a Jezus żył w czasach żelaza. Uderzenie rozbija posąg naraz, więc jest wstrząsem, którego świat nie przeoczy. Kamień nie trwa obok metali przez wieki, tylko zajmuje ich miejsce.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Szkoła futurystyczna zgadza się co do czterech królestw, ale stopy i palce przenosi na sam koniec dziejów, jako przyszłe odnowione cesarstwo. Mocną stroną tego odczytania jest czujne oczekiwanie na powrót Jezusa. Szkoła historyczna odpowiada, że posąg nie ma przerwy między goleniami a stopami.",
+     "poziom": 3
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Jezus sam mówił o kamieniu, na który można upaść, i o kamieniu, który spada na człowieka (Łk 20,17-18). Królestwo łaski zaczęło się przy Nim, a królestwo z Dn 2,44 przyjdzie z Jego powrotem.",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q25",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Które z trzech spostrzeżeń o kamieniu wydaje się wam najmocniejsze? Gdzie widzicie największą trudność?**",
+     "poziom": 3
+    },
+    {
+     "typ": "pytanie",
+     "id": "q26",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "**Jak trzymać razem królestwo, które zaczęło się przy Jezusie, i królestwo, które dopiero przyjdzie?** Co tracimy, gdy zostawiamy tylko jedno z nich?",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie musisz wygrać tej rozmowy. Wystarczy pokazać, w które miejsce posągu uderza kamień i co robi z metalami. Jeśli ktoś czyta inaczej, zapytaj, na którym wersecie się opiera.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": 5
+  },
+  {
+   "typ": "zastosowanie",
+   "poziom": 1,
+   "tytul": "Zastosowanie",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q27",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Sen pokazuje dzieje z miejsca, z którego patrzy Bóg, od złotej głowy do kamienia. **Co zmienia się w twoim niepokoju o przyszłość świata, gdy wiesz, gdzie kończy się ta mapa?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q28",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Złoto, srebro, miedź i żelazo przeminęły w kolejności, którą zapowiedział Daniel. **Co ta dokładność znaczy dla twojego zaufania do tego, co jeszcze przed nami?**",
+     "poziom": 1
+    },
+    {
+     "typ": "pytanie",
+     "id": "q29",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Jeśli chcesz się tym podzielić: **co w twoim życiu wydaje się dziś mocne jak żelazo i nie do ruszenia?** Co mówi ci kamień, który oderwał się bez udziału rąk?",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "pytanie-trudne",
+   "poziom": 3,
+   "tytul": "Pytanie bez łatwej odpowiedzi",
+   "elementy": [
+    {
+     "typ": "pytanie",
+     "id": "q30",
+     "kluczowe": false,
+     "opcjonalne": false,
+     "tekst": "Królestwo Boże przyjdzie „za dni tych królów”, ale tekst nie mówi, jak długo potrwa czas żelaza i gliny. **Jak żyć w części posągu, która trwa już piętnaście wieków, bez obojętności i bez liczenia dat?**",
+     "poziom": 3
+    },
+    {
+     "typ": "uwaga-prowadzacego",
+     "tekst": "nie zamykaj tego pytania. Warto, żeby padło jedno spostrzeżenie z tekstu. Daniel nie podał królowi daty kamienia, a mimo to nazwał sen prawdziwym, a wykład pewnym.",
+     "poziom": 3
+    }
+   ],
+   "doBloku": "zastosowanie"
+  },
+  {
+   "typ": "zdanie",
+   "poziom": 1,
+   "tytul": "Jedno zdanie",
+   "elementy": [
+    {
+     "typ": "wyroznienie",
+     "tekst": "Imperia przyszły i odeszły tak, jak zapowiedział Bóg, a ostatnie słowo należy do królestwa, które Chrystus ustanowi przy swoim powrocie i które na wieki nie będzie zniszczone.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Werset do zapamiętania:** Dn 2,44.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "do-zrobienia",
+   "poziom": 1,
+   "tytul": "Do zrobienia",
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "Przypomnij sobie, co w twoim życiu wyglądało na trwałe, a przeminęło. Zapytaj siebie, **czy twoja nadzieja stoi dziś na którymś z metali, czy na kamieniu.**",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "Cztery królestwa przyszły w kolejności, którą Bóg zapowiedział. Powiedz Mu, **w której sprawie trudno ci uwierzyć, że Jego słowo spełni się równie pewnie.**",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Dla odważnych:** zapytaj siebie, czy czekasz na powrót Chrystusa, czy raczej na to, żeby świat ułożył się po twojej myśli. Nie odpowiadaj od razu.",
+     "poziom": 1
+    }
+   ]
+  },
+  {
+   "typ": "modlitwa",
+   "poziom": 1,
+   "tytul": "Modlitwa",
+   "elementy": []
+  },
+  {
+   "typ": "czerwone-flagi",
+   "poziom": 1,
+   "tytul": "Czerwone flagi",
+   "zwijany": true,
+   "elementy": [
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś dopasowuje żelazo i glinę albo palce do dzisiejszych państw, Unii Europejskiej, sojuszy albo przywódców.** Przerwij spokojnie i od razu. Sen nie wskazuje żadnej dzisiejszej instytucji ani państwa. Mówi tylko, że królestwa powstałe z Rzymu nie zostaną trwale sklejone. Wróć do wersetu 44 i zapytaj, kto zakłada ostatnie królestwo.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zaczyna liczyć, ile jeszcze potrwają stopy posągu albo kiedy uderzy kamień.** Powiedz jasno, że tekst nie podaje daty kamienia. Okresy proroczne Daniela mają początek i koniec w przeszłości, a najdłuższy kończy się w XIX wieku. Dnia powrotu Jezusa nikt nie zna i żaden rachunek go nie wyznaczy.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Padają zdania z pogardą o ludziach innej wiary albo innego odczytania, także jako żart.** Zatrzymaj to od razu. Sen ocenia imperia, nie wiarę ludzi. Jeśli przy stole jest ktoś, kto czyta kamień jako Kościół rosnący od czasów Jezusa, podziękuj mu za szczerość. Zapytaj, jak czyta słowa o uderzeniu w stopy.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś boi się końca albo sądu: „czyli wszystko się rozpadnie, także moje życie”.** Wróć do wersetu 44 i do Dn 7,27. Kamień rozbija ludzkie imperia, a królestwo zostaje dane ludowi Świętych Najwyższego. Dla tych, którzy czekają na Boga, ten sen jest obietnicą. Jeśli lęk jest głęboki, zostań z tą osobą po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Ktoś zna temat lepiej i chce wygłosić wykład z wykresem i datami.** Podziękuj i poproś, żeby najpierw grupa przeczytała tekst i odpowiedziała na pytania. Tabela jest w materiale i przyjdzie w swoim czasie. Jeśli ta osoba chce mówić dłużej, zaproponuj jej rozmowę po spotkaniu.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Tę księgę napisano po fakcie” albo „daty są naciągane”.** Nie reaguj obronnie. Przyznaj, że przejścia między królestwami trwały latami i historycy podają różne lata. Pokaż dwie rzeczy. Księga sama łączy Medów i Persów w jedno królestwo. Rozpad Rzymu, czyli żelazo zmieszane z gliną, nastąpił wieki po każdej proponowanej dacie spisania księgi. Szersza rozmowa jest na poziomie 3.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**„Kamień to Kościół, królestwo Boże już rośnie.”** Nie spieraj się. Przyznaj, że królestwo zaczęło się przy Jezusie, i pokaż werset 34. Kamień uderza w stopy i rozbija cały posąg naraz. Szerzej mówi o tym Napięcie na poziomie 3.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Grupa milczy po pytaniu.** Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami.",
+     "poziom": 1
+    },
+    {
+     "typ": "akapit",
+     "tekst": "**Nie zdążycie z materiałem.** Z bloku 3 zadaj tylko pierwsze pytanie. Nie skracaj bloku 5, bo w nim stoi kamień i królestwo Boże. Tabelę z bloku 4 przeczytaj na głos po pytaniach do tego bloku.",
+     "poziom": 1
+    }
+   ],
+   "flagi": [
+    {
+     "sytuacja": "Ktoś dopasowuje żelazo i glinę albo palce do dzisiejszych państw, Unii Europejskiej, sojuszy albo przywódców.",
+     "odpowiedz": "Przerwij spokojnie i od razu. Sen nie wskazuje żadnej dzisiejszej instytucji ani państwa. Mówi tylko, że królestwa powstałe z Rzymu nie zostaną trwale sklejone. Wróć do wersetu 44 i zapytaj, kto zakłada ostatnie królestwo."
+    },
+    {
+     "sytuacja": "Ktoś zaczyna liczyć, ile jeszcze potrwają stopy posągu albo kiedy uderzy kamień.",
+     "odpowiedz": "Powiedz jasno, że tekst nie podaje daty kamienia. Okresy proroczne Daniela mają początek i koniec w przeszłości, a najdłuższy kończy się w XIX wieku. Dnia powrotu Jezusa nikt nie zna i żaden rachunek go nie wyznaczy."
+    },
+    {
+     "sytuacja": "Padają zdania z pogardą o ludziach innej wiary albo innego odczytania, także jako żart.",
+     "odpowiedz": "Zatrzymaj to od razu. Sen ocenia imperia, nie wiarę ludzi. Jeśli przy stole jest ktoś, kto czyta kamień jako Kościół rosnący od czasów Jezusa, podziękuj mu za szczerość. Zapytaj, jak czyta słowa o uderzeniu w stopy."
+    },
+    {
+     "sytuacja": "Ktoś boi się końca albo sądu: „czyli wszystko się rozpadnie, także moje życie”.",
+     "odpowiedz": "Wróć do wersetu 44 i do Dn 7,27. Kamień rozbija ludzkie imperia, a królestwo zostaje dane ludowi Świętych Najwyższego. Dla tych, którzy czekają na Boga, ten sen jest obietnicą. Jeśli lęk jest głęboki, zostań z tą osobą po spotkaniu."
+    },
+    {
+     "sytuacja": "Ktoś zna temat lepiej i chce wygłosić wykład z wykresem i datami.",
+     "odpowiedz": "Podziękuj i poproś, żeby najpierw grupa przeczytała tekst i odpowiedziała na pytania. Tabela jest w materiale i przyjdzie w swoim czasie. Jeśli ta osoba chce mówić dłużej, zaproponuj jej rozmowę po spotkaniu."
+    },
+    {
+     "sytuacja": "„Tę księgę napisano po fakcie” albo „daty są naciągane”.",
+     "odpowiedz": "Nie reaguj obronnie. Przyznaj, że przejścia między królestwami trwały latami i historycy podają różne lata. Pokaż dwie rzeczy. Księga sama łączy Medów i Persów w jedno królestwo. Rozpad Rzymu, czyli żelazo zmieszane z gliną, nastąpił wieki po każdej proponowanej dacie spisania księgi. Szersza rozmowa jest na poziomie 3."
+    },
+    {
+     "sytuacja": "„Kamień to Kościół, królestwo Boże już rośnie.”",
+     "odpowiedz": "Nie spieraj się. Przyznaj, że królestwo zaczęło się przy Jezusie, i pokaż werset 34. Kamień uderza w stopy i rozbija cały posąg naraz. Szerzej mówi o tym Napięcie na poziomie 3."
+    },
+    {
+     "sytuacja": "Grupa milczy po pytaniu.",
+     "odpowiedz": "Policz w myślach do dziesięciu. Jeśli cisza trwa, powtórz pytanie tymi samymi słowami."
+    },
+    {
+     "sytuacja": "Nie zdążycie z materiałem.",
+     "odpowiedz": "Z bloku 3 zadaj tylko pierwsze pytanie. Nie skracaj bloku 5, bo w nim stoi kamień i królestwo Boże. Tabelę z bloku 4 przeczytaj na głos po pytaniach do tego bloku."
+    }
+   ]
+  }
+ ]
+}
