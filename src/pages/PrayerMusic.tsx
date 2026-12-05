@@ -54,7 +54,7 @@ const SELECT = 'rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-sm 
 export function SleepSelect({ id }: { id: string }) {
   const { t } = useI18n()
   const music = useMusic()
-  return <label htmlFor={id} className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
+  return <label htmlFor={id} className="flex flex-wrap items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
     {t('prayerMusic.sleep', 'Wyłącz po')}
     <select id={id} value={music.sleepMinutes ?? ''} onChange={(e) => setSleep(e.target.value ? Number(e.target.value) : null)} className={SELECT}>
       <option value="">{t('prayerMusic.sleepOff', 'nie wyłączaj')}</option>
@@ -73,7 +73,7 @@ const MODE_LABEL: Record<PlayMode, [string, string]> = {
 export function ModeSelect({ id }: { id: string }) {
   const { t } = useI18n()
   const { mode } = useMusic()
-  return <label htmlFor={id} className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
+  return <label htmlFor={id} className="flex flex-wrap items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
     {t('prayerMusic.mode', 'Odtwarzanie')}
     <select id={id} value={mode} onChange={(e) => setMode(e.target.value as PlayMode)} className={SELECT}>
       {PLAY_MODES.map((m) => <option key={m} value={m}>{t(MODE_LABEL[m][0], MODE_LABEL[m][1])}</option>)}
@@ -182,7 +182,7 @@ export function PrayerMusic() {
     {failed && <p className="mt-6 text-slate-600 dark:text-slate-300">{t('prayerMusic.listFailed', 'Nie udało się wczytać listy utworów. Spróbuj ponownie za chwilę.')}</p>}
     {!tracks && !failed && <p className="mt-6 text-slate-500">{t('prayerMusic.loading', 'Wczytywanie…')}</p>}
 
-    {tracks && <div className="gradient-panel mt-6 grid gap-3 rounded-2xl border p-4">
+    {tracks && <div className="gradient-panel mt-6 grid grid-cols-1 gap-3 rounded-2xl border p-4">
       <div className="flex flex-wrap items-center gap-2">
         <button type="button" onClick={() => playCollection('fav', album)} disabled={!favCount}
           className={`${PILL} ${music.mode === 'fav' ? PILL_ON : PILL_OFF}`}>
@@ -203,7 +203,7 @@ export function PrayerMusic() {
       <ModeSelect id="music-mode" />
     </div>}
 
-    {tracks && <ul className="mt-4 grid gap-3">
+    {tracks && <ul className="mt-4 grid grid-cols-1 gap-3">
       {tracks.map((tr) => {
         const active = current?.id === tr.id
         const playing = active && music.playing
