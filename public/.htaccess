@@ -24,8 +24,6 @@
   RewriteRule ^(pl/)?edukacja/(.+)$ /pl/seria/$2 [R=301,L]
 
   # >>> blokada nagran i grafik przed data materialu (generuje tools/extract_edu.py - nie edytuj recznie)
-  RewriteCond %{TIME} <20261204100000
-  RewriteRule ^(audio/edu/052\.mp3|media/edu/052[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]
   RewriteCond %{TIME} <20261205100000
   RewriteRule ^(audio/edu/053\.mp3|media/edu/053[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]
   # <<< blokada
