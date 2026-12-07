@@ -9,6 +9,7 @@ import { PassageView } from '../components/PassageView'
 import { NoteView } from '../components/NoteView'
 import { ContactForm } from '../components/ContactForm'
 import { ShareDialog } from '../components/ShareDialog'
+import { PrintDialog } from '../components/PrintDialog'
 import { BETA, BETA_ONLY } from '../lib/beta'
 import { StudyQuiz } from '../components/StudyQuiz'
 import { MaterialActions, ReadTop } from '../components/MaterialActions'
@@ -22,6 +23,7 @@ export function Reader() {
   const [level, setLevel] = useState<Level>('base')
   const [toast, setToast] = useState('')
   const [shareOpen, setShareOpen] = useState(false)
+  const [printOpen, setPrintOpen] = useState(false)
 
   useEffect(() => {
     setStudy(null)
@@ -67,7 +69,7 @@ export function Reader() {
             ↗ {t('reader.share', 'Udostępnij')}
           </button>
           <button
-            onClick={() => window.print()}
+            onClick={() => setPrintOpen(true)}
             className="rounded-md border border-slate-300 dark:border-slate-600 px-3 py-1.5 text-sm hover:bg-slate-100 dark:hover:bg-slate-800"
           >
             {t('reader.print', 'Drukuj / PDF')}
@@ -125,6 +127,8 @@ export function Reader() {
         url={`${window.location.origin}${import.meta.env.BASE_URL}`}
         onResult={(res) => { if (res === 'copied') { setToast(t('common.copied', 'Skopiowano do schowka')); window.setTimeout(() => setToast(''), 2000) } }}
       />
+
+      <PrintDialog open={printOpen} onClose={() => setPrintOpen(false)} study={study} bible={bible} level={level} />
 
       {toast && (
         <div className="no-print fixed bottom-6 left-1/2 z-30 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-sm text-white shadow-lg">{toast}</div>

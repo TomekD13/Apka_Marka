@@ -51,7 +51,8 @@ export default defineConfig({
         // tydzien - .htaccess). Muzyka do modlitwy (decyzja Marka 2026-11-19) zostaje na telefonie: po ok. 20 s
         // sluchania lib/prayerMusic.ts pobiera caly plik do cache „muzyka-do-modlitwy”, a regula nizej gra go
         // stamtad, takze bez internetu; rangeRequests - odtwarzacz prosi o kawalki pliku (przewijanie)
-        globIgnores: ['**/content/**', '**/audio/**', '**/media/**', '**/jestnadzieja-2560.png'],
+        // sklad do druku (public/druk/: czcionki i grafika naglowka, ok. 1,4 MB) dociagamy dopiero przy drukowaniu
+        globIgnores: ['**/content/**', '**/audio/**', '**/media/**', '**/druk/**', '**/jestnadzieja-2560.png'],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.includes('/audio/muzyka/'),
