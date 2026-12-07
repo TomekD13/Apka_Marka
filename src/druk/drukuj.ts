@@ -46,6 +46,12 @@ async function gotowe(doc: Document) {
   await doc.fonts?.ready
 }
 
+/** Sugerowana nazwa PDF (Marek 7.12.2026): LekcjaBiblijna_01_AB_JestNadzieja - A Prosto, B Wiecej, C Ekspert. */
+export function nazwaPliku(nr: number, poziomy: Level[]) {
+  const lit = (['base', 'extended', 'advanced'] as Level[]).map((l, i) => (poziomy.includes(l) ? 'ABC'[i] : '')).join('')
+  return `LekcjaBiblijna_${String(nr).padStart(2, '0')}_${lit}_JestNadzieja`
+}
+
 export interface Zlecenie {
   study: Study
   bible?: Bible
@@ -60,7 +66,9 @@ export async function drukujLekcje(z: Zlecenie) {
   const okno = iOS() ? window.open('', '_blank') : null
   const druk = new URL(`${import.meta.env.BASE_URL}druk/`, window.location.origin).href
   const dziel = await dzielnik(z.lang)
+  const plik = nazwaPliku(z.study.order, z.poziomy)
   const html = dokument(z.study, z.bible, { lang: z.lang, poziomy: z.poziomy, seria: z.seria, napisy: z.napisy, dziel, druk }, arkusz)
+    .replace(/<title>[^<]*<\/title>/, `<title>${plik}</title>`)
 
   if (okno) {
     okno.document.open()
@@ -82,10 +90,15 @@ export async function drukujLekcje(z: Zlecenie) {
   doc.close()
   await gotowe(doc)
   const w = ramka.contentWindow!
-  const sprzatnij = () => window.setTimeout(() => ramka.remove(), 1000)
+  // nazwe pliku PDF przegladarki biora z tytulu dokumentu - czesc z ramki, czesc ze strony glownej
+  const stary = document.title
+  document.title = plik
+  const sprzatnij = () => { document.title = stary; window.setTimeout(() => ramka.remove(), 1000) }
   w.addEventListener('afterprint', sprzatnij)
   w.focus()
   w.print()
+  // print() w wiekszosci przegladarek czeka, az okno druku sie zamknie
+  document.title = stary
   // przegladarki bez afterprint w ramce - sprzatamy po minucie
   window.setTimeout(() => ramka.isConnected && ramka.remove(), 60000)
 }
