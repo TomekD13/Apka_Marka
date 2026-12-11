@@ -11,6 +11,7 @@ import {
   setScale,
   subscribeScale,
 } from '../lib/fontScale'
+import { ReadingLookButton } from './ReadingLook'
 
 /**
  * Przelacznik wielkosci tekstu - stoi na gorze kazdego modulu do czytania.
@@ -119,6 +120,9 @@ export function FontScale({ className = '' }: { className?: string }) {
       title={t('common.fontPinch', 'Wielkość tekstu – na telefonie także szczypnięciem dwoma palcami')}
       className={`no-print inline-flex items-center gap-0.5 rounded-lg border border-slate-500/40 bg-slate-900/40 p-0.5 ${className}`}
     >
+      {/* z lewej czcionka, z prawej tlo do czytania (Marek 2026-12-11) */}
+      <ReadingLookButton kind="font" className={`${btn} py-1.5 text-sm font-semibold`} />
+      <span aria-hidden className="mx-0.5 h-4 w-px bg-slate-500/40" />
       <button
         type="button"
         onClick={() => change(STEPS[i - 1])}
@@ -148,6 +152,8 @@ export function FontScale({ className = '' }: { className?: string }) {
       >
         A<span aria-hidden>+</span>
       </button>
+      <span aria-hidden className="mx-0.5 h-4 w-px bg-slate-500/40" />
+      <ReadingLookButton kind="bg" className={`${btn} py-1`} />
     </div>
   )
 }

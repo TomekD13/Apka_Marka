@@ -17,6 +17,8 @@ import { downloadModule } from '../content'
 import { AppIcon, type IconName } from '../components/AppNavigation'
 import { PageHeading } from '../components/PageHeading'
 import { BETA } from '../lib/beta'
+import { ReadingBgChoices, ReadingFontChoices } from '../components/ReadingLook'
+import { setReadingFont } from '../lib/readingLook'
 
 function ExpandablePanel({ icon, title, children, defaultOpen = false }: { icon: IconName; title: string; children: ReactNode; defaultOpen?: boolean }) {
   const [open, setOpen] = useState(defaultOpen)
@@ -84,7 +86,7 @@ export function Settings({ installOnly = false }: { installOnly?: boolean }) {
 
   function fontOption(value: FontSet, title: string, reading: string, desc: string) {
     const active = fontSet === value
-    return <button type="button" onClick={() => { if (!active) trackEvent(value === 'nunito' ? 'font_nunito' : 'font_outfit'); setFontSet(value) }} className={`w-full rounded-xl border px-3 py-2.5 text-left transition ${active ? 'border-brand bg-brand/10 ring-2 ring-brand/15 dark:border-sky-300 dark:bg-sky-300/10 dark:ring-sky-300/15' : 'border-slate-200 bg-white hover:border-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-slate-600'}`}>
+    return <button type="button" onClick={() => { if (!active) trackEvent(value === 'nunito' ? 'font_nunito' : 'font_outfit'); setFontSet(value); setReadingFont(null) }} className={`w-full rounded-xl border px-3 py-2.5 text-left transition ${active ? 'border-brand bg-brand/10 ring-2 ring-brand/15 dark:border-sky-300 dark:bg-sky-300/10 dark:ring-sky-300/15' : 'border-slate-200 bg-white hover:border-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-slate-600'}`}>
       <div className="flex items-start gap-3"><span className={`font-preview-${value} flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-blue-500 to-violet-500 text-base font-bold text-white`}>Aa</span><span className="min-w-0 flex-1"><span className={`font-preview-${value} block font-bold text-slate-900 dark:text-white`}>{title}</span><span className="block text-sm font-medium text-slate-600 dark:text-slate-300">+ {reading}</span><span className="mt-0.5 block text-sm text-slate-500 dark:text-slate-400">{desc}</span></span><span className={`mt-1 h-4 w-4 shrink-0 rounded-full border-2 ${active ? 'border-brand bg-brand ring-2 ring-brand/20 dark:border-sky-300 dark:bg-sky-300' : 'border-slate-300 dark:border-slate-600'}`} /></div>
     </button>
   }
@@ -137,6 +139,9 @@ export function Settings({ installOnly = false }: { installOnly?: boolean }) {
           {option('light', t('settings.light', 'Light mode'), t('settings.lightDesc', 'Jasny, czytelny wygląd na dzień.'))}
           {option('dark', t('settings.dark', 'Dark mode'), t('settings.darkDesc', 'Ciemny wygląd wygodny wieczorem.'))}
         </div>
+        <p className="mt-4 font-semibold text-slate-900 dark:text-white">{t('readingLook.bg', 'Tło tekstu do czytania')}</p>
+        <p className="mb-2.5 mt-0.5 text-sm text-slate-600 dark:text-slate-300">{t('readingLook.bgIntro', 'Razem z tłem zmienia się kolor liter. Działa w Biblii, studiach, śpiewnikach i czytankach.')}</p>
+        <ReadingBgChoices />
       </ExpandablePanel>
       <ExpandablePanel icon="notes" title={t('settings.fonts', 'Czcionki')}>
         <div className="space-y-2.5">
@@ -144,6 +149,9 @@ export function Settings({ installOnly = false }: { installOnly?: boolean }) {
           {fontOption('nunito', 'Montserrat', 'Libre Baskerville', t('settings.fontMontserrat', 'Czytelna i uporządkowana.'))}
           {fontOption('outfit', 'Outfit', 'Newsreader', t('settings.fontOutfit', 'Lekka i redakcyjna.'))}
         </div>
+        <p className="mt-4 font-semibold text-slate-900 dark:text-white">{t('readingLook.font', 'Czcionka do czytania')}</p>
+        <p className="mb-2.5 mt-0.5 text-sm text-slate-600 dark:text-slate-300">{t('readingLook.fontIntro', 'Możesz ją zmienić niezależnie od zestawu wyżej. To samo znajdziesz pod przyciskiem „Aa” obok A– i A+.')}</p>
+        <ReadingFontChoices />
       </ExpandablePanel>
     </div>}
     <div className={installOnly ? 'mt-6 space-y-2.5' : 'mt-2.5 space-y-2.5'}>

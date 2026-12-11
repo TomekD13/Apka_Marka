@@ -10,6 +10,19 @@
 html[data-font-set='nunito'] { --font-ui: 'Montserrat', Arial, sans-serif; --font-reading: 'Libre Baskerville', Georgia, serif; }
 html[data-font-set='outfit'] { --font-ui: Outfit, Arial, sans-serif; --font-reading: Newsreader, Georgia, serif; }
 
+/* Czcionka do czytania wybrana osobno (lib/readingLook.ts, przycisk „Aa” przy A- / A+).
+   Stoi po zestawach, wiec przy tej samej szczegolowosci wygrywa z nimi. */
+html[data-reading-font='baskerville'] { --font-reading: 'Libre Baskerville', Georgia, serif; }
+html[data-reading-font='literata'] { --font-reading: Literata, Georgia, serif; }
+html[data-reading-font='opensans'] { --font-reading: 'Open Sans', Arial, sans-serif; }
+html[data-reading-font='atkinson'] { --font-reading: 'Atkinson Hyperlegible', Arial, sans-serif; }
+/* pogrubiona: caly tekst w 600, wyroznienia jeszcze grubiej, zeby nie zlaly sie z reszta */
+html[data-reading-font='lexend'] { --font-reading: Lexend, Arial, sans-serif; }
+html[data-reading-font='lexend'] :is(.reading, .study-prose, .verse-box) { font-weight: 600; }
+html[data-reading-font='lexend'] .reading :is(strong, b, h1, h2, h3, [class*="font-semibold"], [class*="font-bold"]):not(.reading-ui *) { font-weight: 800; }
+/* okienka wyboru wygladu stoja w .reading, ale maja wygladac jak reszta aplikacji */
+.reading .reading-ui { font-weight: 400; }
+
 .font-preview-nunito { font-family: 'Montserrat', Arial, sans-serif; }
 .font-preview-outfit { font-family: Outfit, Arial, sans-serif; }
 
@@ -156,6 +169,46 @@ html.dark .gradient-panel {
   /* szczypniecie dwoma palcami ma zmieniac wielkosc tekstu, a nie zoomowac strone
      (przechwytuje je usePinchFontScale w components/FontScale.tsx) */
   touch-action: pan-y;
+}
+
+/* Wyglad tekstu do czytania: tlo (lib/readingLook.ts). Bez wyboru tresc wyglada
+   jak dotad (wg motywu jasny/ciemny). Z wyborem .reading staje sie „kartka”
+   w danym kolorze, a litery, ramki i wewnetrzne karty dostaja kolory do niej
+   dobrane - stad !important: klasy Tailwinda i reguly jasnego motywu wyzej
+   mialyby pierwszenstwo. Elementy z wlasnym kolorowym tlem (przyciski bg-brand
+   itp. - sama klasa, nie hover:bg-brand) zostaja nietkniete, tak samo okienko .reading-ui (wybor wygladu). */
+html[data-reading-bg='white']    { --rd-bg: #ffffff; --rd-fg: #1b1b1b; --rd-muted: #565656; --rd-card: #f3f4f5; --rd-border: #d5d8dc; --rd-accent: #1f4e79; }
+html[data-reading-bg='sepia']    { --rd-bg: #f4ecd8; --rd-fg: #3d3021; --rd-muted: #6b5a43; --rd-card: #ebe0c5; --rd-border: #d3c3a0; --rd-accent: #7a4a12; }
+html[data-reading-bg='gray']     { --rd-bg: #e3e6e9; --rd-fg: #22262b; --rd-muted: #4b5158; --rd-card: #d6dade; --rd-border: #bcc2c8; --rd-accent: #1f4e79; }
+html[data-reading-bg='night']    { --rd-bg: #1e2329; --rd-fg: #dde2e8; --rd-muted: #a3acb6; --rd-card: #272e36; --rd-border: #3b444f; --rd-accent: #8fcbff; }
+html[data-reading-bg='contrast'] { --rd-bg: #000000; --rd-fg: #ffe866; --rd-muted: #f0d870; --rd-card: #141414; --rd-border: #6b6b6b; --rd-accent: #7fd8ff; }
+
+/* tylko na ekranie - wydruk zawsze czarno na bialym */
+@media screen {
+html[data-reading-bg] .reading {
+  background-color: var(--rd-bg);
+  color: var(--rd-fg);
+  border-radius: 0.9rem;
+}
+html[data-reading-bg] article.reading { padding: 0.9rem 1rem 1.25rem; }
+html[data-reading-bg] .reading .reading { background-color: transparent; padding: 0; }
+
+html[data-reading-bg] .reading :is([class*="text-slate-"], [class*="text-gray-"], [class*="text-zinc-"], [class*="text-white"], [class*="text-black"]):not([class^="bg-brand"], [class*=" bg-brand"], [class^="bg-sky-"], [class*=" bg-sky-"], [class^="bg-blue-"], [class*=" bg-blue-"], [class^="bg-emerald-"], [class*=" bg-emerald-"], [class^="bg-amber-"], [class*=" bg-amber-"], [class^="bg-rose-"], [class*=" bg-rose-"], [class^="bg-red-"], [class*=" bg-red-"], [class^="bg-violet-"], [class*=" bg-violet-"], [class^="bg-gradient"], [class*=" bg-gradient"], .reading-ui, .reading-ui *) {
+  color: var(--rd-fg) !important;
+}
+/* przyciszone podpisy (text-slate-400/500 bez jasniejszego czy ciemniejszego odpowiednika) */
+html[data-reading-bg] .reading :is([class*="text-slate-400"], [class*="text-slate-500"]):not([class*="text-slate-1"], [class*="text-slate-2"], [class*="text-slate-3"], [class*="text-slate-6"], [class*="text-slate-7"], [class*="text-slate-8"], [class*="text-slate-9"], [class^="bg-brand"], [class*=" bg-brand"], .reading-ui, .reading-ui *) {
+  color: var(--rd-muted) !important;
+}
+html[data-reading-bg] .reading :is([class*="text-brand"], [class*="text-sky-"], [class*="text-blue-"]):not([class^="bg-brand"], [class*=" bg-brand"], [class^="bg-sky-"], [class*=" bg-sky-"], [class^="bg-blue-"], [class*=" bg-blue-"], .reading-ui, .reading-ui *) {
+  color: var(--rd-accent) !important;
+}
+html[data-reading-bg] .reading :is([class*="bg-white"], [class*="bg-slate-"], [class*="bg-gray-"]):not(.reading-ui, .reading-ui *) {
+  background-color: var(--rd-card) !important;
+}
+html[data-reading-bg] .reading :is([class*="border-slate-"], [class*="border-white"], [class*="border-gray-"]):not(.reading-ui, .reading-ui *) {
+  border-color: var(--rd-border) !important;
+}
 }
 
 /* Druk - chowamy nawigację; pokazujemy tylko treść studium */

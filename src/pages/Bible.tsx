@@ -4,6 +4,7 @@ import { useI18n } from '../i18n'
 import { useSetPlace } from '../place'
 import { BiblePicker } from '../components/BiblePicker'
 import { FontScale } from '../components/FontScale'
+import { BibleHistoryButton } from '../components/BibleHistory'
 import { VerseText } from '../components/VerseText'
 import { VerseActionBar } from '../components/VerseActionBar'
 import { BackLink } from '../components/BackLink'
@@ -292,6 +293,12 @@ export function BibleChapterPage() {
     nav(`/${lang}/${BIBLE_PATH}/${nb.osis}/${delta > 0 ? 1 : nb.chapters.length}`)
   }
 
+  /** « / » - cala ksiega w lewo albo w prawo, zawsze od rozdzialu 1 (Marek 2026-12-11) */
+  function stepBook(delta: number) {
+    const nb = books[bookAt + delta]
+    if (nb) nav(`/${lang}/${BIBLE_PATH}/${nb.osis}/1`)
+  }
+
   function onVerseClick(n: number) {
     setSelected((cur) =>
       cur.includes(n) ? cur.filter((x) => x !== n) : [...cur, n].sort((a, b) => a - b)
@@ -361,25 +368,6 @@ export function BibleChapterPage() {
             </button>
           )
         )}
-        <div className="ml-auto flex items-center gap-1">
-          <FontScale className="mr-1" />
-          <button
-            type="button"
-            onClick={() => step(-1)}
-            aria-label={t('bible.prev', 'Poprzedni rozdział')}
-            className="rounded-lg border border-slate-600 px-2.5 py-1.5 text-sm text-slate-200 hover:border-slate-400"
-          >
-            ‹
-          </button>
-          <button
-            type="button"
-            onClick={() => step(1)}
-            aria-label={t('bible.next', 'Następny rozdział')}
-            className="rounded-lg border border-slate-600 px-2.5 py-1.5 text-sm text-slate-200 hover:border-slate-400"
-          >
-            ›
-          </button>
-        </div>
       </div>
 
       {pickerOpen && (
@@ -421,6 +409,43 @@ export function BibleChapterPage() {
           </div>
         </div>
       )}
+
+      {/* osobno: z lewej przechodzenie po rozdzialach i ksiegach, z prawej wyglad tekstu (Marek 2026-12-11) */}
+      <div className="no-print mt-2 flex flex-wrap items-center justify-between gap-2">
+        <div
+          role="group"
+          aria-label={t('bible.chapterNav', 'Rozdziały i księgi')}
+          className="inline-flex items-center gap-0.5 rounded-lg border border-slate-500/40 bg-slate-900/40 p-0.5"
+        >
+          {(() => {
+            const navBtn =
+              'min-w-[2.25rem] rounded-md px-2 py-1 text-lg font-semibold leading-none text-slate-200 transition hover:bg-brand/20 hover:text-white disabled:opacity-35 disabled:hover:bg-transparent'
+            const one = (label: string, title: string, go: () => void, off: boolean) => (
+              <button key={label} type="button" onClick={go} disabled={off} title={title} aria-label={title} className={navBtn}>
+                {label}
+              </button>
+            )
+            const firstBook = bookAt <= 0
+            const lastBook = bookAt >= books.length - 1
+            return (
+              <>
+                {one('«', t('bible.prevBook', 'Poprzednia księga'), () => stepBook(-1), firstBook)}
+                {one('‹', t('bible.prev', 'Poprzedni rozdział'), () => step(-1), firstBook && ch <= 1)}
+                {/* w srodku historia czytania (Marek 2026-12-11) */}
+                <BibleHistoryButton
+                  books={books}
+                  basePath={`/${lang}/${BIBLE_PATH}`}
+                  current={{ osis: meta.osis, chapter: ch }}
+                  className={navBtn}
+                />
+                {one('›', t('bible.next', 'Następny rozdział'), () => step(1), lastBook && ch >= maxCh)}
+                {one('»', t('bible.nextBook', 'Następna księga'), () => stepBook(1), lastBook)}
+              </>
+            )
+          })()}
+        </div>
+        <FontScale />
+      </div>
 
       <h1 className="mt-4 text-[1.5em] font-semibold leading-tight">
         {meta.name} {ch}

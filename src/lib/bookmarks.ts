@@ -95,6 +95,7 @@ export function saveLastRead(x: LastRead): void {
   } catch {
     /* prywatne okno - trudno */
   }
+  addToHistory(x)
 }
 
 export function getLastRead(): LastRead | null {
@@ -105,5 +106,42 @@ export function getLastRead(): LastRead | null {
     return x?.osis && x?.chapter ? (x as LastRead) : null
   } catch {
     return null
+  }
+}
+
+// --- historia czytania (Marek 2026-12-11) -----------------------------------
+// Ostatnio otwierane rozdzialy, od najswiezszego, pod przyciskiem „…” miedzy
+// ‹ a › przy rozdziale. Tylko na tym urzadzeniu, bez synchronizacji z kontem.
+
+const HISTORY = 'zywe-slowo:bible-history:v1'
+const HISTORY_MAX = 30
+export interface HistoryEntry { osis: string; chapter: number; ref: string; at: string }
+
+export function getBibleHistory(): HistoryEntry[] {
+  try {
+    const x = JSON.parse(localStorage.getItem(HISTORY) || '[]')
+    return Array.isArray(x) ? x.filter((e) => e?.osis && e?.chapter && e?.ref) : []
+  } catch {
+    return []
+  }
+}
+
+function addToHistory(x: LastRead) {
+  if (!x.ref) return
+  const entry: HistoryEntry = { osis: x.osis, chapter: x.chapter, ref: x.ref, at: new Date().toISOString() }
+  // ten sam rozdzial nie powtarza sie - przesuwa sie tylko na gore listy
+  const rest = getBibleHistory().filter((e) => !(e.osis === x.osis && e.chapter === x.chapter))
+  try {
+    localStorage.setItem(HISTORY, JSON.stringify([entry, ...rest].slice(0, HISTORY_MAX)))
+  } catch {
+    /* prywatne okno - trudno */
+  }
+}
+
+export function clearBibleHistory(): void {
+  try {
+    localStorage.removeItem(HISTORY)
+  } catch {
+    /* nic */
   }
 }
