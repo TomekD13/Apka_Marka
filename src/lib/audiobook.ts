@@ -6,10 +6,9 @@ import { claimAudio, onAudioRelease } from './audioFocus'
 /**
  * Audiobooki Pozytywnego Audio - odtwarzacz w aplikacji (2026-12-01, prosba Marka).
  *
- * - Nagrania graja prosto z audio.pozytywneaudio.pl (nasza produkcja) - nie kopiujemy ich na nasz serwer.
- *   Spis ksiazek: content/pl/audiobooks.json z tools/sync_pozytywne_audio.py. Ich serwer nie wysyla naglowkow
- *   CORS, wiec nie da sie zapisac nagran offline (service worker dostalby nieprzezroczysta odpowiedz bez
- *   obslugi zakresow) - gramy strumieniowo.
+ * - Nagrania graja prosto z audio.pozytywneaudio.pl (nasza produkcja, oryginaly 128 kb/s stereo - decyzja Marka
+ *   2026-12-11). Spis ksiazek: content/pl/audiobooks.json z tools/sync_pozytywne_audio.py. Domyslnie gramy
+ *   strumieniowo; ksiazke mozna pobrac na telefon (lib/audiobookOffline.ts) - wtedy service worker gra ja z cache.
  * - Jeden odtwarzacz na cala aplikacje: stan zyje w module, ksiazka gra dalej po zmianie strony, wtedy pod
  *   belka stoi AudiobookMiniBar. Z muzyka do modlitwy wyklucza sie przez lib/audioFocus.ts.
  * - Postep sluchania: lista PROGRESS_KEY (jedna pozycja na ksiazke: rozdzial, sekunda, wysluchane rozdzialy),
@@ -23,6 +22,8 @@ export interface AudioChapter {
   title: string
   url: string
   seconds?: number
+  /** rozmiar pliku (do „Pobierz na telefon”) */
+  bytes?: number
 }
 
 export interface Audiobook {

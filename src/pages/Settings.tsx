@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react'
+import { Link } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { useTheme, type FontSet, type Theme } from '../theme'
 import { trackEvent } from '../lib/analytics'
@@ -172,6 +173,12 @@ export function Settings({ installOnly = false }: { installOnly?: boolean }) {
         </div>
       </ExpandablePanel>}
       {!installOnly && <>
+      {/* pobrane audiobooki i muzyka - przeglad i usuwanie (Marek 2026-12-11) */}
+      <Link to={`/${lang}/pobrane`} viewTransition className="flex items-center gap-3 overflow-hidden rounded-xl border border-slate-200 bg-white px-3 py-2.5 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-white/5">
+        <span className="rounded-lg bg-brand/10 p-2 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="headphones" className="h-5 w-5" /></span>
+        <span className="flex-1 font-semibold text-slate-900 dark:text-white">{t('downloads.title', 'Pobrane na telefon')}</span>
+        <span className="text-lg text-brand dark:text-sky-300" aria-hidden>›</span>
+      </Link>
       <ExpandablePanel icon="download" title="Pobierz treści do trybu offline">
         <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">Pobierze na to urządzenie Biblię, studia, czytanki „40 dni modlitwy”, materiały edukacyjne, śpiewniki, fiszki i teksty na różne okazje. Po zakończeniu będą dostępne także bez internetu.</p>
         <button type="button" onClick={downloadOffline} disabled={offlineState === 'busy' || offlineState === 'done'} className="mt-3 rounded-lg bg-brand px-3 py-1.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-light disabled:cursor-default disabled:opacity-70 dark:bg-sky-300 dark:text-slate-950">

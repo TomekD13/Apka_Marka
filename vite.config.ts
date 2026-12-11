@@ -64,6 +64,18 @@ export default defineConfig({
             }
           },
           {
+            // audiobooki pobrane na telefon (lib/audiobookOffline.ts, decyzja Marka 2026-12-11): rozdzialy z cache
+            // „audiobooki”, takze bez internetu. Nagrania z audio.pozytywneaudio.pl (naglowek CORS od 2026-12-11).
+            // Odtwarzacz prosi o zakresy (206) - tych nie zapisujemy, wiec samo sluchanie nie zapelnia telefonu.
+            urlPattern: ({ url }) => url.pathname.includes('/audiobooki/') && url.pathname.endsWith('.mp3'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'audiobooki',
+              rangeRequests: true,
+              cacheableResponse: { statuses: [200] }
+            }
+          },
+          {
             urlPattern: ({ url }) => url.pathname.includes('/content/'),
             handler: 'StaleWhileRevalidate',
             options: {

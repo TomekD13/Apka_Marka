@@ -32,10 +32,21 @@ import {
   type AudiobooksFile,
   type BookProgress,
 } from '../lib/audiobook'
+import {
+  bookBytes,
+  cancelDownload,
+  deleteBook,
+  downloadBook,
+  refreshOffline,
+  savedCount,
+  sizeLabel,
+  useOffline,
+} from '../lib/audiobookOffline'
 
 // Audiobooki Pozytywnego Audio w aplikacji (2026-12-01): lista ksiazek, strona ksiazki z rozdzialami
 // i odtwarzacz (lib/audiobook.ts). Nagrania graja z audio.pozytywneaudio.pl, bez przechodzenia na tamta strone.
-// Spis: content/pl/audiobooks.json (tools/sync_pozytywne_audio.py).
+// Spis: content/pl/audiobooks.json (tools/sync_pozytywne_audio.py). Od 2026-12-11 ksiazke mozna pobrac na telefon
+// (BookDownload, lib/audiobookOffline.ts), a usunac ja na stronie „Pobrane na telefon” (pages/Downloads.tsx).
 
 const SOURCE = 'https://pozytywneaudio.pl'
 
@@ -65,7 +76,7 @@ function chaptersLabel(n: number, t: (k: string, f: string) => string): string {
   return t(key[0], key[1]).replace('{n}', String(n))
 }
 
-function Cover({ book, size, className }: { book: Audiobook; size: 'm' | 'd'; className: string }) {
+export function Cover({ book, size, className }: { book: Audiobook; size: 'm' | 'd'; className: string }) {
   const src = coverUrl(book, size)
   // Brak pliku (np. podglad na GitHub Pages bierze media ze strony glownej, a okladek tam jeszcze nie ma) -> nuta
   const [broken, setBroken] = useState(false)
@@ -135,6 +146,72 @@ function BookRow({ book, progress }: { book: Audiobook; progress: BookProgress[]
   </li>
 }
 
+/** Na dole listy audiobookow: wejscie na strone „Pobrane na telefon” (Marek 2026-12-11). */
+export function DownloadsLink() {
+  const { lang, t } = useI18n()
+  const off = useOffline()
+  useEffect(() => { void refreshOffline() }, [])
+  if (!off.supported) return null
+  const bytes = Object.values(off.saved).reduce((s, b) => s + b.bytes, 0)
+  return <Link to={`/${lang}/pobrane`} viewTransition className="mt-8 flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm transition hover:border-brand/60 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-sky-300/60">
+    <span className="rounded-lg bg-brand/10 p-2 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="download" className="h-5 w-5" /></span>
+    <span className="min-w-0 flex-1">
+      <span className="block font-semibold text-slate-900 dark:text-white">{t('downloads.title', 'Pobrane na telefon')}</span>
+      <span className="block text-sm text-slate-500 dark:text-slate-400">{bytes ? t('downloads.linkUsed', 'Zajmują {s} – sprawdź i usuń').replace('{s}', sizeLabel(bytes)) : t('downloads.linkEmpty', 'Zarządzaj pobranymi plikami')}</span>
+    </span>
+    <span className="text-xl text-brand dark:text-sky-300" aria-hidden>›</span>
+  </Link>
+}
+
+/** Strona ksiazki: „Pobierz na telefon” / postep / „Na telefonie · Usun”. */
+function BookDownload({ book }: { book: Audiobook }) {
+  const { lang, t } = useI18n()
+  const off = useOffline()
+  useEffect(() => { void refreshOffline() }, [])
+  if (!off.supported) return null
+  const n = book.chapters.length
+  const have = savedCount(book, off.saved)
+  const size = bookBytes(book)
+  const job = off.job?.slug === book.slug ? off.job : null
+  const busyOther = !!off.job && !job
+  const err = off.error?.slug === book.slug ? off.error.reason : null
+  const btn = 'rounded-full border border-slate-300 px-3 py-1.5 text-sm font-semibold text-slate-700 hover:border-brand hover:text-brand disabled:opacity-50 dark:border-slate-600 dark:text-slate-200 dark:hover:text-sky-300'
+  const btnDel = 'rounded-full border border-slate-300 px-3 py-1.5 text-sm font-semibold text-slate-700 hover:border-rose-400 hover:text-rose-600 dark:border-slate-600 dark:text-slate-200 dark:hover:text-rose-300'
+  const remove = () => {
+    if (window.confirm(t('downloads.confirmBook', 'Usunąć „{t}” z telefonu? Postęp słuchania zostanie.').replace('{t}', book.title))) void deleteBook(book.slug)
+  }
+  return <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-900">
+    {job ? <>
+      <div className="flex items-center justify-between gap-2">
+        <span className="text-slate-700 dark:text-slate-200">{t('downloads.progress', 'Pobieranie: rozdział {c} z {n}').replace('{c}', String(job.ch + 1)).replace('{n}', String(n))}{job.need ? ` · ${Math.min(100, Math.floor(job.got / job.need * 100))}%` : ''}</span>
+        <button type="button" onClick={cancelDownload} className={btn}>{t('downloads.cancel', 'Przerwij')}</button>
+      </div>
+      <ProgressBar value={job.need ? job.got / job.need : (have + 0.5) / n} />
+      <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">{t('downloads.keepOpen', 'Zostaw aplikację otwartą do końca pobierania. Możesz w tym czasie słuchać.')}</p>
+    </> : have >= n ? <div className="flex flex-wrap items-center justify-between gap-2">
+      <span className="font-semibold text-emerald-700 dark:text-emerald-300">✓ {t('downloads.onPhone', 'Na telefonie')}{off.saved[book.slug]?.bytes ? ` · ${sizeLabel(off.saved[book.slug].bytes)}` : ''}</span>
+      <button type="button" onClick={remove} className={btnDel}>{t('downloads.remove', 'Usuń z telefonu')}</button>
+    </div> : <>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className="text-slate-700 dark:text-slate-200">{have
+          ? t('downloads.partial', 'Na telefonie: {h} z {n} rozdziałów').replace('{h}', String(have)).replace('{n}', String(n))
+          : t('downloads.offer', 'Słuchaj bez internetu')}</span>
+        <span className="flex gap-2">
+          {have > 0 && <button type="button" onClick={remove} className={btnDel}>{t('downloads.removeShort', 'Usuń')}</button>}
+          <button type="button" disabled={busyOther} onClick={() => void downloadBook(book)} className={btn}>
+            {have ? t('downloads.finish', 'Dokończ pobieranie') : size ? t('downloads.getSize', 'Pobierz na telefon ({s})').replace('{s}', sizeLabel(size)) : t('downloads.get', 'Pobierz na telefon')}
+          </button>
+        </span>
+      </div>
+      {busyOther && <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">{t('downloads.busyOther', 'Pobiera się inna książka – ta będzie mogła po niej.')}</p>}
+      {err && <p className="mt-2 text-xs text-red-600 dark:text-red-400">{err === 'space'
+        ? t('downloads.noSpace', 'Na telefonie zabrakło miejsca. Usuń coś w „Pobrane na telefon” i spróbuj jeszcze raz.')
+        : t('downloads.failed', 'Pobieranie przerwane – sprawdź internet i dotknij „Dokończ pobieranie”.')}</p>}
+    </>}
+    {!job && <Link to={`/${lang}/pobrane`} viewTransition className="mt-2 inline-block text-xs text-slate-500 underline-offset-2 hover:underline dark:text-slate-400">{t('downloads.manage', 'Wszystkie pobrane pliki')}</Link>}
+  </div>
+}
+
 function Credit() {
   const { t } = useI18n()
   return <p className="mt-8 text-center text-sm text-slate-500 dark:text-slate-400">
@@ -171,6 +248,7 @@ export function Audiobooks() {
             {books.map((book) => <BookRow key={book.slug} book={book} progress={progress} />)}
           </ul>
         </div>)}
+        <DownloadsLink />
         <Credit />
       </>}
   </section>
@@ -332,6 +410,7 @@ export function AudiobookPage() {
       <PlayPauseIcon playing={false} className="h-5 w-5" />{startLabel}
     </button>}
     {current && <BookPlayer book={book} />}
+    <BookDownload book={book} />
 
     {book.description && <div className="mt-5">
       <p className={`whitespace-pre-line text-slate-700 dark:text-slate-300 ${more ? '' : 'line-clamp-4'}`}>{book.description}</p>
@@ -356,7 +435,7 @@ export function AudiobookPage() {
     </ol>
 
     {p && !current && <button type="button" onClick={() => resetBook(book.slug)} className="mt-3 text-sm text-slate-500 underline-offset-2 hover:underline dark:text-slate-400">{t('audiobooks.reset', 'Wyczyść postęp tej książki')}</button>}
-    <p className="mt-6 text-xs leading-relaxed text-slate-500 dark:text-slate-400">{t('audiobooks.data', 'Nagrania odtwarzają się z internetu – godzina słuchania to ok. 90 MB. Na danych komórkowych lepiej słuchać przez Wi-Fi.')}</p>
+    <p className="mt-6 text-xs leading-relaxed text-slate-500 dark:text-slate-400">{t('audiobooks.data', 'Nagrania odtwarzają się z internetu – godzina słuchania to ok. 60 MB. Na danych komórkowych lepiej słuchać przez Wi-Fi albo najpierw pobrać książkę na telefon.')}</p>
     <p className="mt-4 text-center text-sm text-slate-500 dark:text-slate-400">
       {t('audiobooks.credit', 'Nagrania: ')}<a href={book.link || SOURCE} target="_blank" rel="noopener" className="font-semibold text-brand underline-offset-2 hover:underline dark:text-sky-300">Pozytywne Audio</a>
     </p>

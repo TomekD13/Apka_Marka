@@ -108,13 +108,17 @@ nie może zmieniać głośności – suwaka tam nie ma, wyciszeń też nie; łag
 
 **Audiobooki Pozytywnego Audio (2026-12-01).** Pozytywne Audio to produkcja Marka (repo `Rav2408/pozytywne_audio`,
 lokalnie `~/AIprojekty/pozytywneaudio`). Kafelek na `/pl/jest-nadzieja` i pozycja w menu #JestNadzieja pod 40 dniami (Marek 2.12), lista `/pl/audiobooki`, książka
-`/pl/audiobooki/:slug`. **Nagrania: lekkie wersje na naszym serwerze** (decyzja Marka 2026-12-02) – oryginały PA mają
-48–320 kb/s, my gramy MP3 64 kb/s mono, -16 LUFS z `jestnadzieja.adwent.pl/audio/pa/audiobooki/<slug>/NNN.mp3`, dopóki PA
-nie podmieni plików u siebie (Marek to ustala; wtedy `sync_pozytywne_audio.py --oryginaly` i kopie z serwera do skasowania).
-Kopia oryginałów: `~/PozytywneAudio_oryginaly/`, konwersja: `~/PozytywneAudio_64k/_konwertuj.py` (ustawienia i bezpiecznik
-długości z `tools/przekoduj_audio.py` repo PA – tam jest też workflow `przekoduj-audio.yml` do podmiany na ich serwerze).
-Obieg: konwersja → `sync_pozytywne_audio.py` → `bash tools/upload_audiobooki.sh` (SFTP poza buildem, tylko nowe pliki) →
-commit spisu → `deploy-ftp.sh`. Spis i okładki robi
+`/pl/audiobooki/:slug`. **Nagrania: oryginały PA, 128 kb/s stereo, prosto z `audio.pozytywneaudio.pl`** (decyzja Marka
+2026-12-11 po rozmowie z technikiem audio – 64 kb/s mono bywało słyszalne; to samo na stronie PA, bez przekodowania).
+Lekkie kopie 64 kb/s z okresu 2.12–11.12 leżą jeszcze na naszym serwerze w `audio/pa/` – do skasowania za zgodą Marka;
+`--lekkie` w skrypcie zostało tylko jako wycofana opcja. **Pobieranie na telefon** (2026-12-11): przycisk „Pobierz na
+telefon (254 MB)” na stronie książki, `lib/audiobookOffline.ts` – rozdziały do Cache Storage `audiobooki`, service worker
+(`vite.config.ts`, CacheFirst + rangeRequests) gra je stamtąd także offline; zapis z innej domeny działa dzięki nagłówkowi
+CORS w `.htaccess` serwera audio PA (`Access-Control-Allow-Origin: *`, kopia poprzedniego pliku `.htaccess.bak_2026-12-11`).
+Usuwanie: strona **„Pobrane na telefon”** `/pl/pobrane` (`pages/Downloads.tsx`) – wejścia w Ustawieniach i na dole listy
+audiobooków; pokazuje też zapisaną muzykę do modlitwy. Spis ma rozmiar każdego pliku (`bytes`, z HEAD).
+Obieg nowej książki: pliki na serwer PA (FTP, dane w `~/.pozytywne-ftp`) → katalog PA (PR, wdrożenie) →
+`sync_pozytywne_audio.py` → commit spisu → `deploy-ftp.sh`. Spis i okładki robi
 `tools/sync_pozytywne_audio.py` (działy jak na stronie PA – `homeSections`, ich kolejność; pomija `hidden` i serię „Konflikt Wieków” – niepełne nagrania, u PA tylko promocja, decyzja Marka 2.12; kolejność w `ORDER` – najpierw nie-EGW; długości mierzy sam `ffprobe`, bo ich katalog ma błędy); okładki są w `public/media/`
 (poza gitem, na serwer przez `deploy-ftp.sh`). Odtwarzacz `lib/audiobook.ts`: jeden na aplikację, pasek
 `AudiobookMiniBar`, z muzyką do modlitwy wyklucza się przez `lib/audioFocus.ts`. Postęp: lista `audiobooks:v1`

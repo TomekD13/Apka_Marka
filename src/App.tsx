@@ -35,6 +35,7 @@ import { BibleSearchPage } from './pages/BibleSearch'
 import { BibleModulesPage } from './pages/BibleModules'
 import { Hope } from './pages/Hope'
 import { AudiobookPage, Audiobooks } from './pages/Audiobooks'
+import { Downloads } from './pages/Downloads'
 import { Settings } from './pages/Settings'
 import { Contact } from './pages/Contact'
 import { BibleHub, BibleStudies, PrayerHub, SongsHub } from './pages/SectionHubs'
@@ -130,6 +131,8 @@ const langRoutes: RouteObject[] = [
   // audiobooki Pozytywnego Audio (2026-12-01) - nagrania z ich serwera, odtwarzacz nasz
   { path: 'audiobooki', element: <Audiobooks /> },
   { path: 'audiobooki/:slug', element: <AudiobookPage /> },
+  // pobrane na telefon: audiobooki i muzyka do modlitwy, z usuwaniem (2026-12-11)
+  { path: 'pobrane', element: <Downloads /> },
   { path: 'ustawienia', element: <Settings /> },
   { path: 'kontakt', element: <Contact /> },
   // zasady gry „Biblijny Timeline” – kod QR z karty z instrukcją, bez linku w menu (2026-11-19)

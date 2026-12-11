@@ -12,13 +12,16 @@ tak jak oni (np. ksiazki A. J. Palli).
 Uzycie:
   python tools/sync_pozytywne_audio.py              # pobierz katalog i brakujace okladki
   python tools/sync_pozytywne_audio.py --okladki    # przelicz tez istniejace okladki
-  python tools/sync_pozytywne_audio.py --oryginaly  # adresy oryginalow PA zamiast naszych lekkich wersji
+  python tools/sync_pozytywne_audio.py --lekkie     # (wycofane) nasze lekkie kopie 64 kb/s zamiast oryginalow PA
 
-Lekkie wersje (od 2026-12-02): jesli ~/PozytywneAudio_64k/audiobooki/<slug>/ ma WSZYSTKIE rozdzialy
-ksiazki, spis wskazuje https://jestnadzieja.adwent.pl/audio/pa/audiobooki/<slug>/NNN.mp3?v=... (nasz serwer),
-a dlugosci bierze z tych plikow. Konwersja: ~/PozytywneAudio_64k/_konwertuj.py (z kopii oryginalow
-w ~/PozytywneAudio_oryginaly). Najpierw tools/upload_audiobooki.sh, potem deploy spisu.
-Gdy PA podmieni pliki u siebie: uruchom z --oryginaly i nasze kopie mozna skasowac z serwera.
+Jakosc (decyzja Marka 2026-12-11, po rozmowie z technikiem audio): obie platformy graja ORYGINALY
+128 kb/s stereo prosto z audio.pozytywneaudio.pl. Spis podaje tez rozmiar kazdego pliku (bytes) - z niego
+aplikacja pokazuje „Pobierz na telefon (244 MB)”. Pobieranie na telefon dziala dzieki naglowkowi CORS
+na serwerze PA (.htaccess, od 2026-12-11).
+
+Lekkie wersje (2026-12-02 - 2026-12-11, wycofane): przy --lekkie, jesli ~/PozytywneAudio_64k/audiobooki/<slug>/
+ma WSZYSTKIE rozdzialy ksiazki, spis wskazuje https://jestnadzieja.adwent.pl/audio/pa/audiobooki/<slug>/NNN.mp3?v=...
+Kopie 64 kb/s leza jeszcze na naszym serwerze (audio/pa/) - do skasowania za zgoda Marka.
 
 Dlugosci rozdzialow mierzymy sami (ffprobe na pliku z serwera), bo durationSec w ich katalogu bywa bledne
 (2026-12-02: wstep „Zycie ma sens” - katalog 1199 s, plik 116 s). Pomiary leza w tools/.cache/
@@ -65,6 +68,7 @@ ORDER = [
     'obiecujaca-przyszlosc',
     'podroz-w-swiat-nadprzyrodzony',
     'najbogatszy-jaskiniowiec',
+    'niesamowita-moc-modlitwy',
     'nietypowy-bohater',
     'ucieczka-do-boga',
     'poza-wyobraznia',
@@ -136,28 +140,35 @@ def probe(url: str, size: int) -> int | None:
     return None
 
 
-def measure(urls: list[str]) -> dict[str, int]:
-    """Prawdziwe dlugosci plikow (sekundy) - z pamieci podrecznej albo z ffprobe."""
+def measure(urls: list[str]) -> tuple[dict[str, int], dict[str, int]]:
+    """Prawdziwe dlugosci plikow (sekundy) - z pamieci podrecznej albo z ffprobe - i rozmiary (bajty, z HEAD)."""
+    sizes: dict[str, int] = {}
     if not shutil.which('ffprobe'):
         print('  ! brak ffprobe - zostaja dlugosci z katalogu')
-        return {}
+        with ThreadPoolExecutor(8) as ex:
+            for url, (_, size) in zip(urls, ex.map(head, urls)):
+                if size:
+                    sizes[url] = size
+        return {}, sizes
     cache = json.loads(DUR_CACHE.read_text(encoding='utf-8')) if DUR_CACHE.exists() else {}
 
-    def one(url: str) -> tuple[str, dict | None]:
+    def one(url: str) -> tuple[str, dict | None, int]:
         tag, size = head(url)
         hit = cache.get(url)
         if hit and tag and hit.get('etag') == tag:
-            return url, hit
+            return url, hit, size
         sec = probe(url, size)
-        return url, ({'etag': tag, 'sec': sec} if sec else None)
+        return url, ({'etag': tag, 'sec': sec} if sec else None), size
 
     with ThreadPoolExecutor(8) as ex:
-        for url, rec in ex.map(one, urls):
+        for url, rec, size in ex.map(one, urls):
             if rec:
                 cache[url] = rec
+            if size:
+                sizes[url] = size
     DUR_CACHE.parent.mkdir(parents=True, exist_ok=True)
     DUR_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding='utf-8')
-    return {u: cache[u]['sec'] for u in urls if u in cache}
+    return {u: cache[u]['sec'] for u in urls if u in cache}, sizes
 
 
 def local_seconds(f: Path) -> int | None:
@@ -180,7 +191,7 @@ def main() -> None:
     books = [b for b in cat.get('audiobooks', []) if not b.get('hidden') and b.get('chapters') and b['slug'] not in skip]
     rank = {s: i for i, s in enumerate(ORDER)}
     books.sort(key=lambda b: rank.get(b['slug'], len(ORDER)))
-    real = measure([c['audioUrl'] for b in books for c in b['chapters']])
+    real, sizes = measure([c['audioUrl'] for b in books for c in b['chapters']])
     for b in books:
         for c in b['chapters']:
             sec = real.get(c['audioUrl'])
@@ -193,7 +204,7 @@ def main() -> None:
 
     # Lekkie wersje z naszego serwera (patrz LIGHT_DIR) - tylko ksiazki przekodowane w calosci
     light_books = 0
-    if '--oryginaly' not in sys.argv:
+    if '--lekkie' in sys.argv:
         for b in books:
             rels = [c['audioUrl'][len(PA_AUDIO):] if c['audioUrl'].startswith(PA_AUDIO) else None for c in b['chapters']]
             if not all(r and (LIGHT_DIR / r).is_file() for r in rels):
@@ -204,6 +215,7 @@ def main() -> None:
                 v = hashlib.sha1(f'{st.st_size}:{int(st.st_mtime)}'.encode()).hexdigest()[:8]
                 c['audioUrl'] = f'{LIGHT_URL}{r}?v={v}'
                 c['durationSec'] = local_seconds(f) or c.get('durationSec')
+                c['bytes'] = st.st_size
             light_books += 1
     print(f'  lekkie wersje z naszego serwera: {light_books} z {len(books)} ksiazek')
 
@@ -221,7 +233,8 @@ def main() -> None:
             **({'cover': cover(slug, b.get('coverUrl', ''), force)} if b.get('coverUrl') else {}),
             'chapters': [
                 {'title': (c.get('title') or f'Rozdział {i + 1}').strip(), 'url': c['audioUrl'],
-                 **({'seconds': int(c['durationSec'])} if c.get('durationSec') else {})}
+                 **({'seconds': int(c['durationSec'])} if c.get('durationSec') else {}),
+                 **({'bytes': b_} if (b_ := c.get('bytes') or sizes.get(c['audioUrl'])) else {})}
                 for i, c in enumerate(chapters)
             ],
         })
