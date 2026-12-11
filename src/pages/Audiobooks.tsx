@@ -163,11 +163,15 @@ export function DownloadsLink() {
   </Link>
 }
 
-/** Strona ksiazki: „Pobierz na telefon” / postep / „Na telefonie · Usun”. */
+/** Strona ksiazki: na poczatku tylko maly przycisk „Sluchaj bez internetu” (Marek 2026-12-11), po kliknieciu
+ *  „Pobierz na telefon” i „Zarzadzaj pobranymi plikami”. Postep, pobrana albo czesciowo pobrana ksiazka
+ *  i blad pokazuja sie od razu w calosci. */
 function BookDownload({ book }: { book: Audiobook }) {
   const { lang, t } = useI18n()
   const off = useOffline()
+  const [open, setOpen] = useState(false)
   useEffect(() => { void refreshOffline() }, [])
+  useEffect(() => setOpen(false), [book.slug])
   if (!off.supported) return null
   const n = book.chapters.length
   const have = savedCount(book, off.saved)
@@ -180,6 +184,10 @@ function BookDownload({ book }: { book: Audiobook }) {
   const remove = () => {
     if (window.confirm(t('downloads.confirmBook', 'Usunąć „{t}” z telefonu? Postęp słuchania zostanie.').replace('{t}', book.title))) void deleteBook(book.slug)
   }
+  if (!open && !job && !have && !err) return <button type="button" onClick={() => setOpen(true)} aria-expanded={false}
+    className="mt-4 inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-brand hover:text-brand dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200 dark:hover:text-sky-300">
+    <AppIcon name="download" className="h-4 w-4" />{t('downloads.offer', 'Słuchaj bez internetu')}
+  </button>
   return <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-900">
     {job ? <>
       <div className="flex items-center justify-between gap-2">
@@ -208,7 +216,7 @@ function BookDownload({ book }: { book: Audiobook }) {
         ? t('downloads.noSpace', 'Na telefonie zabrakło miejsca. Usuń coś w „Pobrane na telefon” i spróbuj jeszcze raz.')
         : t('downloads.failed', 'Pobieranie przerwane – sprawdź internet i dotknij „Dokończ pobieranie”.')}</p>}
     </>}
-    {!job && <Link to={`/${lang}/pobrane`} viewTransition className="mt-2 inline-block text-xs text-slate-500 underline-offset-2 hover:underline dark:text-slate-400">{t('downloads.manage', 'Wszystkie pobrane pliki')}</Link>}
+    {!job && <div className="mt-2 text-right"><Link to={`/${lang}/pobrane`} viewTransition className="text-xs text-slate-500 underline-offset-2 hover:underline dark:text-slate-400">{t('downloads.manage', 'Zarządzaj pobranymi plikami')}</Link></div>}
   </div>
 }
 

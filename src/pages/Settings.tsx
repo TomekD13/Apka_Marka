@@ -176,7 +176,7 @@ export function Settings({ installOnly = false }: { installOnly?: boolean }) {
       {/* pobrane audiobooki i muzyka - przeglad i usuwanie (Marek 2026-12-11) */}
       <Link to={`/${lang}/pobrane`} viewTransition className="flex items-center gap-3 overflow-hidden rounded-xl border border-slate-200 bg-white px-3 py-2.5 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-white/5">
         <span className="rounded-lg bg-brand/10 p-2 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="headphones" className="h-5 w-5" /></span>
-        <span className="flex-1 font-semibold text-slate-900 dark:text-white">{t('downloads.title', 'Pobrane na telefon')}</span>
+        <span className="flex-1 font-semibold text-slate-900 dark:text-white">{t('downloads.manage', 'Zarządzaj pobranymi plikami')}</span>
         <span className="text-lg text-brand dark:text-sky-300" aria-hidden>›</span>
       </Link>
       <ExpandablePanel icon="download" title="Pobierz treści do trybu offline">
