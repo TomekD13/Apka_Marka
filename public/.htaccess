@@ -24,8 +24,8 @@
   RewriteRule ^(pl/)?edukacja/(.+)$ /pl/seria/$2 [R=301,L]
 
   # >>> blokada nagran i grafik przed data materialu (generuje tools/extract_edu.py - nie edytuj recznie)
-  RewriteCond %{TIME} <20261215100000
-  RewriteRule ^(audio/edu/063\.mp3|media/edu/063[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]
+  RewriteCond %{TIME} <20261216100000
+  RewriteRule ^(audio/edu/064\.mp3|media/edu/064[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]
   # <<< blokada
 
   # Brakujacy plik tresci pozostaje bledem 404, a nie strona HTML.
