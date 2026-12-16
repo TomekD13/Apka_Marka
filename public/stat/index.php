@@ -4,7 +4,8 @@
 declare(strict_types=1);
 require __DIR__ . '/wspolne.php';
 
-session_set_cookie_params(array('httponly' => true, 'samesite' => 'Strict', 'secure' => !empty($_SERVER['HTTPS'])));
+ini_set('session.use_strict_mode', '1'); // nie przyjmujemy identyfikatora sesji narzuconego z zewnatrz
+session_set_cookie_params(array('path' => '/stat/', 'httponly' => true, 'samesite' => 'Strict', 'secure' => !empty($_SERVER['HTTPS'])));
 session_start();
 
 $config = stat_config();
@@ -18,18 +19,17 @@ if (isset($_GET['wyloguj'])) {
 $error = '';
 if ($hash !== '' && !isset($_SESSION['stat_ok']) && isset($_POST['haslo'])) {
     $db = stat_baza();
-    $fingerprint = stat_odcisk_dnia($db, gmdate('Y-m-d'));
-    $tries = stat_proby($db, $fingerprint, 900);
-    if ($tries >= 8) {
+    $fingerprint = stat_odcisk_ip($db, gmdate('Y-m-d'), 'limit');
+    if (!stat_rezerwuj_probe($db, $fingerprint, 900, 8)) {
         $error = 'Za dużo prób. Spróbuj za kwadrans.';
     } elseif (password_verify((string) $_POST['haslo'], $hash)) {
         stat_wyczysc_proby($db, $fingerprint);
         $db->close();
+        session_regenerate_id(true); // nowy identyfikator po zalogowaniu
         $_SESSION['stat_ok'] = true;
         header('Location: ?');
         exit;
     } else {
-        stat_zapisz_probe($db, $fingerprint);
         $error = 'Nieprawidłowe hasło.';
         sleep(1);
     }

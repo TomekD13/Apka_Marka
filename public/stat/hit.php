@@ -35,8 +35,15 @@ if (!is_array($data)) stat_koniec('puste');
 $type = isset($data['t']) ? (string) $data['t'] : 'page';
 $day = gmdate('Y-m-d');
 
+// Zabezpieczenie przed sztucznym nabijaniem i rozdmuchaniem bazy (2026-12-16).
+const STAT_TEMPO_OKNO = 600;      // sekundy
+const STAT_TEMPO_LIMIT = 1500;    // zapisow z jednego IP w oknie (caly zbor na jednym Wi-Fi)
+const STAT_ODSLONY_DZIEN = 20000; // roznych wierszy odslon na dzien
+const STAT_WIZYTY_DZIEN = 50000;  // roznych wizyt na dzien
+
 try {
     $db = stat_baza();
+    if (!stat_tempo_ok($db, stat_odcisk_ip($db, $day, 'tempo'), STAT_TEMPO_OKNO, STAT_TEMPO_LIMIT)) stat_koniec('za szybko');
     if ($type === 'event') {
         $event = isset($data['e']) ? (string) $data['e'] : '';
         $allowed = array('account_connected', 'app_installed', 'bible_search', 'material_read', 'plan_started', 'share', 'theme_light', 'theme_dark', 'font_nunito', 'font_outfit');
@@ -61,6 +68,7 @@ try {
                 $source = substr((string) preg_replace('~[^a-z0-9.\-]~i', '', $refHost), 0, 60);
             }
         }
+        if (stat_wierszy_dnia($db, 'odslony', $day) >= STAT_ODSLONY_DZIEN) stat_koniec('limit dnia');
         $write = $db->prepare('INSERT INTO odslony (dzien, sciezka, zrodlo, urzadzenie, ile)
             VALUES (:d, :p, :z, :u, 1)
             ON CONFLICT (dzien, sciezka, zrodlo, urzadzenie) DO UPDATE SET ile = ile + 1');
@@ -70,6 +78,7 @@ try {
         $write->bindValue(':u', stat_urzadzenie($ua), SQLITE3_TEXT);
         $write->execute();
 
+        if (stat_wierszy_dnia($db, 'wizyty', $day) >= STAT_WIZYTY_DZIEN) stat_koniec('limit dnia');
         $visit = $db->prepare('INSERT OR IGNORE INTO wizyty (dzien, odcisk) VALUES (:d, :o)');
         $visit->bindValue(':d', $day, SQLITE3_TEXT);
         $visit->bindValue(':o', stat_odcisk_dnia($db, $day), SQLITE3_TEXT);

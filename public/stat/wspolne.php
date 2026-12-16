@@ -59,6 +59,22 @@ function stat_odcisk_dnia(SQLite3 $db, string $dzien): string
     return substr(hash('sha256', $salt . '|' . $ip . '|' . $ua), 0, 32);
 }
 
+/**
+ * Odcisk do limitow: sam adres IP z sola dnia, BEZ przegladarki. Odcisk z User-Agentem dawal sie
+ * obejsc - wystarczylo zmieniac naglowek (testy bezpieczenstwa 2026-10-02 i 2026-12-16).
+ * $cel rozdziela limity, zeby nie dalo sie powiazac wpisow miedzy tabelami.
+ */
+function stat_odcisk_ip(SQLite3 $db, string $dzien, string $cel): string
+{
+    stat_odcisk_dnia($db, $dzien); // zaklada sol dnia, jesli jej jeszcze nie ma
+    $select = $db->prepare('SELECT wartosc FROM sol WHERE dzien = :d');
+    $select->bindValue(':d', $dzien, SQLITE3_TEXT);
+    $row = $select->execute()->fetchArray(SQLITE3_ASSOC);
+    $salt = $row === false ? '' : (string) $row['wartosc'];
+    $ip = isset($_SERVER['REMOTE_ADDR']) ? (string) $_SERVER['REMOTE_ADDR'] : '';
+    return substr(hash('sha256', $cel . '|' . $salt . '|' . $ip), 0, 32);
+}
+
 function stat_bot(string $ua): bool
 {
     return $ua === '' || (bool) preg_match(
@@ -80,9 +96,22 @@ function stat_proby_tabela(SQLite3 $db): void
     $db->exec('CREATE INDEX IF NOT EXISTS proby_kiedy ON proby (kiedy)');
 }
 
-function stat_proby(SQLite3 $db, string $odcisk, int $okno): int
+/**
+ * Rezerwuje jedna probe logowania; false = limit wyczerpany. Liczenie i zapis ida w jednej
+ * transakcji PRZED sprawdzeniem hasla - inaczej wiele rownoleglych zapytan ominelo by limit.
+ */
+function stat_rezerwuj_probe(SQLite3 $db, string $odcisk, int $okno, int $limit): bool
 {
     stat_proby_tabela($db);
+    if (!$db->exec('BEGIN IMMEDIATE')) return false;
+    $wolno = stat_proby($db, $odcisk, $okno) < $limit;
+    if ($wolno) stat_zapisz_probe($db, $odcisk);
+    $db->exec('COMMIT');
+    return $wolno;
+}
+
+function stat_proby(SQLite3 $db, string $odcisk, int $okno): int
+{
     $db->exec('DELETE FROM proby WHERE kiedy < ' . (time() - 86400));
     $select = $db->prepare('SELECT COUNT(*) AS ile FROM proby WHERE odcisk = :o AND kiedy > :k');
     $select->bindValue(':o', $odcisk, SQLITE3_TEXT);
@@ -93,7 +122,6 @@ function stat_proby(SQLite3 $db, string $odcisk, int $okno): int
 
 function stat_zapisz_probe(SQLite3 $db, string $odcisk): void
 {
-    stat_proby_tabela($db);
     $insert = $db->prepare('INSERT INTO proby (odcisk, kiedy) VALUES (:o, :k)');
     $insert->bindValue(':o', $odcisk, SQLITE3_TEXT);
     $insert->bindValue(':k', time(), SQLITE3_INTEGER);
@@ -105,6 +133,39 @@ function stat_wyczysc_proby(SQLite3 $db, string $odcisk): void
     $delete = $db->prepare('DELETE FROM proby WHERE odcisk = :o');
     $delete->bindValue(':o', $odcisk, SQLITE3_TEXT);
     $delete->execute();
+}
+
+/**
+ * Tempo zapisow do statystyk z jednego adresu IP; false = za duzo w biezacym oknie.
+ * Limit jest wysoki, bo caly zbor bywa za jednym adresem (wspolne Wi-Fi).
+ */
+function stat_tempo_ok(SQLite3 $db, string $odcisk, int $okno, int $limit): bool
+{
+    $db->exec('CREATE TABLE IF NOT EXISTS tempo (
+        odcisk TEXT NOT NULL, okno INTEGER NOT NULL, ile INTEGER NOT NULL, PRIMARY KEY (odcisk, okno)
+    )');
+    $numer = intdiv(time(), $okno);
+    $db->exec('DELETE FROM tempo WHERE okno < ' . $numer);
+    $write = $db->prepare('INSERT INTO tempo (odcisk, okno, ile) VALUES (:o, :n, 1)
+        ON CONFLICT (odcisk, okno) DO UPDATE SET ile = ile + 1');
+    $write->bindValue(':o', $odcisk, SQLITE3_TEXT);
+    $write->bindValue(':n', $numer, SQLITE3_INTEGER);
+    $write->execute();
+    $select = $db->prepare('SELECT ile FROM tempo WHERE odcisk = :o AND okno = :n');
+    $select->bindValue(':o', $odcisk, SQLITE3_TEXT);
+    $select->bindValue(':n', $numer, SQLITE3_INTEGER);
+    $row = $select->execute()->fetchArray(SQLITE3_ASSOC);
+    return $row === false || (int) $row['ile'] <= $limit;
+}
+
+/** Ile wierszy ma tabela z danego dnia - bezpiecznik przed rozdmuchaniem bazy. */
+function stat_wierszy_dnia(SQLite3 $db, string $tabela, string $dzien): int
+{
+    $tabela = $tabela === 'wizyty' ? 'wizyty' : 'odslony';
+    $select = $db->prepare('SELECT COUNT(*) AS ile FROM ' . $tabela . ' WHERE dzien = :d');
+    $select->bindValue(':d', $dzien, SQLITE3_TEXT);
+    $row = $select->execute()->fetchArray(SQLITE3_ASSOC);
+    return $row === false ? 0 : (int) $row['ile'];
 }
 
 function stat_h(string $value): string

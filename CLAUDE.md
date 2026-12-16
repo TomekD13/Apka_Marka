@@ -210,7 +210,7 @@ bezpośredni `localStorage.setItem` omija synchronizację.
   jej nazwę w `knownList()` i opublikuj plik w konsoli**, inaczej zapis będzie odrzucany.
   Uwaga: do 13.10 w konsoli działała tylko prosta reguła „właściciel” z 1.10 – zaostrzonej
   wersji z 2.10 nikt nie opublikował, a ten plik twierdził, że jest.
-- Panel `/stat/` (źródło: `../Aplikacja-nowa/public/stat/`, wysyłany osobno przez FTP):
+- Panel `/stat/` (źródło: `public/stat/` w tym repo, wysyła `deploy-ftp.sh`; na serwerze dodatkowo `config.php` z hasłem):
   limit prób liczony po samym IP, ciasteczko sesji `HttpOnly; SameSite=Strict`.
 - Otwarte: CSP (sprawdzić z logowaniem Google i YouTube), ograniczenie klucza API do domeny,
   App Check.

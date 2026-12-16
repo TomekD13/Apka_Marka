@@ -44,3 +44,5 @@ public/media/
 # Lokalne statystyki serwera i sekret panelu - nigdy nie trafiaja do repo
 public/stat/config.php
 public/stat/dane*.sqlite*
+public/kontakt/limity.json
+public/kontakt/sol.php*

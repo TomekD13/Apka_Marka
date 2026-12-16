@@ -3,6 +3,11 @@ import { join } from 'node:path'
 
 // Lokalne bazy statystyk sa w public/stat dla lokalnego podgladu,
 // ale Vite kopiuje public/ do dist/. Usuwamy je przed publikacja buildu.
+// Pliki, ktore zyja tylko na serwerze - lokalna kopia nadpisalaby tam haslo panelu albo sol limitu.
+for (const path of ['stat/config.php', 'kontakt/limity.json', 'kontakt/sol.php']) {
+  await rm(join(process.cwd(), 'dist', path), { force: true })
+}
+
 const statsDir = join(process.cwd(), 'dist', 'stat')
 
 try {

@@ -51,9 +51,24 @@ $email = $jednaLinia((string) ($_POST['email'] ?? ''), 120);
 if ($email !== '' && !filter_var($email, FILTER_VALIDATE_EMAIL)) $email = '';
 $skad = $jednaLinia((string) ($_POST['source'] ?? ''), 80);
 
+// Losowa sol, zakladana raz na serwerze (sol.php, nie ma jej w repo). Stala sol z publicznego
+// kodu pozwalala odtworzyc adres IP ze skrotu przez sprawdzenie wszystkich adresow.
+function sol_limitu(): string
+{
+    $plik = __DIR__ . '/sol.php';
+    // 'x' nie nadpisuje istniejacego pliku - przy dwoch rownoleglych zapytaniach wygrywa pierwsze
+    $f = is_file($plik) ? false : @fopen($plik, 'x');
+    if ($f !== false) {
+        fwrite($f, "<?php return '" . bin2hex(random_bytes(32)) . "';\n");
+        fclose($f);
+    }
+    $sol = is_file($plik) ? include $plik : '';
+    return is_string($sol) && $sol !== '' ? $sol : 'jestnadzieja';
+}
+
 // limit z jednego IP (w pliku zapisujemy tylko skrot adresu)
 $plik = __DIR__ . '/limity.json';
-$klucz = hash('sha256', (string) ($_SERVER['REMOTE_ADDR'] ?? '') . '|jestnadzieja');
+$klucz = hash_hmac('sha256', (string) ($_SERVER['REMOTE_ADDR'] ?? ''), sol_limitu());
 $teraz = time();
 $f = fopen($plik, 'c+');
 if ($f !== false && flock($f, LOCK_EX)) {

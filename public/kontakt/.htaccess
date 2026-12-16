@@ -1,6 +1,6 @@
 Options -Indexes
 
-# licznik prob (limit z jednego IP) - nie do pobrania z zewnatrz
-<FilesMatch "^limity\.json$">
+# licznik prob (limit z jednego IP) i losowa sol - nie do pobrania z zewnatrz
+<FilesMatch "^(limity\.json|sol\.php.*)$">
   Require all denied
 </FilesMatch>

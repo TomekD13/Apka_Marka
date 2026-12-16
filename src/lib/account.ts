@@ -128,7 +128,7 @@ export function start(): void {
     }
     set({ ready: true, user: u ? toUser(u) : null, sync: u ? 'syncing' : 'idle' })
     if (u && !hadLocalSession) trackEvent('account_connected')
-    if (u) startSync(u.uid)
+    if (u) startSync(u)
   })
 }
 
@@ -187,17 +187,48 @@ function mergeKey(uid: string, key: string): Promise<void> {
     .catch(() => set({ sync: 'error' }))
 }
 
-function startSync(uid: string) {
+/** Kolejne sprawdzenia, czy konto jeszcze istnieje (kasowanie danych idzie tuz przed kasowaniem konta). */
+const GONE_CHECKS = [3_000, 15_000, 60_000]
+
+/**
+ * Listy z chmury kasuje tylko deleteAccount(), wiec ich znikniecie znaczy, ze konto jest wlasnie
+ * usuwane na innym urzadzeniu albo w innej karcie. Konczymy synchronizacje - dalsze scalanie wyslaloby
+ * lokalna kopie z powrotem i dane zostalyby w chmurze po usunieciu konta. Rzeczy na tym urzadzeniu zostaja.
+ */
+function accountGone(u: User): void {
+  stopSync()
+  set({ sync: 'error' })
+  const check = async (n: number) => {
+    if (auth.currentUser?.uid !== u.uid) return
+    try {
+      await u.reload()
+    } catch (e) {
+      if (['auth/user-token-expired', 'auth/user-not-found', 'auth/invalid-user-token'].includes(errorCode(e))) {
+        setLastUid('') // jak w deleteAccount: rzeczy sa „niczyje”, nowe konto ma je przyjac
+        await fbSignOut(auth)
+        return
+      }
+    }
+    if (n + 1 < GONE_CHECKS.length) setTimeout(() => void check(n + 1), GONE_CHECKS[n + 1])
+  }
+  setTimeout(() => void check(0), GONE_CHECKS[0])
+}
+
+function startSync(u: User) {
+  const uid = u.uid
   let first = true
   stopSnap = onSnapshot(
     collection(db, 'users', uid, 'lists'),
     (snap) => {
+      if (snap.docChanges().some((ch) => ch.type === 'removed')) {
+        accountGone(u)
+        return
+      }
       const changed: string[] = []
       for (const ch of snap.docChanges()) {
         const key = keyOfDoc(ch.doc.id)
         if (!isSyncedKey(key)) continue
-        if (ch.type === 'removed') remote.delete(key)
-        else remote.set(key, ch.doc.data() as RemoteList)
+        remote.set(key, ch.doc.data() as RemoteList)
         changed.push(key)
       }
       // za pierwszym razem scalamy wszystko: liste z chmury i liste z tego urzadzenia
