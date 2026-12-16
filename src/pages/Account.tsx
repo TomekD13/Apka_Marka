@@ -7,6 +7,7 @@ import { useSetPlace } from '../place'
 import { ACCOUNTS_ENABLED, loadAccount } from '../lib/accountGate'
 import type { AccountState } from '../lib/account'
 import { safePath } from '../lib/safePath'
+import { APP_CHECK_ENABLED } from '../lib/firebaseConfig'
 
 // Strona konta. Konto jest opcjonalne i sluzy wylacznie synchronizacji rzeczy
 // czytelnika (lib/account.ts). Poza beta (ACCOUNTS_ENABLED) strona mowi tylko,
@@ -113,6 +114,15 @@ function AccountLive() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
+  const waiting = APP_CHECK_ENABLED && !!st?.ready && !st.user
+  useEffect(() => {
+    if (!mod || !waiting) return
+    const refresh = () => { if (!document.hidden) void mod.prepareSignIn() }
+    const timer = setInterval(refresh, 60_000)
+    document.addEventListener('visibilitychange', refresh)
+    return () => { clearInterval(timer); document.removeEventListener('visibilitychange', refresh) }
+  }, [mod, waiting])
+
   function message(code: string): string {
     if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') return ''
     if (code === 'auth/popup-blocked') return t('account.errPopup', 'Przeglądarka zablokowała okienko logowania. Zezwól na wyskakujące okna albo zaloguj się linkiem na e-mail.')
@@ -120,6 +130,7 @@ function AccountLive() {
     if (code === 'auth/invalid-action-code' || code === 'auth/expired-action-code') return t('account.errLink', 'Ten link już wygasł albo został użyty. Wyślij sobie nowy.')
     if (code === 'auth/quota-exceeded') return t('account.errQuota', 'Na dziś wyczerpał się limit wysyłanych linków. Spróbuj jutro albo zaloguj się kontem Google.')
     if (code === 'auth/network-request-failed') return t('account.errNetwork', 'Brak połączenia z internetem. Spróbuj, gdy będziesz online.')
+    if (code.startsWith('auth/firebase-app-check')) return t('account.errAppCheck', 'Nie wczytało się zabezpieczenie logowania (reCAPTCHA). Jeśli używasz blokera reklam, wyłącz go dla tej strony i odśwież ją.')
     if (code === 'load') return t('account.errLoad', 'Nie udało się wczytać modułu logowania. Sprawdź połączenie z internetem.')
     return `${t('account.errOther', 'Coś poszło nie tak.')} (${code})`
   }
@@ -191,7 +202,7 @@ function AccountLive() {
 
       {st?.ready && !user && !needEmail && (
         <div className={card}>
-          <button type="button" disabled={busy || !mod} onClick={() => mod && void run(mod.signInGoogle)} className={`${btnLine} flex w-full items-center justify-center gap-2`}>
+          <button type="button" disabled={busy || !mod || !st.canSignIn} onClick={() => mod && void run(mod.signInGoogle)} className={`${btnLine} flex w-full items-center justify-center gap-2`}>
             <svg viewBox="0 0 48 48" className="h-5 w-5" aria-hidden>
               <path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.5l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.8 6C12.4 13.6 17.7 9.5 24 9.5z" />
               <path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h12.4c-.5 2.9-2.1 5.3-4.6 7l7.1 5.5c4.2-3.9 7.2-9.6 7.2-16.5z" />
@@ -260,10 +271,12 @@ function AccountLive() {
       <div className="text-sm text-slate-500 dark:text-slate-400">
         <p className="font-semibold text-slate-700 dark:text-slate-200">{t('account.privacyTitle', 'Co dzieje się z twoimi danymi')}</p>
         <p className="mt-1">{t('account.privacy', '')}</p>
+        {APP_CHECK_ENABLED && <p className="mt-2">{t('account.recaptcha', 'Ta strona jest chroniona przez reCAPTCHA.')}</p>}
         {t('account.rodo', '') && (
           <details className="mt-3">
             <summary className="cursor-pointer font-semibold text-slate-700 dark:text-slate-200">{t('account.rodoTitle', 'Informacja RODO')}</summary>
             {t('account.rodo', '').split('\n').map((p, i) => <p key={i} className="mt-2">{p}</p>)}
+            {APP_CHECK_ENABLED && t('account.rodoRecaptcha', '') && <p className="mt-2">{t('account.rodoRecaptcha', '')}</p>}
           </details>
         )}
       </div>

@@ -32,6 +32,7 @@ import {
   type Unsubscribe,
 } from 'firebase/firestore'
 import { firebaseConfig } from './firebaseConfig'
+import { appCheckSettled, startAppCheck } from './appCheck'
 import { trackEvent } from './analytics'
 import { markSignedIn, wasSignedIn } from './accountGate'
 import {
@@ -48,6 +49,7 @@ import {
 } from './syncMeta'
 
 const app = initializeApp(firebaseConfig)
+const appCheckReady = startAppCheck(app) // przed getAuth i Firestore
 const auth = getAuth(app)
 // notatki maja pola opcjonalne (ref, source) - Firestore nie przyjmuje undefined
 const db = initializeFirestore(app, { ignoreUndefinedProperties: true })
@@ -84,12 +86,14 @@ export interface AccountUser {
 }
 export interface AccountState {
   ready: boolean
+  /** wolno otworzyc okienko Google (lib/appCheck.ts) */
+  canSignIn: boolean
   user: AccountUser | null
   sync: 'idle' | 'syncing' | 'ok' | 'error'
   lastSync?: number
 }
 
-let state: AccountState = { ready: false, user: null, sync: 'idle' }
+let state: AccountState = { ready: false, canSignIn: false, user: null, sync: 'idle' }
 const subs = new Set<(s: AccountState) => void>()
 
 function set(patch: Partial<AccountState>) {
@@ -112,6 +116,7 @@ let started = false
 export function start(): void {
   if (started) return
   started = true
+  void appCheckReady.then(() => set({ canSignIn: true }))
   onAuthStateChanged(auth, (u) => {
     const hadLocalSession = wasSignedIn()
     stopSync()
@@ -138,6 +143,12 @@ const remote = new Map<string, RemoteList>()
 const timers = new Map<string, ReturnType<typeof setTimeout>>()
 let stopSnap: Unsubscribe | null = null
 let stopLocal: (() => void) | null = null
+let snapRetry: ReturnType<typeof setTimeout> | undefined
+/** Listy, ktore na pewno sa w chmurze - tylko ich znikniecie znaczy usuniecie konta. */
+const confirmed = new Set<string>()
+/** Kiedy baza odrzucila zapis listy. Bez przerwy odrzucony zapis ponawialby sie w kolko. */
+const rejected = new Map<string, number>()
+const RETRY = 60_000
 
 function localSyncedKeys(): string[] {
   const out: string[] = []
@@ -180,11 +191,40 @@ function mergeKey(uid: string, key: string): Promise<void> {
   const empty = !Object.keys(m.remote.items).length && !Object.keys(m.remote.d).length
   if (!r && empty) return Promise.resolve()
   if (r && stableJson({ items: r.items || {}, d: r.d || {} }) === stableJson(m.remote)) return Promise.resolve()
+  if (Date.now() - (rejected.get(key) ?? 0) < RETRY) {
+    scheduleMerge(uid, key, RETRY)
+    return Promise.resolve()
+  }
   remote.set(key, m.remote)
   set({ sync: 'syncing' })
   return setDoc(doc(db, 'users', uid, 'lists', docIdOf(key)), { ...m.remote, updated: serverTimestamp() })
-    .then(() => set({ sync: 'ok', lastSync: Date.now() }))
-    .catch(() => set({ sync: 'error' }))
+    .then(() => {
+      confirmed.add(key)
+      rejected.delete(key)
+      set({ sync: 'ok', lastSync: Date.now() })
+    })
+    .catch(() => {
+      if (auth.currentUser?.uid !== uid) return
+      // cofamy optymistyczny zapis, inaczej zmiana uchodzilaby za wyslana
+      if (remote.get(key) === m.remote) {
+        if (r) remote.set(key, r)
+        else remote.delete(key)
+      }
+      rejected.set(key, Date.now())
+      scheduleMerge(uid, key, RETRY)
+      set({ sync: 'error' })
+    })
+}
+
+function scheduleMerge(uid: string, key: string, delay: number): void {
+  clearTimeout(timers.get(key))
+  timers.set(
+    key,
+    setTimeout(() => {
+      timers.delete(key)
+      void mergeKey(uid, key)
+    }, delay)
+  )
 }
 
 /** Kolejne sprawdzenia, czy konto jeszcze istnieje (kasowanie danych idzie tuz przed kasowaniem konta). */
@@ -220,7 +260,7 @@ function startSync(u: User) {
   stopSnap = onSnapshot(
     collection(db, 'users', uid, 'lists'),
     (snap) => {
-      if (snap.docChanges().some((ch) => ch.type === 'removed')) {
+      if (snap.docChanges().some((ch) => ch.type === 'removed' && confirmed.has(keyOfDoc(ch.doc.id)))) {
         accountGone(u)
         return
       }
@@ -228,6 +268,11 @@ function startSync(u: User) {
       for (const ch of snap.docChanges()) {
         const key = keyOfDoc(ch.doc.id)
         if (!isSyncedKey(key)) continue
+        if (ch.type === 'removed') {
+          remote.delete(key) // baza odrzucila zapis nowej listy - ponowi go scheduleMerge
+          continue
+        }
+        if (!ch.doc.metadata.hasPendingWrites) confirmed.add(key)
         remote.set(key, ch.doc.data() as RemoteList)
         changed.push(key)
       }
@@ -235,19 +280,19 @@ function startSync(u: User) {
       const keys = first ? new Set([...remote.keys(), ...localSyncedKeys()]) : new Set(changed)
       first = false
       for (const k of keys) void mergeKey(uid, k)
-      if (!snap.metadata.hasPendingWrites) set({ sync: 'ok', lastSync: Date.now() })
+      if (!snap.metadata.hasPendingWrites && !rejected.size) set({ sync: 'ok', lastSync: Date.now() })
     },
-    () => set({ sync: 'error' })
+    () => {
+      // po bledzie Firestore konczy nasluch na dobre - probujemy od nowa
+      set({ sync: 'error' })
+      snapRetry = setTimeout(() => {
+        stopSync()
+        if (auth.currentUser?.uid === uid) startSync(u)
+      }, RETRY)
+    }
   )
   stopLocal = onLocalChange((key) => {
-    clearTimeout(timers.get(key))
-    timers.set(
-      key,
-      setTimeout(() => {
-        timers.delete(key)
-        void mergeKey(uid, key)
-      }, 800)
-    )
+    scheduleMerge(uid, key, 800)
   })
 }
 
@@ -255,6 +300,9 @@ function stopSync() {
   stopSnap?.()
   stopLocal?.()
   stopSnap = stopLocal = null
+  clearTimeout(snapRetry)
+  confirmed.clear()
+  rejected.clear()
   for (const t of timers.values()) clearTimeout(t)
   timers.clear()
   remote.clear()
@@ -263,6 +311,19 @@ function stopSync() {
 // --- logowanie ----------------------------------------------------------------
 
 export const errorCode = (e: unknown) => String((e as { code?: string })?.code || (e as Error)?.message || e)
+
+/**
+ * Strona konta wola to, dopoki czeka na logowanie: token App Check musi byc gotowy przed kliknieciem
+ * (SDK pobiera go przed otwarciem okienka Google). Przy waznym tokenie nic nie robi.
+ */
+export async function prepareSignIn(): Promise<void> {
+  let done = false
+  const slow = setTimeout(() => !done && set({ canSignIn: false }), 300)
+  await appCheckSettled()
+  done = true
+  clearTimeout(slow)
+  if (!state.canSignIn) set({ canSignIn: true })
+}
 
 export async function signInGoogle(): Promise<void> {
   const provider = new GoogleAuthProvider()

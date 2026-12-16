@@ -11,3 +11,12 @@ export const firebaseConfig = {
   messagingSenderId: '678292471113',
   appId: '1:678292471113:web:407927bac6802b7ca8ee98',
 }
+
+/**
+ * Klucz witryny reCAPTCHA Enterprise dla App Check (jawny, jak apiKey; dziala tylko na naszej domenie).
+ * Pusty = App Check wylaczony. Opis: lib/appCheck.ts.
+ */
+export const appCheckSiteKey: string = ''
+
+export const APP_CHECK_ENABLED =
+  appCheckSiteKey !== '' && (import.meta.env.DEV || location.hostname === 'jestnadzieja.adwent.pl')
