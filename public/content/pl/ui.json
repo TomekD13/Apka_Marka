@@ -313,6 +313,20 @@
     "all": "Pokaż cały śpiewnik",
     "backToList": "Wróć do pieśni młodzieżowych"
   },
+  "dni10": {
+    "title": "10 Dni Modlitwy 2027",
+    "tileStart": "Zaczynamy 7 stycznia 2027!",
+    "tile": "Wszystko nowe: tu zaczyna się nadzieja. Przewodnik modlitewny na każdy z dziesięciu dni.",
+    "intro": "Dziesięć dni wspólnej modlitwy na początek roku, razem z wierzącymi na całym świecie. Wybierz dzień, żeby przeczytać przewodnik, a potem pomódl się słowami Pisma.",
+    "audioNote": "nagranie czytanki",
+    "source": "Materiały Sekretariatu Kaznodziejskiego Konferencji Generalnej Kościoła Adwentystów Dnia Siódmego. Autor przewodników: dr Clinton Wahlen.",
+    "day": "Dzień",
+    "of": "z",
+    "prev": "Poprzedni dzień",
+    "next": "Następny dzień",
+    "backToList": "Wróć do spisu dni",
+    "missing": "Nie ma przewodnika na ten dzień."
+  },
   "pray40": {
     "title": "40 dni modlitwy",
     "desc": "40 biblijnych historii nadziei – w wersji krótkiej i pełnej.",
@@ -809,7 +823,9 @@
   },
   "hope": {
     "intro": "Czytania, modlitwa i materiały, które pomagają dzielić się nadzieją.",
-    "pray40Tile": "Codzienna droga przez historie nadziei. Wybierz dzień z pełnej listy."
+    "pray40Tile": "Codzienna droga przez historie nadziei. Wybierz dzień z pełnej listy.",
+    "eduTileStart": "Nadziei można się uczyć!",
+    "eduTile": "Codzienny materiał uczy ją odkrywać i przekazywać dalej."
   },
   "quiz": {
     "title": "Quiz dla chętnych",

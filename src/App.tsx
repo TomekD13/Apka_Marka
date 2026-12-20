@@ -21,6 +21,7 @@ import { Occasions } from './pages/Occasions'
 import { SongsPage, SongPage } from './pages/Songs'
 import { Notes, NoteEdit } from './pages/Notes'
 import { Prayers } from './pages/Prayers'
+import { Dni10Page, Dni10DayPage } from './pages/Dni10'
 import { PrayerTexts } from './pages/PrayerTexts'
 import { TimelineRules } from './pages/TimelineRules'
 import { PrayerMusic } from './pages/PrayerMusic'
@@ -113,6 +114,8 @@ const langRoutes: RouteObject[] = [
   { path: 'modlitwa', element: <PrayerHub /> },
   { path: 'modlitwa/teksty', element: <PrayerTexts /> },
   { path: 'modlitwa/muzyka', element: <PrayerMusic /> },
+  { path: 'modlitwa/10dni_2027', element: <Dni10Page /> },
+  { path: 'modlitwa/10dni_2027/:day', element: <Dni10DayPage /> },
   { path: 'modlitwy', element: <Prayers /> },
   { path: '40-dni', element: <Pray40 /> },
   { path: '40-dni/:day', element: <Pray40DayPage /> },

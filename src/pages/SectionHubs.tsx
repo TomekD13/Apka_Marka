@@ -10,7 +10,7 @@ import type { IndexFile } from '../types'
 import { BETA } from '../lib/beta'
 import { TIMELINE_GAME } from '../lib/externalLinks'
 
-function SectionTile({ to, href, icon, title, description }: { to?: string; href?: string; icon: IconName; title: string; description: string }) {
+function SectionTile({ to, href, icon, title, description }: { to?: string; href?: string; icon: IconName; title: string; description: ReactNode }) {
   const content = <><span className="rounded-xl bg-brand/10 p-3 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name={icon} className="h-7 w-7" /></span><span className="min-w-0 flex-1"><span className="block text-lg font-bold text-slate-900 dark:text-white">{title}</span><span className="mt-1 block text-sm leading-relaxed text-slate-600 dark:text-slate-300">{description}</span></span><span className="text-xl text-brand dark:text-sky-300" aria-hidden>›</span></>
   const className = 'gradient-panel flex items-center gap-3 rounded-2xl border p-4 transition hover:-translate-y-0.5 hover:border-brand/60 hover:shadow-md dark:hover:border-sky-300/60'
   if (href) return <a href={href} target="_blank" rel="noreferrer" className={className}>{content}</a>
@@ -53,8 +53,9 @@ export function SongsHub() {
 }
 
 export function PrayerHub() {
-  const { lang } = useI18n()
+  const { lang, t } = useI18n()
   return <Hub icon="prayer" title="Modlitwa" intro="Wybierz, jak chcesz dziś stanąć przed Bogiem: własne prośby, tekst na konkretną chwilę, spokojna muzyka albo droga na czterdzieści dni.">
+    <SectionTile to={`/${lang}/modlitwa/10dni_2027`} icon="prayer" title={t('dni10.title', '10 Dni Modlitwy 2027')} description={<><strong className="font-bold">{t('dni10.tileStart', 'Zaczynamy 7 stycznia 2027!')}</strong> {t('dni10.tile', 'Wszystko nowe: tu zaczyna się nadzieja. Przewodnik modlitewny na każdy z dziesięciu dni.')}</>} />
     <SectionTile to={`/${lang}/modlitwy`} icon="prayer" title="Dziennik modlitw" description="Twoja osobista lista modlitewna, zapisana tylko na tym urządzeniu." />
     <SectionTile to={`/${lang}/modlitwa/teksty`} icon="prayer" title="Teksty do modlitwy" description="Uwielbienie, skrucha, prośby, wdzięczność – wybierz z listy albo wylosuj zestaw." />
     <SectionTile to={`/${lang}/modlitwa/muzyka`} icon="harp" title="Muzyka do modlitwy" description="Spokojna muzyka, przy której łatwiej się wyciszyć." />

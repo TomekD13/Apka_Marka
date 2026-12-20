@@ -92,6 +92,12 @@ export interface Occasions { lang: string; translation: string; title?: string; 
 export interface PrayerTextGroup { id: string; name: string; icon?: string; intro?: string; verses: OccasionVerse[] }
 export interface PrayerTexts { lang: string; translation: string; title?: string; intro?: string; groups: PrayerTextGroup[] }
 
+// 10 Dni Modlitwy 2027 (materialy Konferencji Generalnej): przewodniki modlitewne na dni 1-10
+export interface Dni10Section { heading: string; paragraphs: string[] }
+/** audio: nagranie czytanki (tools/build_dni10_audio.py, public/audio/dni10/NN.mp3) */
+export interface Dni10Day { day: number; /** RRRR-MM-DD */ date: string; title: string; verse: string; sections: Dni10Section[]; audio?: EduAudio }
+export interface Dni10 { lang: string; title: string; subtitle?: string; days: Dni10Day[] }
+
 export interface FlashCard { id: string; ref: string; osis: string[] }
 export interface FlashTheme { id: string; name: string; bonus?: boolean; cards: FlashCard[] }
 export interface Flashcards { lang: string; translation: string; title?: string; quizletUrl?: string; anki?: boolean; themes: FlashTheme[] }

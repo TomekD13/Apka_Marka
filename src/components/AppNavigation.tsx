@@ -101,6 +101,7 @@ export function AppNavigation() {
         </DrawerGroup>
         <DrawerGroup icon="hope" title="#JestNadzieja" accent={BETA} open={hopeOpen} onToggle={() => setHopeOpen(!hopeOpen)}>
           <DrawerLink to={`${home}/seria`} icon="lesson" onClick={() => setOpen(false)}>{t('edu.title', 'Człowiek Nadziei')}</DrawerLink>
+          <DrawerLink to={`${home}/modlitwa/10dni_2027`} icon="prayer" onClick={() => setOpen(false)}>{t('dni10.title', '10 Dni Modlitwy 2027')}</DrawerLink>
           <DrawerLink to={`${home}/grupy-nadziei`} icon="group" onClick={() => setOpen(false)}>{t('groups.title', 'Grupy Nadziei')}</DrawerLink>
           <DrawerLink to={`${home}/40-dni`} icon="prayer" onClick={() => setOpen(false)}>{t('home.pray40', '40 dni modlitwy')}</DrawerLink>
           <DrawerLink to={`${home}/audiobooki`} icon="headphones" onClick={() => setOpen(false)}>{t('audiobooks.title', 'Pozytywne Audio')}</DrawerLink>
@@ -112,6 +113,7 @@ export function AppNavigation() {
           <DrawerLink to={`${home}/modlitwa/muzyka?z=piesni`} icon="harp" onClick={() => setOpen(false)}>{t('prayerMusic.title', 'Muzyka do modlitwy')}</DrawerLink>
         </DrawerGroup>
         <DrawerGroup icon="prayer" title={t('nav.prayer', 'Modlitwa')} open={prayerOpen} onToggle={() => setPrayerOpen(!prayerOpen)}>
+          <DrawerLink to={`${home}/modlitwa/10dni_2027`} icon="prayer" onClick={() => setOpen(false)}>{t('dni10.title', '10 Dni Modlitwy 2027')}</DrawerLink>
           <DrawerLink to={`${home}/modlitwy`} icon="prayer" onClick={() => setOpen(false)}>{t('prayers.title', 'Dziennik modlitw')}</DrawerLink>
           <DrawerLink to={`${home}/modlitwa/teksty`} icon="prayer" onClick={() => setOpen(false)}>{t('prayerTexts.cta', 'Teksty do modlitwy')}</DrawerLink>
           <DrawerLink to={`${home}/modlitwa/muzyka`} icon="harp" onClick={() => setOpen(false)}>{t('prayerMusic.title', 'Muzyka do modlitwy')}</DrawerLink>

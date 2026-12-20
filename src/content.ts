@@ -2,7 +2,7 @@ import { loadBibleBook, loadBibleIndex, loadTranslations } from './lib/bible'
 import type { MusicFile } from './lib/prayerMusic'
 import { BETA_ONLY } from './lib/beta'
 import type { AudiobooksFile } from './lib/audiobook'
-import type { Bible, EduIndex, EduItem, Flashcards, GroupItem, GroupsIndex, IndexFile, LangsFile, Occasions, Pray40Day, Pray40Index, PrayerTexts, Quiz, QuizIndex, ReadingPlansFile, SabbathExtra, SongCollection, SongsFile, Study, Ui } from './types'
+import type { Bible, EduIndex, EduItem, Dni10, Flashcards, GroupItem, GroupsIndex, IndexFile, LangsFile, Occasions, Pray40Day, Pray40Index, PrayerTexts, Quiz, QuizIndex, ReadingPlansFile, SabbathExtra, SongCollection, SongsFile, Study, Ui } from './types'
 
 const BASE = import.meta.env.BASE_URL // np. '/'
 const cache = new Map<string, unknown>()
@@ -54,6 +54,7 @@ const SONG_FILES: Record<SongCollection, string> = {
 }
 export const loadSongs = (lang: string, collection: SongCollection = 'hymnal') =>
   getJSON<SongsFile>(`${lang}/${SONG_FILES[collection]}`)
+export const loadDni10 = (lang: string) => getJSON<Dni10>(`${lang}/dni10.json`)
 export const loadPray40 = (lang: string) => getJSON<Pray40Index>(`${lang}/pray40/index.json`)
 export const loadPray40Day = (lang: string, day: number) =>
   getJSON<Pray40Day>(`${lang}/pray40/${String(day).padStart(2, '0')}.json`)
