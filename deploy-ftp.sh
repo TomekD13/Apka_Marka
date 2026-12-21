@@ -27,7 +27,10 @@ export MSYS_NO_PATHCONV=1
 export MSYS2_ARG_CONV_EXCL='*'
 
 CRED="$HOME/.jestnadzieja-ftp"
-STATE="$HOME/.jestnadzieja-ftp-state"   # manifest ostatniej wysylki (md5 + sciezka), poza repo
+# Manifest ostatniej wysylki (md5 + sciezka), poza repo. Od 2026-12-22 wspolny dla obu komputerow
+# (Dell i Lenovo) w OneDrive - bez hasel; dane i klucz SFTP zostaja osobno na kazdym komputerze.
+# Po wysylce z jednego komputera poczekaj na koniec synchronizacji OneDrive, zanim wyslesz z drugiego.
+STATE="${JN_FTP_STATE:-$HOME/AIprojekty/BibleApp/_wdrozenie/jestnadzieja-ftp-state}"
 BUILD=1
 ALL=0
 CHECK=1
@@ -62,6 +65,13 @@ if [ "$CHECK" = 1 ]; then
     echo "  Commituj na main, potem tutaj: git checkout --detach main" >&2
     exit 1
   fi
+  # druga maszyna mogla wypchnac nowsze commity - bez nich wysylka cofnelaby jej zmiany
+  git fetch -q origin main || { echo "STOP: nie udalo sie pobrac stanu z GitHuba (git fetch)" >&2; exit 1; }
+  if ! git merge-base --is-ancestor origin/main HEAD; then
+    echo "STOP: na GitHubie sa commity, ktorych tu nie ma (najpierw git pull):" >&2
+    git log --oneline HEAD..origin/main | head -10 | sed 's/^/     /' >&2
+    exit 1
+  fi
   AHEAD="$(git rev-list --count origin/main..HEAD 2>/dev/null || echo '?')"
   [ "$AHEAD" = 0 ] || echo "uwaga: $AHEAD commit(ow) jeszcze nie na GitHubie - po wysylce zrob git push"
   echo ">> kontrola OK: wysylam commit $(git log --oneline -1 HEAD)"
@@ -73,6 +83,19 @@ fi
 # shellcheck disable=SC1090
 . "$CRED"
 : "${SFTP_HOST:?}" "${SFTP_PORT:?}" "${SFTP_USER:?}" "${SFTP_KEY:?}" "${SFTP_DIR:?}"
+
+# Brak wspolnego manifestu = OneDrive jeszcze nie zsynchronizowal; nie wysylaj wtedy wszystkiego od nowa.
+if [ "$ALL" = 0 ] && [ ! -s "$STATE" ]; then
+  echo "STOP: brak manifestu $STATE - poczekaj na OneDrive (swiadoma pelna wysylka: --all)" >&2
+  exit 1
+fi
+# Kopia konfliktowa OneDrive (np. jestnadzieja-ftp-state-Dell) = wysylano z obu komputerow naraz.
+KONFLIKT="$(find "$(dirname "$STATE")" -maxdepth 1 -type f -name "$(basename "$STATE")?*" 2>/dev/null || true)"
+if [ -n "$KONFLIKT" ]; then
+  echo "STOP: obok manifestu lezy kopia konfliktowa, sprawdz ja recznie:" >&2
+  echo "$KONFLIKT" | sed 's/^/     /' >&2
+  exit 1
+fi
 
 if [ "$BUILD" = 1 ]; then
   echo ">> build (base = / , bez VITE_BASE)"
@@ -158,5 +181,13 @@ sftp -q -b "$BATCH_ARG" -i "$SFTP_KEY" -P "$SFTP_PORT" \
   }
 echo "   wyslano $TOTAL / $TOTAL"
 
+# Nagrania i grafiki sa poza repo, wiec na jednym z komputerow moze ich brakowac. Wpisy o plikach,
+# ktorych nie ma w tym buildzie, a sa na serwerze, zostaja w manifescie.
+if [ -f "$STATE" ]; then
+  awk 'NR==FNR { p=$0; sub(/^[^ ]+  /, "", p); jest[p]=1; next }
+       { p=$0; sub(/^[^ ]+  /, "", p); if (!(p in jest)) print }' "$TMP/manifest.txt" "$STATE" >> "$TMP/manifest.txt.stare"
+  cat "$TMP/manifest.txt.stare" >> "$TMP/manifest.txt"
+fi
+mkdir -p "$(dirname "$STATE")"
 cp "$TMP/manifest.txt" "$STATE"
 echo ">> gotowe -> https://jestnadzieja.adwent.pl/"
