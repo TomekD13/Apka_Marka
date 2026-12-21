@@ -7,6 +7,9 @@ import { BackLink } from '../components/BackLink'
 import { FontScale } from '../components/FontScale'
 import { PageHeading } from '../components/PageHeading'
 import { AudioPlayer } from '../components/AudioPlayer'
+import { ReadPill, ReadTop } from '../components/MaterialActions'
+import { ReadingFooter } from '../components/ReadingFooter'
+import { listRead } from '../lib/progress'
 import type { Dni10 } from '../types'
 
 // 10 Dni Modlitwy 2027: spis wszystkich dni (kazdy klikalny) i strona dnia.
@@ -38,6 +41,7 @@ function useDni10() {
 export function Dni10Page() {
   const { lang, t } = useI18n()
   const { data, failed } = useDni10()
+  const done = listRead('dni10')
   return (
     <div>
       <BackLink to={`/${lang}/modlitwa`} className="mb-4">
@@ -67,6 +71,7 @@ export function Dni10Page() {
                   <span className="block text-xs font-semibold text-violet-600 dark:text-violet-300">{dateLabel(d.date, lang)}</span>
                   <span className="block font-bold text-slate-900 dark:text-white">{d.title}</span>
                 </span>
+                {done.has(String(d.day)) && <ReadPill />}
                 {d.audio && <span title={t('audio.hasAudio', 'Z nagraniem do posłuchania')} aria-label={t('audio.hasAudio', 'Z nagraniem do posłuchania')}>🎧</span>}
                 <span className="text-xl text-brand dark:text-sky-300" aria-hidden>›</span>
               </Link>
@@ -124,6 +129,7 @@ export function Dni10DayPage() {
           {t('dni10.day', 'Dzień')} {entry.day} {t('dni10.of', 'z')} {total}
         </p>
         <p className="mt-0.5 text-sm font-semibold text-slate-300">{dateLabel(entry.date, lang, true)}</p>
+        <ReadTop kind="dni10" id={entry.day} />
         <h1 className="mt-1 text-[1.5em] font-bold text-slate-100">{entry.title}</h1>
       </header>
 
@@ -157,6 +163,16 @@ export function Dni10DayPage() {
           </section>
         ))}
       </div>
+
+      <ReadingFooter
+        kind="dni10"
+        id={entry.day}
+        title={entry.title}
+        showFull={false}
+        onShowFull={() => undefined}
+        shareTitle={`${t('dni10.title', '10 Dni Modlitwy 2027')}, ${t('dni10.day', 'dzień').toLowerCase()} ${entry.day}: ${entry.title}`}
+        shareText={dateLabel(entry.date, lang, true)}
+      />
 
       <nav className="no-print mt-6 flex items-center justify-between text-sm">
         {entry.day > 1 ? (

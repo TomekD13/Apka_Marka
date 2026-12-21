@@ -20,12 +20,20 @@ const index = {
 describe('#JestNadzieja — regresja strony wyboru', () => {
   beforeEach(() => vi.mocked(loadPray40).mockResolvedValue(index))
 
-  it('pokazuje dwa wejścia do 40 dni i nie rozwija listy na stronie wyboru', async () => {
+  it('prowadzi do 40 dni jednym kafelkiem i nie rozwija listy na stronie wyboru', async () => {
     render(<MemoryRouter><Hope /></MemoryRouter>)
 
-    expect(await screen.findByRole('link', { name: 'Otwórz pierwszy materiał' })).toHaveAttribute('href', '/pl/40-dni/1')
-    expect(screen.getByRole('link', { name: 'Pełna lista 40 dni' })).toHaveAttribute('href', '/pl/40-dni')
+    expect(await screen.findByRole('link', { name: /40 dni modlitwy/ })).toHaveAttribute('href', '/pl/40-dni')
     expect(screen.queryByText('Ten tytuł ma pozostać na liście')).not.toBeInTheDocument()
+  })
+
+  it('ma wejście do 10 Dni Modlitwy 2027 zaraz pod Człowiekiem Nadziei', async () => {
+    render(<MemoryRouter><Hope /></MemoryRouter>)
+
+    const dni10 = await screen.findByRole('link', { name: /10 Dni Modlitwy 2027/ })
+    expect(dni10).toHaveAttribute('href', '/pl/modlitwa/10dni_2027')
+    const links = screen.getAllByRole('link')
+    expect(links.indexOf(dni10)).toBe(links.indexOf(screen.getByRole('link', { name: /Człowiek Nadziei/ })) + 1)
   })
 
   it('prowadzi do listy materiałów edukacyjnych, nie do konkretnego materiału', async () => {

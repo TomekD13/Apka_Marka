@@ -19,6 +19,7 @@ import { MusicIcon } from '../components/MusicIcon'
 
 const KINDS: [ReadKind, string, string][] = [
   ['study', 'favorites.kindStudy', 'Lekcje Biblijne'],
+  ['dni10', 'favorites.kindDni10', '10 Dni Modlitwy 2027'],
   ['pray40', 'favorites.kindPray40', '40 dni modlitwy'],
   ['edu', 'favorites.kindEdu', 'Człowiek Nadziei'],
   ['group', 'favorites.kindGroup', 'Grupy Nadziei'],

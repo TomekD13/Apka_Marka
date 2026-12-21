@@ -9,7 +9,7 @@ const KEY = 'zywe-slowo:read:v2'
 // pierwsza wersja trzymala obiekt {`rodzaj:numer`: data} - przenosimy go raz do listy
 const OLD = 'zywe-slowo:read:v1'
 
-export type ReadKind = 'pray40' | 'edu' | 'group' | 'study'
+export type ReadKind = 'pray40' | 'dni10' | 'edu' | 'group' | 'study'
 
 interface ReadMark {
   id: string
