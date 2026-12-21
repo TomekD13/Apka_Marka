@@ -58,7 +58,8 @@ const sections = [
   ['/pl/biblia/plany/', 'Plany czytania Biblii', 'Cała Biblia, Nowy Testament, Psalmy i inne plany czytania – w twoim tempie: miesiąc, pół roku, rok albo dwa lata.'],
   ['/pl/poznaj-boga-i-biblie/', 'Lekcje Biblijne', 'Serie lekcji biblijnych do samodzielnego studiowania.'],
   ['/pl/lekcje-biblijne/', 'Szkoła Biblijna', 'Bieżąca lekcja Szkoły Sobotniej.'],
-  ['/pl/modlitwa/', 'Modlitwa', 'Dziennik modlitw, teksty do modlitwy, muzyka do modlitwy i 40 dni modlitwy.'],
+  ['/pl/modlitwa/', 'Modlitwa', 'Dziennik modlitw, 10 Dni Modlitwy 2027, teksty do modlitwy, muzyka do modlitwy i 40 dni modlitwy.'],
+  ['/pl/modlitwa/10dni_2027/', '10 Dni Modlitwy 2027', 'Zaczynamy 7 stycznia 2027! Wszystko nowe: tu zaczyna się nadzieja. Przewodnik modlitewny na każdy z dziesięciu dni, z nagraniem lektora.'],
   ['/pl/modlitwa/muzyka/', 'Muzyka do modlitwy', 'Spokojna muzyka do modlitwy: psalm na harfę, pianino, przyroda – utwory w pętli z wyłącznikiem czasowym.'],
   ['/pl/modlitwa/teksty/', 'Teksty do modlitwy', 'Uwielbienie, skrucha, prośby i wdzięczność – fragmenty Biblii do modlitwy.'],
   ['/pl/40-dni/', '40 dni modlitwy', 'Czterdzieści biblijnych historii nadziei – codzienna czytanka i pytania na każdy dzień.'],
@@ -87,6 +88,22 @@ for (const d of pray40.days) {
     desc: short(d.lead || paras[0]),
     body: [d.ref, ...paras].filter(Boolean),
   })
+}
+
+// --- 10 Dni Modlitwy 2027 ------------------------------------------------------------
+if (existsSync(join(CONTENT, 'dni10.json'))) {
+  const dni10 = json('dni10.json')
+  for (const d of dni10.days) {
+    const paras = d.sections.filter((s) => !s.heading.startsWith('Czas modlitwy')).flatMap((s) => s.paragraphs).slice(0, 3)
+    const dl = new Date(`${d.date}T12:00:00`).toLocaleDateString('pl', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+    const dateLabel = dl.charAt(0).toUpperCase() + dl.slice(1)
+    add({
+      path: `/pl/modlitwa/10dni_2027/${d.day}/`,
+      title: `Dzień ${d.day}: ${d.title} – 10 Dni Modlitwy 2027`,
+      desc: short(`${dateLabel}. ${paras[0]}`),
+      body: [dateLabel, d.verse, ...paras].filter(Boolean),
+    })
+  }
 }
 
 // --- Czlowiek Nadziei --------------------------------------------------------------

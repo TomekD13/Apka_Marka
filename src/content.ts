@@ -97,6 +97,7 @@ export async function downloadModule(lang: string, onProgress?: (done: number, t
     loadSongs(lang, 'youth'),
     loadOccasions(lang),
     loadPrayerTexts(lang),
+    loadDni10(lang), // 10 Dni Modlitwy 2027: tekst offline, nagrania strumieniowo (jak Czlowiek Nadziei)
     loadFlashcards(lang),
     loadSabbathExtra(lang),
     ...(pray?.days ?? []).map((d) => loadPray40Day(lang, d.day)),
