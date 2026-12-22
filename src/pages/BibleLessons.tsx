@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { Link, useLocation, useParams } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { useSetPlace } from '../place'
@@ -8,11 +8,15 @@ import { AppIcon } from '../components/AppNavigation'
 import { BackLink } from '../components/BackLink'
 import { FontScale } from '../components/FontScale'
 import { PageHeading } from '../components/PageHeading'
-import type { SabbathExtra, SabbathExtraItem } from '../types'
+import type { SabbathExtra, SabbathExtraItem, SabbathExtraLevel } from '../types'
 
 // Hash, pod ktorym blok „Materialy dodatkowe” jest od razu rozwiniety -
 // powrot ze strony tematu nie zwija listy, z ktorej czytelnik przyszedl.
-const EXTRA_HASH = '#materialy'
+// Na przelomie kwartalow bloki sa dwa, wiec w hashu jest tez kwartal.
+const extraHash = (quarter: string) => `#materialy-${quarter}`
+
+/** Kwartal glowny i ewentualny nowszy (`more`). */
+const allQuarters = (data: SabbathExtra | null): SabbathExtra[] => (data ? [data, ...(data.more ?? [])] : [])
 
 function useSabbathExtra() {
   const { lang } = useI18n()
@@ -52,26 +56,32 @@ export function BibleLessons() {
       )}
       <a href={lesson?.url || fallbackUrl(lang)} target="_blank" rel="noreferrer" className="mt-5 inline-flex rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-light dark:bg-sky-300 dark:text-slate-950">{t('home.openLesson', 'Otwórz lekcję')} <span className="ml-1" aria-hidden>↗</span></a>
     </article>
-    <ExtraBlock />
+    <ExtraBlocks />
   </section>
 }
 
+/** Bloki „Materiały dodatkowe”: kwartał z lekcją na ten tydzień stoi pierwszy. */
+function ExtraBlocks() {
+  const { data } = useSabbathExtra()
+  // bez pliku dla tego jezyka bloku po prostu nie ma
+  const quarters = allQuarters(data).filter((q) => q.items.length > 0)
+  const isNow = (q: SabbathExtra) => (currentExtraId(q.items) ? 1 : 0)
+  return <>{[...quarters].sort((a, b) => isNow(b) - isNow(a)).map((q, i) => <ExtraBlock key={q.quarter} data={q} first={i === 0} />)}</>
+}
+
 /** „Materiały dodatkowe” - zwinięty kafelek; po rozwinięciu wszystkie tematy kwartału, bieżący podświetlony. */
-function ExtraBlock() {
+function ExtraBlock({ data, first }: { data: SabbathExtra; first: boolean }) {
   const { lang, t } = useI18n()
   const { hash } = useLocation()
-  const { data } = useSabbathExtra()
-  const [open, setOpen] = useState(hash === EXTRA_HASH)
+  // samo #materialy to dawny adres
+  const [open, setOpen] = useState(hash === extraHash(data.quarter) || (first && hash === '#materialy'))
   const [thread, setThread] = useState<string | null>(null)
-
-  // bez pliku dla tego jezyka bloku po prostu nie ma
-  if (!data?.items.length) return null
 
   const current = currentExtraId(data.items)
   const picked = data.threads.find((th) => th.id === thread)
   const items = picked ? data.items.filter((it) => it.no !== undefined && picked.lessons.includes(it.no)) : data.items
 
-  return <section id="materialy" className="mt-4 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-900">
+  return <section id={extraHash(data.quarter).slice(1)} className="mt-4 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-900">
     <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="gradient-panel flex w-full items-center gap-3 p-4 text-left transition hover:border-brand/60 dark:hover:border-sky-300/60">
       <span className="rounded-xl bg-brand/10 p-2.5 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="lesson" className="h-6 w-6" /></span>
       <span className="min-w-0 flex-1">
@@ -122,14 +132,14 @@ function VerseBox({ verse }: { verse: { text: string; ref: string } }) {
   </blockquote>
 }
 
-function Questions({ items }: { items: string[] }) {
+function Questions({ items, start = 1, title }: { items: string[]; start?: number; title?: string }) {
   const { t } = useI18n()
   if (!items.length) return null
   return <section className="mt-8">
-    <h2 className={H2}>{t('sabbathSchool.questions', 'Pytania do rozmowy')}</h2>
+    <h2 className={H2}>{title ?? t('sabbathSchool.questions', 'Pytania do rozmowy')}</h2>
     <ol className="mt-3 space-y-3">{items.map((q, i) => <li key={i} className="flex gap-3 rounded-xl border border-slate-200 bg-white p-3.5 text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100">
-      <span className="shrink-0 font-semibold tabular-nums text-brand dark:text-sky-300">{i + 1}.</span>
-      <span className="leading-relaxed">{q}</span>
+      <span className="shrink-0 font-semibold tabular-nums text-brand dark:text-sky-300">{start + i}.</span>
+      <span className="leading-relaxed">{inline(q)}</span>
     </li>)}</ol>
   </section>
 }
@@ -145,6 +155,78 @@ function Sections({ items }: { items: { label: string; text: string }[] }) {
         <h2 className={H2}>{s.label}</h2>
         {s.text.split('\n\n').map((p, j) => <p key={j} className="mt-3 leading-relaxed">{p}</p>)}
       </section>)}</>
+}
+
+/** Wyróżnienia z tekstu lekcji: **pogrubienie** i *kursywa* (słowa hebrajskie, greckie, tytuły). */
+function inline(text: string): ReactNode[] {
+  return text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).filter(Boolean).map((part, i) =>
+    part.startsWith('**') ? <strong key={i}>{part.slice(2, -2)}</strong>
+      : part.startsWith('*') ? <em key={i}>{part.slice(1, -1)}</em>
+        : part)
+}
+
+/** Akapity i listy punktowane („- ”). */
+function Prose({ text }: { text: string }) {
+  return <>{text.split('\n\n').map((p, i) => p.startsWith('- ')
+    ? <ul key={i} className="mt-3 list-disc space-y-1.5 pl-6 leading-relaxed marker:text-brand dark:marker:text-sky-300">{p.split('\n').map((l, j) => <li key={j}>{inline(l.replace(/^- /, ''))}</li>)}</ul>
+    : <p key={i} className="mt-3 leading-relaxed">{inline(p)}</p>)}</>
+}
+
+const LEVEL_KEY = 'szk-poziom'
+const LEVEL_CARD = [
+  '',
+  'border-amber-200 bg-amber-50 text-slate-800',
+  'border-violet-200 bg-violet-50 text-slate-800',
+]
+const LEVEL_TAG = ['', 'text-amber-800', 'text-violet-800']
+
+/** Wybrana głębokość studium (1–3), wspólna dla wszystkich dni i zapamiętana w urządzeniu. */
+function useDepth(): [number, (n: number) => void] {
+  const [depth, setDepth] = useState(() => {
+    try {
+      const n = Number(localStorage.getItem(LEVEL_KEY))
+      return n >= 1 && n <= 3 ? n : 1
+    } catch { return 1 }
+  })
+  return [depth, (n) => {
+    setDepth(n)
+    try { localStorage.setItem(LEVEL_KEY, String(n)) } catch { /* tryb prywatny */ }
+  }]
+}
+
+/** Dzień w trzech poziomach: studium zawsze, kolejne poziomy dokładają się pod nim. */
+function Levels({ levels }: { levels: SabbathExtraLevel[] }) {
+  const { t } = useI18n()
+  const [depth, setDepth] = useDepth()
+  const level = t('sabbathSchool.level', 'Poziom')
+  const next = levels.find((lv) => lv.no === depth + 1)
+  let start = 1
+  return <>
+    <div className="no-print mt-5 grid grid-cols-3 gap-1 rounded-xl border border-slate-200 bg-slate-100 p-1 dark:border-slate-700 dark:bg-slate-800" role="group" aria-label={t('sabbathSchool.depth', 'Jak głęboko chcesz wejść?')}>
+      {levels.map((lv) => <button key={lv.no} type="button" aria-pressed={lv.no === depth} onClick={() => setDepth(lv.no)}
+        className={`rounded-lg px-1.5 py-1.5 text-center text-sm leading-tight transition ${lv.no === depth ? 'bg-brand font-semibold text-white dark:bg-sky-300 dark:text-slate-950' : 'text-slate-600 hover:bg-white dark:text-slate-300 dark:hover:bg-slate-700'}`}>
+        <span className="block text-[0.7rem] opacity-80">{level} {lv.no}</span>{lv.title}
+      </button>)}
+    </div>
+    {levels.filter((lv) => lv.no <= depth).map((lv) => {
+      const from = start
+      start += lv.questions.length
+      return <section key={lv.no} aria-label={`${level} ${lv.no}: ${lv.title}`} className={lv.no > 1 ? 'mt-10' : 'mt-6'}>
+        {lv.no > 1 && <h2 className={H2}>{level} {lv.no} · {lv.title}</h2>}
+        {lv.sections.map((s, i) => lv.no === 1
+          ? <Prose key={i} text={s.text} />
+          : <aside key={i} className={`mt-5 rounded-xl border p-4 ${LEVEL_CARD[lv.no - 1] ?? LEVEL_CARD[1]}`}>
+              <p className={`text-[0.7em] font-bold uppercase tracking-wide ${LEVEL_TAG[lv.no - 1] ?? LEVEL_TAG[1]}`}>{s.label}</p>
+              {s.title && <h3 className="mt-0.5 font-bold leading-snug">{s.title}</h3>}
+              {s.text.split('\n\n').map((p, j) => <p key={j} className="mt-1.5 leading-relaxed">{inline(p)}</p>)}
+            </aside>)}
+        <Questions items={lv.questions} start={from} title={lv.questions.length === 1 ? t('sabbathSchool.question', 'Pytanie do rozmowy') : undefined} />
+      </section>
+    })}
+    {next && <button type="button" onClick={() => setDepth(next.no)} className="no-print mt-8 flex w-full items-center justify-center gap-2 rounded-xl border border-brand/40 px-4 py-3 font-semibold text-brand transition hover:bg-brand/10 dark:border-sky-300/50 dark:text-sky-300">
+      {t('sabbathSchool.deeper', 'Wejdź głębiej')}: {next.title} <span aria-hidden>↓</span>
+    </button>}
+  </>
 }
 
 /** Lekcja dzien po dniu: przelacznik dni (dzisiejszy podswietlony i otwarty na start) i tresc wybranego dnia. */
@@ -177,9 +259,14 @@ function LessonDays({ item }: { item: SabbathExtraItem }) {
       <h2 className="mt-1 text-[1.3em] font-bold leading-tight">{day.title}</h2>
       {pick === today && <p className="mt-2"><span className="rounded-full bg-brand px-2.5 py-0.5 text-xs font-semibold text-white dark:bg-sky-300 dark:text-slate-950">{t('sabbathSchool.today', 'Dzisiaj')}</span></p>}
       {day.texts && <p className="mt-3 text-sm text-slate-600 dark:text-slate-300"><span className="font-semibold">{t('sabbathSchool.texts', 'Teksty')}:</span> {day.texts}</p>}
+      {day.reading && <p className="mt-1 text-sm text-slate-600 dark:text-slate-300"><span className="font-semibold">{t('sabbathSchool.reading', 'Do przeczytania')}:</span> {inline(day.reading)}</p>}
       {day.verse && <VerseBox verse={day.verse} />}
-      <Sections items={day.sections} />
-      <Questions items={day.questions} />
+      {day.levels?.length
+        ? <Levels levels={day.levels} />
+        : <>
+            <Sections items={day.sections} />
+            <Questions items={day.questions} />
+          </>}
     </section>
 
     <nav className="no-print mt-8 flex items-center justify-between gap-3 text-sm">
@@ -192,14 +279,15 @@ function LessonDays({ item }: { item: SabbathExtraItem }) {
 export function SabbathExtraPage() {
   const { quarter = '', id = '' } = useParams()
   const { lang, t } = useI18n()
-  const { data, failed } = useSabbathExtra()
-  const item = data?.quarter === quarter ? data.items.find((it) => it.id === id) : undefined
+  const { data: file, failed } = useSabbathExtra()
+  const data = allQuarters(file).find((q) => q.quarter === quarter)
+  const item = data?.items.find((it) => it.id === id)
 
   useSetPlace(item?.title)
 
-  const backTo = `/${lang}/lekcje-biblijne${EXTRA_HASH}`
+  const backTo = `/${lang}/lekcje-biblijne${data ? extraHash(data.quarter) : '#materialy'}`
   const back = <BackLink to={backTo}>{t('sabbathSchool.title', 'Szkoła Biblijna')}</BackLink>
-  if (!data && !failed) return <p className="text-slate-400">{t('common.loading', '…')}</p>
+  if (!file && !failed) return <p className="text-slate-400">{t('common.loading', '…')}</p>
   if (!data || !item) return <div><p className="text-slate-400">{t('sabbathSchool.missing', 'Nie ma takiego materiału. Możliwe, że należy do poprzedniego kwartału.')}</p><div className="mt-3">{back}</div></div>
 
   const pos = data.items.indexOf(item)
@@ -238,7 +326,7 @@ export function SabbathExtraPage() {
 
     <div className="no-print mt-6 flex justify-center">{back}</div>
     {(sources.length > 0 || note) && <div className="mt-8 space-y-1 text-xs text-slate-500">
-      {sources.map((s, i) => <p key={i}>{t('sabbathSchool.source', 'Źródło')}: {s}</p>)}
+      {sources.map((s, i) => <p key={i}>{t('sabbathSchool.source', 'Źródło')}: {inline(s)}</p>)}
       {note && <p>{note}</p>}
     </div>}
   </article>

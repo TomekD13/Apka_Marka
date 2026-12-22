@@ -149,9 +149,13 @@ for (const s of groups.serie) {
 
 // --- Szkola Biblijna: materialy dodatkowe do kwartalu ------------------------------
 if (existsSync(join(CONTENT, 'sabbath-extra.json'))) {
-  const extra = json('sabbath-extra.json')
-  for (const it of extra.items) {
-    const paras = it.sections.map((s) => s.text)
+  const main = json('sabbath-extra.json')
+  // lekcja w trzech poziomach nie ma wlasnego skrotu - do opisu idzie studium (poziom 1) kolejnych dni
+  const plain = (s) => s.replace(/\*+/g, '').replace(/^- /gm, '')
+  for (const extra of [main, ...(main.more ?? [])]) for (const it of extra.items) {
+    const paras = it.sections.length
+      ? it.sections.map((s) => s.text)
+      : (it.days ?? []).flatMap((d) => d.levels?.[0]?.sections.flatMap((s) => plain(s.text).split('\n\n')) ?? [])
     add({
       path: `/pl/lekcje-biblijne/${extra.quarter}/${it.id}/`,
       title: `${it.title} – ${extra.title} – Szkoła Biblijna`,

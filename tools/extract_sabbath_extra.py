@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Sklada "Materialy dodatkowe" Szkoly Biblijnej z pliku calego kwartalu.
 
-    python tools/extract_sabbath_extra.py                 # najnowszy plik z ~/AIprojekty/szk_sob
+    python tools/extract_sabbath_extra.py                 # najnowszy plik z ~/AIprojekty/one27/szk_sob/<kwartal>
     python tools/extract_sabbath_extra.py <plik.md>       # wskazany plik
     python tools/extract_sabbath_extra.py --check         # sam raport, bez zapisu
 
@@ -37,7 +37,16 @@ wtedy dzien po dniu (podsumowanie, ciekawostki, pytania) zamiast samego skrotu z
     **Pytania:** + lista numerowana
     ## Całość, sobota 7 listopada · ...           -> podsumowanie tygodnia
 
-Wynik: public/content/pl/sabbath-extra.json (jeden plik, biezacy kwartal).
+Lekcja w trzech poziomach (od kwartalu 2027-Q1): plik "Szkola Sobotnia RRRR-QN, Lekcja NN, <tytul>,
+mlodziezowa vN.md" ma w kazdym dniu bloki "#### Poziom 1 · Studium" (zwykle akapity i listy "- "),
+"#### Poziom 2 · Smaczki" i "#### Poziom 3 · ..." (akapity **Smaczek. Tytul.** / **Glebiej. Tytul.**),
+kazdy z wlasnymi pytaniami. Trafiaja do `levels` dnia.
+
+Kwartaly leza w podfolderach (`2026.4Q`, `2027.1Q`). Nowszy kwartal, ktory nie ma jeszcze pliku
+"Calosc kwartalu", skladamy z samych plikow lekcji i dolaczamy w `more` - na przelomie kwartalow
+aplikacja pokazuje oba.
+
+Wynik: public/content/pl/sabbath-extra.json (biezacy kwartal, ewentualnie z `more`).
 """
 from __future__ import annotations
 
@@ -48,20 +57,30 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC_DIR = Path.home() / "AIprojekty" / "szk_sob"
+SRC_DIR = Path.home() / "AIprojekty" / "one27" / "szk_sob"
 OUT = ROOT / "public" / "content" / "pl" / "sabbath-extra.json"
 
 NAME_RE = re.compile(r"Szkola Sobotnia (\d{4})-Q(\d), Calosc kwartalu, .*?v(\d+)\.md$")
-LESSON_RE = re.compile(r"Szkola Sobotnia (\d{4})-Q(\d), Lekcja (\d+), .*?, krotka v(\d+)\.md$")
+LESSON_RE = re.compile(r"Szkola Sobotnia (\d{4})-Q(\d), Lekcja (\d+), .*?, (?:krotka|mlodziezowa) v(\d+)\.md$")
 QUARTER_RE = re.compile(r"Kwarta[lł]\s+(\d)/(\d{4})")
 VERSE_RE = re.compile(r"^„(.+)”\s*\(([^()]+)\)\.?$")
 DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\s+(\d{4}-\d{2}-\d{2})$")
 LABEL_RE = re.compile(r"^\*\*([^*]+?)[.:]\*\*\s*(.*)$")
+LEVEL_RE = re.compile(r"^#### Poziom (\d) · (.+)$")
+# "... · Lekcja 1 · 26 grudnia 2026 – 1 stycznia 2027"
+LESSON_HEAD_RE = re.compile(r"Lekcja\s+(\d+)\s*·\s*(.+)$")
+MONTHS = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia",
+          "września", "października", "listopada", "grudnia"]
+
+
+def quarter_files(pattern: str) -> list[Path]:
+    """Pliki kwartalow: wprost w szk_sob i w podfolderach kwartalow (bez glebszych, np. Archiwum)."""
+    return [*SRC_DIR.glob(pattern), *(p for p in SRC_DIR.glob(f"*/{pattern}") if p.parent.name != "Archiwum")]
 
 
 def newest_source() -> Path:
     best = None
-    for p in SRC_DIR.glob("Szkola Sobotnia *, Calosc kwartalu, *.md"):
+    for p in quarter_files("Szkola Sobotnia *, Calosc kwartalu, *.md"):
         m = NAME_RE.search(p.name)
         if m:
             key = (int(m[1]), int(m[2]), int(m[3]))
@@ -107,11 +126,54 @@ def parse_sources(body: list[str]) -> tuple[list[str], str]:
     return sources, note
 
 
+def parse_levels(body: list[str], problems: list[str], where: str) -> list[dict]:
+    """Bloki "#### Poziom N · Nazwa" jednego dnia."""
+    levels: list[dict] = []
+    in_questions = False
+    for l in body:
+        m = LEVEL_RE.match(l)
+        if m:
+            levels.append({"no": int(m[1]), "title": m[2].strip(), "sections": [], "questions": []})
+            in_questions = False
+            continue
+        if not l:
+            continue
+        lv = levels[-1]
+        qm = re.match(r"^\d+\.\s+(.+)$", l)
+        lab = LABEL_RE.match(l)
+        if lab and lab[1].strip() in ("Pytania", "Pytanie"):
+            in_questions = True
+        elif in_questions and qm:
+            lv["questions"].append(qm[1].strip())
+        elif lab and lab[1].startswith(("Smaczek. ", "Głębiej. ")):
+            kind, title = lab[1].split(". ", 1)
+            lv["sections"].append({"label": kind, "title": title.strip(), "text": lab[2].strip()})
+        elif in_questions:
+            problems.append(f"{where}, poziom {lv['no']}: luzny wiersz po pytaniach '{l[:50]}'")
+        elif lv["sections"]:
+            s = lv["sections"][-1]
+            # kolejne punkty listy trzymamy w jednym akapicie, osobno od zwyklego tekstu
+            glue = "\n" if l.startswith("- ") and s["text"].split("\n")[-1].startswith("- ") else "\n\n"
+            s["text"] += glue + l
+        else:
+            lv["sections"].append({"label": lv["title"], "text": l})
+    if [lv["no"] for lv in levels] != list(range(1, len(levels) + 1)):
+        problems.append(f"{where}: poziomy nie po kolei")
+    for lv in levels:
+        if not lv["sections"] or not lv["questions"]:
+            problems.append(f"{where}, poziom {lv['no']}: brak tresci albo pytan")
+    return levels
+
+
 def parse_body(item: dict, body: list[str], problems: list[str], where: str) -> None:
     """Tytul (### ), pola **Etykieta:** i akapity **Etykieta.** jednego bloku - wpisuje do `item`."""
     sections: list[dict] = []
     questions: list[str] = []
     in_questions = False
+    first_level = next((i for i, l in enumerate(body) if LEVEL_RE.match(l)), None)
+    if first_level is not None:
+        item["levels"] = parse_levels(body[first_level:], problems, where)
+        body = body[:first_level]
     for l in body:
         if not l:
             continue
@@ -136,6 +198,8 @@ def parse_body(item: dict, body: list[str], problems: list[str], where: str) -> 
                     problems.append(f"{where}: werset przewodni bez „...” (ref)")
             elif label in ("Teksty", "Teksty tygodnia"):
                 item["texts"] = rest.rstrip(".")
+            elif label == "Teksty dodatkowe":
+                item["reading"] = rest
             elif label == "Pytania":
                 in_questions = True
             else:
@@ -153,7 +217,7 @@ def parse_body(item: dict, body: list[str], problems: list[str], where: str) -> 
     item["questions"] = questions
     if not item.get("title"):
         problems.append(f"{where}: brak tytulu (### ...)")
-    if not sections:
+    if not sections and not item.get("levels"):
         problems.append(f"{where}: brak tresci")
 
 
@@ -227,7 +291,7 @@ def parse(text: str) -> tuple[dict, list[str]]:
 def lesson_files(src_dir: Path, quarter: str) -> dict[int, Path]:
     """Najwyzsze vN pliku "krotka" dla kazdej lekcji danego kwartalu ("2026-4")."""
     best: dict[int, tuple[int, Path]] = {}
-    for p in src_dir.glob("Szkola Sobotnia *, Lekcja *, krotka v*.md"):
+    for p in src_dir.glob("Szkola Sobotnia *, Lekcja *.md"):
         m = LESSON_RE.search(p.name)
         if not m or f"{m[1]}-{m[2]}" != quarter:
             continue
@@ -259,6 +323,61 @@ def parse_lesson(text: str, item: dict, problems: list[str]) -> None:
     item["days"] = days
 
 
+def iso_range(text: str) -> tuple[str, str] | None:
+    """"26 grudnia 2026 – 1 stycznia 2027" / "2–8 stycznia 2027" -> daty RRRR-MM-DD."""
+    parts = [p.strip() for p in re.split(r"\s*–\s*", text.strip())]
+    if len(parts) != 2:
+        return None
+    m2 = re.match(r"^(\d{1,2}) (\w+) (\d{4})$", parts[1])
+    m1 = re.match(r"^(\d{1,2})(?: (\w+))?(?: (\d{4}))?$", parts[0])
+    if not m1 or not m2 or m2[2] not in MONTHS or (m1[2] or m2[2]) not in MONTHS:
+        return None
+    end = (int(m2[3]), MONTHS.index(m2[2]) + 1, int(m2[1]))
+    start = (int(m1[3] or m2[3]), MONTHS.index(m1[2] or m2[2]) + 1, int(m1[1]))
+    return "%04d-%02d-%02d" % start, "%04d-%02d-%02d" % end
+
+
+def quarter_from_lessons(src_dir: Path, quarter: str, problems: list[str]) -> dict | None:
+    """Kwartal bez pliku "Calosc kwartalu": pozycje z samych plikow lekcji."""
+    items: list[dict] = []
+    title = kind = ""
+    for no, path in sorted(lesson_files(src_dir, quarter).items()):
+        text = path.read_text(encoding="utf-8")
+        head, _ = split_doc(text)
+        sub = next((l for l in head if QUARTER_RE.search(l)), "")
+        hm = LESSON_HEAD_RE.search(sub)
+        dates = iso_range(hm[2]) if hm else None
+        if not hm or int(hm[1]) != no or not dates:
+            problems.append(f"{path.name}: zly wiersz 'Kwartał N/RRRR „...” · Lekcja {no} · daty'")
+            continue
+        tm = re.search(r"„(.+?)”", sub)
+        title = title or (tm[1] if tm else "")
+        # "SZKOŁA SOBOTNIA · WERSJA MŁODZIEŻOWA · TRZY POZIOMY" -> "wersja młodzieżowa"
+        caps = next((l for l in head if l == l.upper() and "·" in l and not l.startswith("#")), "")
+        kind = kind or next((p.strip().lower() for p in caps.split("·") if "WERSJA" in p), "")
+        item: dict = {"id": str(no), "no": no, "label": f"Lekcja {no}", "range": hm[2].strip(),
+                      "title": next(l[2:].strip() for l in head if l.startswith("# ")),
+                      "start": dates[0], "end": dates[1], "sections": [], "questions": []}
+        parse_lesson(text, item, problems)
+        items.append(item)
+        print(f"  + kwartal {quarter}, dni lekcji {no}: {path.name}")
+    if not items:
+        return None
+    y, q = quarter.split("-")
+    return {"quarter": quarter, "title": title, "subtitle": " · ".join(filter(None, [f"Kwartał {q}/{y}", kind])),
+            "lead": items[0].get("lead", ""), "items": items, "threads": [], "sources": [], "note": ""}
+
+
+def newer_quarters(quarter: str) -> list[tuple[str, Path]]:
+    """Kwartaly nowsze niz `quarter`, ktore maja juz pliki lekcji."""
+    found: dict[str, Path] = {}
+    for p in quarter_files("Szkola Sobotnia *, Lekcja *.md"):
+        m = LESSON_RE.search(p.name)
+        if m and (int(m[1]), int(m[2])) > tuple(int(x) for x in quarter.split("-")):
+            found[f"{m[1]}-{m[2]}"] = p.parent
+    return sorted(found.items())
+
+
 def main() -> None:
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
@@ -279,6 +398,12 @@ def main() -> None:
     for it in data["items"]:
         days = f", {len(it['days'])} dni" if it.get("days") else ""
         print(f"  {it['id']:>7}  {it.get('start', ''):10}  {it.get('title', '?')}  ({len(it['questions'])} pytań{days})")
+    more = [d for q, folder in newer_quarters(data["quarter"]) if (d := quarter_from_lessons(folder, q, problems))]
+    if more:
+        data["more"] = more
+        for d in more:
+            print(f"kwartal {d['quarter']}: {d['title']} - {len(d['items'])} lekcji (bez pliku calosci)")
+
     for p in problems:
         print(f"  ! {p}")
     if check:

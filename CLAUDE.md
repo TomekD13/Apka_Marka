@@ -51,7 +51,7 @@ python tools/build_edu_audio.py 1 <wzorzec.mp3>  # nagranie -> public/audio/edu/
 python tools/build_edu_graphics.py [1]   # one27/HopeGrafiki/NNNa.png -> public/media/edu/NNNa_m.webp, NNNa_d.webp, NNNa.jpg (potem extract_edu.py)
 python tools/extract_groups.py      # one27/GrupyBiblijne -> groups/ (Grupy Nadziei)
 python tools/build_prayer_texts.py pl  # teksty do modlitwy (United Prayer) -> prayer-texts.json
-python tools/extract_sabbath_extra.py  # Szkoła Biblijna, „Materiały dodatkowe”: ~/AIprojekty/szk_sob/…Calosc kwartalu…vN.md -> sabbath-extra.json
+python tools/extract_sabbath_extra.py  # Szkoła Biblijna, „Materiały dodatkowe”: ~/AIprojekty/one27/szk_sob/<kwartał>/…Calosc kwartalu…vN.md i lekcje (krotka, mlodziezowa) -> sabbath-extra.json
 python tools/sync_pozytywne_audio.py  # katalog Pozytywnego Audio -> audiobooks.json + okładki webp (public/media/audiobooki/)
 python tools/build_bible_full.py    # pełny przekład -> bible/{KOD}/
 python tools/build_bible_be.py pl   # wersety do studiów (Biblia Ekumeniczna)

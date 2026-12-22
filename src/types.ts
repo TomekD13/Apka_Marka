@@ -440,6 +440,17 @@ export interface SabbathExtraDay {
   sections: { label: string; text: string }[]
   questions: string[]
   summary?: boolean
+  /** lektura dodatkowa, np. rozdział Ellen White (z kursywą *...*) */
+  reading?: string
+  /** lekcja w trzech poziomach (od 2027-Q1): studium, smaczki, dla dociekliwych; wtedy sections i questions są puste */
+  levels?: SabbathExtraLevel[]
+}
+export interface SabbathExtraLevel {
+  no: number
+  title: string
+  /** akapity rozdzielone pustą linią, punkty listy „- ”, wyróżnienia **...** i *...* */
+  sections: { label: string; title?: string; text: string }[]
+  questions: string[]
 }
 export interface SabbathExtra {
   /** np. „2026-4” - człon adresu */
@@ -451,4 +462,6 @@ export interface SabbathExtra {
   threads: { id: string; title: string; lessons: number[] }[]
   sources: string[]
   note: string
+  /** nowszy kwartał, który ma już lekcje – na przełomie kwartałów widać oba */
+  more?: SabbathExtra[]
 }
