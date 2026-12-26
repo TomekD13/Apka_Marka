@@ -55,7 +55,7 @@ export function SongsHub() {
 export function PrayerHub() {
   const { lang, t } = useI18n()
   return <Hub icon="prayer" title="Modlitwa" intro="Wybierz, jak chcesz dziś stanąć przed Bogiem: własne prośby, tekst na konkretną chwilę, spokojna muzyka albo droga na czterdzieści dni.">
-    <SectionTile to={`/${lang}/modlitwa/10dni_2027`} icon="prayer" title={t('dni10.title', '10 Dni Modlitwy 2027')} description={<><strong className="font-bold">{t('dni10.tileStart', 'Zaczynamy 7 stycznia 2027!')}</strong> {t('dni10.tile', 'Wszystko nowe: tu zaczyna się nadzieja. Przewodnik modlitewny na każdy z dziesięciu dni.')}</>} />
+    <SectionTile to={`/${lang}/modlitwa/10dni_2027`} icon="prayer" title={t('dni10.title', '10 Dni Modlitwy 2027')} description={<><strong className="font-bold">{t('dni10.tileStart', 'Zaczynamy 6 stycznia 2027!')}</strong> {t('dni10.tile', 'Wszystko nowe: tu zaczyna się nadzieja. Przewodnik modlitewny na każdy z dziesięciu dni.')}</>} />
     <SectionTile to={`/${lang}/modlitwy`} icon="prayer" title="Dziennik modlitw" description="Twoja osobista lista modlitewna, zapisana tylko na tym urządzeniu." />
     <SectionTile to={`/${lang}/modlitwa/teksty`} icon="prayer" title="Teksty do modlitwy" description="Uwielbienie, skrucha, prośby, wdzięczność – wybierz z listy albo wylosuj zestaw." />
     <SectionTile to={`/${lang}/modlitwa/muzyka`} icon="harp" title="Muzyka do modlitwy" description="Spokojna muzyka, przy której łatwiej się wyciszyć." />

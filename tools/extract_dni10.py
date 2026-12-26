@@ -11,7 +11,7 @@ from pathlib import Path
 
 if len(sys.argv) < 2:
     sys.exit(__doc__)
-START = datetime.date(2027, 1, 7)  # dzien 1 (czwartek), dzien 10 = sobota 16.01; decyzja Marka 2026-12-20
+START = datetime.date(2027, 1, 6)  # dzien 1 (sroda), dzien 10 = piatek 15.01; decyzja Marka 2026-12-26
 OUT = Path(__file__).resolve().parent.parent / 'public' / 'content' / 'pl' / 'dni10.json'
 
 xml = zipfile.ZipFile(sys.argv[1]).read('word/document.xml').decode('utf8')

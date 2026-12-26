@@ -59,7 +59,7 @@ const sections = [
   ['/pl/poznaj-boga-i-biblie/', 'Lekcje Biblijne', 'Serie lekcji biblijnych do samodzielnego studiowania.'],
   ['/pl/lekcje-biblijne/', 'Szkoła Biblijna', 'Bieżąca lekcja Szkoły Sobotniej.'],
   ['/pl/modlitwa/', 'Modlitwa', 'Dziennik modlitw, 10 Dni Modlitwy 2027, teksty do modlitwy, muzyka do modlitwy i 40 dni modlitwy.'],
-  ['/pl/modlitwa/10dni_2027/', '10 Dni Modlitwy 2027', 'Zaczynamy 7 stycznia 2027! Wszystko nowe: tu zaczyna się nadzieja. Przewodnik modlitewny na każdy z dziesięciu dni, z nagraniem lektora.'],
+  ['/pl/modlitwa/10dni_2027/', '10 Dni Modlitwy 2027', 'Zaczynamy 6 stycznia 2027! Wszystko nowe: tu zaczyna się nadzieja. Przewodnik modlitewny na każdy z dziesięciu dni, z nagraniem lektora.'],
   ['/pl/modlitwa/muzyka/', 'Muzyka do modlitwy', 'Spokojna muzyka do modlitwy: psalm na harfę, pianino, przyroda – utwory w pętli z wyłącznikiem czasowym.'],
   ['/pl/modlitwa/teksty/', 'Teksty do modlitwy', 'Uwielbienie, skrucha, prośby i wdzięczność – fragmenty Biblii do modlitwy.'],
   ['/pl/40-dni/', '40 dni modlitwy', 'Czterdzieści biblijnych historii nadziei – codzienna czytanka i pytania na każdy dzień.'],
