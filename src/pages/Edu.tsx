@@ -15,6 +15,7 @@ import { FontScale } from '../components/FontScale'
 import { PageHeading } from '../components/PageHeading'
 import { listRead } from '../lib/progress'
 import { isOpen } from '../lib/availability'
+import { useOnNewDay } from '../lib/useToday'
 import { AudioPlayer } from '../components/AudioPlayer'
 import { ShareButton } from '../components/ShareButton'
 import { EduGraphics } from '../components/EduGraphics'
@@ -38,6 +39,12 @@ function useIndex() {
       .then(setData)
       .catch(() => setFailed(true))
   }, [lang])
+  // nowy dzien przy otwartej stronie: spis prosto z sieci, bez migniecia; bez zasiegu zostaje poprzedni
+  useOnNewDay(() => {
+    let alive = true
+    loadEdu(lang, true).then((d) => { if (alive) setData(d) }).catch(() => undefined)
+    return () => { alive = false }
+  })
   return { data, failed }
 }
 

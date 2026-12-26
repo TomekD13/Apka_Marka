@@ -58,7 +58,7 @@ export const loadDni10 = (lang: string) => getJSON<Dni10>(`${lang}/dni10.json`)
 export const loadPray40 = (lang: string) => getJSON<Pray40Index>(`${lang}/pray40/index.json`)
 export const loadPray40Day = (lang: string, day: number) =>
   getJSON<Pray40Day>(`${lang}/pray40/${String(day).padStart(2, '0')}.json`)
-export const loadEdu = (lang: string) => getJSON<EduIndex>(`${lang}/edu/index.json`)
+export const loadEdu = (lang: string, fresh = false) => getJSON<EduIndex>(`${lang}/edu/index.json`, fresh)
 export const loadEduItem = (lang: string, nr: number) =>
   getJSON<EduItem>(`${lang}/edu/${String(nr).padStart(2, '0')}.json`)
 export const loadGroups = (lang: string) => getJSON<GroupsIndex>(`${lang}/groups/index.json`)

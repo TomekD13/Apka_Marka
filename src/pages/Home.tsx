@@ -7,6 +7,7 @@ import { AppIcon } from '../components/AppNavigation'
 import { DailyOccasionVerse } from '../components/DailyOccasionVerse'
 import { PageHeading } from '../components/PageHeading'
 import { EduTodayActions } from '../components/EduTodayActions'
+import { useOnNewDay } from '../lib/useToday'
 import type { EduIndex } from '../types'
 
 function SabbathSchoolCard() {
@@ -40,6 +41,12 @@ export function Home() {
     setEdu(null)
     loadEdu(lang).then(setEdu).catch(() => undefined)
   }, [lang])
+  // nowy dzien przy otwartej stronie: spis prosto z sieci, bez migniecia; bez zasiegu zostaje poprzedni
+  useOnNewDay(() => {
+    let alive = true
+    loadEdu(lang, true).then((d) => { if (alive) setEdu(d) }).catch(() => undefined)
+    return () => { alive = false }
+  })
 
   return <div className="mx-auto max-w-xl">
     <section>

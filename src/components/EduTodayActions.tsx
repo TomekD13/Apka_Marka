@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { isOpen, todayIso } from '../lib/availability'
+import { useToday } from '../lib/useToday'
 import type { EduEntry, EduIndex } from '../types'
 
 /**
@@ -22,6 +23,7 @@ export function currentEdu(items: EduEntry[], now = new Date()): { entry: EduEnt
 
 export function EduTodayActions({ index, lang }: { index: EduIndex | null; lang: string }) {
   const { t } = useI18n()
+  useToday() // o polnocy czytelnika kafelek przechodzi na nowy material
   const current = index && currentEdu(index.items)
 
   if (!current) return <p className="text-sm text-slate-500 dark:text-slate-400">{t('common.loading', '…')}</p>
