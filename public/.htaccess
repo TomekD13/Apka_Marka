@@ -26,6 +26,8 @@
   # >>> blokada nagran i grafik przed data materialu (generuje tools/extract_edu.py - nie edytuj recznie)
   RewriteCond %{TIME} <20261226100000
   RewriteRule ^(audio/edu/074\.mp3|media/edu/074[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]
+  RewriteCond %{TIME} <20261227100000
+  RewriteRule ^(audio/edu/075\.mp3|media/edu/075[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]
   # <<< blokada
 
   # Brakujacy plik tresci pozostaje bledem 404, a nie strona HTML.
