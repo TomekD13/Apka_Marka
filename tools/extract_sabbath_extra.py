@@ -46,6 +46,9 @@ Kwartaly leza w podfolderach (`2026.4Q`, `2027.1Q`). Nowszy kwartal, ktory nie m
 "Calosc kwartalu", skladamy z samych plikow lekcji i dolaczamy w `more` - na przelomie kwartalow
 aplikacja pokazuje oba.
 
+Od 2027-Q1 jeden kwartal moze miec dwa komplety plikow lekcji: "mlodziezowa" (wersja dla mlodych,
+adres /2027-1/) i "krotka" (materialy dodatkowe dla doroslych, adres /2027-1-dodatkowe/).
+
 Wynik: public/content/pl/sabbath-extra.json (biezacy kwartal, ewentualnie z `more`).
 """
 from __future__ import annotations
@@ -61,7 +64,7 @@ SRC_DIR = Path.home() / "AIprojekty" / "one27" / "szk_sob"
 OUT = ROOT / "public" / "content" / "pl" / "sabbath-extra.json"
 
 NAME_RE = re.compile(r"Szkola Sobotnia (\d{4})-Q(\d), Calosc kwartalu, .*?v(\d+)\.md$")
-LESSON_RE = re.compile(r"Szkola Sobotnia (\d{4})-Q(\d), Lekcja (\d+), .*?, (?:krotka|mlodziezowa) v(\d+)\.md$")
+LESSON_RE = re.compile(r"Szkola Sobotnia (\d{4})-Q(\d), Lekcja (\d+), .*?, (krotka|mlodziezowa) v(\d+)\.md$")
 QUARTER_RE = re.compile(r"Kwarta[lł]\s+(\d)/(\d{4})")
 VERSE_RE = re.compile(r"^„(.+)”\s*\(([^()]+)\)\.?$")
 DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\s+(\d{4}-\d{2}-\d{2})$")
@@ -288,14 +291,14 @@ def parse(text: str) -> tuple[dict, list[str]]:
     return data, problems
 
 
-def lesson_files(src_dir: Path, quarter: str) -> dict[int, Path]:
-    """Najwyzsze vN pliku "krotka" dla kazdej lekcji danego kwartalu ("2026-4")."""
+def lesson_files(src_dir: Path, quarter: str, kind: str) -> dict[int, Path]:
+    """Najwyzsze vN pliku "krotka" albo "mlodziezowa" dla kazdej lekcji kwartalu ("2026-4")."""
     best: dict[int, tuple[int, Path]] = {}
     for p in src_dir.glob("Szkola Sobotnia *, Lekcja *.md"):
         m = LESSON_RE.search(p.name)
-        if not m or f"{m[1]}-{m[2]}" != quarter:
+        if not m or f"{m[1]}-{m[2]}" != quarter or m[4] != kind:
             continue
-        no, v = int(m[3]), int(m[4])
+        no, v = int(m[3]), int(m[5])
         if no not in best or v > best[no][0]:
             best[no] = (v, p)
     return {no: p for no, (_, p) in best.items()}
@@ -337,11 +340,11 @@ def iso_range(text: str) -> tuple[str, str] | None:
     return "%04d-%02d-%02d" % start, "%04d-%02d-%02d" % end
 
 
-def quarter_from_lessons(src_dir: Path, quarter: str, problems: list[str]) -> dict | None:
+def quarter_from_lessons(src_dir: Path, quarter: str, files: str, problems: list[str]) -> dict | None:
     """Kwartal bez pliku "Calosc kwartalu": pozycje z samych plikow lekcji."""
     items: list[dict] = []
     title = kind = ""
-    for no, path in sorted(lesson_files(src_dir, quarter).items()):
+    for no, path in sorted(lesson_files(src_dir, quarter, files).items()):
         text = path.read_text(encoding="utf-8")
         head, _ = split_doc(text)
         sub = next((l for l in head if QUARTER_RE.search(l)), "")
@@ -387,7 +390,7 @@ def main() -> None:
 
     print(f"zrodlo: {src.name}")
     by_no = {it["no"]: it for it in data["items"] if "no" in it}
-    for no, path in sorted(lesson_files(src.parent, data["quarter"]).items()):
+    for no, path in sorted(lesson_files(src.parent, data["quarter"], "krotka").items()):
         if no not in by_no:
             print(f"  (pomijam {path.name} - lekcji {no} nie ma w calosci kwartalu)")
             continue
@@ -398,7 +401,19 @@ def main() -> None:
     for it in data["items"]:
         days = f", {len(it['days'])} dni" if it.get("days") else ""
         print(f"  {it['id']:>7}  {it.get('start', ''):10}  {it.get('title', '?')}  ({len(it['questions'])} pytań{days})")
-    more = [d for q, folder in newer_quarters(data["quarter"]) if (d := quarter_from_lessons(folder, q, problems))]
+    # najpierw wersja dla mlodych, pod nia materialy dodatkowe tego samego kwartalu
+    more = []
+    for q, folder in newer_quarters(data["quarter"]):
+        youth = quarter_from_lessons(folder, q, "mlodziezowa", problems)
+        adult = quarter_from_lessons(folder, q, "krotka", problems)
+        if adult:
+            adult["quarter"] = f"{q}-dodatkowe"
+        more += [d for d in (youth, adult) if d]
+    # gdy kwartal z pliku calosci ma tez wersje dla mlodych, ona bierze adres kwartalu
+    youth = quarter_from_lessons(src.parent, data["quarter"], "mlodziezowa", problems)
+    if youth:
+        data["quarter"] += "-dodatkowe"
+        more.insert(0, youth)
     if more:
         data["more"] = more
         for d in more:

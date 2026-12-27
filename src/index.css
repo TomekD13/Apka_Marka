@@ -122,6 +122,9 @@ html.dark .hope-reading-card::after { opacity: .52; background-image: linear-gra
   box-shadow: 0 0 0 22px rgba(255,255,255,.08), 0 0 0 44px rgba(255,255,255,.05);
 }
 .page-heading-gradient > * { position: relative; z-index: 1; }
+/* przycisk w tonacji #JestNadzieja (gradient naglowka) - np. „Wersja dla mlodych” */
+.jn-button { color: #fff; background: linear-gradient(112deg, #124f98 0%, #2879dc 48%, #8758ce 100%); box-shadow: 0 8px 18px rgba(38, 91, 175, .28); transition: filter .15s; }
+.jn-button:hover { filter: brightness(1.1); }
 .page-heading-gradient__icon { color: #fff; background: rgba(255,255,255,.16); box-shadow: inset 0 0 0 1px rgba(255,255,255,.2); }
 .gradient-panel {
   border-color: rgba(105, 139, 228, .36) !important;

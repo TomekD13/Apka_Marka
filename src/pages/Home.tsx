@@ -1,14 +1,14 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '../i18n'
-import { loadEdu } from '../content'
-import { fallbackUrl, findCurrentLesson, type CurrentLesson } from '../lib/sabbathSchool'
+import { loadEdu, loadSabbathExtra } from '../content'
+import { currentYouth, fallbackUrl, findCurrentLesson, type CurrentLesson } from '../lib/sabbathSchool'
 import { AppIcon } from '../components/AppNavigation'
 import { DailyOccasionVerse } from '../components/DailyOccasionVerse'
 import { PageHeading } from '../components/PageHeading'
 import { EduTodayActions } from '../components/EduTodayActions'
 import { useOnNewDay } from '../lib/useToday'
-import type { EduIndex } from '../types'
+import type { EduIndex, SabbathExtra } from '../types'
 
 function SabbathSchoolCard() {
   const { lang, t } = useI18n()
@@ -20,10 +20,23 @@ function SabbathSchoolCard() {
     return () => { alive = false }
   }, [lang])
 
+  // nasza wersja dla mlodych do tej samej lekcji - bez pliku albo poza kwartalem przycisku nie ma
+  const [extra, setExtra] = useState<SabbathExtra | null>(null)
+  useEffect(() => {
+    let alive = true
+    setExtra(null)
+    loadSabbathExtra(lang).then((value) => alive && setExtra(value)).catch(() => undefined)
+    return () => { alive = false }
+  }, [lang])
+  const youth = currentYouth(extra)
+
   const external = lesson?.url || fallbackUrl(lang)
   return <article className="gradient-panel rounded-2xl border p-4">
     <div className="flex items-start gap-3"><span className="rounded-xl bg-sky-100 p-2.5 text-sky-700 dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="lesson" className="h-6 w-6" /></span><div className="min-w-0 flex-1"><p className="text-sm font-semibold text-sky-700 dark:text-sky-300">{t('home.bibleSchool', 'Szkoła Biblijna')}</p><h2 className="mt-0.5 text-lg font-bold text-slate-900 dark:text-white">{lesson?.lessonTitle || t('home.sabbathTitle', 'Bieżąca lekcja')}</h2><p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{lesson?.quarterTitle || t('home.sabbathDesc', 'Bieżąca lekcja i materiały do studium.')}</p></div></div>
-    <a href={external} target="_blank" rel="noreferrer" className="mt-4 inline-flex rounded-lg border border-sky-300 px-3 py-2 text-sm font-semibold text-sky-800 hover:bg-sky-50 dark:border-sky-400/50 dark:text-sky-200 dark:hover:bg-sky-400/10">{t('home.openLesson', 'Otwórz lekcję')} <span className="ml-1" aria-hidden>↗</span></a>
+    <div className="mt-4 flex flex-wrap gap-2">
+      <a href={external} target="_blank" rel="noreferrer" className="inline-flex rounded-lg border border-sky-300 px-3 py-2 text-sm font-semibold text-sky-800 hover:bg-sky-50 dark:border-sky-400/50 dark:text-sky-200 dark:hover:bg-sky-400/10">{t('home.openLesson', 'Otwórz lekcję')} <span className="ml-1" aria-hidden>↗</span></a>
+      {youth && <Link to={`/${lang}/lekcje-biblijne/${youth.quarter.quarter}/${youth.item.id}`} className="jn-button inline-flex rounded-lg border border-transparent px-3 py-2 text-sm font-semibold">{t('sabbathSchool.youth', 'Wersja dla młodych')}</Link>}
+    </div>
   </article>
 }
 

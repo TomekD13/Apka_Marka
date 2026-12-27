@@ -3,7 +3,7 @@ import { Link, useLocation, useParams } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { useSetPlace } from '../place'
 import { loadSabbathExtra } from '../content'
-import { currentExtraId, fallbackUrl, findCurrentLesson, type CurrentLesson } from '../lib/sabbathSchool'
+import { currentExtraId, currentYouth, fallbackUrl, findCurrentLesson, isYouthQuarter, plainSubtitle, type CurrentLesson } from '../lib/sabbathSchool'
 import { AppIcon } from '../components/AppNavigation'
 import { BackLink } from '../components/BackLink'
 import { FontScale } from '../components/FontScale'
@@ -40,6 +40,9 @@ export function BibleLessons() {
     return () => { alive = false }
   }, [lang])
 
+  const { data: extra } = useSabbathExtra()
+  const youth = currentYouth(extra)
+
   return <section className="mx-auto max-w-xl">
     <BackLink to={`/${lang}/biblia`} className="mb-4">Biblia</BackLink>
     <PageHeading icon="lesson" title={t('sabbathSchool.title', 'Szkoła Biblijna')} />
@@ -54,43 +57,56 @@ export function BibleLessons() {
           <span className="font-semibold">{t('sabbathSchool.today', 'Dzisiaj')}:</span> {lesson.dayTitle}
         </p>
       )}
-      <a href={lesson?.url || fallbackUrl(lang)} target="_blank" rel="noreferrer" className="mt-5 inline-flex rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-light dark:bg-sky-300 dark:text-slate-950">{t('home.openLesson', 'Otwórz lekcję')} <span className="ml-1" aria-hidden>↗</span></a>
+      <div className="mt-5 flex flex-wrap gap-2">
+        <a href={lesson?.url || fallbackUrl(lang)} target="_blank" rel="noreferrer" className="inline-flex rounded-lg border border-brand/40 px-4 py-2.5 text-sm font-semibold text-brand transition hover:bg-brand/10 dark:border-sky-300/50 dark:text-sky-200 dark:hover:bg-sky-400/10">{t('home.openLesson', 'Otwórz lekcję')} <span className="ml-1" aria-hidden>↗</span></a>
+        {youth && <Link to={`/${lang}/lekcje-biblijne/${youth.quarter.quarter}/${youth.item.id}`} viewTransition className="jn-button inline-flex rounded-lg border border-transparent px-4 py-2.5 text-sm font-semibold">{t('sabbathSchool.youth', 'Wersja dla młodych')}</Link>}
+      </div>
+      {youth && <YouthList data={youth.quarter} />}
     </article>
-    <ExtraBlocks />
+    <ExtraBlocks data={extra} merged={youth?.quarter} />
   </section>
 }
 
-/** Bloki „Materiały dodatkowe”: kwartał z lekcją na ten tydzień stoi pierwszy. */
-function ExtraBlocks() {
-  const { data } = useSabbathExtra()
+/** Bloki „Wersja dla młodych” i „Materiały dodatkowe”: kwartał z lekcją na ten tydzień stoi pierwszy. */
+function ExtraBlocks({ data, merged }: { data: SabbathExtra | null; merged?: SabbathExtra }) {
   // bez pliku dla tego jezyka bloku po prostu nie ma
-  const quarters = allQuarters(data).filter((q) => q.items.length > 0)
+  // trwajacy kwartal dla mlodych siedzi juz w karcie biezacej lekcji
+  const quarters = allQuarters(data).filter((q) => q.items.length > 0 && q !== merged)
   const isNow = (q: SabbathExtra) => (currentExtraId(q.items) ? 1 : 0)
-  return <>{[...quarters].sort((a, b) => isNow(b) - isNow(a)).map((q, i) => <ExtraBlock key={q.quarter} data={q} first={i === 0} />)}</>
+  return <>{[...quarters].sort((a, b) => isNow(b) - isNow(a)).map((q, i) => <ExtraBlock key={q.quarter} data={q} first={i === 0 && !merged} />)}</>
 }
 
-/** „Materiały dodatkowe” - zwinięty kafelek; po rozwinięciu wszystkie tematy kwartału, bieżący podświetlony. */
+/** Zwinięty kafelek kwartału; po rozwinięciu wszystkie tematy, bieżący podświetlony. */
 function ExtraBlock({ data, first }: { data: SabbathExtra; first: boolean }) {
-  const { lang, t } = useI18n()
+  const { t } = useI18n()
   const { hash } = useLocation()
   // samo #materialy to dawny adres
   const [open, setOpen] = useState(hash === extraHash(data.quarter) || (first && hash === '#materialy'))
-  const [thread, setThread] = useState<string | null>(null)
-
-  const current = currentExtraId(data.items)
-  const picked = data.threads.find((th) => th.id === thread)
-  const items = picked ? data.items.filter((it) => it.no !== undefined && picked.lessons.includes(it.no)) : data.items
+  const youth = isYouthQuarter(data)
+  const subtitle = youth ? plainSubtitle(data.subtitle) : data.subtitle
 
   return <section id={extraHash(data.quarter).slice(1)} className="mt-4 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-900">
     <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="gradient-panel flex w-full items-center gap-3 p-4 text-left transition hover:border-brand/60 dark:hover:border-sky-300/60">
       <span className="rounded-xl bg-brand/10 p-2.5 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="lesson" className="h-6 w-6" /></span>
       <span className="min-w-0 flex-1">
-        <span className="block text-base font-bold text-slate-900 dark:text-white">{t('sabbathSchool.extra', 'Materiały dodatkowe')}</span>
-        <span className="mt-0.5 block text-sm text-slate-600 dark:text-slate-300">{data.title}{data.subtitle ? ` · ${data.subtitle}` : ''}</span>
+        <span className="block text-base font-bold text-slate-900 dark:text-white">{youth ? t('sabbathSchool.youth', 'Wersja dla młodych') : t('sabbathSchool.extra', 'Materiały dodatkowe')}</span>
+        <span className="mt-0.5 block text-sm text-slate-600 dark:text-slate-300">{data.title}{subtitle ? ` · ${subtitle}` : ''}</span>
       </span>
       <span className={`text-xl text-brand transition-transform dark:text-sky-300 ${open ? 'rotate-90' : ''}`} aria-hidden>›</span>
     </button>
-    {open && <div className="space-y-2 border-t border-slate-200 p-3 dark:border-slate-700">
+    {open && <ExtraList data={data} />}
+  </section>
+}
+
+/** Wszystkie tematy kwartału (wstęp, wątki, lista), bieżący podświetlony. */
+function ExtraList({ data }: { data: SabbathExtra }) {
+  const { lang, t } = useI18n()
+  const [thread, setThread] = useState<string | null>(null)
+  const current = currentExtraId(data.items)
+  const picked = data.threads.find((th) => th.id === thread)
+  const items = picked ? data.items.filter((it) => it.no !== undefined && picked.lessons.includes(it.no)) : data.items
+
+  return <div className="space-y-2 border-t border-slate-200 p-3 dark:border-slate-700">
       {data.lead && <p className="px-1 pb-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{data.lead}</p>}
       {data.threads.length > 0 && <div className="flex flex-wrap gap-1.5 px-1 pb-1" role="group" aria-label={t('sabbathSchool.threads', 'Wątki kwartału')}>
         {data.threads.map((th) => {
@@ -109,8 +125,20 @@ function ExtraBlock({ data, first }: { data: SabbathExtra; first: boolean }) {
           {now && <span className="shrink-0 rounded-full bg-brand px-2 py-0.5 text-[0.7rem] font-semibold text-white dark:bg-sky-300 dark:text-slate-950">{t('sabbathSchool.thisWeek', 'Na ten tydzień')}</span>}
         </Link>
       })}
-    </div>}
-  </section>
+  </div>
+}
+
+/** Spis wersji dla młodych rozwijany w karcie bieżącej lekcji. */
+function YouthList({ data }: { data: SabbathExtra }) {
+  const { t } = useI18n()
+  const { hash } = useLocation()
+  // samo #materialy to dawny adres
+  const [open, setOpen] = useState(hash === extraHash(data.quarter) || hash === '#materialy')
+
+  return <div id={extraHash(data.quarter).slice(1)} className="mt-4">
+    <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="text-sm font-semibold text-brand hover:underline dark:text-sky-300">{t('sabbathSchool.youthAll', 'Wszystkie lekcje dla młodych')} <span className={`inline-block transition-transform ${open ? 'rotate-90' : ''}`} aria-hidden>›</span></button>
+    {open && <div className="-mx-3 mt-3"><ExtraList data={data} /></div>}
+  </div>
 }
 
 /** Dzisiejszy dzien lekcji (0 = sobota rozpoczynajaca tydzien) albo -1 poza jej tygodniem. */

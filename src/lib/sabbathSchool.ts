@@ -1,6 +1,8 @@
 // Szkoła Biblijna (szkola sobotnia) prowadzi Adventech - my tylko kierujemy do
 // wlasciwego tygodnia. API jest publiczne i ma otwarty CORS, wiec biezacy kwartal
 // i lekcje wyliczamy w locie; nic nie trzeba aktualizowac przy zmianie kwartalu.
+import type { SabbathExtra } from '../types'
+
 const API = 'https://sabbath-school.adventech.io/api/v2'
 const WEB = 'https://sabbath-school.adventech.io'
 /** Gdy sieci nie ma albo API sie zmieni - strona jezykowa Adventech. */
@@ -118,6 +120,12 @@ export async function findCurrentLesson(lang: string, timeoutMs = 6000): Promise
   }
 }
 
+/** Kwartal w wersji dla mlodych - mowi o tym podtytul z pliku („… · wersja młodzieżowa”). */
+export const isYouthQuarter = (q: { subtitle: string }) => /młodzie/i.test(q.subtitle)
+
+/** Podtytul bez dopisku o wersji mlodziezowej - tam, gdzie obok stoi juz „Wersja dla młodych”. */
+export const plainSubtitle = (subtitle: string) => subtitle.split(' · ').filter((p) => !/młodzie/i.test(p)).join(' · ')
+
 /**
  * Materialy dodatkowe (content/{lang}/sabbath-extra.json): id lekcji na biezacy
  * tydzien wedlug dat z pliku, z ta sama regula soboty co karta Adventech.
@@ -134,4 +142,15 @@ export function currentExtraId(items: { id: string; start?: string; end?: string
     const to = iso(it.end)
     return from !== null && to !== null && from <= today && today <= to
   })?.id
+}
+
+/** Wersja dla mlodych na ten tydzien (kwartal i lekcja) albo undefined, gdy zaden jej kwartal nie trwa. */
+export function currentYouth(data: SabbathExtra | null, now = new Date()) {
+  for (const quarter of data ? [data, ...(data.more ?? [])] : []) {
+    if (!isYouthQuarter(quarter)) continue
+    const id = currentExtraId(quarter.items, now)
+    const item = quarter.items.find((it) => it.id === id)
+    if (item) return { quarter, item }
+  }
+  return undefined
 }
