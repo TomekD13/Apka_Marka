@@ -30,6 +30,8 @@
   RewriteRule ^(audio/edu/080\.mp3|media/edu/080[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]
   RewriteCond %{TIME} <20270102100000
   RewriteRule ^(audio/edu/081\.mp3|media/edu/081[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]
+  RewriteCond %{TIME} <20270103100000
+  RewriteRule ^(audio/edu/082\.mp3|media/edu/082[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]
   # <<< blokada
 
   # Brakujacy plik tresci pozostaje bledem 404, a nie strona HTML.
