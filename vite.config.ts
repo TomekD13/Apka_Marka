@@ -80,6 +80,9 @@ export default defineConfig({
             handler: 'StaleWhileRevalidate',
             options: {
               cacheName: 'content',
+              // odswiezanie w tle zawsze pyta serwer (304, gdy bez zmian) - inaczej dostaje stara
+              // kopie z pamieci HTTP przegladarki i nowosci nie widac przez wiele godzin (2027-01-01)
+              fetchOptions: { cache: 'no-cache' },
               expiration: { maxEntries: 2000, maxAgeSeconds: 60 * 60 * 24 * 365 }
             }
           }

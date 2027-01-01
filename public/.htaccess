@@ -75,6 +75,13 @@ AddType image/svg+xml .svg
   Header always set Content-Security-Policy "frame-ancestors 'self' https://misja.adwent.pl"
 
   # Pliki wskazujace aktualna wersje aplikacji zawsze sprawdzamy ponownie.
+  # Tresc (content/*.json) bez naglowka przegladarka trzymala heurystycznie i odswiezanie w tle
+  # dostawalo stara kopie (2027-01-01: inVerse i tydzien 2 niewidoczne na telefonie; w Ver_ENG
+  # poprawione 2026-12-05). Zawsze rewalidacja po ETag. Musi stac przed regula manifestu.
+  <FilesMatch "\.json$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
   <FilesMatch "(sw\.js|index\.html|manifest\.(webmanifest|json)|registerSW\.js)$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
