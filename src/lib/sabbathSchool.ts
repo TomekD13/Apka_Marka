@@ -69,7 +69,9 @@ function pickCurrent<T extends Period>(items: T[]): T | undefined {
 }
 
 async function getJSON<T>(url: string, signal: AbortSignal): Promise<T> {
-  const res = await fetch(url, { signal })
+  // 'no-cache': pytaj serwer, czy lista sie nie zmienila - bez naglowka Cache-Control
+  // przegladarka potrafi trzymac stara liste kwartalow i pokazywac lekcje z poprzedniego
+  const res = await fetch(url, { signal, cache: 'no-cache' })
   if (!res.ok) throw new Error(`${url} -> ${res.status}`)
   return (await res.json()) as T
 }
