@@ -12,8 +12,8 @@ vi.mock('../components/FontScale', () => ({ FontScale: () => null }))
 const open = (path: string) => render(
   <MemoryRouter initialEntries={[path]}>
     <Routes>
-      <Route path="/:lang/lekcje-biblijne" element={<BibleLessons />} />
-      <Route path="/:lang/lekcje-biblijne/:quarter/:id" element={<SabbathExtraPage />} />
+      <Route path="/:lang/szkola-biblijna" element={<BibleLessons />} />
+      <Route path="/:lang/szkola-biblijna/:quarter/:id" element={<SabbathExtraPage />} />
     </Routes>
   </MemoryRouter>
 )
@@ -25,7 +25,7 @@ describe('Szkoła Biblijna - lekcja w trzech poziomach', () => {
 
   it('zaczyna od studium z dwoma pytaniami, kolejne poziomy dokładają po jednym', async () => {
     at('2026-12-29T10:00:00')
-    open('/pl/lekcje-biblijne/2027-1/1')
+    open('/pl/szkola-biblijna/2027-1/1')
     expect(await screen.findByRole('heading', { name: 'Legenda do mapy' })).toBeInTheDocument() // wtorek
     expect(screen.getByText('2.')).toBeInTheDocument()
     expect(screen.queryByText('3.')).not.toBeInTheDocument()
@@ -51,14 +51,14 @@ describe('Szkoła Biblijna - lekcja w trzech poziomach', () => {
 
   it('stara lekcja bez poziomów wygląda jak dotąd', async () => {
     at('2026-12-22T10:00:00')
-    open('/pl/lekcje-biblijne/2026-4/13')
+    open('/pl/szkola-biblijna/2026-4/13')
     expect(await screen.findByRole('heading', { name: 'Podsumowanie' })).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Poziom/ })).not.toBeInTheDocument()
   })
 
   it('przed startem wersja dla młodych stoi osobno, pod materiałami do trwającego kwartału', async () => {
     at('2026-12-22T10:00:00')
-    open('/pl/lekcje-biblijne')
+    open('/pl/szkola-biblijna')
     const blocks = await screen.findAllByRole('button', { name: /Materiały dodatkowe|Wersja dla młodych/ })
     expect(blocks).toHaveLength(3)
     expect(blocks[0]).toHaveTextContent('Dar proroctwa')
@@ -69,19 +69,19 @@ describe('Szkoła Biblijna - lekcja w trzech poziomach', () => {
 
   it('w trakcie kwartału wersja dla młodych siedzi w karcie bieżącej lekcji', async () => {
     at('2026-12-28T10:00:00')
-    open('/pl/lekcje-biblijne')
+    open('/pl/szkola-biblijna')
     const link = await screen.findByRole('link', { name: 'Wersja dla młodych' })
-    expect(link).toHaveAttribute('href', '/pl/lekcje-biblijne/2027-1/1')
+    expect(link).toHaveAttribute('href', '/pl/szkola-biblijna/2027-1/1')
     expect(screen.queryByRole('button', { name: /Wersja dla młodych/ })).not.toBeInTheDocument()
     expect(screen.queryByRole('link', { name: /Abecadło proroctw/ })).not.toBeInTheDocument()
 
     fireEvent.click(screen.getByRole('button', { name: /Wszystkie lekcje dla młodych/ }))
-    expect(screen.getByRole('link', { name: /Abecadło proroctw/ })).toHaveAttribute('href', '/pl/lekcje-biblijne/2027-1/2')
+    expect(screen.getByRole('link', { name: /Abecadło proroctw/ })).toHaveAttribute('href', '/pl/szkola-biblijna/2027-1/2')
   })
 
   it('materiały dodatkowe 2027/I mają tydzień 1 z dniami, bez poziomów', async () => {
     at('2026-12-28T10:00:00')
-    open('/pl/lekcje-biblijne')
+    open('/pl/szkola-biblijna')
     const blocks = await screen.findAllByRole('button', { name: /Materiały dodatkowe/ })
     expect(blocks[0]).toHaveTextContent('Wielkie proroctwa apokaliptyczne')
     fireEvent.click(blocks[0])
@@ -93,7 +93,7 @@ describe('Szkoła Biblijna - lekcja w trzech poziomach', () => {
 
   it('powrót z lekcji dla młodych zastaje spis rozwinięty', async () => {
     at('2026-12-28T10:00:00')
-    open('/pl/lekcje-biblijne#materialy-2027-1')
+    open('/pl/szkola-biblijna#materialy-2027-1')
     expect(await screen.findByRole('link', { name: /Abecadło proroctw/ })).toBeInTheDocument()
   })
 })

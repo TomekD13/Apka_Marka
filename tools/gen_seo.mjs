@@ -56,8 +56,8 @@ const sections = [
   ['/pl/biblia/', 'Biblia', 'Biblia, plany czytania, lekcje biblijne, notatki i teksty na różne okazje.'],
   ['/pl/biblia/czytaj/', 'Biblia – czytaj online', 'Pełny tekst Pisma Świętego: księgi, rozdziały, wyszukiwanie i zakładki.'],
   ['/pl/biblia/plany/', 'Plany czytania Biblii', 'Cała Biblia, Nowy Testament, Psalmy i inne plany czytania – w twoim tempie: miesiąc, pół roku, rok albo dwa lata.'],
-  ['/pl/poznaj-boga-i-biblie/', 'Lekcje Biblijne', 'Serie lekcji biblijnych do samodzielnego studiowania.'],
-  ['/pl/lekcje-biblijne/', 'Szkoła Biblijna', 'Bieżąca lekcja Szkoły Sobotniej.'],
+  ['/pl/poznaj-biblie/', 'Lekcje Biblijne', 'Serie lekcji biblijnych do samodzielnego studiowania.'],
+  ['/pl/szkola-biblijna/', 'Szkoła Biblijna', 'Bieżąca lekcja Szkoły Sobotniej.'],
   ['/pl/modlitwa/', 'Modlitwa', 'Dziennik modlitw, 10 Dni Modlitwy 2027, teksty do modlitwy, muzyka do modlitwy i 40 dni modlitwy.'],
   ['/pl/modlitwa/10dni_2027/', '10 Dni Modlitwy 2027', 'Zaczynamy 6 stycznia 2027! Wszystko nowe: tu zaczyna się nadzieja. Przewodnik modlitewny na każdy z dziesięciu dni, z nagraniem lektora.'],
   ['/pl/modlitwa/muzyka/', 'Muzyka do modlitwy', 'Spokojna muzyka do modlitwy: psalm na harfę, pianino, przyroda – utwory w pętli z wyłącznikiem czasowym.'],
@@ -157,7 +157,7 @@ if (existsSync(join(CONTENT, 'sabbath-extra.json'))) {
       ? it.sections.map((s) => s.text)
       : (it.days ?? []).flatMap((d) => (d.levels?.[0]?.sections ?? d.sections).flatMap((s) => plain(s.text).split('\n\n')))
     add({
-      path: `/pl/lekcje-biblijne/${extra.quarter}/${it.id}/`,
+      path: `/pl/szkola-biblijna/${extra.quarter}/${it.id}/`,
       title: `${it.title} – ${extra.title} – Szkoła Biblijna`,
       desc: short(paras[0]),
       body: [`${extra.title} · ${it.label}${it.range ? ` · ${it.range}` : ''}`, ...paras],

@@ -41,6 +41,7 @@ import { Settings } from './pages/Settings'
 import { Contact } from './pages/Contact'
 import { BibleHub, BibleStudies, PrayerHub, SongsHub } from './pages/SectionHubs'
 import { BibleLessons, SabbathExtraPage } from './pages/BibleLessons'
+import { OldPath } from './components/OldPath'
 import { Favorites } from './pages/Favorites'
 import { ReadingPlanSetup, ReadingPlanView, ReadingPlansPage } from './pages/ReadingPlans'
 import { BETA } from './lib/beta'
@@ -127,9 +128,12 @@ const langRoutes: RouteObject[] = [
   { path: 'edukacja/:nr', element: <OldEduPath /> },
   { path: 'grupy-nadziei', element: <Groups /> },
   { path: 'grupy-nadziei/:id', element: <GroupItemPage /> },
-  { path: 'poznaj-boga-i-biblie', element: <BibleStudies /> },
-  { path: 'lekcje-biblijne', element: <BibleLessons /> },
-  { path: 'lekcje-biblijne/:quarter/:id', element: <SabbathExtraPage /> },
+  // krotsze adresy od 2027-01-01 (decyzja Marka); stare zostaja jako przekierowania
+  { path: 'poznaj-biblie', element: <BibleStudies /> },
+  { path: 'szkola-biblijna', element: <BibleLessons /> },
+  { path: 'szkola-biblijna/:quarter/:id', element: <SabbathExtraPage /> },
+  { path: 'poznaj-boga-i-biblie', element: <OldPath from="poznaj-boga-i-biblie" to="poznaj-biblie" /> },
+  { path: 'lekcje-biblijne/*', element: <OldPath from="lekcje-biblijne" to="szkola-biblijna" /> },
   { path: 'jest-nadzieja', element: <Hope /> },
   // audiobooki Pozytywnego Audio (2026-12-01) - nagrania z ich serwera, odtwarzacz nasz
   { path: 'audiobooki', element: <Audiobooks /> },

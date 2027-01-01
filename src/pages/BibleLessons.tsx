@@ -72,8 +72,8 @@ export function BibleLessons() {
       )}
       <div className="mt-5 flex flex-wrap gap-2">
         <a href={lesson?.url || fallbackUrl(lang)} target="_blank" rel="noreferrer" className="inline-flex rounded-lg border border-brand/40 px-4 py-2.5 text-sm font-semibold text-brand transition hover:bg-brand/10 dark:border-sky-300/50 dark:text-sky-200 dark:hover:bg-sky-400/10">{t('home.openLesson', 'Otwórz lekcję')} <span className="ml-1" aria-hidden>↗</span></a>
-        {youth && <Link to={`/${lang}/lekcje-biblijne/${youth.quarter.quarter}/${youth.item.id}`} viewTransition className="jn-button inline-flex rounded-lg border border-transparent px-4 py-2.5 text-sm font-semibold">{t('sabbathSchool.youth', 'Wersja dla młodych')}</Link>}
-        {inverse && <Link to={`/${lang}/lekcje-biblijne/${inverse.quarter.quarter}/${inverse.item.id}`} viewTransition className="inline-flex rounded-lg border border-emerald-400 bg-emerald-200 px-4 py-2.5 text-sm font-semibold text-emerald-950 transition hover:bg-emerald-300 dark:border-emerald-300 dark:bg-emerald-300 dark:text-slate-950 dark:hover:bg-emerald-200">{t('sabbathSchool.inverse', 'Młodzieżowa – inVerse')}</Link>}
+        {youth && <Link to={`/${lang}/szkola-biblijna/${youth.quarter.quarter}/${youth.item.id}`} viewTransition className="jn-button inline-flex rounded-lg border border-transparent px-4 py-2.5 text-sm font-semibold">{t('sabbathSchool.youth', 'Wersja dla młodych')}</Link>}
+        {inverse && <Link to={`/${lang}/szkola-biblijna/${inverse.quarter.quarter}/${inverse.item.id}`} viewTransition className="inline-flex rounded-lg border border-emerald-400 bg-emerald-200 px-4 py-2.5 text-sm font-semibold text-emerald-950 transition hover:bg-emerald-300 dark:border-emerald-300 dark:bg-emerald-300 dark:text-slate-950 dark:hover:bg-emerald-200">{t('sabbathSchool.inverse', 'Młodzieżowa – inVerse')}</Link>}
       </div>
       {youth && <YouthList data={youth.quarter} label={t('sabbathSchool.youthAll', 'Wszystkie lekcje dla młodych')} opensOnOldHash />}
       {inverse && <YouthList data={inverse.quarter} label={t('sabbathSchool.inverseAll', 'Wszystkie lekcje inVerse')} tone="text-emerald-700 dark:text-emerald-300" />}
@@ -132,7 +132,7 @@ function ExtraList({ data }: { data: SabbathExtra }) {
       </div>}
       {items.map((it) => {
         const now = it.id === current
-        return <Link key={it.id} to={`/${lang}/lekcje-biblijne/${data.quarter}/${it.id}`} viewTransition aria-current={now ? 'true' : undefined} className={`flex items-start gap-3 rounded-lg border px-3 py-2 text-slate-900 transition hover:border-brand hover:shadow-sm dark:text-white ${now ? 'border-brand bg-brand/10 ring-1 ring-brand dark:border-sky-300 dark:bg-sky-400/10 dark:ring-sky-300' : 'gradient-panel border-slate-200 dark:border-slate-700'}`}>
+        return <Link key={it.id} to={`/${lang}/szkola-biblijna/${data.quarter}/${it.id}`} viewTransition aria-current={now ? 'true' : undefined} className={`flex items-start gap-3 rounded-lg border px-3 py-2 text-slate-900 transition hover:border-brand hover:shadow-sm dark:text-white ${now ? 'border-brand bg-brand/10 ring-1 ring-brand dark:border-sky-300 dark:bg-sky-400/10 dark:ring-sky-300' : 'gradient-panel border-slate-200 dark:border-slate-700'}`}>
           <span className="w-8 shrink-0 pt-0.5 text-right text-xs tabular-nums text-slate-500 dark:text-slate-400">{it.no ?? '★'}</span>
           <span className="min-w-0 flex-1">
             <span className="block font-medium leading-snug">{it.title}</span>
@@ -349,7 +349,7 @@ export function SabbathExtraPage() {
 
   useSetPlace(item?.title)
 
-  const backTo = `/${lang}/lekcje-biblijne${data ? extraHash(data.quarter) : '#materialy'}`
+  const backTo = `/${lang}/szkola-biblijna${data ? extraHash(data.quarter) : '#materialy'}`
   const back = <BackLink to={backTo}>{t('sabbathSchool.title', 'Szkoła Biblijna')}</BackLink>
   if (!file && !failed) return <p className="text-slate-400">{t('common.loading', '…')}</p>
   if (!data || !item) return <div><p className="text-slate-400">{t('sabbathSchool.missing', 'Nie ma takiego materiału. Możliwe, że należy do poprzedniego kwartału.')}</p><div className="mt-3">{back}</div></div>
@@ -358,7 +358,7 @@ export function SabbathExtraPage() {
   const prev = pos > 0 ? data.items[pos - 1] : null
   const next = pos < data.items.length - 1 ? data.items[pos + 1] : null
   const now = item.id === currentExtraId(data.items)
-  const href = (it: SabbathExtraItem) => `/${lang}/lekcje-biblijne/${data.quarter}/${it.id}`
+  const href = (it: SabbathExtraItem) => `/${lang}/szkola-biblijna/${data.quarter}/${it.id}`
   const sources = item.sources?.length ? item.sources : data.sources
   const note = item.note || data.note
   const hasDays = (item.days?.length ?? 0) > 0

@@ -220,6 +220,9 @@ rozpowszechniania `jestnadzieja.adwent.pl/seria`. Stare `/pl/edukacja/...` **zos
 301 w `public/.htaccess` (linki w telefonach, Google) i trasa `OldEduPath` w `App.tsx` (zainstalowana PWA, ulubione
 materiały z zapisaną ścieżką). Nie usuwać żadnego z nich.
 
+**Adresy działów (2027-01-01, decyzja Marka):** `/pl/szkola-biblijna` (dawniej `/pl/lekcje-biblijne`) i `/pl/poznaj-biblie`
+(dawniej `/pl/poznaj-boga-i-biblie`). Stare zostają jako 301 w `public/.htaccess` i trasy `OldPath` – nie usuwać.
+
 **Wyszukiwarki (2026-10-04):** `tools/gen_seo.mjs` (postbuild, tylko base `/`) tworzy
 `dist/<ścieżka>/index.html` dla działów, 40 dni, Człowieka Nadziei, Grup Nadziei, lekcji
 i pieśni – z własnym tytułem, opisem, adresem kanonicznym i początkiem tekstu – oraz

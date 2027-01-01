@@ -36,7 +36,7 @@ describe('strona główna — Szkoła Biblijna w wersji dla młodych', () => {
     render(<MemoryRouter><Home /></MemoryRouter>)
 
     const youth = await screen.findByRole('link', { name: 'Wersja dla młodych' })
-    expect(youth).toHaveAttribute('href', '/pl/lekcje-biblijne/2027-1/2')
+    expect(youth).toHaveAttribute('href', '/pl/szkola-biblijna/2027-1/2')
     expect(youth.closest('article')).toContainElement(screen.getByRole('link', { name: 'Otwórz lekcję' }))
   })
 })

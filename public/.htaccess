@@ -23,6 +23,12 @@
   RewriteRule ^(pl/)?edukacja/?$ /pl/seria/ [R=301,L]
   RewriteRule ^(pl/)?edukacja/(.+)$ /pl/seria/$2 [R=301,L]
 
+  # Krotsze adresy od 2027-01-01: stare /pl/lekcje-biblijne/... i /pl/poznaj-boga-i-biblie
+  # (linki w telefonach, udostepnienia, Google, stare katalogi z gen_seo) prowadza na nowe.
+  RewriteRule ^(pl/)?lekcje-biblijne/?$ /pl/szkola-biblijna/ [R=301,L]
+  RewriteRule ^(pl/)?lekcje-biblijne/(.+)$ /pl/szkola-biblijna/$2 [R=301,L]
+  RewriteRule ^(pl/)?poznaj-boga-i-biblie/?$ /pl/poznaj-biblie/ [R=301,L]
+
   # >>> blokada nagran i grafik przed data materialu (generuje tools/extract_edu.py - nie edytuj recznie)
   RewriteCond %{TIME} <20261231100000
   RewriteRule ^(audio/edu/079\.mp3|media/edu/079[a-z]?(\.jpg|_[md]\.webp))$ - [F,L]

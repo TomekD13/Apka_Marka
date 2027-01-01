@@ -92,8 +92,8 @@ export function AppNavigation() {
         <DrawerGroup icon="book" title={t('nav.bible', 'Biblia')} open={bibleOpen} onToggle={() => setBibleOpen(!bibleOpen)}>
           <DrawerLink to={`${home}/biblia/czytaj`} icon="book" onClick={() => setOpen(false)}>{t('nav.bibleText', 'Biblia')}</DrawerLink>
           {BETA && <DrawerLink to={`${home}/biblia/plany`} icon="book" onClick={() => setOpen(false)}>{t('plans.title', 'Plany czytania')}</DrawerLink>}
-          <DrawerLink to={`${home}/poznaj-boga-i-biblie`} icon="lesson" onClick={() => setOpen(false)}>{t('home.bars.studies', 'Lekcje Biblijne')}</DrawerLink>
-          <DrawerLink to={`${home}/lekcje-biblijne`} icon="lesson" onClick={() => setOpen(false)}>{t('nav.lessons', 'Szkoła Biblijna')}</DrawerLink>
+          <DrawerLink to={`${home}/poznaj-biblie`} icon="lesson" onClick={() => setOpen(false)}>{t('home.bars.studies', 'Lekcje Biblijne')}</DrawerLink>
+          <DrawerLink to={`${home}/szkola-biblijna`} icon="lesson" onClick={() => setOpen(false)}>{t('nav.lessons', 'Szkoła Biblijna')}</DrawerLink>
           {!BETA && <DrawerLink to={`${home}/notatki`} icon="notes" onClick={() => setOpen(false)}>{t('notes.title', 'Moje notatki biblijne')}</DrawerLink>}
           <DrawerLink to={`${home}/fiszki`} icon="memory" onClick={() => setOpen(false)}>{t('flashcards.cta', 'Ucz się wersetów na pamięć')}</DrawerLink>
           <DrawerLink to={`${home}/okazje`} icon="occasion" onClick={() => setOpen(false)}>{t('occasions.cta', 'Teksty na różne okazje')}</DrawerLink>
