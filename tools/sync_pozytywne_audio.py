@@ -66,6 +66,7 @@ ORDER = [
     'nieslychana-laska',
     'nadzieja-dla-wspolczesnej-rodziny',
     'obiecujaca-przyszlosc',
+    'cudowne-rece',
     'podroz-w-swiat-nadprzyrodzony',
     'najbogatszy-jaskiniowiec',
     'niesamowita-moc-modlitwy',
