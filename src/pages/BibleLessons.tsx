@@ -1,9 +1,9 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation, useParams } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { useSetPlace } from '../place'
 import { loadSabbathExtra } from '../content'
-import { currentExtraId, currentYouth, fallbackUrl, findCurrentLesson, isYouthQuarter, plainSubtitle, type CurrentLesson } from '../lib/sabbathSchool'
+import { currentExtraId, currentInverse, currentYouth, fallbackUrl, findCurrentLesson, isInverseQuarter, isYouthQuarter, plainSubtitle, type CurrentLesson } from '../lib/sabbathSchool'
 import { AppIcon } from '../components/AppNavigation'
 import { BackLink } from '../components/BackLink'
 import { FontScale } from '../components/FontScale'
@@ -17,6 +17,18 @@ const extraHash = (quarter: string) => `#materialy-${quarter}`
 
 /** Kwartal glowny i ewentualny nowszy (`more`). */
 const allQuarters = (data: SabbathExtra | null): SabbathExtra[] => (data ? [data, ...(data.more ?? [])] : [])
+
+/** Wejście z adresem spisu („Wszystkie tematy”, powrót z lekcji) przewija do jego początku. */
+function useScrollToList(quarter: string) {
+  const { hash } = useLocation()
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (hash !== extraHash(quarter)) return
+    const frame = requestAnimationFrame(() => ref.current?.scrollIntoView?.({ block: 'start' }))
+    return () => cancelAnimationFrame(frame)
+  }, [hash, quarter])
+  return ref
+}
 
 function useSabbathExtra() {
   const { lang } = useI18n()
@@ -42,6 +54,7 @@ export function BibleLessons() {
 
   const { data: extra } = useSabbathExtra()
   const youth = currentYouth(extra)
+  const inverse = currentInverse(extra)
 
   return <section className="mx-auto max-w-xl">
     <BackLink to={`/${lang}/biblia`} className="mb-4">Biblia</BackLink>
@@ -60,20 +73,22 @@ export function BibleLessons() {
       <div className="mt-5 flex flex-wrap gap-2">
         <a href={lesson?.url || fallbackUrl(lang)} target="_blank" rel="noreferrer" className="inline-flex rounded-lg border border-brand/40 px-4 py-2.5 text-sm font-semibold text-brand transition hover:bg-brand/10 dark:border-sky-300/50 dark:text-sky-200 dark:hover:bg-sky-400/10">{t('home.openLesson', 'Otwórz lekcję')} <span className="ml-1" aria-hidden>↗</span></a>
         {youth && <Link to={`/${lang}/lekcje-biblijne/${youth.quarter.quarter}/${youth.item.id}`} viewTransition className="jn-button inline-flex rounded-lg border border-transparent px-4 py-2.5 text-sm font-semibold">{t('sabbathSchool.youth', 'Wersja dla młodych')}</Link>}
+        {inverse && <Link to={`/${lang}/lekcje-biblijne/${inverse.quarter.quarter}/${inverse.item.id}`} viewTransition className="inline-flex rounded-lg border border-emerald-400 bg-emerald-200 px-4 py-2.5 text-sm font-semibold text-emerald-950 transition hover:bg-emerald-300 dark:border-emerald-300 dark:bg-emerald-300 dark:text-slate-950 dark:hover:bg-emerald-200">{t('sabbathSchool.inverse', 'Młodzieżowa – inVerse')}</Link>}
       </div>
-      {youth && <YouthList data={youth.quarter} />}
+      {youth && <YouthList data={youth.quarter} label={t('sabbathSchool.youthAll', 'Wszystkie lekcje dla młodych')} opensOnOldHash />}
+      {inverse && <YouthList data={inverse.quarter} label={t('sabbathSchool.inverseAll', 'Wszystkie lekcje inVerse')} tone="text-emerald-700 dark:text-emerald-300" />}
     </article>
-    <ExtraBlocks data={extra} merged={youth?.quarter} />
+    <ExtraBlocks data={extra} merged={[youth?.quarter, inverse?.quarter].filter((q): q is SabbathExtra => !!q)} />
   </section>
 }
 
 /** Bloki „Wersja dla młodych” i „Materiały dodatkowe”: kwartał z lekcją na ten tydzień stoi pierwszy. */
-function ExtraBlocks({ data, merged }: { data: SabbathExtra | null; merged?: SabbathExtra }) {
+function ExtraBlocks({ data, merged }: { data: SabbathExtra | null; merged: SabbathExtra[] }) {
   // bez pliku dla tego jezyka bloku po prostu nie ma
-  // trwajacy kwartal dla mlodych siedzi juz w karcie biezacej lekcji
-  const quarters = allQuarters(data).filter((q) => q.items.length > 0 && q !== merged)
+  // trwajace kwartaly dla mlodych i inVerse siedza juz w karcie biezacej lekcji
+  const quarters = allQuarters(data).filter((q) => q.items.length > 0 && !merged.includes(q))
   const isNow = (q: SabbathExtra) => (currentExtraId(q.items) ? 1 : 0)
-  return <>{[...quarters].sort((a, b) => isNow(b) - isNow(a)).map((q, i) => <ExtraBlock key={q.quarter} data={q} first={i === 0 && !merged} />)}</>
+  return <>{[...quarters].sort((a, b) => isNow(b) - isNow(a)).map((q, i) => <ExtraBlock key={q.quarter} data={q} first={i === 0 && merged.length === 0} />)}</>
 }
 
 /** Zwinięty kafelek kwartału; po rozwinięciu wszystkie tematy, bieżący podświetlony. */
@@ -84,18 +99,19 @@ function ExtraBlock({ data, first }: { data: SabbathExtra; first: boolean }) {
   const [open, setOpen] = useState(hash === extraHash(data.quarter) || (first && hash === '#materialy'))
   const youth = isYouthQuarter(data)
   const subtitle = youth ? plainSubtitle(data.subtitle) : data.subtitle
+  const ref = useScrollToList(data.quarter)
 
-  return <section id={extraHash(data.quarter).slice(1)} className="mt-4 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-900">
+  return <div ref={ref} className="scroll-mt-20"><section id={extraHash(data.quarter).slice(1)} className="mt-4 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-900">
     <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="gradient-panel flex w-full items-center gap-3 p-4 text-left transition hover:border-brand/60 dark:hover:border-sky-300/60">
       <span className="rounded-xl bg-brand/10 p-2.5 text-brand dark:bg-sky-400/15 dark:text-sky-300"><AppIcon name="lesson" className="h-6 w-6" /></span>
       <span className="min-w-0 flex-1">
-        <span className="block text-base font-bold text-slate-900 dark:text-white">{youth ? t('sabbathSchool.youth', 'Wersja dla młodych') : t('sabbathSchool.extra', 'Materiały dodatkowe')}</span>
+        <span className="block text-base font-bold text-slate-900 dark:text-white">{youth ? t('sabbathSchool.youth', 'Wersja dla młodych') : isInverseQuarter(data) ? t('sabbathSchool.inverse', 'Młodzieżowa – inVerse') : t('sabbathSchool.extra', 'Materiały dodatkowe')}</span>
         <span className="mt-0.5 block text-sm text-slate-600 dark:text-slate-300">{data.title}{subtitle ? ` · ${subtitle}` : ''}</span>
       </span>
       <span className={`text-xl text-brand transition-transform dark:text-sky-300 ${open ? 'rotate-90' : ''}`} aria-hidden>›</span>
     </button>
     {open && <ExtraList data={data} />}
-  </section>
+  </section></div>
 }
 
 /** Wszystkie tematy kwartału (wstęp, wątki, lista), bieżący podświetlony. */
@@ -129,14 +145,15 @@ function ExtraList({ data }: { data: SabbathExtra }) {
 }
 
 /** Spis wersji dla młodych rozwijany w karcie bieżącej lekcji. */
-function YouthList({ data }: { data: SabbathExtra }) {
-  const { t } = useI18n()
+function YouthList({ data, label, opensOnOldHash = false, tone = 'text-brand dark:text-sky-300' }: { data: SabbathExtra; label: string; opensOnOldHash?: boolean; tone?: string }) {
   const { hash } = useLocation()
   // samo #materialy to dawny adres
-  const [open, setOpen] = useState(hash === extraHash(data.quarter) || hash === '#materialy')
+  const [open, setOpen] = useState(hash === extraHash(data.quarter) || (opensOnOldHash && hash === '#materialy'))
 
-  return <div id={extraHash(data.quarter).slice(1)} className="mt-4">
-    <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="text-sm font-semibold text-brand hover:underline dark:text-sky-300">{t('sabbathSchool.youthAll', 'Wszystkie lekcje dla młodych')} <span className={`inline-block transition-transform ${open ? 'rotate-90' : ''}`} aria-hidden>›</span></button>
+  const ref = useScrollToList(data.quarter)
+
+  return <div ref={ref} id={extraHash(data.quarter).slice(1)} className="mt-4 scroll-mt-20">
+    <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className={`text-sm font-semibold hover:underline ${tone}`}>{label} <span className={`inline-block transition-transform ${open ? 'rotate-90' : ''}`} aria-hidden>›</span></button>
     {open && <div className="-mx-3 mt-3"><ExtraList data={data} /></div>}
   </div>
 }
@@ -181,7 +198,9 @@ function Sections({ items }: { items: { label: string; text: string }[] }) {
       </aside>
     : <section key={i} className="mt-8">
         <h2 className={H2}>{s.label}</h2>
-        {s.text.split('\n\n').map((p, j) => <p key={j} className="mt-3 leading-relaxed">{p}</p>)}
+        {s.text.split('\n\n').map((p, j) => p.startsWith('- ')
+          ? <Prose key={j} text={p} />
+          : <p key={j} className="mt-3 leading-relaxed">{p}</p>)}
       </section>)}</>
 }
 
@@ -257,8 +276,23 @@ function Levels({ levels }: { levels: SabbathExtraLevel[] }) {
   </>
 }
 
+/** Poprzedni temat, spis tematów, następny temat; na skraju kwartału przycisk jest wyszarzony. */
+function TopicNav({ prev, all, next }: { prev?: string; all: string; next?: string }) {
+  const { t } = useI18n()
+  const base = 'rounded-lg border px-2 py-2 text-center text-sm font-semibold'
+  const on = `${base} border-brand/40 text-brand transition hover:bg-brand/10 dark:border-sky-300/50 dark:text-sky-200 dark:hover:bg-sky-400/10`
+  const off = `${base} border-slate-200 text-slate-400 dark:border-slate-700 dark:text-slate-500`
+  const prevLabel = <>‹ {t('sabbathSchool.prevTopic', 'Poprzedni')}</>
+  const nextLabel = <>{t('sabbathSchool.nextTopic', 'Następny')} ›</>
+  return <nav className="no-print mt-3 grid grid-cols-[1fr_1.4fr_1fr] gap-1.5" aria-label={t('sabbathSchool.topics', 'Tematy kwartału')}>
+    {prev ? <Link to={prev} className={on}>{prevLabel}</Link> : <span aria-disabled="true" className={off}>{prevLabel}</span>}
+    <Link to={all} className={on}>{t('sabbathSchool.allTopics', 'Wszystkie tematy')}</Link>
+    {next ? <Link to={next} className={on}>{nextLabel}</Link> : <span aria-disabled="true" className={off}>{nextLabel}</span>}
+  </nav>
+}
+
 /** Lekcja dzien po dniu: przelacznik dni (dzisiejszy podswietlony i otwarty na start) i tresc wybranego dnia. */
-function LessonDays({ item }: { item: SabbathExtraItem }) {
+function LessonDays({ item, prev, all, next }: { item: SabbathExtraItem; prev?: string; all: string; next?: string }) {
   const { t } = useI18n()
   const days = item.days ?? []
   const today = todayIndex(item.start, days.length)
@@ -281,6 +315,8 @@ function LessonDays({ item }: { item: SabbathExtraItem }) {
         </button>
       })}
     </nav>
+
+    <TopicNav prev={prev} all={all} next={next} />
 
     <section className="mt-6">
       <p className="text-xs font-semibold uppercase tracking-wide text-brand dark:text-sky-300">{day.when}{day.kind ? ` · ${day.kind}` : ''}</p>
@@ -340,7 +376,7 @@ export function SabbathExtraPage() {
     <div className="no-print flex justify-end"><FontScale /></div>
 
     {hasDays
-      ? <LessonDays key={item.id} item={item} />
+      ? <LessonDays key={item.id} item={item} prev={prev ? href(prev) : undefined} all={backTo} next={next ? href(next) : undefined} />
       : <>
           {item.verse && <VerseBox verse={item.verse} />}
           <Sections items={item.sections} />

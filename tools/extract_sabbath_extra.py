@@ -48,6 +48,7 @@ aplikacja pokazuje oba.
 
 Od 2027-Q1 jeden kwartal moze miec dwa komplety plikow lekcji: "mlodziezowa" (wersja dla mlodych,
 adres /2027-1/) i "krotka" (materialy dodatkowe dla doroslych, adres /2027-1-dodatkowe/).
+Trzeci komplet, "inverse" (przeklad programu inVerse, przycisk "Mlodziezowa - inVerse"), ma adres /2027-1-inverse/.
 
 Wynik: public/content/pl/sabbath-extra.json (biezacy kwartal, ewentualnie z `more`).
 """
@@ -64,7 +65,7 @@ SRC_DIR = Path.home() / "AIprojekty" / "one27" / "szk_sob"
 OUT = ROOT / "public" / "content" / "pl" / "sabbath-extra.json"
 
 NAME_RE = re.compile(r"Szkola Sobotnia (\d{4})-Q(\d), Calosc kwartalu, .*?v(\d+)\.md$")
-LESSON_RE = re.compile(r"Szkola Sobotnia (\d{4})-Q(\d), Lekcja (\d+), .*?, (krotka|mlodziezowa) v(\d+)\.md$")
+LESSON_RE = re.compile(r"Szkola Sobotnia (\d{4})-Q(\d), Lekcja (\d+), .*?, (krotka|mlodziezowa|inverse) v(\d+)\.md$")
 QUARTER_RE = re.compile(r"Kwarta[lł]\s+(\d)/(\d{4})")
 VERSE_RE = re.compile(r"^„(.+)”\s*\(([^()]+)\)\.?$")
 DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\s+(\d{4}-\d{2}-\d{2})$")
@@ -213,9 +214,13 @@ def parse_body(item: dict, body: list[str], problems: list[str], where: str) -> 
             questions.append(qm[1].strip())
         elif sections:
             # akapit bez etykiety - dalszy ciag poprzedniej sekcji
-            sections[-1]["text"] += "\n\n" + l
+            # kolejne punkty listy trzymamy w jednym akapicie
+            listy = l.startswith("- ") and sections[-1]["text"].split("\n")[-1].startswith("- ")
+            sections[-1]["text"] += ("\n" if listy else "\n\n") + l
         else:
             problems.append(f"{where}: luzny wiersz '{l[:50]}'")
+    for s in sections:
+        s["text"] = s["text"].strip()
     item["sections"] = sections
     item["questions"] = questions
     if not item.get("title"):
@@ -367,6 +372,8 @@ def quarter_from_lessons(src_dir: Path, quarter: str, files: str, problems: list
     if not items:
         return None
     y, q = quarter.split("-")
+    if files == "inverse":
+        kind = "inVerse"
     return {"quarter": quarter, "title": title, "subtitle": " · ".join(filter(None, [f"Kwartał {q}/{y}", kind])),
             "lead": items[0].get("lead", ""), "items": items, "threads": [], "sources": [], "note": ""}
 
@@ -408,7 +415,10 @@ def main() -> None:
         adult = quarter_from_lessons(folder, q, "krotka", problems)
         if adult:
             adult["quarter"] = f"{q}-dodatkowe"
-        more += [d for d in (youth, adult) if d]
+        inverse = quarter_from_lessons(folder, q, "inverse", problems)
+        if inverse:
+            inverse["quarter"] = f"{q}-inverse"
+        more += [d for d in (youth, inverse, adult) if d]
     # gdy kwartal z pliku calosci ma tez wersje dla mlodych, ona bierze adres kwartalu
     youth = quarter_from_lessons(src.parent, data["quarter"], "mlodziezowa", problems)
     if youth:

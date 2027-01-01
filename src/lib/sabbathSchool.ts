@@ -144,10 +144,21 @@ export function currentExtraId(items: { id: string; start?: string; end?: string
   })?.id
 }
 
+/** Przeklad programu inVerse - osobny przycisk „Młodzieżowa – inVerse” obok wersji dla mlodych. */
+export const isInverseQuarter = (q: { subtitle: string }) => /inverse/i.test(q.subtitle)
+
 /** Wersja dla mlodych na ten tydzien (kwartal i lekcja) albo undefined, gdy zaden jej kwartal nie trwa. */
 export function currentYouth(data: SabbathExtra | null, now = new Date()) {
+  return currentOf(data, isYouthQuarter, now)
+}
+
+export function currentInverse(data: SabbathExtra | null, now = new Date()) {
+  return currentOf(data, isInverseQuarter, now)
+}
+
+function currentOf(data: SabbathExtra | null, wanted: (q: SabbathExtra) => boolean, now: Date) {
   for (const quarter of data ? [data, ...(data.more ?? [])] : []) {
-    if (!isYouthQuarter(quarter)) continue
+    if (!wanted(quarter)) continue
     const id = currentExtraId(quarter.items, now)
     const item = quarter.items.find((it) => it.id === id)
     if (item) return { quarter, item }

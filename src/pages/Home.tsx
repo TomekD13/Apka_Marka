@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { loadEdu, loadSabbathExtra } from '../content'
-import { currentYouth, fallbackUrl, findCurrentLesson, type CurrentLesson } from '../lib/sabbathSchool'
+import { currentInverse, currentYouth, fallbackUrl, findCurrentLesson, type CurrentLesson } from '../lib/sabbathSchool'
 import { AppIcon } from '../components/AppNavigation'
 import { DailyOccasionVerse } from '../components/DailyOccasionVerse'
 import { PageHeading } from '../components/PageHeading'
@@ -29,6 +29,7 @@ function SabbathSchoolCard() {
     return () => { alive = false }
   }, [lang])
   const youth = currentYouth(extra)
+  const inverse = currentInverse(extra)
 
   const external = lesson?.url || fallbackUrl(lang)
   return <article className="gradient-panel rounded-2xl border p-4">
@@ -36,6 +37,7 @@ function SabbathSchoolCard() {
     <div className="mt-4 flex flex-wrap gap-2">
       <a href={external} target="_blank" rel="noreferrer" className="inline-flex rounded-lg border border-sky-300 px-3 py-2 text-sm font-semibold text-sky-800 hover:bg-sky-50 dark:border-sky-400/50 dark:text-sky-200 dark:hover:bg-sky-400/10">{t('home.openLesson', 'Otwórz lekcję')} <span className="ml-1" aria-hidden>↗</span></a>
       {youth && <Link to={`/${lang}/lekcje-biblijne/${youth.quarter.quarter}/${youth.item.id}`} className="jn-button inline-flex rounded-lg border border-transparent px-3 py-2 text-sm font-semibold">{t('sabbathSchool.youth', 'Wersja dla młodych')}</Link>}
+      {inverse && <Link to={`/${lang}/lekcje-biblijne/${inverse.quarter.quarter}/${inverse.item.id}`} className="inline-flex rounded-lg border border-emerald-400 bg-emerald-200 px-3 py-2 text-sm font-semibold text-emerald-950 transition hover:bg-emerald-300 dark:border-emerald-300 dark:bg-emerald-300 dark:text-slate-950 dark:hover:bg-emerald-200">{t('sabbathSchool.inverse', 'Młodzieżowa – inVerse')}</Link>}
     </div>
   </article>
 }
