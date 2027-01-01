@@ -18,7 +18,7 @@ const extraHash = (quarter: string) => `#materialy-${quarter}`
 /** Kwartal glowny i ewentualny nowszy (`more`). */
 const allQuarters = (data: SabbathExtra | null): SabbathExtra[] => (data ? [data, ...(data.more ?? [])] : [])
 
-/** Wejście z adresem spisu („Wszystkie tematy”, powrót z lekcji) przewija do jego początku. */
+/** Wejście z adresem spisu („Wszystkie”, powrót z lekcji) przewija do jego początku. */
 function useScrollToList(quarter: string) {
   const { hash } = useLocation()
   const ref = useRef<HTMLDivElement>(null)
@@ -279,14 +279,14 @@ function Levels({ levels }: { levels: SabbathExtraLevel[] }) {
 /** Poprzedni temat, spis tematów, następny temat; na skraju kwartału przycisk jest wyszarzony. */
 function TopicNav({ prev, all, next }: { prev?: string; all: string; next?: string }) {
   const { t } = useI18n()
-  const base = 'rounded-lg border px-2 py-2 text-center text-sm font-semibold'
+  const base = 'whitespace-nowrap rounded-lg border px-1 py-2 text-center text-sm font-semibold'
   const on = `${base} border-brand/40 text-brand transition hover:bg-brand/10 dark:border-sky-300/50 dark:text-sky-200 dark:hover:bg-sky-400/10`
   const off = `${base} border-slate-200 text-slate-400 dark:border-slate-700 dark:text-slate-500`
   const prevLabel = <>‹ {t('sabbathSchool.prevTopic', 'Poprzedni')}</>
   const nextLabel = <>{t('sabbathSchool.nextTopic', 'Następny')} ›</>
-  return <nav className="no-print mt-3 grid grid-cols-[1fr_1.4fr_1fr] gap-1.5" aria-label={t('sabbathSchool.topics', 'Tematy kwartału')}>
+  return <nav className="no-print mt-3 grid grid-cols-[1.15fr_1fr_1.15fr] gap-1.5" aria-label={t('sabbathSchool.topics', 'Tematy kwartału')}>
     {prev ? <Link to={prev} className={on}>{prevLabel}</Link> : <span aria-disabled="true" className={off}>{prevLabel}</span>}
-    <Link to={all} className={on}>{t('sabbathSchool.allTopics', 'Wszystkie tematy')}</Link>
+    <Link to={all} className={on}>{t('sabbathSchool.allTopics', 'Wszystkie')}</Link>
     {next ? <Link to={next} className={on}>{nextLabel}</Link> : <span aria-disabled="true" className={off}>{nextLabel}</span>}
   </nav>
 }
